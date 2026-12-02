@@ -1,0 +1,18 @@
+{
+    "version":  "0.3.2",
+    "name":  "arkhangel-qa",
+    "description":  "Проверка входа и состояния привязанных устройств на тестовом сервере Архангела.",
+    "extensions":  {
+                       "com.openai":  {
+                                          "interface":  {
+                                                            "category":  "Productivity",
+                                                            "displayName":  "Архангел QA",
+                                                            "shortDescription":  "Тест подключения компьютера"
+                                                        }
+                                      }
+                   },
+    "author":  {
+                   "name":  "Архангел"
+               },
+    "$schema":  "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
+}

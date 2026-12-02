@@ -1,0 +1,19 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Arkhangel Integration Preview" Manufacturer="Arkhangel" Version="0.3.5" UpgradeCode="2EA2D490-EFFD-4AF3-A588-136696DB4D5A" Scope="perUser" Language="1033">
+    <MajorUpgrade DowngradeErrorMessage="A newer Arkhangel preview is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+    <CustomAction Id="ForgetDevice" FileRef="SetupExe" ExeCommand="--remove-local-binding" Execute="deferred" Impersonate="yes" Return="check" />
+    <InstallExecuteSequence><Custom Action="ForgetDevice" Before="RemoveFiles" Condition="REMOVE~=&quot;ALL&quot; AND NOT UPGRADINGPRODUCTCODE" /></InstallExecuteSequence>
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="INSTALLFOLDER" Name="Arkhangel Integration Preview">
+        <Component Id="Panel" Guid="F60BB1BF-BC4F-457C-AE4A-40954B0C0721"><File Id="PanelExe" Source="payload\ArkhangelPanel.exe"/><RegistryValue Root="HKCU" Key="Software\Arkhangel\IntegrationPreview" Name="Panel" Type="integer" Value="1" KeyPath="yes"/></Component>
+        <Component Id="Mcp" Guid="1AC2DB9F-E32C-491E-95DD-75A2FCFA1439"><File Source="payload\ArkhangelMCP.exe"/><RegistryValue Root="HKCU" Key="Software\Arkhangel\IntegrationPreview" Name="Mcp" Type="integer" Value="1" KeyPath="yes"/></Component>
+        <Component Id="Agent" Guid="7F08784B-C4A9-4B7D-A9A9-98C85F2D74BD"><File Source="payload\ArkhangelCloudAgent.exe"/><RegistryValue Root="HKCU" Key="Software\Arkhangel\IntegrationPreview" Name="Agent" Type="integer" Value="1" KeyPath="yes"/></Component>
+        <Component Id="Bridge" Guid="8D4A55C7-30AA-470A-96D5-17BC09270DB1"><File Source="payload\ArkhangelBridge.exe"/><RegistryValue Root="HKCU" Key="Software\Arkhangel\IntegrationPreview" Name="Bridge" Type="integer" Value="1" KeyPath="yes"/></Component>
+        <Component Id="Readme" Guid="58940E7E-20B1-456A-94D0-F5E7E0AFDB55"><File Source="payload\ArkhangelPanel.exe.config"/><File Source="payload\ArkhangelSetup.exe.config"/><File Id="SetupExe" Source="payload\ArkhangelSetup.exe"/><File Source="payload\relay-origin.txt"/><File Source="payload\Arkhangel.install"/><File Source="payload\README.txt"/><File Source="payload\SHA256.txt"/><RegistryValue Root="HKCU" Key="Software\Arkhangel\IntegrationPreview" Name="Docs" Type="integer" Value="1" KeyPath="yes"/></Component>
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder"><Component Id="Shortcut" Guid="3A9A7E9F-5CD2-482E-8D4B-34804FA2BC6E"><Shortcut Id="PanelShortcut" Name="Arkhangel Integration Preview" Target="[#PanelExe]" WorkingDirectory="INSTALLFOLDER"/><RegistryValue Root="HKCU" Key="Software\Arkhangel\IntegrationPreview" Name="Shortcut" Type="integer" Value="1" KeyPath="yes"/></Component></StandardDirectory>
+    <Feature Id="Main" Title="Arkhangel Integration Preview" Level="1"><ComponentRef Id="Panel"/><ComponentRef Id="Mcp"/><ComponentRef Id="Agent"/><ComponentRef Id="Bridge"/><ComponentRef Id="Readme"/><ComponentRef Id="Shortcut"/></Feature>
+  </Package>
+</Wix>

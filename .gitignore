@@ -1,0 +1,14 @@
+*.exe
+*.msi
+*.zip
+*.log
+*.db
+*.sqlite*
+.env*
+*.pem
+*.pfx
+*.key
+node_modules/
+bin/
+obj/
+dist/
