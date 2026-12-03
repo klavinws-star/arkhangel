@@ -1,0 +1,30 @@
+import assert from "node:assert/strict";
+import {Database} from "bun:sqlite";
+import {join,dirname} from "node:path";
+import {fileURLToPath,pathToFileURL} from "node:url";
+const here=dirname(fileURLToPath(import.meta.url));
+const root=process.argv[2];
+assert(root&&root.includes("arkhangel-ledger-fixture-"));
+const path=join(root,"outcomes.db");
+const db=new Database(path,{create:true,strict:true});
+db.exec("PRAGMA journal_mode=DELETE; PRAGMA synchronous=FULL; PRAGMA user_version=1; CREATE TABLE relay_meta(singleton INTEGER PRIMARY KEY CHECK(singleton=1),owner TEXT NOT NULL,format TEXT NOT NULL CHECK(format='arkhangel-relay-outcomes-1')); CREATE TABLE relay_outcomes(digest TEXT PRIMARY KEY NOT NULL CHECK(length(digest)=64),state TEXT NOT NULL CHECK(state IN ('assigned','settled','unknown'))) WITHOUT ROWID; CREATE INDEX relay_state_idx ON relay_outcomes(state); INSERT INTO relay_meta VALUES(1,'','arkhangel-relay-outcomes-1');");
+db.close();
+Bun.env.ARKHANGEL_DURABLE_RELAY="enabled";Bun.env.ARKHANGEL_RELAY_DB=path;
+const url=pathToFileURL(join(here,"ledger.ts")).href;
+const old=await import(url+"?fixture=old");
+let next:any;
+try{
+ old.openDurable();
+ assert.equal(old.durableAssign("fixture-completed"),true);
+ assert.equal(old.durableFinish("fixture-completed",false),true);
+ assert.equal(old.durableAssign("fixture-completed"),false);
+ assert.equal(old.durableAssign("fixture-interrupted"),true);
+ next=await import(url+"?fixture=next");next.openDurable();
+ assert.equal(next.durableSnapshot().unknown,1);
+ assert.equal(next.durableSnapshot().recorded,2);
+ assert.equal(next.durableAdmission(),false);
+ assert.equal(old.durableFinish("fixture-interrupted",false),false);
+ assert.equal(old.durableSnapshot().healthy,false);
+ assert.equal(next.durableAssign("fixture-new"),false);
+ console.log("PASS all 10 assertions");
+}finally{next?.closeDurable();old.closeDurable()}
