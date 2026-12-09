@@ -30,10 +30,13 @@ async function refresh(){
   const {tasks,enabled,stopping,health}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>b.disabled=false);
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
+  const a=health.admission;
+  $('health').textContent+=' | RAM free: '+(a.freeMiB??'?')+' MiB | reserve: '+a.reserveMiB+' MiB | CPU: '+(a.cpuBusy===null?'?':a.cpuBusy.toFixed(1)+'%')+' | limit: '+a.limit+' | '+a.reason;
   const root=$('tasks'),opened=new Set([...root.querySelectorAll('details[open]')].map(e=>e.dataset.id));root.replaceChildren();
   for(const t of tasks){
    const item=node('article','');item.className='task';item.dataset.id=t.id;
    item.append(node('strong',titles[t.kind]||t.title),node('p',(labels[t.state]||t.state)+(t.needsReview?' · требуется сверка владельцем':'')),node('small','Ресурсы: '+t.resources.join(', ')+' · Workspace: '+t.workspace+' · Skill: '+(t.skill||'не назначен')));
+   if(t.waitReason)item.append(node('p','Wait: '+t.waitReason));
    if(t.receipt)item.append(node('small',JSON.stringify(t.receipt)));
    if(t.result)item.append(node('p','Доказательство: '+t.result));
    if(!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}

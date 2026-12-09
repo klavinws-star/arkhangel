@@ -8,7 +8,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function eventually(fn,ms=12000){const end=Date.now()+ms;while(Date.now()<end){const v=await fn();if(v)return v;await sleep(100)}throw Error('deadline')}
 test('authenticated UI, real execution, queue, cancellation and restart',async t=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'ark-manager-')),db=path.join(dir,'state.db');
- const config={db,helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA};
+ const config={db,helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA,resourceSample:()=>({freeMiB:4096,totalMiB:16384,cpuBusy:20})};
  let m,browser,ctx;
  t.after(async()=>{if(ctx)await ctx.close();if(browser)await browser.close();if(m)await m.close();fs.rmSync(dir,{recursive:true,force:true})});
  m=await openManager(config);

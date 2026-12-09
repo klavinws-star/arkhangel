@@ -36,12 +36,13 @@ class Coordinator {
     this.db.prepare("INSERT INTO tasks VALUES(?,?,?,'queued',NULL,NULL,?)").run(id,kind,JSON.stringify(keys),Date.now());
     this.event(id,'queued');return this.get(id)});
   }
-  claim(){return this.tx(()=>{
+  claim(admit=()=>true){return this.tx(()=>{
     const count=this.db.prepare(`SELECT count(*) n FROM tasks WHERE state IN (${ACTIVE})`).get().n;
     if(count>=this.cap)return null;
     const queued=this.db.prepare("SELECT id FROM tasks WHERE state='queued' ORDER BY created,rowid").all();
     for(const {id} of queued){
       const t=this.get(id);
+      if(!admit(t))continue;
       const held=this.db.prepare('SELECT resource FROM locks').all();
       if(t.resources.some(r=>held.some(h=>conflicts(r,h.resource))))continue;
       for(const r of t.resources)this.db.prepare('INSERT INTO locks VALUES(?,?)').run(r,id);

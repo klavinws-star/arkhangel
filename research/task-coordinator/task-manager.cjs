@@ -5,13 +5,14 @@ const {randomBytes,timingSafeEqual}=require('node:crypto');
 const {Coordinator}=require('./coordinator.cjs');
 const {runFixture}=require('./native-bridge.cjs');
 const {runPaint}=require('./paint-runner.cjs');
+const {Admission}=require('./admission.cjs');
 const CATALOG=Object.freeze({
  'paint-fixture':Object.freeze({resource:'browser:offline',title:'Offline Paint',skill:'arkhangel.paint-fixture 0.1.0',workspace:'browser-offline'}),
  'native-check':Object.freeze({mode:'normal',deadlineMs:2000,resource:'native:fixture',title:'Native verification'}),
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));
@@ -19,13 +20,15 @@ async function openManager({db,helper,approvedHash,port=0}){
  const release=require('./owner-lease.cjs').acquireOwner(db);
  let c,learning;
  try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c)}catch(e){c?.close();release();throw e}
+ const admission=new Admission({sample:resourceSample});
+ const activeKinds=()=>[...active.keys()].map(id=>c.get(id).kind);
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
  let enabled=false,closing=false,stopping=false,pausedByOwner=c.db.prepare("SELECT count(*) n FROM tasks").get().n>0;
- const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),history:c.history(t.id)}));
+ const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id)}));
  function pump(){
   if(!enabled||closing||stopping)return;
   for(;;){
-   const job=c.claim();if(!job)return;
+   const job=c.claim(t=>!admission.reason(t.kind,activeKinds()));if(!job)return;
    const descriptor=Object.hasOwn(CATALOG,job.kind)?CATALOG[job.kind]:null;
    if(!descriptor||JSON.stringify(job.resources)!==JSON.stringify([descriptor.resource])){faults.add(job.id);continue}
    const abort=new AbortController();active.set(job.id,abort);
@@ -44,7 +47,7 @@ async function openManager({db,helper,approvedHash,port=0}){
    if(req.method==='GET'&&req.url==='/')return reply(res,200,html,'text/html; charset=utf-8');
    if(req.method==='GET'&&req.url==='/ui.js')return reply(res,200,js,'text/javascript; charset=utf-8');
    if(!auth(req))return reply(res,401,{error:'owner session required'});
-   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),health:{ownerLease:'held',activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),health:{admission:admission.refresh(),ownerLease:'held',activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
    const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
@@ -73,8 +76,9 @@ async function openManager({db,helper,approvedHash,port=0}){
  });
  server.requestTimeout=5000;server.headersTimeout=5000;
  try{await new Promise((ok,fail)=>{server.once('error',fail);server.listen(port,'127.0.0.1',ok)})}catch(e){learning.close();c.close();release();throw e}
+ const scheduler=setInterval(()=>{try{admission.refresh();pump()}catch{enabled=false;pausedByOwner=true}},500);
  return {url:'http://127.0.0.1:'+server.address().port,session,async close(){
-  closing=true;enabled=false;for(const [id,a] of active){c.cancel(id);a.abort()}
+  closing=true;enabled=false;clearInterval(scheduler);for(const [id,a] of active){c.cancel(id);a.abort()}
   const until=Date.now()+15000;while(active.size&&Date.now()<until)await new Promise(r=>setTimeout(r,25));
   if(active.size)throw Error('owned work not confirmed stopped');
   await new Promise(r=>server.close(r));learning.close();c.close();release();

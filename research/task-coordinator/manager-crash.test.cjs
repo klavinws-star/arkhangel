@@ -6,10 +6,10 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitFor(fn){for(let i=0;i<100;i++){const v=await fn();if(v)return v;await sleep(50)}throw Error('deadline')}
 function api(m,url,b){return fetch(m.url+url,{method:b===undefined?'GET':'POST',headers:{Authorization:'Bearer '+m.session,...(b===undefined?{}:{Origin:m.url,'Content-Type':'application/json'})},body:b===undefined?undefined:JSON.stringify(b)})}
 if(process.argv[2]==='child'){
- openManager({db:process.argv[3],helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA}).then(m=>process.send({url:m.url,session:m.session})).catch(()=>process.exit(1));
+ openManager({db:process.argv[3],helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA,resourceSample:()=>({freeMiB:4096,totalMiB:16384,cpuBusy:20})}).then(m=>process.send({url:m.url,session:m.session})).catch(()=>process.exit(1));
 }else test('actual manager crash frees owner lease but never replays running task',async t=>{
  const d=fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'ark-crash-'))),db=path.join(d,'state.db');
- const config={db,helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA};
+ const config={db,helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA,resourceSample:()=>({freeMiB:4096,totalMiB:16384,cpuBusy:20})};
  const child=fork(__filename,['child',db],{stdio:['ignore','ignore','ignore','ipc']});const exited=once(child,'exit');let m;
  t.after(async()=>{if(child.exitCode===null&&child.signalCode===null){child.kill();await exited}if(m)await m.close();await sleep(500);fs.rmSync(d,{recursive:true,force:true})});
  const [remote]=await Promise.race([once(child,'message'),exited.then(()=>{throw Error('child exited')})]);
