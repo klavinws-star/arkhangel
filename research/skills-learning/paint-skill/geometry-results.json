@@ -1,0 +1,121 @@
+{
+  "browser": "157.0.8103.81",
+  "results": [
+    {
+      "name": "geometry-en",
+      "viewport": {
+        "width": 1200,
+        "height": 850
+      },
+      "locale": "en-US",
+      "dpr": 1,
+      "checks": [
+        {
+          "name": "outline changed",
+          "pass": true
+        },
+        {
+          "name": "fill contained",
+          "pass": true
+        },
+        {
+          "name": "undo exact",
+          "pass": true
+        },
+        {
+          "name": "redo exact",
+          "pass": true
+        },
+        {
+          "name": "heart and ellipse fill",
+          "pass": true
+        },
+        {
+          "name": "bounds guard",
+          "pass": true
+        }
+      ],
+      "status": "PASS",
+      "actions": 17,
+      "moves": 151,
+      "canvas": {
+        "x": 61,
+        "y": 37,
+        "width": 683,
+        "height": 384
+      },
+      "inside": [
+        255,
+        0,
+        42,
+        255
+      ],
+      "outside": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "ms": 9774,
+      "hash": "92ce19b3bdc054c1eebdc51a5c7519dff438c1140d389a4884591d1584f3bed8"
+    },
+    {
+      "name": "geometry-ru",
+      "viewport": {
+        "width": 960,
+        "height": 700
+      },
+      "locale": "ru-RU",
+      "dpr": 1.25,
+      "checks": [
+        {
+          "name": "outline changed",
+          "pass": true
+        },
+        {
+          "name": "fill contained",
+          "pass": true
+        },
+        {
+          "name": "undo exact",
+          "pass": true
+        },
+        {
+          "name": "redo exact",
+          "pass": true
+        },
+        {
+          "name": "heart and ellipse fill",
+          "pass": true
+        },
+        {
+          "name": "bounds guard",
+          "pass": true
+        }
+      ],
+      "status": "PASS",
+      "actions": 17,
+      "moves": 151,
+      "canvas": {
+        "x": 61,
+        "y": 37,
+        "width": 683,
+        "height": 384
+      },
+      "inside": [
+        255,
+        0,
+        42,
+        255
+      ],
+      "outside": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "ms": 6746,
+      "hash": "92ce19b3bdc054c1eebdc51a5c7519dff438c1140d389a4884591d1584f3bed8"
+    }
+  ]
+}

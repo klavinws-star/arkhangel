@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "background",
+      "pass": true
+    },
+    {
+      "name": "interior gold",
+      "pass": true
+    },
+    {
+      "name": "no fill leak gold",
+      "pass": true
+    },
+    {
+      "name": "interior sky",
+      "pass": true
+    },
+    {
+      "name": "no fill leak sky",
+      "pass": true
+    },
+    {
+      "name": "interior light",
+      "pass": true
+    },
+    {
+      "name": "no fill leak light",
+      "pass": true
+    },
+    {
+      "name": "interior white",
+      "pass": true
+    },
+    {
+      "name": "no fill leak white",
+      "pass": true
+    },
+    {
+      "name": "interior brown",
+      "pass": true
+    },
+    {
+      "name": "no fill leak brown",
+      "pass": true
+    },
+    {
+      "name": "interior wood",
+      "pass": true
+    },
+    {
+      "name": "no fill leak wood",
+      "pass": true
+    },
+    {
+      "name": "interior white",
+      "pass": true
+    },
+    {
+      "name": "no fill leak white",
+      "pass": true
+    },
+    {
+      "name": "interior gold",
+      "pass": true
+    },
+    {
+      "name": "no fill leak gold",
+      "pass": true
+    },
+    {
+      "name": "interior gold",
+      "pass": true
+    },
+    {
+      "name": "no fill leak gold",
+      "pass": true
+    },
+    {
+      "name": "interior wood",
+      "pass": true
+    },
+    {
+      "name": "no fill leak wood",
+      "pass": true
+    },
+    {
+      "name": "interior wood",
+      "pass": true
+    },
+    {
+      "name": "no fill leak wood",
+      "pass": true
+    },
+    {
+      "name": "interior green",
+      "pass": true
+    },
+    {
+      "name": "no fill leak green",
+      "pass": true
+    },
+    {
+      "name": "interior mint",
+      "pass": true
+    },
+    {
+      "name": "no fill leak mint",
+      "pass": true
+    }
+  ],
+  "actions": 91,
+  "moves": 50,
+  "ms": 4105
+}

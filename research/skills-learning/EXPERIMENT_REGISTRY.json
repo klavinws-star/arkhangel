@@ -1,0 +1,68 @@
+{
+  "cycle": 1,
+  "date": "2026-12-10",
+  "experiments": [
+    {
+      "id": "E01",
+      "status": "observed",
+      "artifact": "paint-skill/probe.png"
+    },
+    {
+      "id": "E02",
+      "status": "pass",
+      "checks": 6,
+      "ms": 9774,
+      "artifact": "paint-skill/geometry-en-canvas.png"
+    },
+    {
+      "id": "E03",
+      "status": "pass",
+      "checks": 6,
+      "ms": 6746,
+      "artifact": "paint-skill/geometry-ru-canvas.png"
+    },
+    {
+      "id": "E04",
+      "status": "unit-pass-before-final-patch",
+      "assertions": 10
+    },
+    {
+      "id": "E05a",
+      "status": "fail-navigation",
+      "artifact": "paint-skill/winter-first-attempt.json"
+    },
+    {
+      "id": "E05b",
+      "status": "visual-fail",
+      "reason": "modal and overlap",
+      "artifact": "paint-skill/winter-visual-fail-canvas.png"
+    },
+    {
+      "id": "E05c",
+      "status": "visual-fail",
+      "reason": "flood fill contiguous only",
+      "artifact": "paint-skill/winter-canvas.png"
+    },
+    {
+      "id": "E06a",
+      "status": "fail",
+      "artifact": "paint-skill/native-overlap-first-fail.json"
+    },
+    {
+      "id": "E06b",
+      "status": "pass",
+      "checks": 2,
+      "ms": 1177,
+      "artifact": "paint-skill/native-overlap-results.json"
+    },
+    {
+      "id": "E07",
+      "status": "pass-local-visual-reviewed",
+      "checks": 27,
+      "ms": 4105,
+      "artifact": "paint-skill/winter-native-canvas.png"
+    }
+  ],
+  "release": "experimental",
+  "independentTransfer": "not-tested"
+}

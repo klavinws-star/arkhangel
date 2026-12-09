@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": [
+    "native rectangle opaque",
+    "native polygon opaque across two previous regions"
+  ],
+  "overlap": [
+    3,
+    79,
+    52,
+    255
+  ],
+  "newarea": [
+    3,
+    79,
+    52,
+    255
+  ],
+  "actions": 9,
+  "ms": 1177
+}

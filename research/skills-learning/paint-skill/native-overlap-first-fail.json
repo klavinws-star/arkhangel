@@ -1,0 +1,19 @@
+{
+  "status": "FAIL",
+  "checks": [
+    "native rectangle opaque"
+  ],
+  "overlap": [
+    255,
+    0,
+    42,
+    255
+  ],
+  "newarea": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "error": "native polygon opacity across prior colors"
+}

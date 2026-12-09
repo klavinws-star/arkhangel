@@ -1,0 +1,51 @@
+﻿{
+    "id":  "arkhangel.paint",
+    "version":  "0.1.0",
+    "status":  "experimental",
+    "app":  {
+                "name":  "JSPaint",
+                "origin":  "https://jspaint.app",
+                "build":  "un-pinned live site"
+            },
+    "environment":  {
+                        "playwright":  "1.65.1",
+                        "chrome":  "157.0.8103.81",
+                        "locale":  [
+                                       "en-US",
+                                       "ru-RU"
+                                   ]
+                    },
+    "backend":  "owned-headless-browser-context",
+    "capabilities":  [
+                         "inspect_canvas",
+                         "select_tool",
+                         "select_palette",
+                         "stroke",
+                         "fill",
+                         "read_pixel",
+                         "undo",
+                         "redo"
+                     ],
+    "permissions":  "host-enforced; profile grants none",
+    "evidence":  [
+                     "geometry-results.json",
+                     "geometry-en-canvas.png",
+                     "geometry-ru-canvas.png",
+                     "native-overlap-results.json",
+                     "native-overlap.png",
+                     "winter-native-results.json",
+                     "winter-native-canvas.png"
+                 ],
+    "limitations":  [
+                        "winter palette only",
+                        "no Microsoft Paint",
+                        "no production MCP integration",
+                        "no independent transfer benchmark",
+                        "no exact app build pin"
+                    ],
+    "experimentalProcedures":  [
+                                   "native filled polygon",
+                                   "native filled rectangle",
+                                   "native filled ellipse"
+                               ]
+}
