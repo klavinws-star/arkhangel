@@ -22,6 +22,9 @@ function settleReceipt(c,job,dispatch,receipt){
   state='succeeded';note='offline Paint: red interior, white exterior; browser closed';
  }
  if(!state)throw Error('effect or outcome unverified');
- return c.finish(job.id,job.token,state,note+'; dispatch '+expect.dispatchId);
+ const evidence={...expect,executionStopped:true,effect:receipt.effect,outcome:receipt.outcome};
+ if(receipt.backend==='native-fixture'){evidence.interrupted=receipt.interrupted;evidence.rootCode=receipt.rootCode}
+ if(receipt.effect==='verified-fixture-pixels'){evidence.inside=receipt.inside;evidence.outside=receipt.outside}
+ return c.finish(job.id,job.token,state,note+'; dispatch '+expect.dispatchId,evidence);
 }
 module.exports={dispatchFor,settleReceipt};

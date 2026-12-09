@@ -18,3 +18,10 @@ test('Paint requires independent effect evidence as well as closed browser',t=>{
  A.throws(()=>settleReceipt(c,job,d,{...r,outside:[0,0,0,255]}),/unverified/);
  A.equal(c.claim(),null);A.equal(settleReceipt(c,job,d,r).state,'succeeded');
 });
+
+test('receipt and terminal transition are atomic and durable',t=>{
+ const {c,job,d}=setup(t);const good={...d,executionStopped:true,effect:'synthetic-no-external-effect',outcome:'normal',interrupted:false,rootCode:0};
+ c.db.exec("CREATE TRIGGER reject_terminal BEFORE INSERT ON events WHEN NEW.state='succeeded' BEGIN SELECT RAISE(ABORT,'injected settlement failure'); END");
+ A.throws(()=>settleReceipt(c,job,d,good),/injected settlement failure/);A.equal(c.receipt(job.id),null);A.equal(c.claim(),null);
+ c.db.exec('DROP TRIGGER reject_terminal');settleReceipt(c,job,d,good);A.deepEqual(c.receipt(job.id),good);A.equal(c.claim().id,'next');
+});

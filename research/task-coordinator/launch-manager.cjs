@@ -1,0 +1,29 @@
+'use strict';
+// Manual Node entry point. No PowerShell scripts, services or policy changes.
+const fs=require('node:fs'),path=require('node:path'),{createHash}=require('node:crypto');
+const {openManager}=require('./task-manager.cjs');
+function configuration(file){
+ if(!file||!path.isAbsolute(file))throw Error('absolute local config required');
+ const c=JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,''));
+ const keys=['db','helper','approvedHash','playwright','chrome'];
+ if(!c||Object.keys(c).sort().join()!==keys.sort().join()||keys.some(k=>typeof c[k]!=='string'))throw Error('invalid configuration');
+ for(const k of ['db','helper','playwright','chrome'])if(!path.isAbsolute(c[k]))throw Error('absolute configured paths required');
+ if(!/^[a-f0-9]{64}$/.test(c.approvedHash)||createHash('sha256').update(fs.readFileSync(c.helper)).digest('hex')!==c.approvedHash)throw Error('reviewed helper hash mismatch');
+ const db=path.join(fs.realpathSync.native(path.dirname(c.db)),path.basename(c.db));
+ if(!fs.statSync(c.chrome).isFile())throw Error('browser missing');
+ require(c.playwright);
+ return {...c,db};
+}
+async function main(){
+ const args=process.argv.slice(2);
+ if(args.length!==1&&!(args.length===2&&args[1]==='--check'))throw Error('Usage: node launch-manager.cjs ABSOLUTE_CONFIG [--check]');
+ const c=configuration(args[0]);
+ if(args[1]==='--check'){console.log('PASS configuration, helper pin, canonical directory and browser dependency');return}
+ process.env.PLAYWRIGHT_CORE=c.playwright;process.env.CHROME_EXE=c.chrome;
+ const m=await openManager({db:c.db,helper:c.helper,approvedHash:c.approvedHash});
+ console.log('ARKHANGEL local QA: '+m.url+'\nOwner session code (local only): '+m.session+'\nCtrl+C to stop.');
+ let stop=false;async function close(){if(stop)return;stop=true;try{await m.close()}catch(e){console.error(e.message);process.exitCode=1}}
+ process.on('SIGINT',close);process.on('SIGTERM',close);
+}
+if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
+module.exports={configuration};

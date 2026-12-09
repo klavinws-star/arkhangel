@@ -7,3 +7,5 @@ P1: continue source review of Anode/BgDesk, evaluate supported opt-in child-sess
 Sync reviewed non-sensitive development files at each substantial checkpoint; verify remote hashes. Private material stays local until a verified private repository exists. No credential extraction. Record failures, limitations, and next standalone prompt.
 
 Checkpoint 003 supersedes earlier next-stage instructions. Start with NEXT_STAGE_004.md and MANAGER_QA.md; prior sections are historical.
+
+Checkpoint 004 supersedes earlier next-stage instructions. Start with NEXT_STAGE_005.md and OWNER_LIFECYCLE.md.

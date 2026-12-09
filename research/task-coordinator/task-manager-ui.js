@@ -13,20 +13,23 @@ function node(tag,text){const e=document.createElement(tag);e.textContent=text;r
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled}=await api('/api/tasks');document.querySelectorAll('[data-kind],#resume').forEach(b=>b.disabled=false);
+  const {tasks,enabled,stopping,health}=await api('/api/tasks');document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>b.disabled=false);
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
+  $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
   const root=$('tasks'),opened=new Set([...root.querySelectorAll('details[open]')].map(e=>e.dataset.id));root.replaceChildren();
   for(const t of tasks){
    const item=node('article','');item.className='task';item.dataset.id=t.id;
    item.append(node('strong',titles[t.kind]||t.title),node('p',(labels[t.state]||t.state)+(t.needsReview?' · требуется сверка владельцем':'')),node('small','Ресурсы: '+t.resources.join(', ')+' · Workspace: '+t.workspace+' · Skill: '+(t.skill||'не назначен')));
+   if(t.receipt)item.append(node('small',JSON.stringify(t.receipt)));
    if(t.result)item.append(node('p','Доказательство: '+t.result));
    if(!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
- }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume').forEach(b=>b.disabled=true)}finally{busy=false}
+ }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>b.disabled=true)}finally{busy=false}
 }
 async function act(url,b){try{await api(url,b);msg('Запрос принят');await refresh()}catch(e){msg(e.message)}}
 $('connect').onclick=()=>{token=$('code').value;$('code').value='';msg('');refresh()};
+$('stop').onclick=()=>act('/api/stop',{});
 $('resume').onclick=()=>act('/api/resume',{});
 document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>act('/api/tasks',{kind:b.dataset.kind}));
 setInterval(refresh,500);

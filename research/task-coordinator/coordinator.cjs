@@ -14,7 +14,8 @@ class Coordinator {
         state TEXT NOT NULL, token TEXT, result TEXT, created INTEGER NOT NULL);
       CREATE TABLE IF NOT EXISTS locks(resource TEXT PRIMARY KEY,task TEXT NOT NULL);
       CREATE TABLE IF NOT EXISTS events(seq INTEGER PRIMARY KEY AUTOINCREMENT,task TEXT NOT NULL,
-        state TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL);`);
+        state TEXT NOT NULL, note TEXT NOT NULL, at INTEGER NOT NULL);
+      CREATE TABLE IF NOT EXISTS receipts(dispatch_id TEXT PRIMARY KEY,task TEXT NOT NULL UNIQUE,payload TEXT NOT NULL);`);
     this.db.prepare('INSERT OR IGNORE INTO config VALUES(1,?)').run(maxActive);
     if(this.db.prepare('SELECT cap FROM config WHERE id=1').get().cap!==maxActive){
       this.db.close();throw Error('budget mismatch');
@@ -56,12 +57,17 @@ class Coordinator {
     if(next!==t.state){this.db.prepare('UPDATE tasks SET state=? WHERE id=?').run(next,id);this.event(id,next)}
     return this.get(id);
   })}
-  finish(id,token,state,note){
+  finish(id,token,state,note,receipt=null){
     if(!['succeeded','failed','cancelled'].includes(state)||typeof note!=='string'||!note||note.length>2048)throw Error('invalid outcome');
     return this.tx(()=>{
       const t=this.get(id);
       if(!t||!['running','cancel_requested'].includes(t.state)||t.token!==token)throw Error('stale claim');
       if(state==='cancelled'&&t.state!=='cancel_requested')throw Error('cancel not requested');
+      if(receipt!==null){
+        const body=JSON.stringify(receipt);
+        if(!receipt||receipt.taskId!==id||!/^[a-f0-9]{64}$/.test(receipt.dispatchId)||body.length>2048)throw Error('invalid receipt');
+        this.db.prepare('INSERT INTO receipts VALUES(?,?,?)').run(receipt.dispatchId,id,body);
+      }
       return this.#terminal(id,state,note);
     });
   }
@@ -85,6 +91,7 @@ class Coordinator {
     this.db.prepare('UPDATE tasks SET state=?,token=NULL,result=? WHERE id=?').run(state,note,id);
     this.db.prepare('DELETE FROM locks WHERE task=?').run(id);this.event(id,state,note);return this.get(id);
   }
+  receipt(id){const r=this.db.prepare("SELECT payload FROM receipts WHERE task=?").get(id);return r?JSON.parse(r.payload):null}
   history(id){return this.db.prepare('SELECT seq,state,note,at FROM events WHERE task=? ORDER BY seq').all(id)}
   close(){this.db.close()}
 }
