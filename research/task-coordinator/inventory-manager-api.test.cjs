@@ -1,0 +1,33 @@
+'use strict';
+const test=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),{createHash}=require('node:crypto');
+const {openManager}=require('./task-manager.cjs');
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+async function eventually(fn){for(let i=0;i<100;i++){const v=await fn();if(v)return v;await delay(100)}throw Error('deadline')}
+test('inventory API denies arbitrary paths and fences changed configuration',async t=>{
+ const d=fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'ark-inventory-api-'))),root=path.join(d,'root'),db=path.join(d,'state.db');
+ fs.mkdirSync(root);const data=Buffer.from('second file');fs.writeFileSync(path.join(root,'first.txt'),'first');fs.writeFileSync(path.join(root,'second.txt'),data);
+ const cfg={root,names:['first.txt'],helper:process.env.ARK_INVENTORY_HELPER,sha256:process.env.ARK_INVENTORY_SHA};
+ let sample={freeMiB:575,totalMiB:16384,cpuBusy:30},m;
+ const base={db,helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA,resourceSample:()=>sample};
+ t.after(async()=>{if(m)await m.close();fs.rmSync(d,{recursive:true,force:true})});
+ const request=(url,body,token=m.session)=>fetch(m.url+url,{method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+token,...(body===undefined?{}:{Origin:m.url,'Content-Type':'application/json'})},body:body===undefined?undefined:JSON.stringify(body)});
+ const rows=async()=>{const r=await request('/api/tasks');A.equal(r.status,200);return r.json()};
+ m=await openManager(base);A(!(await rows()).catalog.includes('file-inventory'));A.equal((await request('/api/tasks',{kind:'file-inventory'})).status,400);await m.close();m=null;
+ m=await openManager({...base,inventoryConfig:cfg});
+ A.equal((await request('/api/tasks',{kind:'file-inventory'},'bad')).status,401);
+ A.equal((await request('/api/tasks',{kind:'file-inventory',path:'any'})).status,400);
+ const queued=await (await request('/api/tasks',{kind:'file-inventory'})).json();
+ await delay(600);A.equal((await rows()).tasks.find(x=>x.id===queued.id).state,'queued');
+ await m.close();m=null;
+ sample={...sample,freeMiB:4096};m=await openManager({...base,inventoryConfig:{...cfg,names:['second.txt']}});
+ await request('/api/resume',{});await delay(600);
+ let x=(await rows()).tasks.find(x=>x.id===queued.id);A.equal(x.state,'queued');A.equal(x.waitReason,'configuration-unavailable-or-changed');
+ const r=await request('/api/tasks',{kind:'file-inventory'});A.equal(r.status,201);const {id}=await r.json();
+ const result=await eventually(async()=> (await rows()).tasks.find(x=>x.id===id&&x.state==='succeeded'));
+ A.deepEqual(result.receipt.files,[{name:'second.txt',bytes:data.length,sha256:createHash('sha256').update(data).digest('hex')}]);
+ A.equal((await rows()).tasks.find(x=>x.id===queued.id).state,'queued');
+ A.equal((await request('/api/cancel',{id:queued.id})).status,200);
+ await m.close();m=null;m=await openManager(base);
+ A(!(await rows()).catalog.includes('file-inventory'));A.equal((await rows()).tasks.find(x=>x.id===id).receipt.files[0].sha256,result.receipt.files[0].sha256);
+ console.log('PASS actual native inventory through authenticated panel API; configuration fencing');
+});

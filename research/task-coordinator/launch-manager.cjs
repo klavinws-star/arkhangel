@@ -6,13 +6,14 @@ function configuration(file){
  if(!file||!path.isAbsolute(file))throw Error('absolute local config required');
  const c=JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,''));
  const keys=['db','helper','approvedHash','playwright','chrome'];
- if(!c||Object.keys(c).sort().join()!==keys.sort().join()||keys.some(k=>typeof c[k]!=='string'))throw Error('invalid configuration');
+ if(!c||Object.keys(c).filter(k=>k!=='inventory').sort().join()!==keys.sort().join()||keys.some(k=>typeof c[k]!=='string'))throw Error('invalid configuration');
  for(const k of ['db','helper','playwright','chrome'])if(!path.isAbsolute(c[k]))throw Error('absolute configured paths required');
  if(!/^[a-f0-9]{64}$/.test(c.approvedHash)||createHash('sha256').update(fs.readFileSync(c.helper)).digest('hex')!==c.approvedHash)throw Error('reviewed helper hash mismatch');
  const db=path.join(fs.realpathSync.native(path.dirname(c.db)),path.basename(c.db));
  if(!fs.statSync(c.chrome).isFile())throw Error('browser missing');
  require(c.playwright);
- return {...c,db};
+ const inventory=c.inventory===undefined?undefined:require('./inventory-runner.cjs').validateConfig(c.inventory);
+ return {...c,db,inventory};
 }
 async function main(){
  const args=process.argv.slice(2);
@@ -20,7 +21,7 @@ async function main(){
  const c=configuration(args[0]);
  if(args[1]==='--check'){console.log('PASS configuration, helper pin, canonical directory and browser dependency');return}
  process.env.PLAYWRIGHT_CORE=c.playwright;process.env.CHROME_EXE=c.chrome;
- const m=await openManager({db:c.db,helper:c.helper,approvedHash:c.approvedHash});
+ const m=await openManager({db:c.db,helper:c.helper,approvedHash:c.approvedHash,inventoryConfig:c.inventory});
  console.log('ARKHANGEL local QA: '+m.url+'\nOwner session code (local only): '+m.session+'\nCtrl+C or quit to stop.');
  const input=require('node:readline').createInterface({input:process.stdin,terminal:false});
  let stop=false;

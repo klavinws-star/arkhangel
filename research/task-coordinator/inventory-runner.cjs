@@ -14,7 +14,7 @@ function validateConfig(config){
  if(sha(fs.readFileSync(config.helper))!==config.sha256)throw Error('helper pin mismatch');
  return Object.freeze({...config,root,names:Object.freeze([...config.names])});
 }
-function configHash(c){return sha(JSON.stringify([c.root.toLowerCase(),c.names,c.sha256]))}
+function configHash(c){return sha(JSON.stringify([c.root,c.names,c.sha256]))}
 function runInventory({coordinator:c,job,config,signal}){
  const cfg=validateConfig(config),fingerprint=configHash(cfg);
  if(c.get(job.id)?.token!==job.token||c.get(job.id)?.state!=='running'||job.kind!=='file-inventory'||JSON.stringify(job.resources)!==JSON.stringify(['fs:qa-inventory','inventory:'+fingerprint]))throw Error('stale inventory claim or config mismatch');

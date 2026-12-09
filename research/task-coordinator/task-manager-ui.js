@@ -27,7 +27,7 @@ function renderLearning(data,tasks){
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>b.disabled=false);
+  const {tasks,enabled,stopping,health,catalog}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
   const a=health.admission;

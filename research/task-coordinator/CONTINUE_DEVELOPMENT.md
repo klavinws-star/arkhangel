@@ -11,3 +11,5 @@ Checkpoint 003 supersedes earlier next-stage instructions. Start with NEXT_STAGE
 Checkpoint 004 supersedes earlier next-stage instructions. Start with NEXT_STAGE_005.md and OWNER_LIFECYCLE.md.
 
 Checkpoint 005 supersedes earlier next-stage instructions. Start with NEXT_STAGE_006.md and ADAPTIVE_EXECUTION.md.
+
+Checkpoint 006 supersedes earlier next-stage instructions. Start with NEXT_STAGE_007.md and REGISTERED_INVENTORY_QA.md.

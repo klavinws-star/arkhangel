@@ -23,3 +23,6 @@ See OWNER_LIFECYCLE.md for the new OS-backed lease, explicit pause/stop/resume, 
 
 ## Checkpoint 005 / lab 0.6
 See ADAPTIVE_EXECUTION.md, PHYSICAL_IDENTITY_QA.md and QA_REPORT.md for adaptive admission, task timing, actual Node launcher lifecycle and Windows identity probe. NEXT_STAGE_006.md supersedes prior next-step files. Still not load-qualified or production-ready.
+
+## Checkpoint 006 / lab 0.7
+See REGISTERED_INVENTORY_QA.md, QA_REPORT.md and NEXT_STAGE_007.md. Actual read-only inventory, Windows root registration, existing task ledger, manual CLI and optional Task Manager catalog. New panel API passed; browser UI pending, not production qualified.

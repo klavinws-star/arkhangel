@@ -7,15 +7,20 @@ const {runFixture}=require('./native-bridge.cjs');
 const {runPaint}=require('./paint-runner.cjs');
 const {Admission}=require('./admission.cjs');
 const {taskTiming}=require('./task-timing.cjs');
-const CATALOG=Object.freeze({
+const {runInventory,validateConfig,configHash}=require('./inventory-runner.cjs');
+const BASE_CATALOG=Object.freeze({
  'paint-fixture':Object.freeze({resource:'browser:offline',title:'Offline Paint',skill:'arkhangel.paint-fixture 0.1.0',workspace:'browser-offline'}),
  'native-check':Object.freeze({mode:'normal',deadlineMs:2000,resource:'native:fixture',title:'Native verification'}),
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
+ const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
+ const CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:'File inventory',workspace:'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
+ const resourcesFor=kind=>Object.hasOwn(CATALOG,kind)?(CATALOG[kind].resources||[CATALOG[kind].resource]):null;
+ const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));
  const js=fs.readFileSync(path.join(__dirname,'task-manager-ui.js'));
  const release=require('./owner-lease.cjs').acquireOwner(db);
@@ -25,15 +30,15 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample}){
  const activeKinds=()=>[...active.keys()].map(id=>c.get(id).kind);
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
  let enabled=false,closing=false,stopping=false,pausedByOwner=c.db.prepare("SELECT count(*) n FROM tasks").get().n>0;
- const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id),timing:taskTiming(c.history(t.id))}));
+ const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(!matches(t)?"configuration-unavailable-or-changed":pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id),timing:taskTiming(c.history(t.id))}));
  function pump(){
   if(!enabled||closing||stopping)return;
   for(;;){
-   const job=c.claim(t=>!admission.reason(t.kind,activeKinds()));if(!job)return;
+   const job=c.claim(t=>matches(t)&&!admission.reason(t.kind,activeKinds()));if(!job)return;
    const descriptor=Object.hasOwn(CATALOG,job.kind)?CATALOG[job.kind]:null;
-   if(!descriptor||JSON.stringify(job.resources)!==JSON.stringify([descriptor.resource])){faults.add(job.id);continue}
+   if(!descriptor||!matches(job)){faults.add(job.id);continue}
    const abort=new AbortController();active.set(job.id,abort);
-   Promise.resolve().then(()=>job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
+   Promise.resolve().then(()=>job.kind==='file-inventory'?runInventory({coordinator:c,job,config:inventory,signal:abort.signal}):job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
     .catch(()=>faults.add(job.id)).finally(()=>{active.delete(job.id);if(stopping&&active.size===0)stopping=false;try{pump()}catch{enabled=false}});
   }
  }
@@ -63,7 +68,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample}){
    if(req.url==='/api/tasks'&&Object.keys(b).length===1&&Object.hasOwn(CATALOG,b.kind)){
     if(stopping)return reply(res,409,{error:'stop pending'});
     if(list().length>=200)return reply(res,409,{error:'QA task limit reached'});
-    const t=c.enqueue({kind:b.kind,resources:[CATALOG[b.kind].resource]});if(!pausedByOwner)enabled=true;pump();return reply(res,201,{id:t.id});
+    const t=c.enqueue({kind:b.kind,resources:resourcesFor(b.kind)});if(!pausedByOwner)enabled=true;pump();return reply(res,201,{id:t.id});
    }
    if(req.url==='/api/cancel'&&Object.keys(b).length===1&&typeof b.id==='string'&&c.get(b.id)){
     const t=c.get(b.id);
