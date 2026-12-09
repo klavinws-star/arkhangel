@@ -59,3 +59,17 @@ test('simultaneous child claims cannot double-allocate a resource',async t=>{
   assert.deepEqual((await Promise.all([claim(),claim()])).sort(),['a','none']);
   assert.equal(c.get('a').state,'running');assert.equal(c.get('b').state,'queued');
 });
+
+test('logical path overlap and case aliases cannot run together',t=>{
+ const c=fixture(t,3).open();put(c,'parent','fs:Lab/Docs');put(c,'child','FS:lab/docs/a.txt');put(c,'sibling','fs:lab/docs2');
+ assert.throws(()=>put(c,'bad','fs:lab/../x'),/invalid/);assert.throws(()=>put(c,'bad2','fs:lab/CON.txt'),/invalid/);
+ let a=c.claim(),b=c.claim();assert.equal(a.id,'parent');assert.equal(b.id,'sibling');assert.equal(c.claim(),null);
+ c.finish(a.id,a.token,'succeeded','verified');assert.equal(c.claim().id,'child');
+});
+test('failed journal write rolls back claim and resource changes',t=>{
+ const c=fixture(t).open();put(c,'a','x');
+ c.db.exec("CREATE TRIGGER reject_running BEFORE INSERT ON events WHEN NEW.state='running' BEGIN SELECT RAISE(ABORT,'injected write failure'); END");
+ assert.throws(()=>c.claim(),/injected write failure/);assert.equal(c.get('a').state,'queued');
+ assert.equal(c.db.prepare('SELECT count(*) n FROM locks').get().n,0);
+ c.db.exec('DROP TRIGGER reject_running');assert.equal(c.claim().id,'a');
+});

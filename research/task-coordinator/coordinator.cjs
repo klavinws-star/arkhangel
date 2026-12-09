@@ -1,6 +1,7 @@
 'use strict';
 const {DatabaseSync}=require('node:sqlite');
 const {randomUUID}=require('node:crypto');
+const {normalizeResource,conflicts}=require('./resource-keys.cjs');
 const ACTIVE="'running','cancel_requested','uncertain'";
 const valid=s=>typeof s==='string' && /^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,127}$/.test(s);
 class Coordinator {
@@ -26,7 +27,7 @@ class Coordinator {
   get(id){const t=this.db.prepare('SELECT * FROM tasks WHERE id=?').get(id);return t?{...t,resources:JSON.parse(t.resources)}:null}
   enqueue({id=randomUUID(),kind,resources}){
     if(!valid(id)||!valid(kind)||!Array.isArray(resources)||!resources.length||resources.length>16||resources.some(r=>!valid(r)))throw Error('invalid request');
-    const keys=[...new Set(resources)].sort();
+    const keys=[...new Set(resources.map(normalizeResource))].sort();
     return this.tx(()=>{let old=this.get(id);if(old){
       if(old.kind!==kind||JSON.stringify(old.resources)!==JSON.stringify(keys))throw Error('id conflict');
       return old;
@@ -40,7 +41,8 @@ class Coordinator {
     const queued=this.db.prepare("SELECT id FROM tasks WHERE state='queued' ORDER BY created,rowid").all();
     for(const {id} of queued){
       const t=this.get(id);
-      if(t.resources.some(r=>this.db.prepare('SELECT 1 FROM locks WHERE resource=?').get(r)))continue;
+      const held=this.db.prepare('SELECT resource FROM locks').all();
+      if(t.resources.some(r=>held.some(h=>conflicts(r,h.resource))))continue;
       for(const r of t.resources)this.db.prepare('INSERT INTO locks VALUES(?,?)').run(r,id);
       const token=randomUUID();
       this.db.prepare("UPDATE tasks SET state='running',token=? WHERE id=?").run(token,id);
