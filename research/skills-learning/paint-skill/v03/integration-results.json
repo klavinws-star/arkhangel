@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "checks": [
+    "wrong pin denied",
+    "changed executable denied",
+    "extra inventory denied",
+    "snapshot immutable",
+    "selective load",
+    "unreviewed activation denied",
+    "approved lab activation",
+    "stale generation denied",
+    "read-only grant rejects control",
+    "read-only unchanged",
+    "revision advanced",
+    "actual interior",
+    "actual exterior",
+    "stale revision denied",
+    "context discarded before success",
+    "settled verified task",
+    "cancel fired after real pointer down",
+    "interrupted action did not report success",
+    "cancelled context closed",
+    "uncertain retains resource",
+    "old claim cannot settle",
+    "browser disconnected",
+    "explicit reconciliation releases resource"
+  ],
+  "profilePin": "f534d909014e2593b3ed70e036b6749ee174b3780c1815ce5f3fb033fcc3f969",
+  "coordinatorCommit": "3a21ff44bf7a6f1f759f3acd76ba2e05198a9313",
+  "runtime": {
+    "sha256": "afe1877011c581d5a1c84679167fdb20b8e3055f44610325ab4b20733280c728",
+    "files": 116
+  },
+  "context": {
+    "totalBytes": 5675,
+    "selectedBytes": 2184,
+    "selected": [
+      "knowledge"
+    ]
+  },
+  "histories": {
+    "draw": [
+      "queued",
+      "running",
+      "succeeded"
+    ],
+    "interrupt": [
+      "queued",
+      "running",
+      "cancel_requested",
+      "uncertain",
+      "cancelled"
+    ],
+    "blocked": [
+      "queued",
+      "running",
+      "failed"
+    ]
+  }
+}

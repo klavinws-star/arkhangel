@@ -1,0 +1,54 @@
+{
+    "id":  "arkhangel.paint",
+    "version":  "0.3.0",
+    "status":  "experimental",
+    "app":  {
+                "name":  "JSPaint",
+                "reportedVersion":  "1.1.0",
+                "origin":  "https://jspaint.app",
+                "build":  "live unpinned"
+            },
+    "environment":  {
+                        "node":  "24.20.0",
+                        "playwright":  "1.65.1",
+                        "chrome":  "157.0.8103.81",
+                        "locale":  [
+                                       "en-US",
+                                       "ru-RU"
+                                   ]
+                    },
+    "backend":  "owned-headless-browser-context",
+    "capabilities":  [
+                         "inspect_canvas",
+                         "read_pixel",
+                         "select_tool",
+                         "select_rgb",
+                         "draw_shape",
+                         "draw_stroke",
+                         "action_batch",
+                         "export_png"
+                     ],
+    "permissions":  "host-enforced; profile grants none",
+    "knowledge":  "skill-index.json",
+    "evidence":  [
+
+                 ],
+    "limitations":  [
+                        "no independent transfer benchmark",
+                        "no persistent execution journal",
+                        "no OS sandbox or production integration",
+                        "live app build not pinned",
+                        "native Windows Paint untested",
+                        "hard cancellation not implemented"
+                    ],
+    "assets":  [
+                   "adapter.cjs",
+                   "session.cjs",
+                   "KNOWLEDGE.md",
+                   "ART_PROCEDURES.md",
+                   "TRANSFER_PROTOCOL.md",
+                   "LOADER.md",
+                   "skill-index.json",
+                   "package.json"
+               ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "checks": [
+    "native curve endpoints",
+    "native curve bends on both sides",
+    "native curve continuous columns",
+    "native line thickness changes raster",
+    "brush raster changes",
+    "aspect-correct circle"
+  ],
+  "curve": {
+    "count": 273,
+    "minX": 43,
+    "maxX": 314,
+    "minY": 55,
+    "maxY": 81,
+    "columns": 272
+  },
+  "thin": {
+    "count": 109,
+    "minX": 36,
+    "maxX": 144,
+    "minY": 100,
+    "maxY": 100,
+    "columns": 109
+  },
+  "thick": {
+    "count": 561,
+    "minX": 34,
+    "maxX": 146,
+    "minY": 122,
+    "maxY": 126,
+    "columns": 113
+  },
+  "brushA": {
+    "count": 793,
+    "minX": 33,
+    "maxX": 147,
+    "minY": 155,
+    "maxY": 161,
+    "columns": 115
+  },
+  "brushB": {
+    "count": 109,
+    "minX": 36,
+    "maxX": 144,
+    "minY": 182,
+    "maxY": 182,
+    "columns": 109
+  },
+  "circle": {
+    "count": 2733,
+    "minX": 240,
+    "maxX": 298,
+    "minY": 126,
+    "maxY": 184,
+    "columns": 59
+  },
+  "saved": {
+    "filename": "precision-export.png",
+    "bytes": 586,
+    "sha256": "15602e87627c83f74564e0d1b972cef325b00334c73f6f28968ecea51a1b48fb",
+    "width": 360,
+    "height": 240,
+    "exactCanvasEncoding": false
+  }
+}

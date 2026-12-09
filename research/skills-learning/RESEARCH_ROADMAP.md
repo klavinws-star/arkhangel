@@ -4,3 +4,6 @@ Sources: https://agentskills.io/specification ; https://developers.openai.com/ap
 
 ## Cycle 02 update
 P0/P1 local evidence now includes arbitrary RGB, native opaque shapes, actual resize, 3 configuration matrix, one classic theme and zoom case, native PNG export, read-only loader and repeatable alpine composition. Next focus: coordinator integration with pinned transitive code, cancellation/unknown recovery, stronger viewport/zoom/theme and curve tests, independent held-out transfer; build the smallest useful platform instead of endless Paint-only features.
+
+## Cycle 03 update
+Local cross-branch integration of verified skill inventory + existing coordinator/registry passed 23 checks; cancellation and unknown retained resource proven in owned browser fixture. Native Curve, width, brush variation, aspect-correct circle and new interior evidence. Next focus: matched independent trial, host dispatcher identity/deadline/recovery, reviewed promotion of new candidate knowledge, non-Paint or native Paint audit. Avoid endless scripted drawing without transfer evidence.

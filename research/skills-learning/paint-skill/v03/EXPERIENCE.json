@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "profile": "arkhangel.paint",
+  "version": "0.3.0",
+  "records": [
+    {
+      "id": "E06",
+      "kind": "procedure",
+      "status": "verified-local",
+      "tags": [
+        "polygon",
+        "opacity"
+      ],
+      "evidence": "../native-overlap-results.json",
+      "lesson": "Native filled polygon first-edge drag, intermediate clicks, final double click; flood fill does not cover heterogeneous regions."
+    },
+    {
+      "id": "E09",
+      "kind": "procedure",
+      "status": "verified-local",
+      "tags": [
+        "rgb",
+        "geometry",
+        "revision"
+      ],
+      "evidence": "../v02/matrix-results.json",
+      "lesson": "Read actual canvas bounds, select RGB through UI, deny stale and out-of-bounds requests."
+    },
+    {
+      "id": "E10",
+      "kind": "procedure",
+      "status": "verified-local",
+      "tags": [
+        "export",
+        "zoom"
+      ],
+      "evidence": "../v02/export-pixel-results.json",
+      "lesson": "Use editor Save As; compare decoded pixels rather than compressed bytes."
+    },
+    {
+      "id": "E14",
+      "kind": "integration",
+      "status": "verified-local",
+      "tags": [
+        "approval",
+        "cancellation",
+        "knowledge"
+      ],
+      "evidence": "integration-results.json",
+      "lesson": "Fixed host approval, immutable reference snapshot, coordinator holds uncertain resources until explicit reconciliation."
+    },
+    {
+      "id": "H03",
+      "kind": "hypothesis",
+      "status": "not-tested",
+      "tags": [
+        "transfer"
+      ],
+      "lesson": "Reviewed references improve an unfamiliar independent model's results with matched tools."
+    }
+  ]
+}

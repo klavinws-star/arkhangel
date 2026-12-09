@@ -1,0 +1,59 @@
+{
+  "status": "FAIL",
+  "checks": [
+    "native curve endpoints",
+    "native curve bends on both sides",
+    "native curve continuous columns",
+    "native line thickness changes raster",
+    "brush raster changes"
+  ],
+  "curve": {
+    "count": 273,
+    "minX": 43,
+    "maxX": 314,
+    "minY": 55,
+    "maxY": 81,
+    "columns": 272
+  },
+  "thin": {
+    "count": 109,
+    "minX": 36,
+    "maxX": 144,
+    "minY": 100,
+    "maxY": 100,
+    "columns": 109
+  },
+  "thick": {
+    "count": 561,
+    "minX": 34,
+    "maxX": 146,
+    "minY": 122,
+    "maxY": 126,
+    "columns": 113
+  },
+  "brushA": {
+    "count": 793,
+    "minX": 33,
+    "maxX": 147,
+    "minY": 155,
+    "maxY": 161,
+    "columns": 115
+  },
+  "brushB": {
+    "count": 109,
+    "minX": 36,
+    "maxX": 144,
+    "minY": 182,
+    "maxY": 182,
+    "columns": 109
+  },
+  "circle": {
+    "count": 2377,
+    "minX": 242,
+    "maxX": 296,
+    "minY": 128,
+    "maxY": 182,
+    "columns": 55
+  },
+  "error": "aspect-correct circle"
+}

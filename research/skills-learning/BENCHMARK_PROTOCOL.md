@@ -6,3 +6,6 @@ Initial geometry test uses 2 configurations, one run each. No independent new mo
 
 ## Cycle 02 update
 Matrix 3 owned contexts, three repeats per context (not nine fresh chat trials), 72 repeat assertions plus grouped resize/curve/modal tests. Two identical scripted alpine runs are determinism evidence, not learning or artistic superiority. Native save decoded RGBA verification checks full screenshot pixels at 1x and center samples at 4x. See v02/TRANSFER_PROTOCOL.md for separate matched-tool, independent chat and held-out task procedure.
+
+## Cycle 03 update
+v03/BENCHMARK_KIT.md preregisters six conditions, matched tools, evaluator-selected unseen tasks, 3 sessions per condition per task, objective and blinded rubrics. No trials performed. Context reference selection reduced bytes 5675 to 2184, not measured token usage or quality. New E15/E16 checks measure execution only, not model learning.

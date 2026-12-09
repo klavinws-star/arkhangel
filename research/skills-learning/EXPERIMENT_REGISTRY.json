@@ -1,5 +1,5 @@
 {
-    "cycle":  2,
+    "cycle":  3,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -109,6 +109,51 @@
                             "id":  "E13",
                             "status":  "read-only-cross-branch-audit",
                             "artifact":  "paint-skill/v02/CAPABILITY_CONTRACT.md"
+                        },
+                        {
+                            "id":  "E14",
+                            "status":  "pass-local-integration",
+                            "checks":  23,
+                            "artifact":  "paint-skill/v03/integration-results.json"
+                        },
+                        {
+                            "id":  "E15a",
+                            "status":  "fail-navigation",
+                            "artifact":  "paint-skill/v03/curve-first-fail.json"
+                        },
+                        {
+                            "id":  "E15b",
+                            "status":  "partial-pass-circle-fail",
+                            "checks":  5,
+                            "artifact":  "paint-skill/v03/precision-first-fail.json"
+                        },
+                        {
+                            "id":  "E15c",
+                            "status":  "partial-pass-save-import-fail",
+                            "checks":  6,
+                            "artifact":  "paint-skill/v03/precision-save-fail.json"
+                        },
+                        {
+                            "id":  "E15d",
+                            "status":  "pass",
+                            "checks":  6,
+                            "pixels":  86400,
+                            "different":  0,
+                            "artifact":  "paint-skill/v03/precision-results.json"
+                        },
+                        {
+                            "id":  "E16",
+                            "status":  "pass-local-visual-reviewed",
+                            "checks":  29,
+                            "shapes":  50,
+                            "pixels":  457600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v03/interior-export.png"
+                        },
+                        {
+                            "id":  "E17",
+                            "status":  "protocol-only-not-tested",
+                            "artifact":  "paint-skill/v03/BENCHMARK_KIT.md"
                         }
                     ],
     "release":  "experimental",

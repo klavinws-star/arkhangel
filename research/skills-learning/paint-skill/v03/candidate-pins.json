@@ -1,0 +1,16 @@
+{
+  "coordinatorCommit": "3a21ff44bf7a6f1f759f3acd76ba2e05198a9313",
+  "profileSourceCommit": "5bd1b03f75ecf74919c622cde4e8bcfadc0eb43b",
+  "bundle": "f534d909014e2593b3ed70e036b6749ee174b3780c1815ce5f3fb033fcc3f969",
+  "coordinator": {
+    "coordinator.cjs": "0efebb70036be51e5dedc5541c37bf27d322ff866095937a1bfa5e59052795be",
+    "resource-keys.cjs": "f78928bcc73874eb507dacd1dc37410f3ae4cbccebbe6315a9bdc8c49b81a427",
+    "skill-bundle.cjs": "fd9bede80444012496fdc9a8c3928d5565d64a8d04804be5439948308ae6aa44",
+    "skill-review.cjs": "f6795da5c75f8701e34976d3cb7f579fc5e4af4aa72d4f8516bf9a490da166a4",
+    "learning-registry.cjs": "f8c52a3cdbfc026181dee892061d43b793a99b57dbaf47cf3574536578dbcd61"
+  },
+  "playwright": {
+    "sha256": "afe1877011c581d5a1c84679167fdb20b8e3055f44610325ab4b20733280c728",
+    "files": 116
+  }
+}

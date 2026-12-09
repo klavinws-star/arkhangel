@@ -7,3 +7,6 @@ MCP tools are standardized; resources are host-driven; verify ordinary ChatGPT c
 
 ## Cycle 02 implementation notes
 v02/skill-index.json + skill-loader.cjs implement data-only targeted reference loading by id/tags, size/SHA256/path checks, 10 local tests. Catalog needs independent approved pin, transitive executable review and host authorization; no automatic tool execution. v02/adapter.cjs accepts integer RGB, typed operation batch, expected revision, total point and inter-operation deadline limits; unknown blocks further controlled methods, read-only observe persists in memory. It is not a production permission boundary or persistent coordinator. See v02/CAPABILITY_CONTRACT.md.
+
+## Cycle 03 implementation notes
+Reuse task-coordinator skill-bundle and learning-registry at pinned commit 3a21ff4 instead of implementing another approval database. Frozen v03 bundle exact inventory, externally supplied explicit lab pin, immutable read snapshot, tag lookup, per-operation grant intersection. Candidate new procedures separate from approved bytes. The local host fixture does not yet verify all on-disk extras, enforce authenticated task identity for every call, solve TOCTOU, or qualify OS process isolation. No automatic promotion.

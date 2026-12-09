@@ -5,3 +5,6 @@ Proposal: capability-driven adapter within existing Core after review; no raw ar
 
 ## Cycle 02 cross-lab coordination
 Read separate task coordinator branch 3b9b3d6. Existing reviewer pins manifest+SKILL only, intersects grants, coordinator maintains SQLite claims/unknown resource retention, fixture already tested legacy Paint. v02 must be independently reviewed with transitive code/index pins and a compatible scoped API; do not break legacy root or modify other branch. New integration fixture and native Windows experiments are pending. See v02/CAPABILITY_CONTRACT.md.
+
+## Cycle 03 verified integration
+v03/integration.cjs uses actual existing Coordinator, verifyBundle and LearningRegistry; 23 local checks, including successful JSPaint batch, read-only grant denial, stale revision and cancel immediately after real pointer down. Context close and browser disconnect observed; uncertain resources retained until explicit trusted lab reconciliation. Not an OS process tree proof or authenticated MCP endpoint. Task Coordinator 0.4 latest inspected at 3a21ff4; separate branch not edited. Next: per-call claim/workspace identity, Go owned process supervisor deadlines, external effects and persistent recovery.
