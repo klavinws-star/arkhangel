@@ -1,0 +1,13 @@
+{
+  "canvas": "#canvas",
+  "tools": {
+    "pen": "#pen",
+    "fill": "#fill"
+  },
+  "palette": {
+    "black": "#black",
+    "red": "#red",
+    "green": "#green",
+    "white": "#white"
+  }
+}

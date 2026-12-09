@@ -1,0 +1,15 @@
+{
+  "id": "arkhangel.paint-fixture",
+  "version": "0.1.0",
+  "capabilities": [
+    "select_tool",
+    "select_palette",
+    "stroke",
+    "fill",
+    "read_pixel"
+  ],
+  "assets": [
+    "app.html",
+    "adapter.json"
+  ]
+}

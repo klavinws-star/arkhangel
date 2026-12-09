@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>Arkhangel offline drawing fixture</title>
+<style>canvas{display:block;border:1px solid #444;touch-action:none}</style>
+<button id="pen">Pencil</button><button id="fill">Fill</button>
+<button id="black">Black</button><button id="red">Red</button><button id="green">Green</button><button id="white">White</button>
+<canvas id="canvas" width="320" height="240"></canvas>
+<script>
+const c=document.querySelector('canvas'),g=c.getContext('2d');g.fillStyle='white';g.fillRect(0,0,c.width,c.height);
+let tool='pen',color='black',points=[],last=null;
+for(const t of ['pen','fill'])document.getElementById(t).onclick=()=>tool=t;
+for(const k of ['black','red','green','white'])document.getElementById(k).onclick=()=>color=k;
+const xy=e=>[e.clientX-c.getBoundingClientRect().left-c.clientLeft,e.clientY-c.getBoundingClientRect().top-c.clientTop];
+c.onpointerdown=e=>{
+ const p=xy(e);
+ if(tool==='fill'){if(last&&g.isPointInPath(last,...p)){g.fillStyle=color;g.fill(last)}return}
+ points=[p];c.setPointerCapture(e.pointerId);
+};
+c.onpointermove=e=>{if(points.length)points.push(xy(e))};
+c.onpointerup=e=>{
+ if(!points.length)return;
+ points.push(xy(e));let q=new Path2D();q.moveTo(...points[0]);for(const p of points.slice(1))q.lineTo(...p);
+ if(Math.hypot(points[0][0]-points.at(-1)[0],points[0][1]-points.at(-1)[1])<8){q.closePath();last=q}else last=null;
+ g.strokeStyle=color;g.lineWidth=2;g.stroke(q);points=[];
+};
+c.onpointercancel=()=>{points=[]};
+</script>

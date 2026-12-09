@@ -73,3 +73,10 @@ test('failed journal write rolls back claim and resource changes',t=>{
  assert.equal(c.db.prepare('SELECT count(*) n FROM locks').get().n,0);
  c.db.exec('DROP TRIGGER reject_running');assert.equal(c.claim().id,'a');
 });
+
+test('SQLite read-only mode rejects claims without partial locks',t=>{
+ const c=fixture(t).open();put(c,'a','x');c.db.exec('PRAGMA query_only=ON');
+ assert.throws(()=>c.claim());assert.equal(c.get('a').state,'queued');
+ assert.equal(c.db.prepare('SELECT count(*) n FROM locks').get().n,0);
+ c.db.exec('PRAGMA query_only=OFF');assert.equal(c.claim().id,'a');
+});

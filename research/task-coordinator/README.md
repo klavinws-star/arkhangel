@@ -1,15 +1,16 @@
-# Task Coordinator lab 0.2 (experimental)
-A local research prototype, not a production service or a public MCP tool.
-Run on Node 24 with built-in SQLite: `node --test coordinator.test.cjs skill-review.test.cjs`.
-Browser fixture: provide PLAYWRIGHT_CORE (installed playwright-core module path, optional if in module resolution) and CHROME_EXE (installed browser executable), then `node browser-fixture.cjs`.
-The fixture uses a fresh headless browser, two contexts and a loopback HTTP server; never attaches to existing tabs. No external page requests are intended.
-## Contract
-Transactional enqueue and claims, exact canonical resource keys, global active cap, cooperative cancellation, persisted event log, explicit unknown-outcome reconciliation. No automatic replay. Worker exit proof and resource canonicalization belong to a trusted supervisor; this library is not an authorization boundary. Unknown tasks retain resources and consume the cap until reconciled. Node SQLite is a lab choice; compare with the existing Go journal and slot supervisor before integration.
-## Skill review
-`skill-review.cjs` verifies the exact manifest/instruction bytes against an operator-pinned SHA-256, parses UTF-8 BOM without discarding it from the hash, validates capability names and intersects them with separately granted host capabilities. No automatic execution or approval; the pin must come from a trusted review. This does not yet verify adapter code, transitive assets, or instructions against prompt injection.
-## Paint fixture
-`paint-profile-smoke.cjs` requires a separately reviewed local JSPaint skill directory (manifest.json, SKILL.md, adapter.cjs exporting Paint), expected manifest/instruction digest PAINT_PROFILE_SHA, an output directory PAINT_QA_OUT, PLAYWRIGHT_CORE and CHROME_EXE. Only use a trusted adapter. It opens a fresh context and draws a closed rectangle via UI actions, verifies red interior and unchanged exterior. Live JSPaint build is unpinned; no quality or transfer benchmark claim.
+# Task Coordinator lab 0.3 (experimental)
+This is a research prototype, not a production service or public MCP tool.
+## Run
+Node 24 (built-in SQLite): node --test coordinator.test.cjs skill-review.test.cjs skill-bundle.test.cjs
+Windows Native: in ../native-slots run go test -count=1 -run 'TestRunOwned|TestOwnedJobOwnerCrash' -v ./...
+Build the test-only helper: go build -trimpath -o <private-output-dir>/owned-fixture.exe ./cmd/owned-fixture
+Set ARK_OWNED_FIXTURE to the absolute reviewed binary path and ARK_OWNED_FIXTURE_SHA to its separately approved lowercase SHA-256, then node --test native-bridge.test.cjs. Do not approve arbitrary executables. The helper accepts only synthetic fixture modes. A hash check followed by path-based execution is not immune to TOCTOU.
+Browser: provide PLAYWRIGHT_CORE (installed playwright-core module path, optional if in module resolution) and CHROME_EXE (installed browser executable). Run node browser-fixture.cjs and node offline-paint.test.cjs. The latter uses reviewed local fixture bytes with all page network requests blocked. Preserve exact fixture bytes (.gitattributes).
+## Architecture
+Reuse Go native-slots for Windows process-tree ownership, cancellation/deadline and exit proof. Node/SQLite coordinates tasks in the lab. Agent Journal and Relay Ledger retain their separate existing dispatch-outcome responsibilities; do not merge ledgers until a typed cross-layer identity and outcome contract is tested.
+Coordinator: transactional admission, logical fs:<host-workspace-id>/<relative-path> resource overlap and case folding, bounded active tasks, token fencing, explicit reconciliation. Host must resolve physical roots, junctions, hard links and aliases; logical resource checks are not a filesystem security boundary. Existing persistent DBs require reviewed schema/namespace migration before use.
+## Skills and Learning
+skill-bundle.cjs snapshots exact bytes of declared inventory and hashes a length-framed canonical list, denies undeclared/changed files, and intersects capabilities with host grants. The offline fixture uses a declarative adapter and trusted fixed dispatcher; no arbitrary script execution through a skill. It is not a generic sandbox or proof of transitive runtime dependency isolation. Real JSPaint's existing profile and adapter still need full inventory review and app version pinning.
+learning-registry.cjs stores candidate, immutable review decision/evidence digest, active generation and promotion history; rollback is an explicit new activation of an approved prior version. Reviewer authority and actual evidence verification must be supplied by a trusted host; a digest alone proves neither quality nor authorization. No automatic self-promotion.
 ## Evidence
-See QA_REPORT.md. The prototype is not integrated with the live Desktop, Relay or OAuth.
-## Limitations
-No authenticated MCP boundary, process-tree supervisor, real cancellation signaling, external action verification, disk-full/power-loss testing, quota accounting, persistent browser profile or native GUI isolation. Exact resource keys do not detect path aliases or overlapping directory resources. Reconciliation requires independently verified evidence, not merely caller text. Profile grants are a library contract, not an OS sandbox.
+See QA_REPORT.md. All tests are isolated; no live deployment. A stopped process does not prove external effects were rolled back. Generic tasks must preserve uncertainty and locks until independently verified. The native bridge settles only the known synthetic no-external-effect fixture.
