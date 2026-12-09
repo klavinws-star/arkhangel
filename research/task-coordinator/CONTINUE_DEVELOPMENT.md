@@ -5,3 +5,5 @@ P0: investigate MSI rollback registration failure in disposable clean VM with su
 P1: build a small owner-visible Task Manager QA view with real coordinator state, start/stop/cancel, evidence and resource ownership (not mock data); retain bounded and scoped test modes. Add full inventory and dependency review for real Paint skill, pin app version, then execute BENCHMARK_NEXT only with actual independent model runs. Add explicit approval UI boundary for Learning.
 P1: continue source review of Anode/BgDesk, evaluate supported opt-in child-session experiment and rollback; no unsupported or hidden system changes. Preserve low resource usage.
 Sync reviewed non-sensitive development files at each substantial checkpoint; verify remote hashes. Private material stays local until a verified private repository exists. No credential extraction. Record failures, limitations, and next standalone prompt.
+
+Checkpoint 003 supersedes earlier next-stage instructions. Start with NEXT_STAGE_004.md and MANAGER_QA.md; prior sections are historical.

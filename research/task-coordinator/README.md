@@ -14,3 +14,6 @@ skill-bundle.cjs snapshots exact bytes of declared inventory and hashes a length
 learning-registry.cjs stores candidate, immutable review decision/evidence digest, active generation and promotion history; rollback is an explicit new activation of an approved prior version. Reviewer authority and actual evidence verification must be supplied by a trusted host; a digest alone proves neither quality nor authorization. No automatic self-promotion.
 ## Evidence
 See QA_REPORT.md. All tests are isolated; no live deployment. A stopped process does not prove external effects were rolled back. Generic tasks must preserve uncertainty and locks until independently verified. The native bridge settles only the known synthetic no-external-effect fixture.
+
+## Checkpoint 003 / lab 0.4
+Owner-visible local QA Task Manager: see MANAGER_QA.md for launch and testing. Real fixed native/paint jobs, queue, cancellation, result evidence and persistent history. dispatch-contract.cjs separates fixture effect and stop verification; no general command API or production migration. Next: NEXT_STAGE_004.md.
