@@ -4,7 +4,7 @@
 const {createHash}=require('node:crypto');
 const id=s=>typeof s==='string'&&/^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,127}$/.test(s);
 function dispatchFor(job,backend){
- if(!job||!id(job.id)||!id(job.token)||!['native-fixture','paint-fixture'].includes(backend))throw Error('invalid dispatch');
+ if(!job||!id(job.id)||!id(job.token)||!['native-fixture','paint-fixture','file-inventory'].includes(backend))throw Error('invalid dispatch');
  const dispatchId=createHash('sha256').update(JSON.stringify([job.id,job.token,backend])).digest('hex');
  return Object.freeze({version:1,taskId:job.id,dispatchId,backend});
 }
@@ -21,10 +21,14 @@ function settleReceipt(c,job,dispatch,receipt){
  }else if(receipt.backend==='paint-fixture'&&receipt.effect==='discarded-fixture-context'&&receipt.outcome==='cancelled'&&c.get(job.id)?.state==='cancel_requested'){state='cancelled';note='offline Paint: disposable context discarded'}else if(receipt.backend==='paint-fixture'&&receipt.effect==='verified-fixture-pixels'&&receipt.skillHash===require('./fixture-profile.cjs').hash&&receipt.outcome==='normal'&&JSON.stringify(receipt.inside)==='[255,0,0,255]'&&JSON.stringify(receipt.outside)==='[255,255,255,255]'){
   state='succeeded';note='offline Paint: red interior, white exterior; browser closed';
  }
+ if(receipt.backend==='file-inventory'&&receipt.effect==='read-only-inventory'&&receipt.outcome==='normal'&&job.kind==='file-inventory'&&/^[a-f0-9]{64}$/.test(receipt.configHash)&&job.resources.includes('inventory:'+receipt.configHash)&&Array.isArray(receipt.files)&&receipt.files.length>=1&&receipt.files.length<=4&&receipt.files.every(f=>f&&typeof f.name==='string'&&f.name.length<=128&&Number.isSafeInteger(f.bytes)&&f.bytes>=0&&f.bytes<=16777216&&/^[a-f0-9]{64}$/.test(f.sha256))&&receipt.timing&&['spawnMs','spawnToExitMs'].every(k=>Number.isSafeInteger(receipt.timing[k])&&receipt.timing[k]>=0)){
+  state='succeeded';note='read-only inventory; matching process response and exit';
+ }
  if(!state)throw Error('effect or outcome unverified');
  const evidence={...expect,executionStopped:true,effect:receipt.effect,outcome:receipt.outcome};
  if(receipt.backend==='native-fixture'){evidence.interrupted=receipt.interrupted;evidence.rootCode=receipt.rootCode}
  if(receipt.effect==='verified-fixture-pixels'){evidence.skillHash=receipt.skillHash;evidence.inside=receipt.inside;evidence.outside=receipt.outside}
+ if(receipt.backend==='file-inventory'){evidence.configHash=receipt.configHash;evidence.files=receipt.files.map(f=>({name:f.name,bytes:f.bytes,sha256:f.sha256}));evidence.timing={spawnMs:receipt.timing.spawnMs,spawnToExitMs:receipt.timing.spawnToExitMs}}
  return c.finish(job.id,job.token,state,note+'; dispatch '+expect.dispatchId,evidence);
 }
 module.exports={dispatchFor,settleReceipt};

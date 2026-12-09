@@ -1,0 +1,21 @@
+'use strict';
+const test=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),{createHash}=require('node:crypto');
+const {Coordinator}=require('./coordinator.cjs');
+const {runInventory,validateConfig,configHash}=require('./inventory-runner.cjs');
+const sha=b=>createHash('sha256').update(b).digest('hex');
+test('real pinned native inventory, persisted evidence, wrong config and unsafe file denial',async t=>{
+ const d=fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'ark-inventory-'))),root=path.join(d,'root'),db=path.join(d,'state.db');
+ fs.mkdirSync(root);const data=Buffer.from('real file inventory\n');fs.writeFileSync(path.join(root,'report.txt'),data);
+ const cfg=validateConfig({root,names:['report.txt'],helper:process.env.ARK_INVENTORY_HELPER,sha256:process.env.ARK_INVENTORY_SHA});
+ let c=new Coordinator(db);t.after(()=>{c?.close();fs.rmSync(d,{recursive:true,force:true})});
+ const task=()=>{c.enqueue({kind:'file-inventory',resources:['fs:qa-inventory','inventory:'+configHash(cfg)]});return c.claim()};
+ const job=task();await runInventory({coordinator:c,job,config:cfg});
+ A.equal(c.get(job.id).state,'succeeded');const r=c.receipt(job.id);A.deepEqual(r.files,[{name:'report.txt',bytes:data.length,sha256:sha(data)}]);
+ A(r.timing.spawnMs>=0);A.equal(fs.readFileSync(path.join(root,'report.txt')).toString(),data.toString());
+ c.close();c=new Coordinator(db);A.deepEqual(c.receipt(job.id),r);
+ const bad=task();A.throws(()=>runInventory({coordinator:c,job:bad,config:{...cfg,names:['other.txt']}}),/config mismatch/);
+ fs.linkSync(path.join(root,'report.txt'),path.join(d,'alias.txt'));
+ await A.rejects(runInventory({coordinator:c,job:bad,config:cfg}),/unconfirmed/);
+ A.equal(c.get(bad.id).state,'running');A.equal(c.receipt(bad.id),null);
+ c.enqueue({kind:'file-inventory',resources:['fs:qa-inventory']});A.equal(c.claim(),null);
+});

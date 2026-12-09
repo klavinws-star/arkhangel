@@ -3,7 +3,7 @@
 const os=require('node:os');
 const {performance}=require('node:perf_hooks');
 const MiB=1048576;
-const COST=Object.freeze({'native-check':64,'native-timeout':64,'native-cancel':64,'paint-fixture':512});
+const COST=Object.freeze({'file-inventory':64,'native-check':64,'native-timeout':64,'native-cancel':64,'paint-fixture':512});
 function hostSampler(){
  let last=null;
  return ()=>{
