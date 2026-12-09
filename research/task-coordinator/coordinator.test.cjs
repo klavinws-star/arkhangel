@@ -48,3 +48,14 @@ test('actual child exit retains claimed resource',t=>{
   assert.equal(c.claim(),null);c.markUncertain('a',a.token,'child exited with 17; output unknown');
   assert.equal(c.claim(),null);c.reconcile('a','failed','fixture verified no work output');assert.equal(c.claim().id,'b');
 });
+test('simultaneous child claims cannot double-allocate a resource',async t=>{
+  let f=fixture(t),c=f.open();put(c,'a','x');put(c,'b','x');
+  const {spawn}=require('node:child_process');
+  const claim=()=>new Promise((resolve,reject)=>{
+    const child=spawn(process.execPath,['-e',"const {Coordinator}=require(process.argv[1]);const c=new Coordinator(process.argv[2]);process.stdout.write(c.claim()?.id||'none');c.close()",require.resolve('./coordinator.cjs'),f.file]);
+    let out='',err='';child.stdout.on('data',d=>out+=d);child.stderr.on('data',d=>err+=d);
+    child.once('error',reject);child.once('close',code=>code===0?resolve(out):reject(Error(err||String(code))));
+  });
+  assert.deepEqual((await Promise.all([claim(),claim()])).sort(),['a','none']);
+  assert.equal(c.get('a').state,'running');assert.equal(c.get('b').state,'queued');
+});

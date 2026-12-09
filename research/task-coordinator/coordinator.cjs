@@ -60,7 +60,7 @@ class Coordinator {
       const t=this.get(id);
       if(!t||!['running','cancel_requested'].includes(t.state)||t.token!==token)throw Error('stale claim');
       if(state==='cancelled'&&t.state!=='cancel_requested')throw Error('cancel not requested');
-      return this.terminal(id,state,note);
+      return this.#terminal(id,state,note);
     });
   }
   // Trusted supervisor calls only after confirming the old worker is stopped.
@@ -77,9 +77,9 @@ class Coordinator {
   // Explicit reconciliation, after external outcome and worker-exit verification.
   reconcile(id,state,evidence){
     if(!['succeeded','failed','cancelled'].includes(state)||typeof evidence!=='string'||!evidence||evidence.length>2048)throw Error('evidence required');
-    return this.tx(()=>{if(this.get(id)?.state!=='uncertain')throw Error('not uncertain');return this.terminal(id,state,evidence)});
+    return this.tx(()=>{if(this.get(id)?.state!=='uncertain')throw Error('not uncertain');return this.#terminal(id,state,evidence)});
   }
-  terminal(id,state,note){
+  #terminal(id,state,note){
     this.db.prepare('UPDATE tasks SET state=?,token=NULL,result=? WHERE id=?').run(state,note,id);
     this.db.prepare('DELETE FROM locks WHERE task=?').run(id);this.event(id,state,note);return this.get(id);
   }
