@@ -21,8 +21,11 @@ async function main(){
  if(args[1]==='--check'){console.log('PASS configuration, helper pin, canonical directory and browser dependency');return}
  process.env.PLAYWRIGHT_CORE=c.playwright;process.env.CHROME_EXE=c.chrome;
  const m=await openManager({db:c.db,helper:c.helper,approvedHash:c.approvedHash});
- console.log('ARKHANGEL local QA: '+m.url+'\nOwner session code (local only): '+m.session+'\nCtrl+C to stop.');
- let stop=false;async function close(){if(stop)return;stop=true;try{await m.close()}catch(e){console.error(e.message);process.exitCode=1}}
+ console.log('ARKHANGEL local QA: '+m.url+'\nOwner session code (local only): '+m.session+'\nCtrl+C or quit to stop.');
+ const input=require('node:readline').createInterface({input:process.stdin,terminal:false});
+ let stop=false;
+ async function close(){if(stop)return;stop=true;try{await m.close();input.close();process.stdin.pause()}catch(e){stop=false;console.error(e.message);process.exitCode=1}}
+ input.on('line',line=>{if(line.trim()==='quit')close()});
  process.on('SIGINT',close);process.on('SIGTERM',close);
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});

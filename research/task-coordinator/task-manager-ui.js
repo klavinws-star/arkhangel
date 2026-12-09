@@ -36,6 +36,7 @@ async function refresh(){
   for(const t of tasks){
    const item=node('article','');item.className='task';item.dataset.id=t.id;
    item.append(node('strong',titles[t.kind]||t.title),node('p',(labels[t.state]||t.state)+(t.needsReview?' · требуется сверка владельцем':'')),node('small','Ресурсы: '+t.resources.join(', ')+' · Workspace: '+t.workspace+' · Skill: '+(t.skill||'не назначен')));
+   if(t.timing)item.append(node('small','Queue: '+(t.timing.queueMs??'?')+' ms | Claim to settlement: '+(t.timing.claimToSettlementMs??'?')+' ms | Cancel to settlement: '+(t.timing.cancelToSettlementMs??'?')+' ms'+(t.timing.settled?'':' (elapsed, not settled)')));
    if(t.waitReason)item.append(node('p','Wait: '+t.waitReason));
    if(t.receipt)item.append(node('small',JSON.stringify(t.receipt)));
    if(t.result)item.append(node('p','Доказательство: '+t.result));

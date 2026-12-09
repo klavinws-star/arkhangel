@@ -6,6 +6,7 @@ const {Coordinator}=require('./coordinator.cjs');
 const {runFixture}=require('./native-bridge.cjs');
 const {runPaint}=require('./paint-runner.cjs');
 const {Admission}=require('./admission.cjs');
+const {taskTiming}=require('./task-timing.cjs');
 const CATALOG=Object.freeze({
  'paint-fixture':Object.freeze({resource:'browser:offline',title:'Offline Paint',skill:'arkhangel.paint-fixture 0.1.0',workspace:'browser-offline'}),
  'native-check':Object.freeze({mode:'normal',deadlineMs:2000,resource:'native:fixture',title:'Native verification'}),
@@ -24,7 +25,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample}){
  const activeKinds=()=>[...active.keys()].map(id=>c.get(id).kind);
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
  let enabled=false,closing=false,stopping=false,pausedByOwner=c.db.prepare("SELECT count(*) n FROM tasks").get().n>0;
- const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id)}));
+ const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id),timing:taskTiming(c.history(t.id))}));
  function pump(){
   if(!enabled||closing||stopping)return;
   for(;;){

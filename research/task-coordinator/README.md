@@ -20,3 +20,6 @@ Owner-visible local QA Task Manager: see MANAGER_QA.md for launch and testing. R
 
 ## Checkpoint 004 / lab 0.5
 See OWNER_LIFECYCLE.md for the new OS-backed lease, explicit pause/stop/resume, durable fixture receipts and Node launcher. NEXT_STAGE_005.md supersedes prior next-step files. See QA_REPORT.md for both failed parallel run and successful sequential rerun; not load-qualified.
+
+## Checkpoint 005 / lab 0.6
+See ADAPTIVE_EXECUTION.md, PHYSICAL_IDENTITY_QA.md and QA_REPORT.md for adaptive admission, task timing, actual Node launcher lifecycle and Windows identity probe. NEXT_STAGE_006.md supersedes prior next-step files. Still not load-qualified or production-ready.

@@ -9,3 +9,5 @@ Sync reviewed non-sensitive development files at each substantial checkpoint; ve
 Checkpoint 003 supersedes earlier next-stage instructions. Start with NEXT_STAGE_004.md and MANAGER_QA.md; prior sections are historical.
 
 Checkpoint 004 supersedes earlier next-stage instructions. Start with NEXT_STAGE_005.md and OWNER_LIFECYCLE.md.
+
+Checkpoint 005 supersedes earlier next-stage instructions. Start with NEXT_STAGE_006.md and ADAPTIVE_EXECUTION.md.
