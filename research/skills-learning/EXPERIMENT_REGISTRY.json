@@ -1,68 +1,116 @@
 {
-  "cycle": 1,
-  "date": "2026-12-10",
-  "experiments": [
-    {
-      "id": "E01",
-      "status": "observed",
-      "artifact": "paint-skill/probe.png"
-    },
-    {
-      "id": "E02",
-      "status": "pass",
-      "checks": 6,
-      "ms": 9774,
-      "artifact": "paint-skill/geometry-en-canvas.png"
-    },
-    {
-      "id": "E03",
-      "status": "pass",
-      "checks": 6,
-      "ms": 6746,
-      "artifact": "paint-skill/geometry-ru-canvas.png"
-    },
-    {
-      "id": "E04",
-      "status": "unit-pass-before-final-patch",
-      "assertions": 10
-    },
-    {
-      "id": "E05a",
-      "status": "fail-navigation",
-      "artifact": "paint-skill/winter-first-attempt.json"
-    },
-    {
-      "id": "E05b",
-      "status": "visual-fail",
-      "reason": "modal and overlap",
-      "artifact": "paint-skill/winter-visual-fail-canvas.png"
-    },
-    {
-      "id": "E05c",
-      "status": "visual-fail",
-      "reason": "flood fill contiguous only",
-      "artifact": "paint-skill/winter-canvas.png"
-    },
-    {
-      "id": "E06a",
-      "status": "fail",
-      "artifact": "paint-skill/native-overlap-first-fail.json"
-    },
-    {
-      "id": "E06b",
-      "status": "pass",
-      "checks": 2,
-      "ms": 1177,
-      "artifact": "paint-skill/native-overlap-results.json"
-    },
-    {
-      "id": "E07",
-      "status": "pass-local-visual-reviewed",
-      "checks": 27,
-      "ms": 4105,
-      "artifact": "paint-skill/winter-native-canvas.png"
-    }
-  ],
-  "release": "experimental",
-  "independentTransfer": "not-tested"
+    "cycle":  2,
+    "date":  "2026-12-10",
+    "experiments":  [
+                        {
+                            "id":  "E01",
+                            "status":  "observed",
+                            "artifact":  "paint-skill/probe.png"
+                        },
+                        {
+                            "id":  "E02",
+                            "status":  "pass",
+                            "checks":  6,
+                            "ms":  9774,
+                            "artifact":  "paint-skill/geometry-en-canvas.png"
+                        },
+                        {
+                            "id":  "E03",
+                            "status":  "pass",
+                            "checks":  6,
+                            "ms":  6746,
+                            "artifact":  "paint-skill/geometry-ru-canvas.png"
+                        },
+                        {
+                            "id":  "E04",
+                            "status":  "unit-pass-before-final-patch",
+                            "assertions":  10
+                        },
+                        {
+                            "id":  "E05a",
+                            "status":  "fail-navigation",
+                            "artifact":  "paint-skill/winter-first-attempt.json"
+                        },
+                        {
+                            "id":  "E05b",
+                            "status":  "visual-fail",
+                            "reason":  "modal and overlap",
+                            "artifact":  "paint-skill/winter-visual-fail-canvas.png"
+                        },
+                        {
+                            "id":  "E05c",
+                            "status":  "visual-fail",
+                            "reason":  "flood fill contiguous only",
+                            "artifact":  "paint-skill/winter-canvas.png"
+                        },
+                        {
+                            "id":  "E06a",
+                            "status":  "fail",
+                            "artifact":  "paint-skill/native-overlap-first-fail.json"
+                        },
+                        {
+                            "id":  "E06b",
+                            "status":  "pass",
+                            "checks":  2,
+                            "ms":  1177,
+                            "artifact":  "paint-skill/native-overlap-results.json"
+                        },
+                        {
+                            "id":  "E07",
+                            "status":  "pass-local-visual-reviewed",
+                            "checks":  27,
+                            "ms":  4105,
+                            "artifact":  "paint-skill/winter-native-canvas.png"
+                        },
+                        {
+                            "id":  "E08",
+                            "status":  "pass",
+                            "checks":  5,
+                            "artifact":  "paint-skill/v02/rgb-results.json"
+                        },
+                        {
+                            "id":  "E09",
+                            "status":  "pass",
+                            "repeats":  9,
+                            "repeatAssertions":  72,
+                            "configurations":  3,
+                            "artifact":  "paint-skill/v02/matrix-results.json"
+                        },
+                        {
+                            "id":  "E10a",
+                            "status":  "partial-pass-save-selector-fail",
+                            "artifact":  "paint-skill/v02/theme-zoom-first-attempt.json"
+                        },
+                        {
+                            "id":  "E10b",
+                            "status":  "pass",
+                            "checks":  4,
+                            "pixels":  28600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v02/export-pixel-results.json"
+                        },
+                        {
+                            "id":  "E11",
+                            "status":  "pass-local-visual-reviewed",
+                            "shapes":  54,
+                            "checksPerRun":  23,
+                            "repeats":  2,
+                            "pixels":  457600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v02/alpine-export.png"
+                        },
+                        {
+                            "id":  "E12",
+                            "status":  "pass",
+                            "checks":  10,
+                            "artifact":  "paint-skill/v02/loader-results.json"
+                        },
+                        {
+                            "id":  "E13",
+                            "status":  "read-only-cross-branch-audit",
+                            "artifact":  "paint-skill/v02/CAPABILITY_CONTRACT.md"
+                        }
+                    ],
+    "release":  "experimental",
+    "independentTransfer":  "not-tested"
 }

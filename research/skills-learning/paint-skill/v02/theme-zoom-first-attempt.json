@@ -1,0 +1,52 @@
+{
+  "status": "FAIL",
+  "checks": [
+    "Classic Light RGB rectangle",
+    "native zoom changes view, not canvas pixels",
+    "ellipse at zoom"
+  ],
+  "appVersion": "Version 1.1.0",
+  "before": {
+    "x": 61,
+    "y": 37,
+    "width": 220,
+    "height": 130
+  },
+  "palette": [
+    "rgb(0,0,0)",
+    "rgb(128,128,128)",
+    "rgb(128,0,0)",
+    "rgb(128,128,0)",
+    "rgb(0,128,0)",
+    "rgb(0,128,128)",
+    "rgb(0,0,128)",
+    "rgb(128,0,128)",
+    "rgb(128,128,64)",
+    "rgb(0,64,64)",
+    "rgb(0,128,255)",
+    "rgb(0,64,128)",
+    "rgb(64,0,255)",
+    "rgb(128,64,0)",
+    "rgb(255,255,255)",
+    "rgb(192,192,192)",
+    "rgb(255,0,0)",
+    "rgb(255,255,0)",
+    "rgb(0,255,0)",
+    "rgb(0,255,255)",
+    "rgb(0,0,255)",
+    "rgb(255,0,255)",
+    "rgb(255,255,128)",
+    "rgb(0,255,128)",
+    "rgb(128,255,255)",
+    "rgb(128,128,255)",
+    "rgb(255,0,128)",
+    "rgb(255,128,64)"
+  ],
+  "after": {
+    "x": 61,
+    "y": 25,
+    "width": 880,
+    "height": 520
+  },
+  "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[aria-label=\"Save As...\"]')\u001b[22m\n"
+}

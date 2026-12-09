@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "checks": [
+    "custom RGB",
+    "rectangle",
+    "opaque mixed background",
+    "ellipse",
+    "bezier action"
+  ],
+  "fg": [
+    38,
+    71,
+    109
+  ],
+  "dialog": [
+    {
+      "text": "Attributes\nFile last saved:\tNot Available\nSize on disk:\tNot Available\nResolution:\t72 x 72 dots per inch\nWidth:\nHeight:\nUnits\nInches\nCm\nPixels\nColors\nBlack and white\nColors\nTransparency\nTransparent\nOpaque\nOK\nCancel\nDefault",
+      "fields": [
+        "<button class=\"window-close-button window-action-close window-button\" aria-label=\"Close window\"><span class=\"window-button-icon\"></span></button>",
+        "<input type=\"number\" min=\"1\" aria-keyshortcuts=\"Alt+W\" class=\"no-spinner inset-deep\" style=\"width: 40px;\">",
+        "<input type=\"number\" min=\"1\" aria-keyshortcuts=\"Alt+H\" class=\"no-spinner inset-deep\" style=\"width: 40px;\">",
+        "<input type=\"radio\" name=\"units\" id=\"unit-in\" value=\"in\" aria-keyshortcuts=\"Alt+I\">",
+        "<input type=\"radio\" name=\"units\" id=\"unit-cm\" value=\"cm\" aria-keyshortcuts=\"Alt+M\">",
+        "<input type=\"radio\" name=\"units\" id=\"unit-px\" value=\"px\" aria-keyshortcuts=\"Alt+P\" checked=\"checked\">",
+        "<input type=\"radio\" name=\"colors\" id=\"attribute-monochrome\" value=\"monochrome\" aria-keyshortcuts=\"Alt+B\">",
+        "<input type=\"radio\" name=\"colors\" id=\"attribute-polychrome\" value=\"polychrome\" aria-keyshortcuts=\"Alt+L\" checked=\"checked\">",
+        "<input type=\"radio\" name=\"transparency\" id=\"attribute-transparent\" value=\"transparent\">",
+        "<input type=\"radio\" name=\"transparency\" id=\"attribute-opaque\" value=\"opaque\" checked=\"checked\">",
+        "<button type=\"submit\" class=\"default\">OK</button>",
+        "<button type=\"button\">Cancel</button>",
+        "<button type=\"button\" aria-keyshortcuts=\"Alt+D\"><span style=\"white-space: pre\"><span class=\"menu-hotkey\">D</span>efault</span></button>"
+      ]
+    }
+  ]
+}

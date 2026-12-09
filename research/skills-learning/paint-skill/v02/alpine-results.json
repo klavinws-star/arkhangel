@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "checks": [
+    "sky",
+    "haze",
+    "rose",
+    "gold",
+    "far",
+    "mount",
+    "snow",
+    "shadow",
+    "snow",
+    "lake",
+    "water",
+    "shore",
+    "pineLight",
+    "shadow",
+    "wood",
+    "woodDark",
+    "roof",
+    "roof",
+    "snow",
+    "glow",
+    "glow",
+    "woodDark",
+    "window"
+  ],
+  "shapes": 54,
+  "ms": 51645,
+  "actions": 514,
+  "moves": 140,
+  "saved": {
+    "filename": "alpine-export.png",
+    "bytes": 7202,
+    "sha256": "14e4b50cb675f97b0437f67e91a826931fdca5b0cd4d2010a996a5f4e01078d4",
+    "width": 880,
+    "height": 520,
+    "exactCanvasEncoding": false
+  }
+}

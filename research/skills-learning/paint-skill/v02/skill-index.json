@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "arkhangel.paint",
+  "version": "0.2.0",
+  "status": "experimental",
+  "references": [
+    {
+      "id": "knowledge",
+      "path": "KNOWLEDGE.md",
+      "tags": [
+        "colors",
+        "geometry",
+        "recovery",
+        "export"
+      ],
+      "bytes": 2184,
+      "sha256": "6fc23ea8d59645a93cc679c45b841a5efdc3d1f92707245160ab6c7824202760"
+    },
+    {
+      "id": "art",
+      "path": "ART_PROCEDURES.md",
+      "tags": [
+        "composition",
+        "perspective",
+        "lighting"
+      ],
+      "bytes": 1466,
+      "sha256": "0e03ff09819d6ac508baca425acfc29caef61ca0ad20f49493ecca6e30fec457"
+    },
+    {
+      "id": "transfer",
+      "path": "TRANSFER_PROTOCOL.md",
+      "tags": [
+        "benchmark",
+        "transfer"
+      ],
+      "bytes": 1240,
+      "sha256": "6303195f59d56256b78034555cad9e27c5e2753e0c85d46e67b8164ba9e349d9"
+    },
+    {
+      "id": "loader",
+      "path": "LOADER.md",
+      "tags": [
+        "integration",
+        "security"
+      ],
+      "bytes": 785,
+      "sha256": "4b8a3f2574cb1ec5ed4ce876af9e7042747ce54ebd76654261f5e5a0637fe134"
+    }
+  ]
+}

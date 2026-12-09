@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Classic Light RGB rectangle",
+    "native zoom changes view, not canvas pixels",
+    "ellipse at zoom",
+    "actual UI PNG export"
+  ],
+  "appVersion": "Version 1.1.0",
+  "before": {
+    "x": 61,
+    "y": 37,
+    "width": 220,
+    "height": 130
+  },
+  "palette": [
+    "rgb(0,0,0)",
+    "rgb(128,128,128)",
+    "rgb(128,0,0)",
+    "rgb(128,128,0)",
+    "rgb(0,128,0)",
+    "rgb(0,128,128)",
+    "rgb(0,0,128)",
+    "rgb(128,0,128)",
+    "rgb(128,128,64)",
+    "rgb(0,64,64)",
+    "rgb(0,128,255)",
+    "rgb(0,64,128)",
+    "rgb(64,0,255)",
+    "rgb(128,64,0)",
+    "rgb(255,255,255)",
+    "rgb(192,192,192)",
+    "rgb(255,0,0)",
+    "rgb(255,255,0)",
+    "rgb(0,255,0)",
+    "rgb(0,255,255)",
+    "rgb(0,0,255)",
+    "rgb(255,0,255)",
+    "rgb(255,255,128)",
+    "rgb(0,255,128)",
+    "rgb(128,255,255)",
+    "rgb(128,128,255)",
+    "rgb(255,0,128)",
+    "rgb(255,128,64)"
+  ],
+  "after": {
+    "x": 61,
+    "y": 25,
+    "width": 880,
+    "height": 520
+  },
+  "saved": {
+    "filename": "theme-zoom-export.png",
+    "bytes": 304,
+    "sha256": "d8930f969929063c317cafa244fc31b7fc71b6029842bc17e72f6efb725ce86a",
+    "width": 220,
+    "height": 130,
+    "exactCanvasEncoding": false
+  }
+}

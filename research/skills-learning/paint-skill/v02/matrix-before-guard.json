@@ -1,0 +1,176 @@
+[
+  {
+    "name": "matrix-en",
+    "options": {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "locale": "en-US",
+      "deviceScaleFactor": 1
+    },
+    "size": [
+      880,
+      520
+    ],
+    "status": "PASS",
+    "checks": [
+      "actual canvas resized",
+      "brush curve endpoint",
+      "modal and unknown block"
+    ],
+    "repeats": [
+      {
+        "n": 1,
+        "checks": 8,
+        "ms": 1953,
+        "hash": "568b1423756734eca2896502bc9953e03d0b3d65efa4b3fe4aa0b0f3048c41b2"
+      },
+      {
+        "n": 2,
+        "checks": 8,
+        "ms": 2016,
+        "hash": "9d7e31db383f2af1db2b9bfa6cfa28bd5b1cab81e4c2752e1e486b34197cfa8d"
+      },
+      {
+        "n": 3,
+        "checks": 8,
+        "ms": 1823,
+        "hash": "d46131d3a92f2332004892d0a063a33ac6b82d032bde2104aa273b608cd48266"
+      }
+    ],
+    "initial": {
+      "revision": 0,
+      "unknown": false,
+      "hash": "326053d322f3a7ff0599398e8edd01af48028180847ddd28d528b8a904536d35",
+      "canvas": {
+        "x": 61,
+        "y": 37,
+        "width": 880,
+        "height": 520
+      },
+      "size": [
+        880,
+        520
+      ]
+    },
+    "actions": 92,
+    "moves": 51
+  },
+  {
+    "name": "matrix-ru",
+    "options": {
+      "viewport": {
+        "width": 1080,
+        "height": 850
+      },
+      "locale": "ru-RU",
+      "deviceScaleFactor": 1.25
+    },
+    "size": [
+      640,
+      460
+    ],
+    "status": "PASS",
+    "checks": [
+      "actual canvas resized",
+      "brush curve endpoint",
+      "modal and unknown block"
+    ],
+    "repeats": [
+      {
+        "n": 1,
+        "checks": 8,
+        "ms": 2191,
+        "hash": "cea161047c6896976b439b59714fe583a283c5255fa8344692df1762279a998e"
+      },
+      {
+        "n": 2,
+        "checks": 8,
+        "ms": 1670,
+        "hash": "17d02233f692ad70b14cae1a9aa0e3af6388c41e510923b0b14e79b83c7424c4"
+      },
+      {
+        "n": 3,
+        "checks": 8,
+        "ms": 2135,
+        "hash": "a5d1c0cadbe9c0b06300a535f573029eac722cc4a687fce9bbb3d14abcbe3615"
+      }
+    ],
+    "initial": {
+      "revision": 0,
+      "unknown": false,
+      "hash": "98cb72fe67c3f504234dc6f439d1edd00199a9c63e32829f8156609b8c295c1d",
+      "canvas": {
+        "x": 61,
+        "y": 37,
+        "width": 640,
+        "height": 460
+      },
+      "size": [
+        640,
+        460
+      ]
+    },
+    "actions": 92,
+    "moves": 51
+  },
+  {
+    "name": "matrix-small",
+    "options": {
+      "viewport": {
+        "width": 960,
+        "height": 700
+      },
+      "locale": "en-US",
+      "deviceScaleFactor": 2
+    },
+    "size": [
+      480,
+      300
+    ],
+    "status": "PASS",
+    "checks": [
+      "actual canvas resized",
+      "brush curve endpoint",
+      "modal and unknown block"
+    ],
+    "repeats": [
+      {
+        "n": 1,
+        "checks": 8,
+        "ms": 1616,
+        "hash": "b9287cfc7294e8fa9b868d0a817850118390bf50967e684f550689c5d428c56a"
+      },
+      {
+        "n": 2,
+        "checks": 8,
+        "ms": 1794,
+        "hash": "be7454f1125ad7da237ac18b89773715eff709f9d115c8f4a2fabb40e3faedb6"
+      },
+      {
+        "n": 3,
+        "checks": 8,
+        "ms": 1852,
+        "hash": "1c4007ff97ce58ac8016ed065b0b862c62c6009c358ef82a046a87a272f78ce9"
+      }
+    ],
+    "initial": {
+      "revision": 0,
+      "unknown": false,
+      "hash": "a209d2fba31321dce6090afe8d2c091d8e9d71fa2e783bfa1bf191529c8c4995",
+      "canvas": {
+        "x": 61,
+        "y": 37,
+        "width": 480,
+        "height": 300
+      },
+      "size": [
+        480,
+        300
+      ]
+    },
+    "actions": 92,
+    "moves": 51
+  }
+]

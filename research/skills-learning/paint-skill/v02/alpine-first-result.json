@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "checks": [
+    "sky",
+    "haze",
+    "rose",
+    "gold",
+    "far",
+    "mount",
+    "snow",
+    "shadow",
+    "snow",
+    "lake",
+    "water",
+    "shore",
+    "pineLight",
+    "shadow",
+    "wood",
+    "woodDark",
+    "roof",
+    "roof",
+    "snow",
+    "glow",
+    "glow",
+    "woodDark",
+    "window"
+  ],
+  "shapes": 54,
+  "ms": 55636,
+  "actions": 514,
+  "moves": 140,
+  "saveDialog": [
+    {
+      "text": "Save As\nFile name:\nSave as type:\nPNG (*.png)\nWebP (*.webp)\nGIF (*.gif)\nTIFF (*.tif;*.tiff)\nJPEG (*.jpg;*.jpeg;*.jpe;*.jfif)\nMonochrome Bitmap (*.bmp;*.dib)\n16 Color Bitmap (*.bmp;*.dib)\n256 Color Bitmap (*.bmp;*.dib)\n24-bit Bitmap (*.bmp;*.dib)\nSave\nCancel",
+      "fields": [
+        "<button class=\"window-close-button window-action-close window-button\" aria-label=\"Close window\"><span class=\"window-button-icon\"></span></button>",
+        "<input type=\"text\" class=\"file-name inset-deep\">",
+        "<select class=\"file-type-select inset-deep\"><option value=\"image/png\">PNG (*.png)</option><option value=\"image/webp\">WebP (*.webp)</option><option value=\"image/gif\">GIF (*.gif)</option><option value=\"image/tiff\">TIFF (*.tif;*.tiff)</option><option value=\"image/jpeg\">JPEG (*.jpg;*.jpeg;*.jpe;*.jfif)</option><option value=\"image/x-bmp-1bpp\">Monochrome Bitmap (*.bmp;*.dib)</option><option value=\"image/x-bmp-4bpp\">16 Color Bitmap (*.bmp;*.dib)</option><option value=\"image/x-bmp-8bpp\">256 Color Bitma",
+        "<button type=\"submit\" class=\"default\">Save</button>",
+        "<button type=\"button\">Cancel</button>"
+      ]
+    }
+  ]
+}
