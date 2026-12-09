@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),A=require('node:assert/strict');
 const {verifyBundle,dispatcher}=require('./skill-bundle.cjs');
 const {dispatchFor,settleReceipt}=require('./dispatch-contract.cjs');
-const pin='3730a1d01bfb238fc3e60d30b8d12b657c821c76fcaedf4a2aadd3da52bfea5b';
+const pin=require('./fixture-profile.cjs').hash;
 async function runPaint({coordinator:c,job,signal}){
  const {chromium}=require(process.env.PLAYWRIGHT_CORE||'playwright-core');
  const files=new Map([['manifest.json','offline-manifest.json'],['SKILL.md','offline-SKILL.md'],['app.html','offline-paint.html'],['adapter.json','offline-adapter.json']].map(([n,p])=>[n,fs.readFileSync(path.join(__dirname,p))]));
@@ -36,6 +36,6 @@ async function runPaint({coordinator:c,job,signal}){
   if(!closed)throw Error('browser closure unverified');
   return settleReceipt(c,job,dispatch,{...dispatch,executionStopped:true,effect:'discarded-fixture-context',outcome:'cancelled'});
  }
- return settleReceipt(c,job,dispatch,{...dispatch,executionStopped:closed,effect:'verified-fixture-pixels',outcome:'normal',inside,outside});
+ return settleReceipt(c,job,dispatch,{...dispatch,executionStopped:closed,effect:'verified-fixture-pixels',outcome:'normal',skillHash:p.sha,inside,outside});
 }
 module.exports={runPaint,pin};

@@ -14,7 +14,7 @@ test('missing, stale and incomplete receipts retain lock',t=>{
 });
 test('Paint requires independent effect evidence as well as closed browser',t=>{
  const {c,job,d}=setup(t,'paint-fixture');
- const r={...d,executionStopped:true,effect:'verified-fixture-pixels',outcome:'normal',inside:[255,0,0,255],outside:[255,255,255,255]};
+ const r={...d,executionStopped:true,effect:'verified-fixture-pixels',outcome:'normal',skillHash:require('./fixture-profile.cjs').hash,inside:[255,0,0,255],outside:[255,255,255,255]};
  A.throws(()=>settleReceipt(c,job,d,{...r,outside:[0,0,0,255]}),/unverified/);
  A.equal(c.claim(),null);A.equal(settleReceipt(c,job,d,r).state,'succeeded');
 });

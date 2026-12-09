@@ -21,6 +21,9 @@ test('authenticated UI, real execution, queue, cancellation and restart',async t
  A.equal((await request('/api/tasks',{kind:'constructor'})).status,400);
  const rows=async()=>{const r=await request('/api/tasks');A.equal(r.status,200);return (await r.json()).tasks};
  A.equal((await rows()).length,0);
+ A.equal((await request('/api/learning',undefined,'bad')).status,401);
+ A.equal((await request('/api/learning/review',{taskId:'fake',decision:'approved'})).status,400);
+ A.equal((await request('/api/learning/activate',{expectedGeneration:0})).status,400);
  browser=await chromium.launch({executablePath:process.env.CHROME_EXE,headless:true});
  ctx=await browser.newContext({viewport:{width:1100,height:850}});const page=await ctx.newPage();
  await page.goto(m.url);await page.locator('#code').fill(m.session);await page.locator('#connect').click();
@@ -29,6 +32,10 @@ test('authenticated UI, real execution, queue, cancellation and restart',async t
  await page.locator('[data-kind=native-check]').click();
  await page.locator('[data-kind=paint-fixture]').click();
  await eventually(async()=> (await rows()).find(x=>x.kind==='paint-fixture'&&x.state==='succeeded'&&x.skill==='arkhangel.paint-fixture 0.1.0'&&x.result.includes('red interior')));
+ await page.locator('#review-approved').click();
+ await eventually(async()=> (await (await request('/api/learning')).json()).candidate.review==='approved');
+ await page.locator('#activate-skill').click();
+ await eventually(async()=> (await (await request('/api/learning')).json()).current?.generation===1);
  const second=await eventually(async()=> (await rows()).find(x=>x.kind==='native-check'&&x.state==='queued'));
  await page.locator('[data-id="'+first.id+'"] button').click();
  await eventually(async()=> (await rows()).find(x=>x.id===first.id&&x.state==='cancelled'));
@@ -55,6 +62,7 @@ test('authenticated UI, real execution, queue, cancellation and restart',async t
  const c=new Coordinator(db);c.enqueue({id:'interrupted',kind:'native-check',resources:['native:fixture']});c.claim();c.enqueue({id:'pending',kind:'native-check',resources:['native:fixture']});c.close();
  m=await openManager(config);
  await A.rejects(openManager(config),/lease unavailable/);
+ A.equal((await (await request('/api/learning')).json()).current.generation,1);
  let after=await rows();A.equal(after.find(x=>x.id===third.id).receipt.outcome,'deadline');A.equal(after.find(x=>x.id==='interrupted').needsReview,true);A.equal(after.find(x=>x.id==='pending').state,'queued');
  A.equal((await request('/api/resume',{})).status,200);await sleep(300);
  after=await rows();A.equal(after.find(x=>x.id==='pending').state,'queued');A.equal(after.find(x=>x.id==='interrupted').state,'running');

@@ -17,8 +17,8 @@ async function openManager({db,helper,approvedHash,port=0}){
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));
  const js=fs.readFileSync(path.join(__dirname,'task-manager-ui.js'));
  const release=require('./owner-lease.cjs').acquireOwner(db);
- let c;
- try{c=new Coordinator(db,{maxActive:2})}catch(e){release();throw e}
+ let c,learning;
+ try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c)}catch(e){c?.close();release();throw e}
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
  let enabled=false,closing=false,stopping=false,pausedByOwner=c.db.prepare("SELECT count(*) n FROM tasks").get().n>0;
  const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),history:c.history(t.id)}));
@@ -45,8 +45,11 @@ async function openManager({db,helper,approvedHash,port=0}){
    if(req.method==='GET'&&req.url==='/ui.js')return reply(res,200,js,'text/javascript; charset=utf-8');
    if(!auth(req))return reply(res,401,{error:'owner session required'});
    if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),health:{ownerLease:'held',activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
    const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
+   if(req.url==='/api/learning/review'&&Object.keys(b).length===2&&typeof b.taskId==='string'&&['approved','rejected'].includes(b.decision))return reply(res,200,learning.review(b.taskId,b.decision));
+   if(req.url==='/api/learning/activate'&&Object.keys(b).length===1&&Number.isSafeInteger(b.expectedGeneration))return reply(res,200,learning.activate(b.expectedGeneration));
    if(req.url==='/api/stop'&&Object.keys(b).length===0){
     enabled=false;pausedByOwner=true;stopping=active.size>0;
     for(const [id,a] of active){c.cancel(id);a.abort()}
@@ -69,12 +72,12 @@ async function openManager({db,helper,approvedHash,port=0}){
   }catch{if(!res.headersSent)reply(res,400,{error:'request failed'});else res.end()}
  });
  server.requestTimeout=5000;server.headersTimeout=5000;
- try{await new Promise((ok,fail)=>{server.once('error',fail);server.listen(port,'127.0.0.1',ok)})}catch(e){c.close();release();throw e}
+ try{await new Promise((ok,fail)=>{server.once('error',fail);server.listen(port,'127.0.0.1',ok)})}catch(e){learning.close();c.close();release();throw e}
  return {url:'http://127.0.0.1:'+server.address().port,session,async close(){
   closing=true;enabled=false;for(const [id,a] of active){c.cancel(id);a.abort()}
   const until=Date.now()+15000;while(active.size&&Date.now()<until)await new Promise(r=>setTimeout(r,25));
   if(active.size)throw Error('owned work not confirmed stopped');
-  await new Promise(r=>server.close(r));c.close();release();
+  await new Promise(r=>server.close(r));learning.close();c.close();release();
  }};
 }
 if(require.main===module){

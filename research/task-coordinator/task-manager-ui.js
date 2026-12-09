@@ -10,10 +10,24 @@ async function api(url,body){
  const r=await fetch(url,opts),data=await r.json();if(!r.ok)throw Error(data.error||'Ошибка');return data;
 }
 function node(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
+function renderLearning(data,tasks){
+ const root=$('skills');root.replaceChildren();
+ const x=data.candidate;root.append(node('strong',x.id+' '+x.version),node('p','QA review: '+(x.review||'pending')+' · '+(data.current?'Active generation '+data.current.generation:'not active')),node('small','SHA-256: '+x.hash));
+ const proof=tasks.find(t=>t.kind==='paint-fixture'&&t.state==='succeeded'&&t.receipt?.skillHash===x.hash);
+ if(!x.review&&proof){
+  for(const [decision,label] of [['approved','Одобрить QA-пакет'],['rejected','Отклонить QA-пакет']]){
+   const b=node('button',label);b.id='review-'+decision;b.onclick=()=>act('/api/learning/review',{taskId:proof.id,decision});root.append(b);
+  }
+  root.append(node('p','Evidence task: '+proof.id));
+ }
+ if(x.review==='approved'&&!data.current){const b=node('button','Активировать QA-версию');b.id='activate-skill';b.onclick=()=>act('/api/learning/activate',{expectedGeneration:0});root.append(b)}
+ if(x.evidence)root.append(node('p','Evidence SHA-256: '+x.evidence));
+ for(const v of data.history)root.append(node('p','Generation '+v.generation+' · '+v.reason));
+}
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health}=await api('/api/tasks');document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>b.disabled=false);
+  const {tasks,enabled,stopping,health}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>b.disabled=false);
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
   const root=$('tasks'),opened=new Set([...root.querySelectorAll('details[open]')].map(e=>e.dataset.id));root.replaceChildren();

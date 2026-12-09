@@ -18,13 +18,13 @@ function settleReceipt(c,job,dispatch,receipt){
   if(receipt.outcome==='normal'&&receipt.interrupted===false&&receipt.rootCode===0){state='succeeded';note='fixture tree empty; no external effects'}
   else if(receipt.outcome==='cancelled'&&receipt.interrupted===true&&c.get(job.id)?.state==='cancel_requested'){state='cancelled';note='fixture tree empty; no external effects'}
   else if(receipt.outcome==='deadline'&&receipt.interrupted===true){state='failed';note='fixture deadline; tree empty; no external effects'}
- }else if(receipt.backend==='paint-fixture'&&receipt.effect==='discarded-fixture-context'&&receipt.outcome==='cancelled'&&c.get(job.id)?.state==='cancel_requested'){state='cancelled';note='offline Paint: disposable context discarded'}else if(receipt.backend==='paint-fixture'&&receipt.effect==='verified-fixture-pixels'&&receipt.outcome==='normal'&&JSON.stringify(receipt.inside)==='[255,0,0,255]'&&JSON.stringify(receipt.outside)==='[255,255,255,255]'){
+ }else if(receipt.backend==='paint-fixture'&&receipt.effect==='discarded-fixture-context'&&receipt.outcome==='cancelled'&&c.get(job.id)?.state==='cancel_requested'){state='cancelled';note='offline Paint: disposable context discarded'}else if(receipt.backend==='paint-fixture'&&receipt.effect==='verified-fixture-pixels'&&receipt.skillHash===require('./fixture-profile.cjs').hash&&receipt.outcome==='normal'&&JSON.stringify(receipt.inside)==='[255,0,0,255]'&&JSON.stringify(receipt.outside)==='[255,255,255,255]'){
   state='succeeded';note='offline Paint: red interior, white exterior; browser closed';
  }
  if(!state)throw Error('effect or outcome unverified');
  const evidence={...expect,executionStopped:true,effect:receipt.effect,outcome:receipt.outcome};
  if(receipt.backend==='native-fixture'){evidence.interrupted=receipt.interrupted;evidence.rootCode=receipt.rootCode}
- if(receipt.effect==='verified-fixture-pixels'){evidence.inside=receipt.inside;evidence.outside=receipt.outside}
+ if(receipt.effect==='verified-fixture-pixels'){evidence.skillHash=receipt.skillHash;evidence.inside=receipt.inside;evidence.outside=receipt.outside}
  return c.finish(job.id,job.token,state,note+'; dispatch '+expect.dispatchId,evidence);
 }
 module.exports={dispatchFor,settleReceipt};

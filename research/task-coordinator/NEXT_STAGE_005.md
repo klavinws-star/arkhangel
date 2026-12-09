@@ -6,3 +6,5 @@ P1: owner-visible existing Desktop panel integration and actual Skills/Learning 
 P0: MSI rollback registration issue still needs disposable clean VM, supported installer APIs and install-context verification. Existing historical VM launch blocked by PowerShell policy; do not bypass it. Check host resources and approved environment before testing. No live MSI changes.
 P1: Background source-only review: Anode/BgDesk same-user child session, one GUI input seat, current-user pipes, stop/lease and owner view. No third-party install or system changes without safe opt-in. Prefer browser/API/CLI for parallel work.
 Sync reviewed safe public code with checkpoint commits, verify remote SHA, keep private artifacts local until verified private repo exists. Update current state and next standalone prompt.
+
+Follow-up 004: owner Learning QA view/review/activation now implemented against matching stored fixture receipt, not model self-report. Do not redo it; next extend reviewed multi-version real app packages and owner rollback UI, separate reviewer authority and enforce production capability boundary. Final sequential 32/32 includes this workflow.
