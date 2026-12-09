@@ -1,0 +1,2 @@
+# QA report — lab 0.1
+2026-12-10, E2 (isolated tests): node --test coordinator.test.cjs: 6 passed, 0 failed, 328.32 ms. Browser fixture: PASS, Chrome 157.0.8103.81, 2 contexts, 729 ms after browser launch. Tested actual child process exit; did not simulate power failure, kill a real app, alter the live services or test production MCP integration. No benchmark of model skill transfer was performed in this stage. No claim of production readiness.
