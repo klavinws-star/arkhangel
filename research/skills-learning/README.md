@@ -4,3 +4,5 @@ Source scripts use existing playwright-core from the private project's release-q
 Current version: see paint-skill/v02/README.md, SKILL.md, KNOWLEDGE.md and skill-index.json. Native editor PNG example: paint-skill/v02/alpine-export.png. No independent model transfer claim.
 
 Cycle 03: see paint-skill/v03/README.md, integration-results.json, NEW_PROCEDURES.md (candidate knowledge), BENCHMARK_KIT.md (not run), and gallery.png (actual editor drawings).
+
+Cycle 04: artistic training candidate in paint-skill/v04. See ART_TRAINING_RU.md, house-progress.png and pear-study-export.png. Frozen 0.3.0 remains the active laboratory bundle; no promotion.

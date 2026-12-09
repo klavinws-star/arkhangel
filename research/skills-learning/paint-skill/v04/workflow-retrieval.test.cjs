@@ -1,0 +1,16 @@
+const A=require('node:assert/strict'),fs=require('node:fs'),{retrieve}=require('./workflow-retrieval.cjs'),c=require('./workflow-catalog.json');
+let n=0;const ck=f=>{f();n++};const q=(tags,extra={})=>retrieve(c,{app:'jspaint',backend:'browser-ui',tags,...extra});
+ck(()=>A.equal(q(['polygon']).selected[0].id,'opaque-polygon'));
+ck(()=>A.equal(q(['circle']).selected.length,0));
+ck(()=>A.equal(q(['circle'],{includeCandidates:true}).selected[0].id,'circle-width-reset'));
+ck(()=>A.equal(q(['transfer'],{includeCandidates:true}).selected.length,0));
+ck(()=>A.equal(q(['rgb'],{app:'other'}).selected.length,0));
+ck(()=>A.equal(q(['cancel'],{app:'other'}).selected[0].id,'unknown-no-replay'));
+ck(()=>A.equal(q(['rgb','color','palette']).selected[0].id,'checked-color'));
+ck(()=>A.equal(q(['rgb'],{budget:128}).selected.length,0));
+ck(()=>A.throws(()=>q(['../bad'])));
+ck(()=>A.throws(()=>retrieve({...c,records:[...c.records,c.records[0]]},{app:'jspaint',backend:'browser-ui',tags:['rgb']})));
+const s=q(['rgb','polygon']);s.selected[0].steps[0]='tampered';ck(()=>A.notEqual(q(['rgb','polygon']).selected[0].steps[0],'tampered'));
+ck(()=>A.equal(q(['rgb','polygon']).bytes,Buffer.byteLength(JSON.stringify(q(['rgb','polygon']).selected))));
+const one=q(['rgb']),r={status:'PASS',checks:n,catalogBytes:Buffer.byteLength(JSON.stringify(c)),selectedBytes:one.bytes,selected:one.selected.map(x=>x.id)};
+fs.writeFileSync('workflow-results.json',JSON.stringify(r,null,2));console.log(JSON.stringify(r));

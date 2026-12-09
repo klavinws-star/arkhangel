@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": [
+    "paper",
+    "fruit",
+    "shade",
+    "light",
+    "paper"
+  ],
+  "strokes": 25,
+  "saved": {
+    "filename": "pear-study-export.png",
+    "bytes": 2947,
+    "sha256": "17f9957adc664b1f4ac879f3290a9a517c4f93ac4db89eb560ea0c8859a3df8a",
+    "width": 480,
+    "height": 360,
+    "exactCanvasEncoding": false
+  },
+  "ms": 12951
+}

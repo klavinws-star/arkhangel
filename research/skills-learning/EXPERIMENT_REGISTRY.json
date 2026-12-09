@@ -1,5 +1,5 @@
 {
-    "cycle":  3,
+    "cycle":  4,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -154,6 +154,40 @@
                             "id":  "E17",
                             "status":  "protocol-only-not-tested",
                             "artifact":  "paint-skill/v03/BENCHMARK_KIT.md"
+                        },
+                        {
+                            "id":  "E18",
+                            "status":  "draw-pass-export-comparison-fail",
+                            "shapes":  82,
+                            "checks":  23,
+                            "different":  71,
+                            "artifact":  "paint-skill/v04/house-results.json"
+                        },
+                        {
+                            "id":  "E19",
+                            "status":  "pass-local-visual-reviewed",
+                            "strokes":  25,
+                            "checks":  5,
+                            "pixels":  172800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v04/pear-study-results.json"
+                        },
+                        {
+                            "id":  "E20a",
+                            "status":  "pass-local",
+                            "checks":  12,
+                            "artifact":  "paint-skill/v04/workflow-results.json"
+                        },
+                        {
+                            "id":  "E20b",
+                            "status":  "pass-synthetic-adapter",
+                            "checks":  21,
+                            "artifact":  "paint-skill/v04/scoped-host-results.json"
+                        },
+                        {
+                            "id":  "E21",
+                            "status":  "source-research-and-practice",
+                            "artifact":  "paint-skill/v04/ART_TRAINING_RU.md"
                         }
                     ],
     "release":  "experimental",

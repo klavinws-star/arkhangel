@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": 12,
+  "catalogBytes": 2833,
+  "selectedBytes": 455,
+  "selected": [
+    "checked-color"
+  ]
+}

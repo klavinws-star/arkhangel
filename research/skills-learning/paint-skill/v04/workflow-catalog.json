@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "opaque-polygon",
+      "kind": "procedure",
+      "status": "verified-local",
+      "app": "jspaint",
+      "backend": "browser-ui",
+      "tags": [
+        "shape",
+        "polygon",
+        "overlap"
+      ],
+      "requires": [
+        "owned-context",
+        "rgb"
+      ],
+      "steps": [
+        "select native polygon",
+        "select solid style",
+        "select verified RGB",
+        "drag first edge, click middle vertices, double-click final vertex"
+      ],
+      "verify": [
+        "interior and exterior color samples"
+      ],
+      "failure": "flood fill leaves prior-color regions",
+      "recovery": "use native opaque polygon",
+      "evidence": [
+        "../v02/matrix-results.json",
+        "../native-overlap-results.json"
+      ]
+    },
+    {
+      "id": "checked-color",
+      "kind": "procedure",
+      "status": "verified-local",
+      "app": "jspaint",
+      "backend": "browser-ui",
+      "tags": [
+        "rgb",
+        "palette",
+        "color"
+      ],
+      "requires": [
+        "owned-context"
+      ],
+      "steps": [
+        "read current foreground",
+        "match visible swatch or open Edit Colors",
+        "fill RGB controls and verify foreground"
+      ],
+      "verify": [
+        "exact foreground RGB"
+      ],
+      "failure": "fixed palette index depends on theme",
+      "recovery": "resolve actual swatch colors",
+      "evidence": [
+        "../v02/rgb-results.json"
+      ]
+    },
+    {
+      "id": "png-export",
+      "kind": "procedure",
+      "status": "verified-local",
+      "app": "jspaint",
+      "backend": "browser-ui",
+      "tags": [
+        "save",
+        "export",
+        "png"
+      ],
+      "requires": [
+        "owned-context",
+        "fresh-output-name"
+      ],
+      "steps": [
+        "use Save As",
+        "choose PNG",
+        "await browser download",
+        "decode and compare pixels"
+      ],
+      "verify": [
+        "dimensions",
+        "decoded raster"
+      ],
+      "failure": "different compression bytes may be equivalent",
+      "recovery": "compare decoded RGBA",
+      "evidence": [
+        "../v02/export-pixel-results.json",
+        "../v03/interior-pixel-results.json"
+      ]
+    },
+    {
+      "id": "circle-width-reset",
+      "kind": "procedure",
+      "status": "candidate",
+      "app": "jspaint",
+      "backend": "browser-ui",
+      "tags": [
+        "circle",
+        "shape",
+        "width"
+      ],
+      "requires": [
+        "owned-context",
+        "known-raster-size"
+      ],
+      "steps": [
+        "reset native line width to 1",
+        "calculate independent normalized x/y radii",
+        "draw filled ellipse"
+      ],
+      "verify": [
+        "pixel bounds within target tolerance"
+      ],
+      "failure": "inherited line width shrinks fill",
+      "recovery": "reset width and verify",
+      "evidence": [
+        "../v03/precision-results.json",
+        "../v03/precision-first-fail.json"
+      ]
+    },
+    {
+      "id": "unknown-no-replay",
+      "kind": "failure",
+      "status": "verified-local",
+      "app": "any",
+      "backend": "any",
+      "tags": [
+        "cancel",
+        "unknown",
+        "recovery"
+      ],
+      "requires": [
+        "owned-task"
+      ],
+      "steps": [
+        "block further effects",
+        "keep resource claim",
+        "verify stopped execution and external effects",
+        "explicit reconciliation"
+      ],
+      "verify": [
+        "no stale claim can settle",
+        "no conflicting task claimed"
+      ],
+      "failure": "unknown result cannot be assumed failed",
+      "recovery": "reconcile via trusted supervisor",
+      "evidence": [
+        "../v03/integration-results.json"
+      ]
+    },
+    {
+      "id": "transfer-gain",
+      "kind": "hypothesis",
+      "status": "not-tested",
+      "app": "any",
+      "backend": "any",
+      "tags": [
+        "transfer"
+      ],
+      "requires": [],
+      "steps": [
+        "run independent matched trials"
+      ],
+      "verify": [
+        "held-out score"
+      ],
+      "failure": "scripts are not independent model trials",
+      "recovery": "separate tools from knowledge",
+      "evidence": []
+    }
+  ]
+}

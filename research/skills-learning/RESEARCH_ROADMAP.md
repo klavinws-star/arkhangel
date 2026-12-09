@@ -7,3 +7,6 @@ P0/P1 local evidence now includes arbitrary RGB, native opaque shapes, actual re
 
 ## Cycle 03 update
 Local cross-branch integration of verified skill inventory + existing coordinator/registry passed 23 checks; cancellation and unknown retained resource proven in owned browser fixture. Native Curve, width, brush variation, aspect-correct circle and new interior evidence. Next focus: matched independent trial, host dispatcher identity/deadline/recovery, reviewed promotion of new candidate knowledge, non-Paint or native Paint audit. Avoid endless scripted drawing without transfer evidence.
+
+## Cycle 04 priority correction
+Owner prioritizes practical artistic training and relevant existing Paint learning methods. Keep a house-at-lake control series and varied original drawing exercises. See v04/ART_TRAINING_RU.md. Engineering only when it materially supports this objective; independent transfer remains untested.

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checks": [
+    "exact disk inventory",
+    "extra disk file denied",
+    "changed executable denied",
+    "wrong token denied",
+    "wrong workspace denied",
+    "wrong task denied",
+    "wrong resource denied",
+    "extra arguments denied",
+    "read-only mutation denied",
+    "read-only export denied",
+    "denials no effects",
+    "revision increments",
+    "stale revision denied",
+    "path escape denied",
+    "scoped save invoked once",
+    "expired deadline denies effect",
+    "cancellation during effect prevents success",
+    "cancelled claim denies next effect",
+    "unknown persisted over reopen",
+    "conflicting claim retained",
+    "explicit reconciliation releases"
+  ],
+  "count": 21,
+  "backend": "synthetic adapter; actual Coordinator SQLite"
+}

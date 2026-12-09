@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "checks": [
+    "sky",
+    "196,138,121",
+    "moon",
+    "far",
+    "mid",
+    "snow",
+    "snowBlue",
+    "near",
+    "lake",
+    "bank",
+    "snowBlue",
+    "snow",
+    "path",
+    "wood",
+    "woodDark",
+    "woodDark",
+    "roofSide",
+    "roof",
+    "snow",
+    "window",
+    "window",
+    "woodDark",
+    "window"
+  ],
+  "shapes": 82,
+  "techniques": [
+    "stepped atmospheric gradient",
+    "layered snow",
+    "wood siding",
+    "light accents",
+    "asymmetric silhouettes"
+  ],
+  "ms": 147464,
+  "actions": 851,
+  "moves": 222,
+  "saved": {
+    "filename": "house-v04-export.png",
+    "bytes": 9769,
+    "sha256": "c6bac0b982885bc992bafa2b432b62e2d2732229c720d50e54b4fa0dbee51dc0",
+    "width": 880,
+    "height": 520,
+    "exactCanvasEncoding": false
+  }
+}
