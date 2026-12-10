@@ -1,0 +1,384 @@
+{
+  "source": {
+    "url": "https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/dataNprograms/ciede2000testdata.txt",
+    "sha256": "44aebb39107128328add54fbef5ac8ee89909e50508f448a1580adea2058a4b8",
+    "count": 34,
+    "rawDataRedistributed": false
+  },
+  "lab": [
+    {
+      "case": 1,
+      "expected": 2.0425,
+      "actual": 2.0424596801565738,
+      "reverse": 2.0424596801565738,
+      "pass": true
+    },
+    {
+      "case": 2,
+      "expected": 2.8615,
+      "actual": 2.861510174747494,
+      "reverse": 2.861510174747494,
+      "pass": true
+    },
+    {
+      "case": 3,
+      "expected": 3.4412,
+      "actual": 3.4411905986907065,
+      "reverse": 3.4411905986907065,
+      "pass": true
+    },
+    {
+      "case": 4,
+      "expected": 1,
+      "actual": 0.9999988647524548,
+      "reverse": 0.9999988647524548,
+      "pass": true
+    },
+    {
+      "case": 5,
+      "expected": 1,
+      "actual": 1.0000047010743256,
+      "reverse": 1.0000047010743256,
+      "pass": true
+    },
+    {
+      "case": 6,
+      "expected": 1,
+      "actual": 1.0000129676236045,
+      "reverse": 1.0000129676236045,
+      "pass": true
+    },
+    {
+      "case": 7,
+      "expected": 2.3669,
+      "actual": 2.3668588191717523,
+      "reverse": 2.3668588191717523,
+      "pass": true
+    },
+    {
+      "case": 8,
+      "expected": 2.3669,
+      "actual": 2.3668588191717523,
+      "reverse": 2.3668588191717523,
+      "pass": true
+    },
+    {
+      "case": 9,
+      "expected": 7.1792,
+      "actual": 7.179172011348978,
+      "reverse": 7.179172011348978,
+      "pass": true
+    },
+    {
+      "case": 10,
+      "expected": 7.1792,
+      "actual": 7.179162640001562,
+      "reverse": 7.179162640001562,
+      "pass": true
+    },
+    {
+      "case": 11,
+      "expected": 7.2195,
+      "actual": 7.219472152285754,
+      "reverse": 7.219472152285754,
+      "pass": true
+    },
+    {
+      "case": 12,
+      "expected": 7.2195,
+      "actual": 7.2194742124714,
+      "reverse": 7.2194742124714,
+      "pass": true
+    },
+    {
+      "case": 13,
+      "expected": 4.8045,
+      "actual": 4.804521685774752,
+      "reverse": 4.804521685774752,
+      "pass": true
+    },
+    {
+      "case": 14,
+      "expected": 4.8045,
+      "actual": 4.8045245082117685,
+      "reverse": 4.8045245082117685,
+      "pass": true
+    },
+    {
+      "case": 15,
+      "expected": 4.7461,
+      "actual": 4.746071113806684,
+      "reverse": 4.746071113806684,
+      "pass": true
+    },
+    {
+      "case": 16,
+      "expected": 4.3065,
+      "actual": 4.306482095827058,
+      "reverse": 4.306482095827058,
+      "pass": true
+    },
+    {
+      "case": 17,
+      "expected": 27.1492,
+      "actual": 27.14923130074626,
+      "reverse": 27.14923130074626,
+      "pass": true
+    },
+    {
+      "case": 18,
+      "expected": 22.8977,
+      "actual": 22.897692469806906,
+      "reverse": 22.897692469806906,
+      "pass": true
+    },
+    {
+      "case": 19,
+      "expected": 31.903,
+      "actual": 31.903004646863884,
+      "reverse": 31.903004646863884,
+      "pass": true
+    },
+    {
+      "case": 20,
+      "expected": 19.4535,
+      "actual": 19.453521433392584,
+      "reverse": 19.453521433392584,
+      "pass": true
+    },
+    {
+      "case": 21,
+      "expected": 1,
+      "actual": 1.000026343370256,
+      "reverse": 1.000026343370256,
+      "pass": true
+    },
+    {
+      "case": 22,
+      "expected": 1,
+      "actual": 0.999972872973027,
+      "reverse": 0.999972872973027,
+      "pass": true
+    },
+    {
+      "case": 23,
+      "expected": 1,
+      "actual": 1.0000494989772715,
+      "reverse": 1.0000494989772715,
+      "pass": true
+    },
+    {
+      "case": 24,
+      "expected": 1,
+      "actual": 1.0000347617151735,
+      "reverse": 1.0000347617151735,
+      "pass": true
+    },
+    {
+      "case": 25,
+      "expected": 1.2644,
+      "actual": 1.2644200135991919,
+      "reverse": 1.2644200135991919,
+      "pass": true
+    },
+    {
+      "case": 26,
+      "expected": 1.263,
+      "actual": 1.2629592982622329,
+      "reverse": 1.2629592982622329,
+      "pass": true
+    },
+    {
+      "case": 27,
+      "expected": 1.8731,
+      "actual": 1.8730705001183583,
+      "reverse": 1.8730705001183583,
+      "pass": true
+    },
+    {
+      "case": 28,
+      "expected": 1.8645,
+      "actual": 1.8644952341594636,
+      "reverse": 1.8644952341594636,
+      "pass": true
+    },
+    {
+      "case": 29,
+      "expected": 2.0373,
+      "actual": 2.037258269709004,
+      "reverse": 2.037258269709004,
+      "pass": true
+    },
+    {
+      "case": 30,
+      "expected": 1.4146,
+      "actual": 1.4145779224938058,
+      "reverse": 1.4145779224938058,
+      "pass": true
+    },
+    {
+      "case": 31,
+      "expected": 1.4441,
+      "actual": 1.4441290780930247,
+      "reverse": 1.4441290780930247,
+      "pass": true
+    },
+    {
+      "case": 32,
+      "expected": 1.5381,
+      "actual": 1.538117005439684,
+      "reverse": 1.538117005439684,
+      "pass": true
+    },
+    {
+      "case": 33,
+      "expected": 0.6377,
+      "actual": 0.6377276718841146,
+      "reverse": 0.6377276718841146,
+      "pass": true
+    },
+    {
+      "case": 34,
+      "expected": 0.9082,
+      "actual": 0.9082328396025249,
+      "reverse": 0.9082328396025249,
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "34 official Lab pairs within published rounding",
+      "pass": true
+    },
+    {
+      "name": "identity",
+      "pass": true
+    },
+    {
+      "name": "invalid channels rejected",
+      "pass": true
+    },
+    {
+      "name": "equal rounded gray despite chroma",
+      "pass": true
+    },
+    {
+      "name": "color diagnosis catches chroma",
+      "pass": true
+    },
+    {
+      "name": "local defect stronger than global",
+      "pass": true
+    },
+    {
+      "name": "identity region",
+      "pass": true
+    },
+    {
+      "name": "outside bounds rejected",
+      "pass": true
+    },
+    {
+      "name": "tiny crop reports no SSIM",
+      "pass": true
+    },
+    {
+      "name": "white alpha compositing",
+      "pass": true
+    },
+    {
+      "name": "no automatic approval",
+      "pass": true
+    }
+  ],
+  "chroma": {
+    "region": {
+      "x": 0,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "context": {
+      "status": "exploratory_only",
+      "mismatches": [],
+      "automaticApproval": false
+    },
+    "background": "#ffffff",
+    "pixel": {
+      "count": 16384,
+      "total": 16384,
+      "ratio": 1,
+      "threshold": 0.1,
+      "includeAA": false
+    },
+    "ssim": 1,
+    "color": {
+      "method": "CIEDE2000",
+      "mean": 70.39073376696847,
+      "max": 70.39073376697668,
+      "above2": 16384,
+      "threshold": 2
+    },
+    "automaticApproval": false
+  },
+  "global": {
+    "region": {
+      "x": 0,
+      "y": 0,
+      "width": 128,
+      "height": 128
+    },
+    "context": {
+      "status": "exploratory_only",
+      "mismatches": [],
+      "automaticApproval": false
+    },
+    "background": "#ffffff",
+    "pixel": {
+      "count": 256,
+      "total": 16384,
+      "ratio": 0.015625,
+      "threshold": 0.1,
+      "includeAA": false
+    },
+    "ssim": 0.9580931993408922,
+    "color": {
+      "method": "CIEDE2000",
+      "mean": 1.4943882480016601,
+      "max": 95.64084787210685,
+      "above2": 256,
+      "threshold": 2
+    },
+    "automaticApproval": false
+  },
+  "local": {
+    "region": {
+      "x": 52,
+      "y": 52,
+      "width": 24,
+      "height": 24
+    },
+    "context": {
+      "status": "exploratory_only",
+      "mismatches": [],
+      "automaticApproval": false
+    },
+    "background": "#ffffff",
+    "pixel": {
+      "count": 256,
+      "total": 576,
+      "ratio": 0.4444444444444444,
+      "threshold": 0.1,
+      "includeAA": false
+    },
+    "ssim": 0.001559045496501879,
+    "color": {
+      "method": "CIEDE2000",
+      "mean": 42.50704349871389,
+      "max": 95.64084787210685,
+      "above2": 256,
+      "threshold": 2
+    },
+    "automaticApproval": false
+  }
+}

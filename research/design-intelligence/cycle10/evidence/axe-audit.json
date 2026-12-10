@@ -1,0 +1,1138 @@
+{
+  "scope": "selected WCAG tags; automated only, not conformance",
+  "freeMiB": 3166.08203125,
+  "checks": [
+    {
+      "name": "invalid fixture detects label and alt",
+      "pass": true
+    },
+    {
+      "name": "corrected control removes target rules",
+      "pass": true
+    },
+    {
+      "name": "actual pinned engine version",
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "label": "invalid control",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [
+        {
+          "id": "image-alt",
+          "impact": "critical",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag111",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT7.a",
+            "TT7.b",
+            "EN-301-549",
+            "EN-9.1.1.1",
+            "ACT"
+          ],
+          "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/image-alt?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "has-alt",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element does not have an alt attribute"
+                },
+                {
+                  "id": "aria-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "aria-label attribute does not exist or is empty"
+                },
+                {
+                  "id": "aria-labelledby",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+                },
+                {
+                  "id": "non-empty-title",
+                  "data": {
+                    "messageKey": "noAttr"
+                  },
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element has no title attribute"
+                },
+                {
+                  "id": "presentational-role",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "critical",
+              "html": "<img src=\"data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221%22 height=%221%22/%3E\">",
+              "target": [
+                "img"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "label",
+          "impact": "critical",
+          "tags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT"
+          ],
+          "description": "Ensure every form element has a label",
+          "help": "Form elements must have labels",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/label?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "implicit-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element does not have an implicit (wrapped) <label>"
+                },
+                {
+                  "id": "explicit-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element does not have an explicit <label>"
+                },
+                {
+                  "id": "aria-label",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "aria-label attribute does not exist or is empty"
+                },
+                {
+                  "id": "aria-labelledby",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+                },
+                {
+                  "id": "non-empty-title",
+                  "data": {
+                    "messageKey": "noAttr"
+                  },
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element has no title attribute"
+                },
+                {
+                  "id": "non-empty-placeholder",
+                  "data": {
+                    "messageKey": "noAttr"
+                  },
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element has no placeholder attribute"
+                },
+                {
+                  "id": "presentational-role",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "critical",
+                  "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "critical",
+              "html": "<input type=\"text\">",
+              "target": [
+                "input"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        }
+      ],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 1
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-valid-attr-value",
+        "aria-valid-attr",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "definition-list",
+        "dlitem",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "link-name",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ]
+    },
+    {
+      "label": "corrected control",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 1
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-valid-attr-value",
+        "aria-valid-attr",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "button-name",
+        "bypass",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "link-name",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "nested-interactive",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ]
+    },
+    {
+      "label": "Light Table default 1280",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#665c6c",
+                    "bgColor": "#dbd8d5",
+                    "contrastRatio": 4.46,
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section id=\"proofs\" class=\"proofs\" data-view=\"all\" aria-label=\"Кадры и карта различий\" tabindex=\"-1\">",
+                      "target": [
+                        "#proofs"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span>01</span>",
+              "target": [
+                "figure[data-proof=\"a\"] > figcaption > span"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#665c6c",
+                    "bgColor": "#dbd8d5",
+                    "contrastRatio": 4.46,
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section id=\"proofs\" class=\"proofs\" data-view=\"all\" aria-label=\"Кадры и карта различий\" tabindex=\"-1\">",
+                      "target": [
+                        "#proofs"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span>02</span>",
+              "target": [
+                "figure[data-proof=\"b\"] > figcaption > span"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#665c6c",
+                    "bgColor": "#dbd8d5",
+                    "contrastRatio": 4.46,
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section id=\"proofs\" class=\"proofs\" data-view=\"all\" aria-label=\"Кадры и карта различий\" tabindex=\"-1\">",
+                      "target": [
+                        "#proofs"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span>03</span>",
+              "target": [
+                "figure[data-proof=\"diff\"] > figcaption > span"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 5
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 5
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 4
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 5
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 4
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 5
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 5
+        },
+        {
+          "id": "button-name",
+          "nodes": 2
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 33
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 4
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 15
+        },
+        {
+          "id": "role-img-alt",
+          "nodes": 3
+        },
+        {
+          "id": "select-name",
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "nodes": 9
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ]
+    },
+    {
+      "label": "Light Table local 1280",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "nodes": 2
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 26
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 6
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 4
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 12
+        },
+        {
+          "id": "select-name",
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "nodes": 9
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ]
+    },
+    {
+      "label": "Light Table default 320",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "fgColor": "#665c6c",
+                    "bgColor": "#dbd8d5",
+                    "contrastRatio": 4.46,
+                    "fontSize": "8.3pt (11px)",
+                    "fontWeight": "normal",
+                    "messageKey": null,
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<section id=\"proofs\" class=\"proofs\" data-view=\"b\" aria-label=\"Кадры и карта различий\" tabindex=\"-1\">",
+                      "target": [
+                        "#proofs"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<span>02</span>",
+              "target": [
+                "figure[data-proof=\"b\"] > figcaption > span"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #665c6c, background color: #dbd8d5, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 3
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 3
+        },
+        {
+          "id": "button-name",
+          "nodes": 2
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 4
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 13
+        },
+        {
+          "id": "role-img-alt",
+          "nodes": 1
+        },
+        {
+          "id": "select-name",
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "nodes": 9
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ]
+    },
+    {
+      "label": "Light Table local 320",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "nodes": 2
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 25
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 6
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 4
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 12
+        },
+        {
+          "id": "select-name",
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "nodes": 9
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ]
+    }
+  ]
+}

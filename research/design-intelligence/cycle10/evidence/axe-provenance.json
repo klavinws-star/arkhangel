@@ -1,0 +1,24 @@
+{
+  "version": "4.10.3",
+  "license": "MPL-2.0",
+  "tarball": "https://registry.npmjs.org/axe-core/-/axe-core-4.10.3.tgz",
+  "integrity": "sha512-Xm7bpRXnDSX2YE2YFfBk2FnF0ep6tmG7xPh8iHee8MIcrgq762Nkce856dYtJYLkuIoYZvGfTs/PbZhideTcEg==",
+  "files": [
+    {
+      "path": "package/axe.min.js",
+      "sha256": "880970c081707360e64f34cea25ff91892f5bc95675b0776925b9709dd8a68bb"
+    },
+    {
+      "path": "package/LICENSE",
+      "sha256": "af175b9d96ee93c21a036152e1b905b0b95304d4ae8c2c921c7609100ba8df7e"
+    },
+    {
+      "path": "package/LICENSE-3RD-PARTY.txt",
+      "sha256": "4f8563870d0fca38bbc3e00b6f670cb7fa9f380ba9f26a7f7d1184a6b18b1653"
+    },
+    {
+      "path": "package/package.json",
+      "sha256": "732bcda01b1e1550eb849d83c6d82a7379b3373a98724865ecacfce610207230"
+    }
+  ]
+}

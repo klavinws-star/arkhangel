@@ -1,0 +1,27 @@
+{
+  "repository": "color-js/color.js",
+  "tag": "v0.5.2",
+  "commit": "00bb6de96afbb42043f9da58d051a05e4c623f11",
+  "version": "0.5.2",
+  "license": "MIT",
+  "tarball": "https://registry.npmjs.org/colorjs.io/-/colorjs.io-0.5.2.tgz",
+  "integrity": "sha512-twmVoizEW7ylZSN32OgKdXRmo1qg+wT5/6C3xu5b9QsWzSFAhHLn2xd8ro0diCsKfCj1RdaTP/nrcW+vAoQPIw==",
+  "files": [
+    {
+      "path": "package/dist/color.cjs",
+      "local": "color.cjs",
+      "sha256": "b1de28903962a5bd09bf2a601871e472174acececb49690d056ad10363c97126"
+    },
+    {
+      "path": "package/LICENSE",
+      "local": "LICENSE",
+      "sha256": "feee8a4ec1649b385f3ec9ac73174501cbfc9d5a75171a056d94cb452d3f3ec3"
+    },
+    {
+      "path": "package/src/deltaE/deltaE2000.js",
+      "local": "deltaE2000.js",
+      "sha256": "6bb979cf7d3164663516ff30bd224c42199a5326d914d35c8b05881a9b409d77",
+      "gitBlob": "c2c9d0209440590ea1bd40381e6c169a533b8f78"
+    }
+  ]
+}

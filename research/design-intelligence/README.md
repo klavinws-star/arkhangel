@@ -22,3 +22,5 @@ Cycle 007: [Night Air](cycle07/edition/index.html), [visual gallery](cycle07/gal
 Cycle 008: [Light Table](cycle08/review/index.html), [gallery](cycle08/gallery.html). Recovered in 009, browser tests 19/19; Meridian 36/36 and Night Air 22/22. Run node serve.cjs and use printed loopback address.
 
 Cycle 009: [Structural proof desk](cycle09/review/index.html), [gallery](cycle09/gallery.html), original SSIM and explicit geometry. New UI browser qualification pending RAM gate; 0.8 historical qualified. node serve.cjs.
+
+Cycle 010: [professional audit](cycle10/gallery.html), [corrected Light Table](cycle10/review/index.html), color and accessibility diagnostics. Full browser baseline 0.9 qualified; corrected caption axe retested. Run node serve.cjs.

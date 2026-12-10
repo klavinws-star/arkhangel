@@ -3,7 +3,7 @@ name: design-intelligence
 description: Design and improve original digital interfaces, choose visual styles, plan UX and layout, specify design tokens, audit and refine rendered websites, apps and professional workspaces. Use as a supporting competence for design creation, redesign, visual review and accessibility.
 compatibility: ARKHANGEL research candidate; use existing host grants and owned workspace only.
 metadata:
-  version: "0.9.0"
+  version: "0.10.0"
   status: "research-candidate"
 ---
 # Design Intelligence
@@ -15,3 +15,5 @@ Supporting competence, not an app runtime or permission grant. App Builder owns 
 5. For comparable captured states use references/visual-verification.md and references/structural-review.md for Pixelmatch, SSIM and explicit DOM geometry; for declared palette roles use token-gate.mjs and for generator metadata source-audit.py. These are diagnostics, never approval. Inspect actual rendered interface, including narrow layouts, focus, errors, empty/loading/success states where applicable. Read references/quality-gates.md. Test real typing and key sequences as well as programmatic input; reactive filtering must preserve focus. Record concrete observations, make justified corrections, rerun tests. No screenshots means no claimed visual review.
 6. Read references/transfer-contract.md. Deliver a handoff containing decision, tokens, layout, states, implementation references, checks and unresolved issues. Separate measured behavior from expert judgment and user preference. Record new lessons only with evidence.
 Read references/knowledge-index.md for evidence and limitations. No automatic promotion, production mutation or weight-training claim.
+
+For evidence-led acceptance, read references/professional-audit.md: CIEDE2000 region diagnostics, actual axe-core findings, viewport clipping and pointer hit testing. Do not equate any diagnostic with aesthetic quality or WCAG conformance.

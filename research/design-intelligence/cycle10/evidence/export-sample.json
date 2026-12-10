@@ -1,0 +1,34 @@
+{
+  "structure": {
+    "metric": "ssim",
+    "score": 0.4857762900703912,
+    "profile": {
+      "ssim": "gaussian",
+      "windowSize": 11,
+      "k1": 0.01,
+      "k2": 0.03,
+      "bitDepth": 8,
+      "downsample": false,
+      "rgb2grayVersion": "matlab",
+      "map": false
+    },
+    "background": "#ffffff",
+    "width": 390,
+    "height": 844,
+    "context": {
+      "status": "exploratory_only",
+      "mismatches": [],
+      "automaticApproval": false
+    },
+    "automaticApproval": false
+  },
+  "scope": "exploratory_only",
+  "width": 390,
+  "height": 844,
+  "threshold": 0.2,
+  "includeAA": true,
+  "count": 37342,
+  "total": 329160,
+  "ratio": 0.11344634828047151,
+  "automaticApproval": false
+}

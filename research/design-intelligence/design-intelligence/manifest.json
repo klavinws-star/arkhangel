@@ -1,6 +1,6 @@
 {
   "name": "design-intelligence",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "status": "research-candidate",
   "entry": "SKILL.md",
   "scope": "advisory design competence",
@@ -20,7 +20,8 @@
     "references/narrative-contracts.md",
     "references/visual-verification.md",
     "upstream/anthropic-frontend-design/frontend-design.md",
-    "references/structural-review.md"
+    "references/structural-review.md",
+    "references/professional-audit.md"
   ],
   "evidence": [
     "../RESEARCH_LOG.md",
@@ -33,7 +34,8 @@
     "../cycle06/evidence",
     "../cycle07/evidence",
     "../cycle08/evidence",
-    "../cycle09/evidence"
+    "../cycle09/evidence",
+    "../cycle10/evidence"
   ],
   "hostIntegration": "candidate; fixture verification only; not approved or activated",
   "id": "ark.design-intelligence",
@@ -42,7 +44,9 @@
   ],
   "assets": [
     "references/art-direction.md",
+    "references/axe-audit.mjs",
     "references/canonical-registry.json",
+    "references/color-regions.mjs",
     "references/component-contracts.md",
     "references/decision-guide.md",
     "references/document-contracts.md",
@@ -50,6 +54,7 @@
     "references/identity-audit.py",
     "references/knowledge-index.md",
     "references/narrative-contracts.md",
+    "references/professional-audit.md",
     "references/quality-gates.md",
     "references/retrieval.md",
     "references/source-audit.py",
@@ -58,12 +63,17 @@
     "references/structural-similarity.mjs",
     "references/token-gate.mjs",
     "references/transfer-contract.md",
+    "references/visibility-audit.mjs",
     "references/visual-diff.mjs",
     "references/visual-verification.md",
     "references/workspace-contracts.md",
     "upstream/anthropic-frontend-design/LICENSE.txt",
     "upstream/anthropic-frontend-design/PROVENANCE.json",
     "upstream/anthropic-frontend-design/frontend-design.md",
+    "upstream/colorjs/LICENSE",
+    "upstream/colorjs/PROVENANCE.json",
+    "upstream/colorjs/color.cjs",
+    "upstream/colorjs/deltaE2000.js",
     "upstream/pixelmatch/LICENSE",
     "upstream/pixelmatch/PROVENANCE.json",
     "upstream/pixelmatch/index.mjs",

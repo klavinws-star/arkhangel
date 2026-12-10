@@ -1,0 +1,1499 @@
+{
+  "platform": "windows",
+  "freeMiB": 3408.48046875,
+  "checks": [
+    {
+      "name": "1280 page fits",
+      "pass": true
+    },
+    {
+      "name": "1280 first proof earlier",
+      "pass": true,
+      "details": {
+        "before": 436.546875,
+        "after": 387.90625
+      }
+    },
+    {
+      "name": "1280 SSIM matches Node",
+      "pass": true
+    },
+    {
+      "name": "1280 default view",
+      "pass": true
+    },
+    {
+      "name": "768 page fits",
+      "pass": true
+    },
+    {
+      "name": "768 first proof earlier",
+      "pass": true,
+      "details": {
+        "before": 524.734375,
+        "after": 507.890625
+      }
+    },
+    {
+      "name": "768 SSIM matches Node",
+      "pass": true
+    },
+    {
+      "name": "768 default view",
+      "pass": true
+    },
+    {
+      "name": "390 page fits",
+      "pass": true
+    },
+    {
+      "name": "390 first proof earlier",
+      "pass": true,
+      "details": {
+        "before": 671.8125,
+        "after": 577.6875
+      }
+    },
+    {
+      "name": "390 SSIM matches Node",
+      "pass": true
+    },
+    {
+      "name": "390 default view",
+      "pass": true
+    },
+    {
+      "name": "390 only new proof visible",
+      "pass": true
+    },
+    {
+      "name": "390 keyboard diff view",
+      "pass": true
+    },
+    {
+      "name": "320 page fits",
+      "pass": true
+    },
+    {
+      "name": "320 first proof earlier",
+      "pass": true,
+      "details": {
+        "before": 695.8125,
+        "after": 633.1875
+      }
+    },
+    {
+      "name": "320 SSIM matches Node",
+      "pass": true
+    },
+    {
+      "name": "320 default view",
+      "pass": true
+    },
+    {
+      "name": "320 only new proof visible",
+      "pass": true
+    },
+    {
+      "name": "320 keyboard diff view",
+      "pass": true
+    },
+    {
+      "name": "historical pixel count",
+      "pass": true
+    },
+    {
+      "name": "identical control both metrics",
+      "pass": true
+    },
+    {
+      "name": "Fond both metrics",
+      "pass": true
+    },
+    {
+      "name": "old export invalidated",
+      "pass": true
+    },
+    {
+      "name": "threshold changes pixels not SSIM",
+      "pass": true
+    },
+    {
+      "name": "AA result",
+      "pass": true
+    },
+    {
+      "name": "actual JSON export two metrics",
+      "pass": true
+    },
+    {
+      "name": "real local JPEG decoded",
+      "pass": true
+    },
+    {
+      "name": "dimension mismatch no stale export",
+      "pass": true
+    },
+    {
+      "name": "small JPEG pixel only",
+      "pass": true
+    },
+    {
+      "name": "invalid image clears result",
+      "pass": true
+    },
+    {
+      "name": "PNG recovers",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "geometry stable unchanged",
+      "pass": true
+    },
+    {
+      "name": "geometry exact +16px",
+      "pass": true
+    },
+    {
+      "name": "geometry exact +32px width",
+      "pass": true
+    },
+    {
+      "name": "geometry text changed",
+      "pass": true
+    },
+    {
+      "name": "geometry missing/duplicate/hidden blocked",
+      "pass": true
+    },
+    {
+      "name": "geometry viewport/context mismatch",
+      "pass": true
+    },
+    {
+      "name": "geometry incomplete context exploratory",
+      "pass": true
+    }
+  ],
+  "geometry": [
+    {
+      "viewport": 1280,
+      "comparison": {
+        "status": "manual_review_required",
+        "mismatches": [],
+        "items": [
+          {
+            "id": "controls",
+            "status": "changed",
+            "delta": {
+              "x": -10,
+              "y": -86.640625,
+              "width": 10,
+              "height": 0
+            },
+            "changes": [
+              "x",
+              "y",
+              "width"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 349.1875,
+                "y": 293.546875,
+                "width": 879.625,
+                "height": 48
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 339.1875,
+                "y": 206.90625,
+                "width": 889.625,
+                "height": 48
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "current",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -48.640625,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 454.390625,
+                "y": 481.046875,
+                "width": 371.203125,
+                "height": 800.984375
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 454.390625,
+                "y": 432.40625,
+                "width": 371.203125,
+                "height": 800.984375
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "export",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -38.890625,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 1034.5625,
+                "y": 1375.8125,
+                "width": 194.25,
+                "height": 44
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 1034.5625,
+                "y": 1336.921875,
+                "width": 194.25,
+                "height": 44
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "heading",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -10,
+              "width": -58.21875,
+              "height": -24.640625
+            },
+            "changes": [
+              "y",
+              "width",
+              "height",
+              "fontSize",
+              "lineHeight"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 72.5,
+                "width": 465.75,
+                "height": 74.546875
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "71.68px",
+              "lineHeight": "74.5472px",
+              "overflowX": false,
+              "overflowY": true
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 62.5,
+                "width": 407.53125,
+                "height": 49.90625
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "48px",
+              "lineHeight": "49.92px",
+              "overflowX": false,
+              "overflowY": true
+            }
+          },
+          {
+            "id": "pair",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -86.640625,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 297.546875,
+                "width": 274,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 210.90625,
+                "width": 274,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "proof",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -48.640625,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 436.546875,
+                "width": 1177.625,
+                "height": 886.015625
+              },
+              "text": "01 Исходный кадр before-index-390.png 02 Новый кадр after-index-390.png 03 Карта различий Порог 0,10; без сглаживания",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 387.90625,
+                "width": 1177.625,
+                "height": 886.015625
+              },
+              "text": "01 Исходный кадр before-index-390.png 02 Новый кадр after-index-390.png 03 Карта различий Порог 0,10; без сглаживания",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "status",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -92.640625,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 370.546875,
+                "width": 1177.625,
+                "height": 24
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "14px",
+              "lineHeight": "21px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 51.1875,
+                "y": 277.90625,
+                "width": 1177.625,
+                "height": 24
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "14px",
+              "lineHeight": "21px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          }
+        ],
+        "pageOverflow": {
+          "before": false,
+          "after": false
+        },
+        "tolerance": 0.5,
+        "automaticApproval": false
+      },
+      "firstProofY": {
+        "before": 436.546875,
+        "after": 387.90625
+      }
+    },
+    {
+      "viewport": 768,
+      "comparison": {
+        "status": "manual_review_required",
+        "mismatches": [],
+        "items": [
+          {
+            "id": "controls",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -54.84375,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 323.734375,
+                "width": 706.5625,
+                "height": 106
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": true,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 268.890625,
+                "width": 706.5625,
+                "height": 106
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": true,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "current",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -16.84375,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 276.90625,
+                "y": 569.234375,
+                "width": 214.1875,
+                "height": 461.1875
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 276.90625,
+                "y": 552.390625,
+                "width": 214.1875,
+                "height": 461.1875
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "export",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -7.09375,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 555.28125,
+                "y": 1113.171875,
+                "width": 182,
+                "height": 66
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 555.28125,
+                "y": 1106.078125,
+                "width": 182,
+                "height": 66
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "heading",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -2.734375,
+              "width": -87.3125,
+              "height": -9.375
+            },
+            "changes": [
+              "y",
+              "width",
+              "height",
+              "fontSize",
+              "lineHeight"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 72.5,
+                "width": 465.75,
+                "height": 44.734375
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "43.008px",
+              "lineHeight": "44.7283px",
+              "overflowX": false,
+              "overflowY": true
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 69.765625,
+                "width": 378.4375,
+                "height": 35.359375
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "34px",
+              "lineHeight": "35.36px",
+              "overflowX": false,
+              "overflowY": true
+            }
+          },
+          {
+            "id": "pair",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -56.84375,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 267.734375,
+                "width": 274,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 210.890625,
+                "width": 274,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "proof",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -16.84375,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 524.734375,
+                "width": 706.5625,
+                "height": 546.1875
+              },
+              "text": "01 Исходный кадр before-index-390.png 02 Новый кадр after-index-390.png 03 Карта различий Порог 0,10; без сглаживания",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 507.890625,
+                "width": 706.5625,
+                "height": 546.1875
+              },
+              "text": "01 Исходный кадр before-index-390.png 02 Новый кадр after-index-390.png 03 Карта различий Порог 0,10; без сглаживания",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "status",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -60.84375,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 458.734375,
+                "width": 706.5625,
+                "height": 24
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "14px",
+              "lineHeight": "21px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 30.71875,
+                "y": 397.890625,
+                "width": 706.5625,
+                "height": 24
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "14px",
+              "lineHeight": "21px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          }
+        ],
+        "pageOverflow": {
+          "before": false,
+          "after": false
+        },
+        "tolerance": 0.5,
+        "automaticApproval": false
+      },
+      "firstProofY": {
+        "before": 524.734375,
+        "after": 507.890625
+      }
+    },
+    {
+      "viewport": 390,
+      "comparison": {
+        "status": "manual_review_required",
+        "mismatches": [],
+        "items": [
+          {
+            "id": "controls",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -78.125,
+              "width": 0,
+              "height": -18
+            },
+            "changes": [
+              "y",
+              "height"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 394.8125,
+                "width": 358,
+                "height": 138
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": true,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 316.6875,
+                "width": 358,
+                "height": 120
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": true,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "current",
+            "status": "changed",
+            "delta": {
+              "x": -4,
+              "y": -891.59375,
+              "width": 8,
+              "height": 17.3125
+            },
+            "changes": [
+              "x",
+              "y",
+              "width",
+              "height"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 28,
+                "y": 1505.78125,
+                "width": 334,
+                "height": 720.46875
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 24,
+                "y": 614.1875,
+                "width": 342,
+                "height": 737.78125
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "export",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -1652.25,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 3193.21875,
+                "width": 358,
+                "height": 44
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 1540.96875,
+                "width": 358,
+                "height": 44
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "heading",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -6,
+              "width": 0,
+              "height": -8.328125
+            },
+            "changes": [
+              "y",
+              "height",
+              "fontSize",
+              "lineHeight"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 58.5,
+                "width": 358,
+                "height": 39.515625
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "38px",
+              "lineHeight": "39.52px",
+              "overflowX": false,
+              "overflowY": true
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 52.5,
+                "width": 358,
+                "height": 31.1875
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "30px",
+              "lineHeight": "31.2px",
+              "overflowX": false,
+              "overflowY": true
+            }
+          },
+          {
+            "id": "pair",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -80.125,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 338.8125,
+                "width": 358,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 258.6875,
+                "width": 358,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "proof",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -94.125,
+              "width": 0,
+              "height": -1577.625
+            },
+            "changes": [
+              "y",
+              "height",
+              "text"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 671.8125,
+                "width": 358,
+                "height": 2384.40625
+              },
+              "text": "01 Исходный кадр before-index-390.png 02 Новый кадр after-index-390.png 03 Карта различий Порог 0,10; без сглаживания",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 577.6875,
+                "width": 358,
+                "height": 806.78125
+              },
+              "text": "02 Новый кадр after-index-390.png",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "status",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -108.125,
+              "width": 0,
+              "height": -18
+            },
+            "changes": [
+              "y",
+              "height",
+              "fontSize",
+              "lineHeight"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 561.8125,
+                "width": 358,
+                "height": 42
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "14px",
+              "lineHeight": "21px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 453.6875,
+                "width": 358,
+                "height": 24
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "12px",
+              "lineHeight": "18px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          }
+        ],
+        "pageOverflow": {
+          "before": false,
+          "after": false
+        },
+        "tolerance": 0.5,
+        "automaticApproval": false
+      },
+      "firstProofY": {
+        "before": 671.8125,
+        "after": 577.6875
+      }
+    },
+    {
+      "viewport": 320,
+      "comparison": {
+        "status": "manual_review_required",
+        "mismatches": [],
+        "items": [
+          {
+            "id": "controls",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -58.625,
+              "width": 0,
+              "height": -18
+            },
+            "changes": [
+              "y",
+              "height"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 418.8125,
+                "width": 288,
+                "height": 138
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": true,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 360.1875,
+                "width": 288,
+                "height": 120
+              },
+              "text": "Чувствительность: 0,10 Учитывать сглаживание Сравнить кадры",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "19.5px",
+              "overflowX": true,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "current",
+            "status": "changed",
+            "delta": {
+              "x": -4,
+              "y": -708.609375,
+              "width": 8,
+              "height": 17.3125
+            },
+            "changes": [
+              "x",
+              "y",
+              "width",
+              "height"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 28,
+                "y": 1378.296875,
+                "width": 264,
+                "height": 568.984375
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 24,
+                "y": 669.6875,
+                "width": 272,
+                "height": 586.296875
+              },
+              "text": "",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "export",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -1278.78125,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 2762.765625,
+                "width": 288,
+                "height": 44
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 1483.984375,
+                "width": 288,
+                "height": 44
+              },
+              "text": "Сохранить отчёт JSON",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "heading",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -6,
+              "width": 0,
+              "height": -8.328125
+            },
+            "changes": [
+              "y",
+              "height",
+              "fontSize",
+              "lineHeight"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 58.5,
+                "width": 288,
+                "height": 39.515625
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "38px",
+              "lineHeight": "39.52px",
+              "overflowX": false,
+              "overflowY": true
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 52.5,
+                "width": 288,
+                "height": 31.1875
+              },
+              "text": "Световой стол",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "30px",
+              "lineHeight": "31.2px",
+              "overflowX": false,
+              "overflowY": true
+            }
+          },
+          {
+            "id": "pair",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -60.625,
+              "width": 0,
+              "height": 0
+            },
+            "changes": [
+              "y"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 362.8125,
+                "width": 288,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 302.1875,
+                "width": 288,
+                "height": 44
+              },
+              "text": "Ателье — до / после Ателье — контроль без изменений Фонд — до / после Свои изображения",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "13px",
+              "lineHeight": "normal",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "proof",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -62.625,
+              "width": 0,
+              "height": -1274.65625
+            },
+            "changes": [
+              "y",
+              "height",
+              "text"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 695.8125,
+                "width": 288,
+                "height": 1929.953125
+              },
+              "text": "01 Исходный кадр before-index-390.png 02 Новый кадр after-index-390.png 03 Карта различий Порог 0,10; без сглаживания",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 633.1875,
+                "width": 288,
+                "height": 655.296875
+              },
+              "text": "02 Новый кадр after-index-390.png",
+              "color": "rgb(34, 34, 40)",
+              "fontSize": "16px",
+              "lineHeight": "24px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          },
+          {
+            "id": "status",
+            "status": "changed",
+            "delta": {
+              "x": 0,
+              "y": -88.625,
+              "width": 0,
+              "height": -6
+            },
+            "changes": [
+              "y",
+              "height",
+              "fontSize",
+              "lineHeight"
+            ],
+            "before": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 585.8125,
+                "width": 288,
+                "height": 42
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "14px",
+              "lineHeight": "21px",
+              "overflowX": false,
+              "overflowY": false
+            },
+            "after": {
+              "status": "visible",
+              "rect": {
+                "x": 16,
+                "y": 497.1875,
+                "width": 288,
+                "height": 36
+              },
+              "text": "Кадры 390 × 844. Результат не является оценкой качества.",
+              "color": "rgb(80, 75, 86)",
+              "fontSize": "12px",
+              "lineHeight": "18px",
+              "overflowX": false,
+              "overflowY": false
+            }
+          }
+        ],
+        "pageOverflow": {
+          "before": false,
+          "after": false
+        },
+        "tolerance": 0.5,
+        "automaticApproval": false
+      },
+      "firstProofY": {
+        "before": 695.8125,
+        "after": 633.1875
+      }
+    }
+  ]
+}

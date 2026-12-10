@@ -1,0 +1,9 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import {execFileSync} from 'node:child_process';
+const dest=new URL('../design-intelligence/upstream/colorjs/',import.meta.url),privateDir='D:/ArkhangelDevelopment/DesignLab/private-color-010';fs.mkdirSync(privateDir,{recursive:true});fs.mkdirSync(dest,{recursive:true});
+const res=await fetch('https://registry.npmjs.org/colorjs.io/0.5.2');if(!res.ok)throw Error('metadata '+res.status);const m=await res.json();if(m.version!=='0.5.2'||m.license!=='MIT'||m.dist.tarball!=='https://registry.npmjs.org/colorjs.io/-/colorjs.io-0.5.2.tgz')throw Error('metadata');
+const t=await fetch(m.dist.tarball);if(!t.ok)throw Error('download');const b=Buffer.from(await t.arrayBuffer());if('sha512-'+createHash('sha512').update(b).digest('base64')!==m.dist.integrity)throw Error('integrity');
+const tar=path.join(privateDir,'colorjs.tgz');fs.writeFileSync(tar,b);const files=[['package/dist/color.cjs','color.cjs'],['package/LICENSE','LICENSE'],['package/src/deltaE/deltaE2000.js','deltaE2000.js']];
+execFileSync('tar.exe',['-xf',tar,'-C',privateDir,...files.map(x=>x[0])]);
+const inv={repository:'color-js/color.js',tag:'v0.5.2',commit:'00bb6de96afbb42043f9da58d051a05e4c623f11',version:m.version,license:m.license,tarball:m.dist.tarball,integrity:m.dist.integrity,files:[]};
+for(const [p,n] of files){const buf=fs.readFileSync(path.join(privateDir,p)),entry={path:p,local:n,sha256:createHash('sha256').update(buf).digest('hex')};if(n==='deltaE2000.js'){entry.gitBlob=createHash('sha1').update('blob '+buf.length+'\0').update(buf).digest('hex');if(entry.gitBlob!=='c2c9d0209440590ea1bd40381e6c169a533b8f78')throw Error('source blob mismatch')}fs.writeFileSync(new URL(n,dest),buf);inv.files.push(entry)}
+fs.writeFileSync(new URL('PROVENANCE.json',dest),JSON.stringify(inv,null,2));console.log(inv);

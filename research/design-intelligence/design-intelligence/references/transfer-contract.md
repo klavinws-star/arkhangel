@@ -4,3 +4,5 @@ Independent trial: freeze task, dataset, rubric, tool/time budget before executi
 Canonical requirement checks use a versioned field-scoped alias registry; unknown labels and missing fields block; aliases are explicit and reviewed; conflicts after normalization reject. Passing means manual review only. No unapproved execution of upstream source.
 
 Structural review extension: references/structural-review.md specifies Pixelmatch + SSIM + explicit named selector geometry and separate task/art critique. No automatic release; actual capture context and source hashes required.
+
+Cycle010: independent audit dimensions and local axe adapter, report actual state, violations/incomplete separately, fix and remeasure. See professional-audit.md.

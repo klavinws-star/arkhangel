@@ -36,3 +36,6 @@ See cycle08/LESSONS.md and evidence/recovery.md. Exact original Pixelmatch and A
 
 ## Cycle 009
 Recovered and published 0.8.0 separately. SSIM.js 5.0.1 exact core, 3 original tests and 12 wrapper checks; Design2Code four pure functions 8/8, full file syntax failure; geometry 11 synthetic checks; 35 HTTP/byte, 15 host fixture, 55 members SHA256 cb507a6eceae4e8f299e632a82c6b165f5433c2aa6a2e69a01ccfe161c86c1c6. New browser blocked by RAM. No A/B or activation. See cycle09 evidence.
+
+## Cycle 010
+40/40 actual 0.9 browser, real axe contrast diagnosis and corrected 0.10 retest 17/17, original Color.js 34 published Lab pairs and 11 wrapper checks, HTTP 16/16, 63 members host 17/17 SHA256 a3cd3edf6b0d2ffa2c9545ee3a4bf12a3367b7fa300be30e7d6012cb2331cc96. No activation or independent A/B. See cycle10/evidence.

@@ -1,0 +1,82 @@
+{
+  "scope": "HTTP bytes and nominal contrast only, not browser retest",
+  "checks": [
+    {
+      "name": "cycle08/review/index.html",
+      "pass": true,
+      "sha256": "813962e59779d9de918389b1d81013a95b13e639155698a3da13523ad03cfbbb"
+    },
+    {
+      "name": "cycle09/review/index.html",
+      "pass": true,
+      "sha256": "578571a42d3775f5e682e96a1c298a5e1967a14c3664ca88c0ce60ecfbd06db9"
+    },
+    {
+      "name": "cycle09/review/app.mjs",
+      "pass": true,
+      "sha256": "b0178f9aa9b5662130153c6d4746e87d76bc24e6474006199ca7f05d84a45f41"
+    },
+    {
+      "name": "cycle09/review/style.css",
+      "pass": true,
+      "sha256": "76858094ee56e254d416a4204b12493170def7385be9600ceaedea47b8308a49"
+    },
+    {
+      "name": "cycle09/review/header.mjs",
+      "pass": true,
+      "sha256": "0ecf07a0be0aa09b5302ebba417091770f02c398a122f02fb85ab975478da5f3"
+    },
+    {
+      "name": "cycle09/gallery.html",
+      "pass": true,
+      "sha256": "679f73cacc437a3aa888c3a2a522ed7b614f767f86f4c6718ae4b89fb374b589"
+    },
+    {
+      "name": "cycle10/review/index.html",
+      "pass": true,
+      "sha256": "7da9db3e3731c37dc15894a78ba4619755995e6610bc8df71dd5e19c1449a6d3"
+    },
+    {
+      "name": "cycle10/review/style.css",
+      "pass": true,
+      "sha256": "ba6d7296d3162b88629f55362539187736264bead5f528e82e27698569da0f62"
+    },
+    {
+      "name": "cycle10/review/app.mjs",
+      "pass": true,
+      "sha256": "b0178f9aa9b5662130153c6d4746e87d76bc24e6474006199ca7f05d84a45f41"
+    },
+    {
+      "name": "cycle10/review/header.mjs",
+      "pass": true,
+      "sha256": "0ecf07a0be0aa09b5302ebba417091770f02c398a122f02fb85ab975478da5f3"
+    },
+    {
+      "name": "cycle10/gallery.html",
+      "pass": true,
+      "sha256": "567b629d02b4d5784d904bc30830bb84682594b22fcf0ca754a207110d09e833"
+    },
+    {
+      "name": "atlas old/new links",
+      "pass": true
+    },
+    {
+      "name": "not served design-intelligence/upstream/colorjs/color.cjs",
+      "pass": true
+    },
+    {
+      "name": "not served cycle10/evidence/axe-audit.json",
+      "pass": true
+    },
+    {
+      "name": "not served constructor",
+      "pass": true
+    },
+    {
+      "name": "caption nominal contrast calculation",
+      "pass": true,
+      "before": 4.466662861544762,
+      "after": 6.369122820563976
+    }
+  ]
+}
