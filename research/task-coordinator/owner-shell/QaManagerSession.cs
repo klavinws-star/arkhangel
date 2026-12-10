@@ -30,12 +30,12 @@ namespace Arkhangel.QA {
   internal bool Running {get{return child!=null&&started&&!child.HasExited;}}
   internal string Url {get{lock(gate)return ready?url:null;}}
   internal string Code {get{lock(gate)return ready?code:null;}}
-  internal void Start(string config){
+  internal void Start(string config,bool localOwner=false){
    if(Running)throw new IOException("Manager already owned");ResetClient();
    if(child!=null){child.Dispose();child=null;}started=false;Release();
    lock(gate){url=code=null;ready=false;}
    var c=new JavaScriptSerializer().Deserialize<Dictionary<string,string>>(File.ReadAllText(Absolute(config)));
-      if(c==null||!(c.Count==5||c.Count==8||c.Count==9))throw new IOException("Invalid owner configuration");
+      if(c==null||!(c.Count==5||c.Count==8||c.Count==9)||(localOwner&&c.Count!=5))throw new IOException("Invalid owner configuration");
    foreach(string k in new[]{"node","nodeSha256","launcher","launcherSha256","managerConfig"})if(!c.ContainsKey(k))throw new IOException("Missing configuration");
    if(c.Count>=8)foreach(string k in new[]{"desktop","desktopSha256","desktopHome"})if(!c.ContainsKey(k))throw new IOException("Missing local link configuration");
    if(c.Count==9&&(!c.ContainsKey("pluginPipe")||!Regex.IsMatch(c["pluginPipe"],"^arkhangel-task-[a-f0-9]{32}$")))throw new IOException("Invalid plugin configuration");ownerConfig=c;ownerConfigPath=config;
@@ -43,6 +43,7 @@ namespace Arkhangel.QA {
    if(!Regex.IsMatch(c["nodeSha256"],"^[a-f0-9]{64}$")||!Regex.IsMatch(c["launcherSha256"],"^[a-f0-9]{64}$"))throw new IOException("Reviewed pins required");
    try{
     Hold(node,c["nodeSha256"]);Hold(launcher,c["launcherSha256"]);Hold(manager,null);
+    if(localOwner)ValidateLocalManagerConfig(manager);
     var p=new ProcessStartInfo(node,Q(launcher)+" "+Q(manager)+" --managed-stdio"){UseShellExecute=false,CreateNoWindow=true,RedirectStandardInput=true,RedirectStandardOutput=true,RedirectStandardError=true,WorkingDirectory=Path.GetDirectoryName(launcher)};
     p.EnvironmentVariables.Clear();
     foreach(string k in new[]{"SystemRoot","WINDIR","SystemDrive","TEMP","TMP","OS","PROCESSOR_ARCHITECTURE","NUMBER_OF_PROCESSORS","USERPROFILE","LOCALAPPDATA","APPDATA"}){var v=Environment.GetEnvironmentVariable(k);if(v!=null)p.EnvironmentVariables[k]=v;}
