@@ -1,0 +1,36 @@
+﻿{
+    "files":  [
+                  {
+                      "path":  "LICENSE",
+                      "sha256":  "9AA0B0BDA9CD5AFA932CFA6019683F3EB23018843B8FB08A77FBC9DFDBE70443",
+                      "bytes":  1069
+                  },
+                  {
+                      "path":  ".claude/skills/oil-painting/SKILL.md",
+                      "sha256":  "AC13D72FF1BB358D1BC3CD5B28D804781D872598C3F052EBCF56E2EE14D46F8C",
+                      "bytes":  4746
+                  },
+                  {
+                      "path":  ".claude/skills/oil-painting/references/STUDIO_METHOD.md",
+                      "sha256":  "CE8B7E15CA71F0BE3D857050B3AF3180CF593E71EBFB004E482F82B518A86B2D",
+                      "bytes":  7252
+                  },
+                  {
+                      "path":  ".claude/skills/oil-painting/references/LESSONS.md",
+                      "sha256":  "6D7475A12B7FAB9ABE9CE4BA403E16F05A66179DD64A5FB0F8DB121E4D3436AB",
+                      "bytes":  8474
+                  },
+                  {
+                      "path":  ".claude/skills/oil-painting/references/PAINTER_GUIDE.md",
+                      "sha256":  "171D4D7FEAAD8222E65A6D3797492FB5BA10792BB28E111AE747005F437C8E1B",
+                      "bytes":  15239
+                  },
+                  {
+                      "path":  ".claude/skills/oil-painting/scripts/oilpaint.js",
+                      "sha256":  "ED440DD8F9F524AA95C6C3059FA14386238196FDAED2D5E1C2BB1726BDE483BE",
+                      "bytes":  62722
+                  }
+              ],
+    "repo":  "halfprice06/oil-paint-agents",
+    "sha":  "09a2750b9fe1aa8c31b5741b1139ad1c0d72eef3"
+}

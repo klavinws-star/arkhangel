@@ -99,3 +99,6 @@ E72a undersized canvas rejected before drawing. E72b exact base, old 8/8 vs new 
 
 # Cycle 27 — tonal mass grouping before UI strokes
 E73 identical baseline, 12/12 accepted both arms, RGB old/new 34.491/35.466, excess .933821/.793418 (-15.0%), summed changed area 1774/1536. Both increase excess vs baseline .316341. Tile-axis paths visibly mechanical; six manual corrections do not solve art. Seven native exports/143360 equal pixels. Candidate 1.7 not activated. See v27/LESSONS_RU.md.
+
+# Artistic Engine 0.1.0 - architecture reset
+E74a pinned oil-paint-agents original v4 sample 826 strokes/225.1s. E74b v6 two distinct profiles rendered at 450x300, 1114/820 strokes, 8.292/7.960s; E74c actual visual correction 1059 strokes/9.1s. No artistic qualification; 25 documented previews. See artistic-engine-v01/LESSONS_RU.md.

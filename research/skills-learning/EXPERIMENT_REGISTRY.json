@@ -769,6 +769,49 @@
                                                            }
                                            },
                             "artifact":  "paint-skill/v27/new-final.png"
+                        },
+                        {
+                            "id":  "E74a",
+                            "status":  "pass-upstream-original-reproduction-not-own-art",
+                            "engine":  "v4",
+                            "strokes":  826,
+                            "seconds":  225.1,
+                            "source":  "https://github.com/halfprice06/oil-paint-agents"
+                        },
+                        {
+                            "id":  "E74b",
+                            "status":  "pass-technical-profiles-not-art-qualified",
+                            "results":  [
+                                            {
+                                                "style":  "night-impasto",
+                                                "status":  "PASS",
+                                                "start":  "2026-12-10T16:24:36.032Z",
+                                                "ms":  8292,
+                                                "strokes":  1114,
+                                                "sha256":  "df331e8af20f21b17a567909216b1032be3f0bec9950e62d71d5d1b74a30c262",
+                                                "width":  450,
+                                                "height":  300
+                                            },
+                                            {
+                                                "style":  "tonal-oil",
+                                                "status":  "PASS",
+                                                "start":  "2026-12-10T16:24:44.341Z",
+                                                "ms":  7960,
+                                                "strokes":  820,
+                                                "sha256":  "269ecfdcdb4e90b86015a9a55fa9a400458c4d0776f586ba0575391a3280f2de",
+                                                "width":  450,
+                                                "height":  300
+                                            }
+                                        ],
+                            "artifact":  "artistic-engine-v01/qualification.json"
+                        },
+                        {
+                            "id":  "E74c",
+                            "status":  "visual-revision-limited-art",
+                            "strokes":  1059,
+                            "seconds":  9.1,
+                            "sha256":  "8ffee79da7dc914e0c99720c2f2c9ffa162b955c04b47af22b59eb58ade46e4c",
+                            "artifact":  "artistic-engine-v01/evidence/night-revised.png"
                         }
                     ],
     "release":  "experimental",

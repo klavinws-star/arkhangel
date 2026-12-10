@@ -1,0 +1,221 @@
+{
+    "schema":  1,
+    "version":  "0.1.0-candidate",
+    "policy":  {
+                   "selection":  "Choose style by subject and request. Never treat texture alone as style.",
+                   "modes":  {
+                                 "native":  "Only verified editor UI; no image import or external raster",
+                                 "studio":  "Original procedural strokes through oil-paint-agents; no image model; output may be opened in Paint but never described as native Paint drawing"
+                             },
+                   "review":  [
+                                  "composition in 4 values",
+                                  "large masses",
+                                  "anatomy and perspective",
+                                  "light and temperature",
+                                  "edge hierarchy",
+                                  "material-specific stroke rhythm",
+                                  "inspect before detail",
+                                  "correct only observed faults"
+                              ]
+               },
+    "engines":  {
+                    "oil":  {
+                                "source":  "https://github.com/halfprice06/oil-paint-agents",
+                                "license":  "MIT",
+                                "pin":  "09a2750b9fe1aa8c31b5741b1139ad1c0d72eef3",
+                                "sha256":  "ed440dd8f9f524aa95c6c3059fa14386238196fdaed2d5e1c2bb1726bde483be",
+                                "version":  "v6"
+                            },
+                    "native":  {
+                                   "source":  "https://github.com/wahaibi0/ms-paint-mcp",
+                                   "license":  "MIT; local LICENSE present",
+                                   "status":  "source available; live isolation and modern Paint integration pending"
+                               },
+                    "procedural":  {
+                                       "source":  "https://github.com/dogum/procedural-art",
+                                       "license":  "Apache-2.0",
+                                       "status":  "research candidate, not installed"
+                                   },
+                    "acrylic":  {
+                                    "source":  "https://github.com/alexandrewillame/paint-engine",
+                                    "license":  "MIT",
+                                    "status":  "research candidate, not installed"
+                                },
+                    "harness":  {
+                                    "source":  "https://github.com/alby13/AI-Painter-Harness",
+                                    "license":  "README states free for individual artists; redistribution and commercial integration not verified",
+                                    "status":  "architectural reference only; do not copy code"
+                                }
+                },
+    "profiles":  [
+                     {
+                         "id":  "night-impasto",
+                         "label":  "Post-impressionist nocturne",
+                         "engine":  "oil",
+                         "status":  "technical render PASS, artistic qualification not passed",
+                         "palette":  {
+                                         "sky":  [
+                                                     "#182a48",
+                                                     "#244572",
+                                                     "#365e8c",
+                                                     "#517e9d",
+                                                     "#789eae"
+                                                 ],
+                                         "earth":  [
+                                                       "#233d3b",
+                                                       "#3f5c46",
+                                                       "#6a7749",
+                                                       "#9a8b50"
+                                                   ],
+                                         "light":  [
+                                                       "#bd7e37",
+                                                       "#e5b85b",
+                                                       "#f8dc91",
+                                                       "#f7eac4"
+                                                   ]
+                                     },
+                         "brush":  "filbert",
+                         "load":  1.24,
+                         "edge":  0.12,
+                         "thin":  0.12,
+                         "taper":  [
+                                       0.12,
+                                       0.24
+                                   ],
+                         "impasto":  1,
+                         "fieldDensity":  1,
+                         "marks":  "short tapered curves tangent to cloud and wind masses; large darks before broken lights; do not stripe the whole sky",
+                         "contrast":  "deep blue/ochre focal contrast, soft distance",
+                         "references":  [
+                                            "AV001",
+                                            "AV014",
+                                            "AV016",
+                                            "AV019",
+                                            "AV025",
+                                            "AV030"
+                                        ]
+                     },
+                     {
+                         "id":  "tonal-oil",
+                         "label":  "Tonal atmospheric oil",
+                         "engine":  "oil",
+                         "status":  "technical render PASS, artistic qualification not passed",
+                         "palette":  {
+                                         "sky":  [
+                                                     "#303d50",
+                                                     "#465c6a",
+                                                     "#657780",
+                                                     "#879693",
+                                                     "#a8aba0"
+                                                 ],
+                                         "earth":  [
+                                                       "#303f39",
+                                                       "#47564a",
+                                                       "#737762",
+                                                       "#9b9276"
+                                                   ],
+                                         "light":  [
+                                                       "#9b7955",
+                                                       "#c4a67c",
+                                                       "#e2ceb0",
+                                                       "#efe1c7"
+                                                   ]
+                                     },
+                         "brush":  "flat",
+                         "load":  0.83,
+                         "edge":  0.55,
+                         "thin":  0.47,
+                         "taper":  [
+                                       0.2,
+                                       0.35
+                                   ],
+                         "impasto":  0.35,
+                         "fieldDensity":  0.55,
+                         "marks":  "long varied overlapping planes, sparse accents, soft brush wet blending; no regular parallel bands",
+                         "contrast":  "related cool and warm grays, quiet background",
+                         "references":  [
+                                            "AV007",
+                                            "AV016",
+                                            "AV018",
+                                            "AV022"
+                                        ]
+                     },
+                     {
+                         "id":  "graphic-woodblock",
+                         "label":  "Decorative woodblock",
+                         "engine":  "native",
+                         "status":  "upstream playbook, local transfer untested",
+                         "marks":  "large flat masses cut in from outside contour; variable calligraphic key lines and directional waves; sharp and soft selective",
+                         "palette":  "indigo, cream, warm muted red and green",
+                         "references":  [
+                                            "AV013",
+                                            "AV017",
+                                            "AV020",
+                                            "AV023"
+                                        ]
+                     },
+                     {
+                         "id":  "pointillism",
+                         "label":  "Optical color and stipple",
+                         "engine":  "native",
+                         "status":  "visual evidence only; untested transfer",
+                         "marks":  "unequal clusters of dots over unified masses, larger dark gaps, avoid even dot grids",
+                         "references":  [
+                                            "AV001",
+                                            "AV024",
+                                            "AV031"
+                                        ]
+                     },
+                     {
+                         "id":  "expressive",
+                         "label":  "Expressionist brushwork",
+                         "engine":  "oil",
+                         "status":  "candidate; not rendered",
+                         "marks":  "long curved lines, compressed forms, intentional contrast and asymmetric rhythm",
+                         "references":  [
+                                            "AV030"
+                                        ]
+                     },
+                     {
+                         "id":  "realist-portrait",
+                         "label":  "Tonal portrait",
+                         "engine":  "oil",
+                         "status":  "candidate; not rendered",
+                         "marks":  "pose and anatomy from observed reference; planes of skin, wet blending, focal eye and hand details; not pseudo-realistic texture",
+                         "references":  [
+                                            "AV016",
+                                            "AV022"
+                                        ]
+                     },
+                     {
+                         "id":  "watercolor",
+                         "label":  "Watercolour",
+                         "engine":  "procedural",
+                         "status":  "candidate only; requires separate watercolor engine",
+                         "marks":  "reserved paper lights, wet edges, wash order, sparse drybrush",
+                         "references":  [
+
+                                        ]
+                     },
+                     {
+                         "id":  "pixel-graphic",
+                         "label":  "Pixel art and graphic illustration",
+                         "engine":  "native",
+                         "status":  "visual evidence only; untested transfer",
+                         "marks":  "controlled silhouette, cluster pixels, intentional dithering, readable at native size",
+                         "references":  [
+                                            "AV009",
+                                            "AV026",
+                                            "AV028"
+                                        ]
+                     }
+                 ],
+    "qualification":  {
+                          "technicalProfiles":  2,
+                          "artQualified":  0,
+                          "revisedSha256":  "8ffee79da7dc914e0c99720c2f2c9ffa162b955c04b47af22b59eb58ade46e4c",
+                          "revisedStrokes":  1059,
+                          "revisedSeconds":  9.1,
+                          "scope":  "one scene; no proof of generalization"
+                      }
+}

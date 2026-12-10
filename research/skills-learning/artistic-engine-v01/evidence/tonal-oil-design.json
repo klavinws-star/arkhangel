@@ -1,0 +1,112 @@
+{
+  "style": "tonal-oil",
+  "sourceEngine": "oil",
+  "subject": "Two companions looking at a moonlit harbour; human with long hair, robot; invented composition",
+  "composition": {
+    "horizon": 235,
+    "moon": [
+      444,
+      83
+    ],
+    "foregroundBank": [
+      [
+        -12,
+        341
+      ],
+      [
+        27,
+        329
+      ],
+      [
+        58,
+        331
+      ],
+      [
+        95,
+        315
+      ],
+      [
+        125,
+        317
+      ],
+      [
+        161,
+        304
+      ],
+      [
+        201,
+        318
+      ],
+      [
+        237,
+        332
+      ],
+      [
+        266,
+        359
+      ],
+      [
+        288,
+        382
+      ],
+      [
+        319,
+        412
+      ],
+      [
+        -12,
+        412
+      ]
+    ],
+    "focus": "moon reflection and two silhouettes",
+    "light": "upper right"
+  },
+  "palette": {
+    "sky": [
+      "#303d50",
+      "#465c6a",
+      "#657780",
+      "#879693",
+      "#a8aba0"
+    ],
+    "earth": [
+      "#303f39",
+      "#47564a",
+      "#737762",
+      "#9b9276"
+    ],
+    "light": [
+      "#9b7955",
+      "#c4a67c",
+      "#e2ceb0",
+      "#efe1c7"
+    ]
+  },
+  "phases": [
+    {
+      "name": "01-masses",
+      "strokes": 114
+    },
+    {
+      "name": "02-sky",
+      "strokes": 231
+    },
+    {
+      "name": "03-distance-water",
+      "strokes": 276
+    },
+    {
+      "name": "04-foreground",
+      "strokes": 83
+    },
+    {
+      "name": "05-figures",
+      "strokes": 80
+    },
+    {
+      "name": "06-accents",
+      "strokes": 36
+    }
+  ],
+  "mode": "procedural studio; not native Paint"
+}

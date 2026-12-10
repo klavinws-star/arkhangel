@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "start": "2026-12-10T16:24:36.010Z",
+  "results": [
+    {
+      "style": "night-impasto",
+      "status": "PASS",
+      "start": "2026-12-10T16:24:36.032Z",
+      "ms": 8292,
+      "strokes": 1114,
+      "sha256": "df331e8af20f21b17a567909216b1032be3f0bec9950e62d71d5d1b74a30c262",
+      "width": 450,
+      "height": 300
+    },
+    {
+      "style": "tonal-oil",
+      "status": "PASS",
+      "start": "2026-12-10T16:24:44.341Z",
+      "ms": 7960,
+      "strokes": 820,
+      "sha256": "269ecfdcdb4e90b86015a9a55fa9a400458c4d0776f586ba0575391a3280f2de",
+      "width": 450,
+      "height": 300
+    }
+  ],
+  "end": "2026-12-10T16:24:52.302Z"
+}

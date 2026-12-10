@@ -1,0 +1,16 @@
+{
+  "basedOn": "actual inspected preview-night-impasto and preview-tonal-oil",
+  "issues": [
+    "clouds were isolated blobs, looked stamped",
+    "moon looked like concentric petals",
+    "gold reflection was confetti",
+    "figures still too stiff"
+  ],
+  "changes": [
+    "replace sky pass with four continuous curved fields, layered related tones",
+    "soft halo then irregular tangent highlights",
+    "reduce reflection saturation, edge contrast and scatter",
+    "model selective coat and robot planes, no global sharpening"
+  ],
+  "status": "candidate, inspect final before adoption"
+}
