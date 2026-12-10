@@ -1,0 +1,57 @@
+{
+  "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "7a2be2524d438f1b9518172cdefcafde63d8ef9a",
+  "license": "MIT",
+  "status": "reference-only upstream code; CSV data for read-only catalog",
+  "files": [
+    {
+      "path": "LICENSE",
+      "local": "LICENSE",
+      "blob": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+      "characters": 1075,
+      "physicalLines": 22
+    },
+    {
+      "path": "src/ui-ux-pro-max/data/styles.csv",
+      "local": "data/styles.csv",
+      "blob": "7ed18d6ef06557b9a6f2285b87b458fd71e4722f",
+      "characters": 151520,
+      "physicalLines": 91
+    },
+    {
+      "path": "src/ui-ux-pro-max/data/products.csv",
+      "local": "data/products.csv",
+      "blob": "3027460b7fed97c978bd5157cafe945de37a296a",
+      "characters": 78367,
+      "physicalLines": 196
+    },
+    {
+      "path": "src/ui-ux-pro-max/data/colors.csv",
+      "local": "data/colors.csv",
+      "blob": "316d3c36d349f6702f4cd071356c14edd14610b9",
+      "characters": 38488,
+      "physicalLines": 196
+    },
+    {
+      "path": "src/ui-ux-pro-max/data/typography.csv",
+      "local": "data/typography.csv",
+      "blob": "70d107d107de30150863c965767320ec33ef29ad",
+      "characters": 49893,
+      "physicalLines": 76
+    },
+    {
+      "path": "src/ui-ux-pro-max/data/ux-guidelines.csv",
+      "local": "data/ux-guidelines.csv",
+      "blob": "5c03eb6c1edee94b02aabdffb5c705b583778ad5",
+      "characters": 41923,
+      "physicalLines": 143
+    },
+    {
+      "path": "src/ui-ux-pro-max/scripts/core.py",
+      "local": "scripts/core.py",
+      "blob": "0d42309961cdd3fb9c34f91bfcc16f40f265c5d8",
+      "characters": 51460,
+      "physicalLines": 1224
+    }
+  ]
+}

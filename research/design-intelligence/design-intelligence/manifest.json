@@ -1,0 +1,19 @@
+{
+  "name": "design-intelligence",
+  "version": "0.1.0",
+  "status": "research-candidate",
+  "entry": "SKILL.md",
+  "scope": "advisory design competence",
+  "permissions": "none granted by manifest",
+  "references": [
+    "references/decision-guide.md",
+    "references/quality-gates.md",
+    "references/knowledge-index.md"
+  ],
+  "evidence": [
+    "../RESEARCH_LOG.md",
+    "../demo/evidence",
+    "../atlas"
+  ],
+  "hostIntegration": "proposed; live loader and review unverified"
+}

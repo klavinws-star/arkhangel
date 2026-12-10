@@ -1,0 +1,11 @@
+const fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),file=path.join(root,'atlas/index.html'),before=path.join(root,'atlas/before-source.html');
+if(fs.existsSync(before))throw Error('already refined');fs.copyFileSync(file,before);
+for(const n of ['desktop','mobile'])fs.copyFileSync(path.join(root,'atlas',n+'.png'),path.join(root,'atlas','before-'+n+'.png'));
+let s=fs.readFileSync(file,'utf8');
+s=s.replace('.tabs{display:flex;overflow-x:auto;padding:3px 0}', '.tabs{display:flex;flex-wrap:wrap;padding:3px 0}');
+s=s.replace('const limit=12;', 'const limit=12;const labels={"Best For":"Подходит","Do Not Use For":"Ограничения","Accessibility":"Доступность","Status":"Статус","Key Considerations":"Особенности","Secondary Styles":"Альтернативы","Color Palette Focus":"Палитра","Background":"Фон","Foreground":"Текст","Accent":"Акцент","Notes":"Примечания","Heading Font":"Заголовки","Body Font":"Текст","Platform":"Платформа","Description":"Описание","Do":"Рекомендация","Severity":"Важность"};');
+s=s.replace("node('strong',field+': '),document.createTextNode(r[field])","node('strong',(labels[field]||field)+': '),document.createTextNode(field==='Accessibility'?r[field].replaceAll('|',' · ').replaceAll(',',', '):r[field])");
+s=s.replace('Загрузка каталога…','Загрузка каталога…');
+fs.writeFileSync(file,s);
+const test=path.join(root,'tests/browser.cjs');let b=fs.readFileSync(test,'utf8');b=b.replace("path.join(root,'index.html')","path.join(root,tag==='before'?'evidence/before-source.html':'index.html')").replace("Math.abs(Number(await page.locator('#ratio').textContent())-7.5)<2","await page.locator('#ratio').textContent()==='8.71'");fs.writeFileSync(test,b);

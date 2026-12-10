@@ -1,0 +1,20 @@
+const {chromium}=require('D:/ArkhangelDevelopment/release-qa/node_modules/playwright-core');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{spawn}=require('node:child_process');
+const root=path.resolve(__dirname,'..'),checks=[];
+const check=(name,value)=>{checks.push({name,pass:!!value});assert.ok(value,name)};
+const server=spawn(process.execPath,[path.join(root,'serve.cjs')],{cwd:root,stdio:['ignore','pipe','pipe'],env:{...process.env,DESIGN_PORT:'0'}});
+(async()=>{let browser;try{
+const url=await new Promise((resolve,reject)=>{let buf='';server.stdout.on('data',d=>{buf+=d;const match=buf.match(/http:\/\/127\.0\.0\.1:\d+\//);if(match)resolve(match[0])});server.on('error',reject);server.on('exit',c=>reject(Error('server exit '+c)));setTimeout(()=>reject(Error('server timeout')),10000).unref()});
+const data=JSON.parse(fs.readFileSync(path.join(root,'atlas/catalog.json'),'utf8'));
+check('692 source records',Object.values(data).reduce((a,b)=>a+b.length,0)===692);
+browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const page=await browser.newPage({viewport:{width:1280,height:900}});const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+await page.goto(url);await page.locator('#list article').first().waitFor();check('styles available',await page.locator('#status').textContent()==='89 записей из 89');await page.screenshot({path:path.join(root,'atlas/desktop.png')});
+await page.locator('#next').click();check('pagination',await page.locator('#page').textContent()==='2 / 8');
+await page.locator('#q').fill('glassmorphism');check('search match',(await page.locator('#list').textContent()).includes('Glassmorphism'));await page.locator('#q').fill('zzzznotarealstyle');check('empty result',await page.locator('#status').textContent()==='0 записей из 89');check('next disabled when empty',await page.locator('#next').isDisabled());await page.locator('#clear').click();check('clear resets',await page.locator('#status').textContent()==='89 записей из 89');
+await page.locator('.tab').nth(1).click();check('product domain',await page.locator('#status').textContent()==='194 записей из 194');await page.locator('.tab').nth(4).click();check('UX domain',await page.locator('#status').textContent()==='141 записей из 141');
+await page.setViewportSize({width:390,height:844});await page.locator('.tab').first().click();await page.screenshot({path:path.join(root,'atlas/mobile.png')});check('mobile fit',await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+await page.locator('header a').click();check('demo link',await page.locator('#ratio').textContent()==='8.71');check('presets collapsed',await page.locator('#presets').evaluate(e=>!e.open));const ratio=await page.locator('#ratio').boundingBox();check('mobile ratio near first viewport',ratio.y<844);await page.locator('#presets summary').click();check('mobile presets open',await page.locator('#presets').evaluate(e=>e.open));await page.locator('.preset').nth(2).click();check('mobile preset works',await page.locator('#normal').textContent()==='Не пройден');check('no page errors',errors.length===0);
+const missing=await page.request.get(url+'../README.md');check('unlisted route denied',missing.status()===404);
+console.log(JSON.stringify({checks},null,2));
+}catch(e){console.error(JSON.stringify({checks,error:String(e)},null,2));process.exitCode=1}finally{if(browser)await browser.close();server.kill()}})();

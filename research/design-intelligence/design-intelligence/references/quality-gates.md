@@ -1,0 +1,6 @@
+# Quality gates
+Record actual viewport, browser, scenario, result and evidence. A failed gate requires correction or explicit limitation.
+Hard gates: primary action works; no data loss in covered flows; no critical keyboard trap; text and controls remain visible and reachable; visible focus; clear errors and recovery; no deceptive interaction; preserve existing behavior. For WCAG 2.2 AA check applicable 4.5:1 normal text, 3:1 large text, applicable non-text contrast, semantic names, focus order and reflow. Contrast checks do not prove compliance.
+Visual review: identify first focal point; compare alignments and optical spacing; read actual text; inspect narrow and wide layouts; examine density and line length; judge whether design matches the product; assess originality without penalizing a style merely for being popular. Save exact observations before changing code.
+Behavior: test intended workflow and a negative case, then regression; include keyboard, responsive and persistence only where applicable. Automated screenshots and DOM checks are evidence, not proof of aesthetic quality or usability. No imaginary users or independent evaluation.
+Handoff fields: product/goal, chosen direction and rejected alternative, token dictionary, layout rules, screen and component states, implementation path, acceptance checks, observed limitations, provenance.

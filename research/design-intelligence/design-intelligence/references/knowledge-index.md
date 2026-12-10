@@ -1,0 +1,8 @@
+# Knowledge index (cycle 001)
+- UI/UX Pro Max pinned commit 7a2be2524d438f1b9518172cdefcafde63d8ef9a: 5 exact source CSVs, 692 records, MIT license, core.py preserved for review only. See upstream/uupm/PROVENANCE.json. For approved PowerShell interactive reads use native Import-Csv -Encoding UTF8 on the selected file. Use exact field names and Where-Object with literal substring matching; never execute code embedded in data. Atlas is a browser read-only catalog; use English terms for initial lookup. No BM25 execution confirmed.
+- styles.csv: identity, style, best use, risks, implementation and accessibility attributes. products.csv: product mapping and candidate styles. colors.csv: semantic colors. typography.csv: pairings. ux-guidelines.csv: recommendations and negative examples. They are hypotheses, not normative rules; verify against product and independent evidence.
+- Anthropic frontend-design pinned c82f95bc9d46711013adb11f692bcd915f559ce0: complete skill inspected, Apache-2.0; own adaptation of subject-led art direction, two-pass design and anti-template critique. No upstream scripts executed.
+- OpenAI Product Design pinned 535d6314a63d393be38c2c2f5d7dc1e642486cfd: router, brief, audit and target fidelity QA studied in part; adapted distinction and evidence-first workflow; redistribution terms unconfirmed, reference only.
+- Agent Skills specification: metadata, relative references, progressive disclosure; format consulted, live loader unverified.
+- WCAG 2.2: criteria reference, not a blanket certification. Contour is a tested contrast calculator, not an accessibility audit.
+- Next: component system comparisons (Radix, React Aria, Carbon), evidence-backed UX patterns, retrieval evaluation, contrasting designs on unknown briefs.

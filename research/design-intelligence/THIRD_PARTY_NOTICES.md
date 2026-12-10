@@ -1,0 +1,2 @@
+# Third-party notices
+UI/UX Pro Max by Next Level Builder (Copyright 2024), MIT: complete notice in design-intelligence/upstream/uupm/LICENSE. Files unmodified; browser atlas catalog.json is a mechanically derived JSON representation of selected CSVs. Source commit and original Git blob identifiers are recorded in PROVENANCE.json. Other external material is referred to analytically, not redistributed in this lab. No implied endorsement or permission from upstream instructions.
