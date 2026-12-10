@@ -1,0 +1,77 @@
+{
+  "cycle": "012",
+  "status": "partial-reference-study-and-completed-spatial-experiment",
+  "priorHead": "fa367fbb4e90d338e0accddf3f3716872be34178",
+  "reference": {
+    "A": {
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 3279416,
+      "sha256": "05280e5da7325922243d6e66845dc0a057b5d9d9ffe89810d2554b19bf4bfe7a",
+      "path": "D:\\ArkhangelDevelopment\\ImageIntelligenceLab\\evidence\\cycle012\\A.png"
+    },
+    "H": {
+      "file": "hiroshige.jpg",
+      "sha256": "dac42d15d6d472f0baba7dc60d01b7783479e948b5a57b332500bdce93d39b3b",
+      "output": null
+    },
+    "C": {
+      "file": "cezanne.jpg",
+      "sha256": "db67f46391783e40ecec808630aaad54534449660e846d394012ed60b95c622b",
+      "output": null
+    },
+    "controlledPairs": 0,
+    "blocker": "concurrent GUI navigation/clipboard"
+  },
+  "spatial": {
+    "repository": "miyang-ai/Mi-Ripple",
+    "commit": "d9751a8d8e4e692dd9ffb667a55207f530dcaaa8",
+    "blobs": [
+      "c1b24d080c81fd8d015162d2a56237f530ae5fcc",
+      "5a72b2055f07e76fd31d6ed932a0a9fe8153ad30",
+      "7dad41eb006384bc44dc51281123915363faf47c"
+    ],
+    "inputs": 3,
+    "outputs": 9,
+    "masks": 9,
+    "nativeCrops": 24,
+    "zeroRGBMAE": [
+      0,
+      0,
+      0
+    ],
+    "strictBandStdRatio": [
+      0.9986848789775014,
+      0.997631851978374,
+      0.9873434495353595
+    ],
+    "looseBandStdRatio": [
+      0.9227066370645541,
+      0.9697151015313207,
+      0.8796117720759902
+    ],
+    "strictProtectedPct": [
+      85.36,
+      70.07,
+      56.42
+    ],
+    "looseProtectedPct": [
+      27.78,
+      41.01,
+      17.98
+    ],
+    "automaticUse": "rejected",
+    "independentReview": null
+  },
+  "evidence": {
+    "file": "ARKHANGEL_ImageIntelligence_012_Spatial_Evidence.zip",
+    "sha256": "95711fdf65af3788f20ee00272e4aacd7a4064ac25e61b1a223eba5b5a3ab101",
+    "bytes": 43335608,
+    "entries": 63,
+    "verifiedEntries": 62,
+    "location": "session only"
+  },
+  "activation": false
+}

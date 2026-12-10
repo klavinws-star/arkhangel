@@ -1,3 +1,2 @@
 # ARKHANGEL Image Intelligence
-Cycle 011 — research candidate 0.1.0-pre.11, not activated.
-45 cumulative known generated files; cycle011 tests nine postprocessing derivatives, not new generations. Audited existing tools and rejected blanket photo finishing. See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle011. Research only.
+Cycle 012 — research candidate 0.1.0-pre.12, not activated. One new baseline generation on Windows, incomplete reference experiment, nine actual spatial-processing derivatives. No proven universal aesthetic improvement. See CURRENT_STATE.md, CONTINUE.md, cycle012.
