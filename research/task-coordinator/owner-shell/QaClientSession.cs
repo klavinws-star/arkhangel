@@ -11,10 +11,11 @@ using System.Web.Script.Serialization;
 
 namespace Arkhangel.QA {
  internal sealed partial class QaManagerSession {
-  Process ai; FileStream aiFile; int aiSeq; bool aiStarted,grantIssued,clientFault;
+  Process ai; FileStream aiFile; int aiSeq; bool aiStarted,grantIssued,grantRevoked,clientFault;
   Dictionary<string,string> ownerConfig;
   internal bool ClientRunning {get{return ai!=null&&aiStarted&&!ai.HasExited;}}
   internal bool ClientGrantIssued {get{return grantIssued;}}
+  internal bool ClientGrantRevoked {get{return grantRevoked;}}
   internal bool ClientUsable {get{return ClientRunning&&!clientFault;}}
   internal bool ClientConfigured {get{return ownerConfig!=null&&ownerConfig.ContainsKey("desktop");}}
   internal bool CanAttach {get{return ClientConfigured&&Running&&!grantIssued&&!ClientRunning;}}
@@ -84,14 +85,14 @@ namespace Arkhangel.QA {
   }
   internal void RevokeClient(){
    // Revoke on the manager first, before waiting for the local process.
-   Exception revokeError=null;try{if(grantIssued&&Running)OwnerRequest("/api/client/revoke",Empty());}catch(Exception e){revokeError=e;}
+   Exception revokeError=null;try{if(grantIssued&&!grantRevoked&&Running){OwnerRequest("/api/client/revoke",Empty());grantRevoked=true;}}catch(Exception e){revokeError=e;}
    if(ClientRunning){try{ai.StandardInput.Close();}catch(IOException){}if(!ai.WaitForExit(10000))throw new IOException("Client exit unconfirmed");}
    if(ai!=null){ai.Dispose();ai=null;}aiStarted=false;if(aiFile!=null){aiFile.Dispose();aiFile=null;}if(revokeError!=null)throw new IOException("Owner revocation unconfirmed",revokeError);
   }
   internal void ResetClient(){
    if(ClientRunning)throw new IOException("Stop client before restart");
    if(ai!=null){ai.Dispose();ai=null;}aiStarted=false;
-   if(aiFile!=null){aiFile.Dispose();aiFile=null;}grantIssued=false;clientFault=false;ownerConfig=null;
+   if(aiFile!=null){aiFile.Dispose();aiFile=null;}grantIssued=false;grantRevoked=false;clientFault=false;ownerConfig=null;
   }
   internal void TestClientLifecycle(){
    AttachClient();

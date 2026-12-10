@@ -4,7 +4,7 @@
 const {createHash}=require('node:crypto');
 const id=s=>typeof s==='string'&&/^[a-zA-Z0-9][a-zA-Z0-9._:/-]{0,127}$/.test(s);
 function dispatchFor(job,backend){
- if(!job||!id(job.id)||!id(job.token)||!['native-fixture','paint-fixture','file-inventory','file-report'].includes(backend))throw Error('invalid dispatch');
+ if(!job||!id(job.id)||!id(job.token)||!['native-fixture','paint-fixture','file-inventory','file-report','app-review'].includes(backend))throw Error('invalid dispatch');
  const dispatchId=createHash('sha256').update(JSON.stringify([job.id,job.token,backend])).digest('hex');
  return Object.freeze({version:1,taskId:job.id,dispatchId,backend});
 }
@@ -28,12 +28,21 @@ function settleReceipt(c,job,dispatch,receipt){
   const expected=require('./workspace-report.cjs').expectedReport(expect.dispatchId,receipt.files);
   if(JSON.stringify(expected)===JSON.stringify(receipt.report)){state='succeeded';note='exclusive report created and independently reopened'}
  }
+ if(receipt.backend==='app-review'&&job.kind==='app-review'){
+  if(receipt.effect==='app-review-discarded'&&receipt.outcome==='cancelled'&&c.get(job.id)?.state==='cancel_requested'){state='cancelled';note='read-only browser review cancelled; context closed'}
+  else if(receipt.effect==='app-review-observed'&&receipt.outcome==='normal'){
+   const spec=receipt.spec,checks=receipt.checks,policy=require('./app-review-runner.cjs');
+   const hex=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
+   if(spec&&spec.profileHash===policy.PROFILE&&typeof spec.sourceCommit==='string'&&/^[a-f0-9]{40}$/.test(spec.sourceCommit)&&hex(spec.assetsHash)&&hex(spec.binding)&&Array.isArray(spec.guidance)&&spec.guidance.length===3&&spec.guidance.every((x,i)=>x?.name===['SKILL.md','references/workflow.md','references/evaluation.md'][i]&&hex(x.sha256))&&createHash('sha256').update(JSON.stringify([spec.profileHash,spec.sourceCommit,spec.guidance,spec.assetsHash])).digest('hex')===spec.binding&&job.resources.includes('app-review:'+spec.binding)&&Array.isArray(checks)&&checks.length===policy.CHECKS.length&&checks.every((x,i)=>x?.id===policy.CHECKS[i]&&typeof x.pass==='boolean'&&typeof x.detail==='string'&&x.detail.length<=200)){state='succeeded';note='application review completed; '+checks.filter(x=>x.pass).length+'/'+checks.length+' checks passed (findings are not skill approval)'}
+  }
+ }
  if(!state)throw Error('effect or outcome unverified');
  const evidence={...expect,executionStopped:true,effect:receipt.effect,outcome:receipt.outcome};
  if(receipt.backend==='native-fixture'){evidence.interrupted=receipt.interrupted;evidence.rootCode=receipt.rootCode}
  if(receipt.effect==='verified-fixture-pixels'){evidence.skillHash=receipt.skillHash;evidence.inside=receipt.inside;evidence.outside=receipt.outside}
  if(receipt.backend==='file-inventory'){if(receipt.rootPin!==undefined){if(!/^[a-f0-9]{64}$/.test(receipt.rootPin))throw Error('invalid root evidence');evidence.rootPin=receipt.rootPin}evidence.configHash=receipt.configHash;evidence.files=receipt.files.map(f=>({name:f.name,bytes:f.bytes,sha256:f.sha256}));evidence.timing={spawnMs:receipt.timing.spawnMs,spawnToExitMs:receipt.timing.spawnToExitMs}}
  if(receipt.backend==='file-report'){evidence.configHash=receipt.configHash;evidence.files=receipt.files.map(f=>({name:f.name,bytes:f.bytes,sha256:f.sha256}));evidence.report=receipt.report;if(receipt.recovered===true){evidence.recovered=true;note+='; explicit local recovery after durable stop proof'}}
+ if(receipt.effect==='app-review-observed'){evidence.spec=receipt.spec;evidence.checks=receipt.checks.map(x=>({id:x.id,pass:x.pass,detail:x.detail}))}
  return c.finish(job.id,job.token,state,note+'; dispatch '+expect.dispatchId,evidence);
 }
 module.exports={dispatchFor,settleReceipt};

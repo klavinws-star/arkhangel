@@ -3,7 +3,7 @@
 const os=require('node:os');
 const {performance}=require('node:perf_hooks');
 const MiB=1048576;
-const COST=Object.freeze({'file-inventory':64,'file-report':64,'native-check':64,'native-timeout':64,'native-cancel':64,'paint-fixture':512});
+const COST=Object.freeze({'file-inventory':64,'file-report':64,'native-check':64,'native-timeout':64,'native-cancel':64,'paint-fixture':512,'app-review':512});
 function hostSampler(){
  let last=null;
  return ()=>{
@@ -40,6 +40,7 @@ class Admission{
   const s=this.refresh(),cost=COST[kind];
   if(!Object.hasOwn(COST,kind))return 'unsupported-kind';
   if(s.limit===0)return s.reason;
+  if(kind==='app-review'&&s.freeMiB<3072)return 'professional-browser-reserve';
   if(activeKinds.length>=s.limit)return 'adaptive-concurrency';
   const reserved=activeKinds.reduce((sum,k)=>sum+(COST[k]||0),0);
   if(s.freeMiB-reserved-cost<this.reserveMiB)return 'user-memory-reserve';

@@ -21,3 +21,5 @@ Checkpoint 008 supersedes earlier next-stage instructions. Start with NEXT_STAGE
 Checkpoint 010: start with DESKTOP_LINK_QA.md and NEXT_STAGE_011.md; shared Desktop candidate qualified locally, owner grant lifecycle and actual plugin registration remain next priorities.
 
 Checkpoint 011: read OWNER_LINK_QA.md, PROFESSIONAL_CATALOG_QA.md, NEXT_STAGE_012.md. Actual C# owner grant lifecycle and professional candidate catalog qualified; actual PanelWindow/Agent/Relay/plugin integration and professional execution remain next priorities.
+
+Checkpoint 012: read PRODUCT_PANEL_QA.md, APP_REVIEW_QA.md, NEXT_STAGE_013.md. Native product panel integration passed external UIA; next prioritize supported deployment/actual plugin integration and browser professional review when safe physical RAM permits. Existing production unchanged.

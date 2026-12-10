@@ -15,7 +15,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyVersion("0.3.5.0")]
 [assembly: AssemblyFileVersion("0.3.5.0")]
 namespace Arkhangel {
-internal sealed class PanelWindow:Form {
+internal sealed partial class PanelWindow:Form {
  const string Version="0.3.5";
  static readonly string InstallDir=AppDomain.CurrentDomain.BaseDirectory;
  static readonly bool Packaged=File.Exists(Path.Combine(InstallDir,"Arkhangel.install"));
@@ -43,7 +43,11 @@ internal sealed class PanelWindow:Form {
  Text="Архангел — панель";ClientSize=new Size(540,444);Font=new Font("Segoe UI",10);AutoScaleMode=AutoScaleMode.Dpi;FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;
  appIcon=MakeIcon();Icon=appIcon;
  LabelAt(this,"✦  Архангел",24,18,350,42,22,FontStyle.Bold);
- ButtonAt(theme,"Тема",440,24,76,34,this);theme.Click+=delegate{dark=!dark;ApplyTheme();RefreshState();};
+ ButtonAt(theme,"Тема",440,24,76,34,this);theme.Click+=delegate{dark=!dark;ApplyTheme();
+#if TASK_LINK_QA
+ TaskTheme();
+#endif
+ RefreshState();};
  eyebrow=LabelAt(this,"ЛОКАЛЬНАЯ ПАНЕЛЬ  /  "+Version,25,66,490,22,9,FontStyle.Bold);
  card.SetBounds(24,100,492,142);Controls.Add(card);
  state.Font=new Font("Segoe UI",17,FontStyle.Bold);state.SetBounds(18,16,456,37);card.Controls.Add(state);
@@ -110,7 +114,11 @@ internal sealed class PanelWindow:Form {
   pauseItem.Text=toggle.Text;pauseItem.Enabled=toggle.Enabled;statusItem.Text=state.Text;tray.Text="Архангел: "+state.Text;
   report=state.Text+"\r\n"+grants.Text;return true;
  }
- void RefreshState(){if(busy)return;try{if(RefreshPackaged())return;bool ready=Ready(),paused=File.Exists(Flag);int n=ready?CountAgents(false):0;state.Text=State(ready,paused,n);state.ForeColor=ready&&!paused&&n==1?(dark?Color.FromArgb(164,218,185):Color.FromArgb(31,113,72)):ForeColor;detail.Text=!ready?"Не найдены обязательные локальные компоненты.":paused?"Облачный канал приостановлен или завершает работу.":n==1?"Локальный агент работает. Облачное соединение проверяется отдельно из ChatGPT.":"Проверьте автозапуск агента и дождитесь локальной проверки.";if(Packaged && ready && n==0){state.Text="Компоненты установлены";detail.Text="Для подключения требуется привязка компьютера."; }stamp.Text=Packaged?"":Watchdog();grants.Text=PermissionText();toggle.Text=paused&&n==0?"Возобновить облачный доступ":"Приостановить облачный доступ";toggle.Enabled=ready&&!Packaged;pauseItem.Text=toggle.Text;pauseItem.Enabled=toggle.Enabled;statusItem.Text=state.Text;tray.Text="Архангел: "+state.Text;report="Архангел "+Version+"\r\nСостояние: "+state.Text+"\r\n"+stamp.Text+"\r\nРазрешения: "+grants.Text+"\r\nКомпоненты: "+(ready?"найдены":"неполная установка")+"\r\nПроверка облака: отдельно из ChatGPT."; }catch{state.Text="Не удалось проверить агент";detail.Text="Откройте диагностику или проверьте установку.";stamp.Text="";grants.Text="Нет данных";toggle.Enabled=false;pauseItem.Enabled=false;report="Архангел "+Version+"\r\nОшибка локальной проверки.";}}
+ void RefreshState(){
+#if TASK_LINK_QA
+ if(TaskMode){TaskButtons();return;}
+#endif
+ if(busy)return;try{if(RefreshPackaged())return;bool ready=Ready(),paused=File.Exists(Flag);int n=ready?CountAgents(false):0;state.Text=State(ready,paused,n);state.ForeColor=ready&&!paused&&n==1?(dark?Color.FromArgb(164,218,185):Color.FromArgb(31,113,72)):ForeColor;detail.Text=!ready?"Не найдены обязательные локальные компоненты.":paused?"Облачный канал приостановлен или завершает работу.":n==1?"Локальный агент работает. Облачное соединение проверяется отдельно из ChatGPT.":"Проверьте автозапуск агента и дождитесь локальной проверки.";if(Packaged && ready && n==0){state.Text="Компоненты установлены";detail.Text="Для подключения требуется привязка компьютера."; }stamp.Text=Packaged?"":Watchdog();grants.Text=PermissionText();toggle.Text=paused&&n==0?"Возобновить облачный доступ":"Приостановить облачный доступ";toggle.Enabled=ready&&!Packaged;pauseItem.Text=toggle.Text;pauseItem.Enabled=toggle.Enabled;statusItem.Text=state.Text;tray.Text="Архангел: "+state.Text;report="Архангел "+Version+"\r\nСостояние: "+state.Text+"\r\n"+stamp.Text+"\r\nРазрешения: "+grants.Text+"\r\nКомпоненты: "+(ready?"найдены":"неполная установка")+"\r\nПроверка облака: отдельно из ChatGPT."; }catch{state.Text="Не удалось проверить агент";detail.Text="Откройте диагностику или проверьте установку.";stamp.Text="";grants.Text="Нет данных";toggle.Enabled=false;pauseItem.Enabled=false;report="Архангел "+Version+"\r\nОшибка локальной проверки.";}}
  void Toggle(){
  if(busy||!Ready())return;
  if(Packaged){
@@ -123,7 +131,20 @@ internal sealed class PanelWindow:Form {
  try{bool resume=File.Exists(Flag)&&CountAgents(false)==0;string prompt=resume?"Возобновить ранее настроенный облачный доступ?":"Приостановить облачный доступ? Активная удалённая команда может быть прервана.";if(MessageBox.Show(this,prompt,"Архангел",MessageBoxButtons.YesNo,MessageBoxIcon.Question)!=DialogResult.Yes)return;busy=true;if(resume){File.Delete(Flag);}else{using(File.Open(Flag,FileMode.OpenOrCreate,FileAccess.Write,FileShare.Read)){}CountAgents(true);}}catch{ShowError("Не удалось изменить состояние агента. Проверьте диагностику.");}finally{busy=false;RefreshState();}}
  void ApplyTheme(){Color bg=dark?Color.FromArgb(18,19,24):Color.FromArgb(247,246,243),surface=dark?Color.FromArgb(30,32,41):Color.White,ink=dark?Color.FromArgb(242,241,245):Color.FromArgb(37,36,46),muted=dark?Color.FromArgb(167,169,180):Color.FromArgb(93,95,107),accent=dark?Color.FromArgb(197,183,245):Color.FromArgb(99,80,152);BackColor=bg;ForeColor=ink;card.BackColor=permissionCard.BackColor=surface;card.ForeColor=permissionCard.ForeColor=ink;foreach(Control c in Controls)if(c is Label)c.ForeColor=ink;eyebrow.ForeColor=muted;detail.ForeColor=stamp.ForeColor=grants.ForeColor=muted;foreach(Button b in new[]{theme,docs,diagnostic}){b.BackColor=surface;b.ForeColor=ink;b.FlatAppearance.BorderColor=muted;}toggle.BackColor=accent;toggle.ForeColor=dark?Color.FromArgb(28,23,42):Color.White;toggle.FlatAppearance.BorderColor=accent;}
  void ShowError(string s){MessageBox.Show(this,s,"Архангел",MessageBoxButtons.OK,MessageBoxIcon.Warning);}
- protected override void OnFormClosing(FormClosingEventArgs e){if(!exiting&&e.CloseReason==CloseReason.UserClosing){e.Cancel=true;Hide();return;}base.OnFormClosing(e);}
+ protected override void OnFormClosing(FormClosingEventArgs e){
+#if TASK_LINK_QA
+ if(TaskMode){if(!CanCloseTasks()){e.Cancel=true;return;}base.OnFormClosing(e);return;}
+#endif
+if(!exiting&&e.CloseReason==CloseReason.UserClosing){e.Cancel=true;Hide();return;}base.OnFormClosing(e);}
  protected override void Dispose(bool disposing){if(disposing){timer.Dispose();tray.Visible=false;tray.Dispose();menu.Dispose();appIcon.Dispose();}base.Dispose(disposing);}
+#if TASK_LINK_QA
+ [STAThread] static int Main(string[] args){
+  if(Packaged||args.Length!=2||args[0]!="--task-qa")return 2;
+  Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);
+  using(var p=new PanelWindow(true)){p.ConfigureTasks(args[1]);Application.Run(p);}return 0;
+ }
+#else
  [STAThread] static int Main(string[] args){if(args.Length==1&&args[0]=="--check-package")return Packaged&&Ready()?0:3;Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);if(args.Length==1&&args[0]=="--self-test"){using(var p=new PanelWindow(true)){p.CreateControl();if(State(false,false,0)!="Требуется установка агента"||State(true,true,0)!="Доступ приостановлен"||State(true,false,1)!="Агент запущен"||State(true,false,2)!="Несколько экземпляров агента")return 1;p.dark=false;p.ApplyTheme();return p.Controls.Count>=8?0:2;}}bool created;using(var mutex=new Mutex(true,"Local\\ArkhangelPanelPreview030",out created)){if(!created){MessageBox.Show("Панель уже запущена. Проверьте системный трей.","Архангел");return 0;}Application.Run(new PanelWindow());return 0;}}
+
+#endif
 }}

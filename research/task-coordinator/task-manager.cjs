@@ -14,12 +14,13 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[]}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
  if(typeof clientEnabled!=='boolean'||typeof clientProvisioning!=='boolean'||((clientEnabled||clientProvisioning)&&(!inventory?.rootPin||!inventory?.guard)))throw Error('explicit guarded client grant required');
- const CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:inventory.rootPin?'Pinned file inventory':'File inventory (legacy QA)',workspace:inventory.rootPin?'pinned-read-only':'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
+ if(typeof allowAppReview!=='boolean')throw Error('explicit app review opt-in required');
+ let CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:inventory.rootPin?'Pinned file inventory':'File inventory (legacy QA)',workspace:inventory.rootPin?'pinned-read-only':'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
  const resourcesFor=kind=>Object.hasOwn(CATALOG,kind)?(CATALOG[kind].resources||[CATALOG[kind].resource]):null;
  const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));
@@ -27,6 +28,10 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  const release=require('./owner-lease.cjs').acquireOwner(db);
  let c,learning,professional;
  try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig)}catch(e){learning?.close();c?.close();release();throw e}
+ const appReview=require('./app-review-runner.cjs');
+ const review=allowAppReview?appReview.reviewSpec(professional,html,js):null;
+ if(allowAppReview&&!review){learning.close();c.close();release();throw Error('pinned App Builder reference unavailable')}
+ if(review)CATALOG=Object.freeze({...CATALOG,'app-review':Object.freeze({title:'Application review / App Builder',skill:'app-builder 0.4.0 (candidate evaluation)',workspace:'local read-only browser',resources:Object.freeze(['app-review:'+review.binding,'browser:offline'])})});
  const admission=new Admission({sample:resourceSample});
  const activeKinds=()=>[...active.keys()].map(id=>c.get(id).kind);
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
@@ -39,7 +44,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    const descriptor=Object.hasOwn(CATALOG,job.kind)?CATALOG[job.kind]:null;
    if(!descriptor||!matches(job)){faults.add(job.id);continue}
    const abort=new AbortController();active.set(job.id,abort);
-   Promise.resolve().then(()=>job.kind==='file-inventory'?runInventory({coordinator:c,job,config:inventory,signal:abort.signal}):job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
+   Promise.resolve().then(()=>job.kind==='file-inventory'?runInventory({coordinator:c,job,config:inventory,signal:abort.signal}):job.kind==='app-review'?appReview.runAppReview({coordinator:c,job,signal:abort.signal,origin:'http://127.0.0.1:'+server.address().port,session,spec:review,profiles:professional}):job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
     .catch(()=>faults.add(job.id)).finally(()=>{active.delete(job.id);if(stopping&&active.size===0)stopping=false;try{pump()}catch{enabled=false}});
   }
  }

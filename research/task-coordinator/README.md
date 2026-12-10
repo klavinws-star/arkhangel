@@ -38,3 +38,6 @@ See DESKTOP_LINK_QA.md and NEXT_STAGE_011.md. Actual native Desktop opt-in tool 
 
 ## Checkpoint 011 — owner-managed link and professional candidates
 See OWNER_LINK_QA.md, PROFESSIONAL_CATALOG_QA.md and NEXT_STAGE_012.md. Existing C# owner lifecycle can issue and revoke a restricted local Go client grant, execute real inventory and stop an active native fixture. Two pinned professional App Builder versions visible in existing owner registry, instruction-only and inactive. No live plugin registration or release.
+
+## Checkpoint 012 — existing product panel
+See PRODUCT_PANEL_QA.md, APP_REVIEW_QA.md and NEXT_STAGE_013.md. Existing PanelWindow now builds an opt-in local task candidate with actual external UIA acceptance. Professional read-only browser review candidate gated by 3072 MiB; browser execution not qualified. No production replacement.
