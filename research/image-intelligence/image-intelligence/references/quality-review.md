@@ -1,0 +1,4 @@
+# Quality review
+Hard gate: requested subject/count, medium, spatial relations, exact copy if required, aspect/crop and preservation constraints. Fail or unknown cannot be passed as accepted.
+Inspect at intended display size and native crops. Evaluate each dimension separately: composition/focal hierarchy, geometry/anatomy, material and texture coherence, light/reflections, tonal/color relations, edge transitions, absence of unintended artifacts, intended medium/style, practical usability. Mark 0=unusable, 1=needs correction, 2=adequate, NA=not applicable, unknown=not inspected. No single score proves beauty.
+Log location, observed evidence, severity, possible explanation explicitly as hypothesis, targeted correction, invariant and regression check. Never judge high-frequency energy alone as bad quality. Do not claim hidden technical cause from appearance. Owner approval is separate from self-review; external reference provenance must be tracked.

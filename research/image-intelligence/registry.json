@@ -1,0 +1,97 @@
+{
+  "cycle": "001",
+  "observations": "actual outputs; engine prompt not exposed; controlled_pairs=0",
+  "originalsLocation": "session artifact, not in this checkout",
+  "outputs": [
+    {
+      "id": "R01",
+      "scene": "river",
+      "match": true,
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "f50f8168a0c97c5367e0d6d388ba82690b8a98c2573c610197687e8d7f104500",
+      "crops": [
+        [
+          200,
+          580,
+          520,
+          900
+        ],
+        [
+          590,
+          280,
+          910,
+          600
+        ],
+        [
+          1030,
+          510,
+          1350,
+          830
+        ]
+      ]
+    },
+    {
+      "id": "R02",
+      "scene": "study portrait",
+      "match": false,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "48fab75f96cb4ae7fbe7f9205be5678ea4698bce82f5656ae58a2b78eee63c04",
+      "crops": [
+        [
+          350,
+          150,
+          670,
+          470
+        ],
+        [
+          230,
+          600,
+          550,
+          920
+        ],
+        [
+          1120,
+          700,
+          1440,
+          1020
+        ]
+      ]
+    },
+    {
+      "id": "R03",
+      "scene": "fox in snow",
+      "match": false,
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "508e683f0603006429f9fdb7053cf7f94ed20a783ac78de4b407c6e6961599f2",
+      "crops": [
+        [
+          520,
+          360,
+          840,
+          680
+        ],
+        [
+          970,
+          170,
+          1290,
+          490
+        ],
+        [
+          560,
+          700,
+          880,
+          1020
+        ]
+      ]
+    }
+  ]
+}
