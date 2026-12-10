@@ -20,12 +20,18 @@ test('real Relay fences unnegotiated and wrong-session results; malformed acknow
  let seq=0;async function rpc(method,params){const r=await fetch(origin+'/mcp',{method:'POST',headers:{Authorization:'Bearer '+token(),'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:++seq,method,params}),signal:AbortSignal.timeout(26000)});return r.json()}
  const call=requestId=>rpc('tools/call',{name:'direct_pc_qa_inventory',arguments:{grantId,requestId}});
  const diag=async()=>{const r=await fetch(origin+'/api/diagnostics/queue',{headers:{Authorization:'Bearer '+site}});A(r.ok);return r.json()};
- const poll=(sid,g)=>fetch(origin+'/api/agent/next?lane=control&slot=3&outcomeProtocol=1&session='+sid+'&taskLink='+g,{headers:{Authorization:'Bearer '+agent},signal:AbortSignal.timeout(16000)}).then(r=>r.json());
+ const poll=(sid,g,modern=true,lane='control')=>fetch(origin+'/api/agent/next?lane='+lane+'&slot='+(lane==='read'?0:3)+'&outcomeProtocol=1&session='+sid+'&taskLink='+g+(modern?'&taskRead=1':''),{headers:{Authorization:'Bearer '+agent},signal:AbortSignal.timeout(16000)}).then(r=>r.json());
  const result=(id,sid,response)=>fetch(origin+'/api/agent/result',{method:'POST',headers:{Authorization:'Bearer '+agent,'Content-Type':'application/json'},body:JSON.stringify({id,session:sid,response})});
  await start(false);
  const off=(await rpc('tools/list',{})).result.tools;A.equal(off.filter(x=>x.name.startsWith('direct_pc_qa_')).length,0);await stop();
  await start(true);
  const unready=await call('1'.repeat(32));A.equal(unready.result.isError,true);A.deepEqual(rows(),[]);
+ // An old client, even with the grant identifier, is not compatible.
+ const legacy=poll(session,grantId,false).catch(()=>null);
+ await until(async()=> (await diag()).maintenance.agentOnline);
+ A.equal((await diag()).maintenance.taskLinkReady,false);
+ A.equal((await call('4'.repeat(32))).result.isError,true);A.deepEqual(rows(),[]);
+ await stop();await legacy;await start(true);
  // A compatible control poll negotiates the exact grant and assigned session.
  const pending=poll(session,grantId);await until(async()=> (await diag()).maintenance.taskLinkReady);
  const requestId='2'.repeat(32),request=call(requestId);
@@ -42,6 +48,14 @@ test('real Relay fences unnegotiated and wrong-session results; malformed acknow
  A.equal(rows()[0].state,'unknown');
  const p=poll(session,grantId).catch(()=>null);await until(async()=> (await diag()).maintenance.taskLinkReady);
  A.equal((await call('3'.repeat(32))).result.isError,true);A.equal(rows().length,1);A.equal(rows()[0].state,'unknown');
+ const readPoll=poll(session,grantId,true,'read');
+ const readRequest=rpc('tools/call',{name:'direct_pc_qa_tasks',arguments:{grantId}});
+ const readJob=await readPoll;A.equal(readJob.name,'qa_tasks');A.equal(readJob.lane,'read');A.equal(readJob.outcomeProtocol,undefined);
+ const projection={jsonrpc:'2.0',id:1,result:{isError:false,content:[{type:'text',text:JSON.stringify({grantId,tasks:[]})}]}};
+ A.equal((await result(readJob.id,other,projection)).status,404);
+ A.equal((await result(readJob.id,session,projection)).status,200);
+ A.equal((await readRequest).result.isError,false);
+ A.equal(rows().length,1);A.equal(rows()[0].state,'unknown');
  await stop();await p;
  console.log('PASS default off, unnegotiated denial, wrong session rejection, malformed result unknown, restart fence (injected protocol result; no file execution)');
 });

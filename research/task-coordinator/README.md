@@ -47,3 +47,6 @@ See SCOPED_RETRY_QA.md, REVIEW_ACCESS_QA.md, RELEASE_BLOCKERS_013.md and NEXT_ST
 
 ## Checkpoint 014 — existing Relay/Agent integration
 See CLOUD_TASK_LINK_QA.md. Actual isolated single-owner Relay and Agent now route three explicitly scoped QA task operations to the existing manager, using their original durable journals and real native inventory. Loopback-only candidate; not a production or ChatGPT registration.
+
+## Checkpoint 015 — read-only recovery and normal Bridge compatibility
+See READ_RECOVERY_QA.md, PLUGIN_SCOPE_QA.md and NEXT_STAGE_016.md. Actual scoped status after unknown, ordinary Bridge/Desktop status and legacy negotiation fence tested. Production authorization/update remains separate.
