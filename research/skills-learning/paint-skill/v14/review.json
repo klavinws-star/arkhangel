@@ -1,0 +1,194 @@
+{
+  "note": "Viewed actual screenshot: smoothed silhouette is visibly less angular but thumb junction is still pinched; highlights are repetitive separated stripes and cuff bands have gaps. Break up upper highlights with short close-tone strokes, join cuff bands and add a restrained seam. Do not claim natural fabric.",
+  "operations": [
+    {
+      "points": [
+        [
+          94,
+          89
+        ],
+        [
+          105,
+          85
+        ],
+        [
+          117,
+          85
+        ],
+        [
+          125,
+          89
+        ]
+      ],
+      "color": [
+        173,
+        67,
+        65
+      ]
+    },
+    {
+      "points": [
+        [
+          96,
+          115
+        ],
+        [
+          107,
+          104
+        ],
+        [
+          121,
+          99
+        ]
+      ],
+      "color": [
+        170,
+        65,
+        64
+      ]
+    },
+    {
+      "points": [
+        [
+          103,
+          141
+        ],
+        [
+          116,
+          129
+        ],
+        [
+          130,
+          119
+        ]
+      ],
+      "color": [
+        169,
+        65,
+        64
+      ]
+    },
+    {
+      "points": [
+        [
+          112,
+          164
+        ],
+        [
+          125,
+          151
+        ],
+        [
+          137,
+          137
+        ]
+      ],
+      "color": [
+        166,
+        63,
+        63
+      ]
+    },
+    {
+      "points": [
+        [
+          81,
+          224
+        ],
+        [
+          98,
+          230
+        ],
+        [
+          117,
+          229
+        ],
+        [
+          137,
+          224
+        ]
+      ],
+      "color": [
+        220,
+        198,
+        172
+      ]
+    },
+    {
+      "points": [
+        [
+          80,
+          233
+        ],
+        [
+          98,
+          239
+        ],
+        [
+          118,
+          237
+        ],
+        [
+          135,
+          232
+        ]
+      ],
+      "color": [
+        220,
+        198,
+        172
+      ]
+    },
+    {
+      "points": [
+        [
+          80,
+          241
+        ],
+        [
+          97,
+          246
+        ],
+        [
+          115,
+          246
+        ],
+        [
+          133,
+          240
+        ]
+      ],
+      "color": [
+        220,
+        198,
+        172
+      ]
+    },
+    {
+      "points": [
+        [
+          85,
+          216
+        ],
+        [
+          105,
+          221
+        ],
+        [
+          124,
+          220
+        ],
+        [
+          139,
+          215
+        ]
+      ],
+      "color": [
+        100,
+        34,
+        46
+      ],
+      "opt": 2
+    }
+  ]
+}

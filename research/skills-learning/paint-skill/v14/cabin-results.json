@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 58,
+  "memory": [
+    1738,
+    846,
+    636
+  ],
+  "review": "Viewed actual cabin baseline: siding stops at trim and side window has depth, but roof is one flat blue plane, gable blank, light marks look like detached pale sticks, ground shadow angular. Add several gable plank seams, uneven snow rim and roof reflected light, cover detached window marks with wall colors, add localized warm sill/ground strokes. Still an illustration, not realistic snow.",
+  "corrections": 11,
+  "saved": {
+    "filename": "cabin-export.png",
+    "bytes": 4323,
+    "sha256": "93d33f1ac006c4ad7191d7a4a011e9aa3466bb4a41d0fcb4b53ef09367d4126d",
+    "width": 480,
+    "height": 360,
+    "exactCanvasEncoding": false
+  },
+  "ms": 81444
+}

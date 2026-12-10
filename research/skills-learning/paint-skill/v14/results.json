@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "groups": 27,
+  "memory": [
+    1531,
+    1071,
+    1020,
+    1027
+  ],
+  "review": "Viewed actual screenshot: smoothed silhouette is visibly less angular but thumb junction is still pinched; highlights are repetitive separated stripes and cuff bands have gaps. Break up upper highlights with short close-tone strokes, join cuff bands and add a restrained seam. Do not claim natural fabric.",
+  "corrections": 8,
+  "saved": {
+    "filename": "mitten-export.png",
+    "bytes": 2458,
+    "sha256": "94414e9433ac3400378b4fc5a7476e33663a77bc4154d0077f20ec663cdd5120",
+    "width": 480,
+    "height": 320,
+    "exactCanvasEncoding": false
+  },
+  "ms": 34558
+}

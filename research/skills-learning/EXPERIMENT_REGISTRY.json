@@ -1,5 +1,5 @@
 {
-    "cycle":  13,
+    "cycle":  14,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -381,6 +381,24 @@
                             "id":  "E43",
                             "status":  "external-sources-acquired-not-run",
                             "artifact":  "paint-skill/live-demo-2027/EXTERNAL_METHODS.md"
+                        },
+                        {
+                            "id":  "E44",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  27,
+                            "corrections":  8,
+                            "pixels":  153600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v14/mitten-export.png"
+                        },
+                        {
+                            "id":  "E45",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  58,
+                            "corrections":  11,
+                            "pixels":  172800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v14/cabin-export.png"
                         }
                     ],
     "release":  "experimental",

@@ -54,3 +54,6 @@ E40 native portrait 480x520, 58 groups including construction, 16 visually motiv
 
 # Live demo between cycles 13 and 14
 Visible secondary-monitor JSPaint, initial image and repaired intermediate preserved; export checks pass but serious owner artistic critique recorded. Earliest original not found. Three external source projects acquired, not executed. See live-demo-2027/OWNER_REVIEW.md and EXTERNAL_METHODS.md.
+
+# Cycle 14 — ready-made brush method and targeted studies
+E44 Chaikin/distance sampling adaptation, mitten matched contours, 27 groups/8 corrections, intrinsic export 153600 pixels equal. E45 cabin, 58 groups/11 corrections, intrinsic export 172800 pixels equal. Siding and trim improve, snow/cloth/lighting remain limited. Native Paint audit only; external model candidates not run. Profile 0.4. No full redraw, independent transfer or production changes.

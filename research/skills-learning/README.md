@@ -24,3 +24,5 @@ Cycle 12: first original human portrait, native export and all decoded compariso
 Cycle 13: original three-quarter portrait, connected tonal masses, all decoded export comparisons pass. See paint-skill/v13/LESSONS_RU.md, profile candidate 0.3 and transfer execution addendum. Independent test not run.
 
 Live demonstration between cycles 13 and 14: original run and corrected intermediate, owner critique and ready-made external source research. Earliest pre-lab image not recovered.
+
+Cycle 14: two real JSPaint studies, external method adaptation and native Paint safety audit; profile candidate 0.4. See paint-skill/v14/LESSONS_RU.md.

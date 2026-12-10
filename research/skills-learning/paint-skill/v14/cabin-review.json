@@ -1,0 +1,268 @@
+{
+  "note": "Viewed actual cabin baseline: siding stops at trim and side window has depth, but roof is one flat blue plane, gable blank, light marks look like detached pale sticks, ground shadow angular. Add several gable plank seams, uneven snow rim and roof reflected light, cover detached window marks with wall colors, add localized warm sill/ground strokes. Still an illustration, not realistic snow.",
+  "operations": [
+    {
+      "color": [
+        94,
+        60,
+        48
+      ],
+      "points": [
+        [
+          137,
+          126
+        ],
+        [
+          222,
+          134
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        162,
+        102,
+        64
+      ],
+      "points": [
+        [
+          153,
+          110
+        ],
+        [
+          205,
+          115
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        94,
+        60,
+        48
+      ],
+      "points": [
+        [
+          120,
+          145
+        ],
+        [
+          238,
+          156
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        184,
+        205,
+        220
+      ],
+      "points": [
+        [
+          190,
+          83
+        ],
+        [
+          226,
+          75
+        ],
+        [
+          271,
+          64
+        ],
+        [
+          316,
+          53
+        ],
+        [
+          337,
+          67
+        ],
+        [
+          354,
+          87
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        190,
+        210,
+        223
+      ],
+      "points": [
+        [
+          272,
+          154
+        ],
+        [
+          308,
+          145
+        ],
+        [
+          343,
+          133
+        ],
+        [
+          382,
+          124
+        ],
+        [
+          406,
+          118
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        132,
+        79,
+        53
+      ],
+      "points": [
+        [
+          123,
+          259
+        ],
+        [
+          140,
+          260
+        ],
+        [
+          157,
+          260
+        ]
+      ],
+      "opt": 0,
+      "curve": false
+    },
+    {
+      "color": [
+        104,
+        64,
+        52
+      ],
+      "points": [
+        [
+          302,
+          248
+        ],
+        [
+          321,
+          246
+        ],
+        [
+          344,
+          238
+        ]
+      ],
+      "opt": 0,
+      "curve": false
+    },
+    {
+      "color": [
+        191,
+        135,
+        86
+      ],
+      "points": [
+        [
+          119,
+          245
+        ],
+        [
+          137,
+          248
+        ],
+        [
+          160,
+          248
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        178,
+        117,
+        78
+      ],
+      "points": [
+        [
+          302,
+          242
+        ],
+        [
+          327,
+          235
+        ],
+        [
+          359,
+          225
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        184,
+        190,
+        195
+      ],
+      "points": [
+        [
+          117,
+          302
+        ],
+        [
+          134,
+          306
+        ],
+        [
+          160,
+          310
+        ],
+        [
+          186,
+          313
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        174,
+        181,
+        190
+      ],
+      "points": [
+        [
+          289,
+          308
+        ],
+        [
+          320,
+          300
+        ],
+        [
+          351,
+          291
+        ],
+        [
+          382,
+          282
+        ]
+      ],
+      "opt": 0
+    }
+  ]
+}
