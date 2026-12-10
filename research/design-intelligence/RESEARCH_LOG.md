@@ -54,3 +54,6 @@ Original path tracer r163/0.0.22/BVH0.7.4, six CC0 maps, actual 1/32 sample 640x
 
 ## Cycle 015
 Actual 128/256 sample path tracing and original denoise, exact CC0 glTF model and original loader, ten new PNGs. Persistent noise and blur. Impeccable source methods, architectural spread, final55/55 incl historic fixture6/6, actual exports and incomplete axe contrast. Design Pro needs_revision, metrics3/3, host27/27 exact64 SHA256 12320e659c2dddb35f213b77fcecc3d7f0b82f5a0cccb4e545c23250ce55843f. No independent A/B, trained inference, activation.
+
+## Cycles 016–018
+Recovered festival, shift planner, workshop and built mobile transit concept. Chrome final 37/37, 390px visual corrections, recorded failed run, isolated 64-member candidate 0.18.0. See cycle18/LESSONS.md. No independent aesthetic acceptance or activation.
