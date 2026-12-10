@@ -98,10 +98,12 @@ namespace Arkhangel.QA {
   internal void RevokeClient(){
    // Revoke on the manager first, before waiting for the local process.
    Exception revokeError=null;try{if(grantIssued&&!grantRevoked&&Running){OwnerRequest("/api/client/revoke",Empty());grantRevoked=true;}}catch(Exception e){revokeError=e;}
+   ClosePluginGrant();
    if(ClientRunning){try{ai.StandardInput.Close();}catch(IOException){}if(!ai.WaitForExit(10000))throw new IOException("Client exit unconfirmed");}
    if(ai!=null){ai.Dispose();ai=null;}aiStarted=false;if(aiFile!=null){aiFile.Dispose();aiFile=null;}if(revokeError!=null)throw new IOException("Owner revocation unconfirmed",revokeError);
   }
   internal void ResetClient(){
+   ClosePluginGrant();
    if(ClientRunning)throw new IOException("Stop client before restart");
    if(ai!=null){ai.Dispose();ai=null;}aiStarted=false;
    if(aiFile!=null){aiFile.Dispose();aiFile=null;}grantIssued=false;grantRevoked=false;clientFault=false;ownerConfig=null;inventoryRequestId=null;inventoryDedupe=false;

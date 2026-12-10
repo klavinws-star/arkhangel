@@ -35,10 +35,10 @@ namespace Arkhangel.QA {
    if(child!=null){child.Dispose();child=null;}started=false;Release();
    lock(gate){url=code=null;ready=false;}
    var c=new JavaScriptSerializer().Deserialize<Dictionary<string,string>>(File.ReadAllText(Absolute(config)));
-      if(c==null||!(c.Count==5||c.Count==8))throw new IOException("Invalid owner configuration");
+      if(c==null||!(c.Count==5||c.Count==8||c.Count==9))throw new IOException("Invalid owner configuration");
    foreach(string k in new[]{"node","nodeSha256","launcher","launcherSha256","managerConfig"})if(!c.ContainsKey(k))throw new IOException("Missing configuration");
-   if(c.Count==8)foreach(string k in new[]{"desktop","desktopSha256","desktopHome"})if(!c.ContainsKey(k))throw new IOException("Missing local link configuration");
-   ownerConfig=c;ownerConfigPath=config;
+   if(c.Count>=8)foreach(string k in new[]{"desktop","desktopSha256","desktopHome"})if(!c.ContainsKey(k))throw new IOException("Missing local link configuration");
+   if(c.Count==9&&(!c.ContainsKey("pluginPipe")||!Regex.IsMatch(c["pluginPipe"],"^arkhangel-task-[a-f0-9]{32}$")))throw new IOException("Invalid plugin configuration");ownerConfig=c;ownerConfigPath=config;
    string node=Absolute(c["node"]),launcher=Absolute(c["launcher"]),manager=Absolute(c["managerConfig"]);
    if(!Regex.IsMatch(c["nodeSha256"],"^[a-f0-9]{64}$")||!Regex.IsMatch(c["launcherSha256"],"^[a-f0-9]{64}$"))throw new IOException("Reviewed pins required");
    try{

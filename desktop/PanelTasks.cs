@@ -32,7 +32,7 @@ internal sealed partial class PanelWindow {
   taskState.Name="TaskStatus";taskState.AccessibleName="Task status";taskState.AutoSize=false;taskState.SetBounds(24,254,492,48);Controls.Add(taskState);
   taskHint.Text="Локальный клиент QA. Задачи, навыки и результаты доступны в подробной панели.";taskHint.SetBounds(24,310,492,42);Controls.Add(taskHint);
   AddTask(taskStart,"Запустить задачи",24,360,()=>{taskSession.Start(taskConfig);taskSession.WaitReady(10000);return "Диспетчер готов";});
-  AddTask(taskAttach,"Подключить клиент",190,360,()=>{taskSession.AttachClient();return "Локальный QA-клиент подключён (не ChatGPT)";});
+  AddTask(taskAttach,"Подключить клиент",190,360,()=>{if(taskSession.PluginConfigured){taskSession.PublishPluginGrant();return "ChatGPT local tasks granted";}taskSession.AttachClient();return "Локальный QA-клиент подключён (не ChatGPT)";});
   AddTask(taskInventory,"Проверить файлы",356,360,()=>"Задача создана: "+taskSession.QueueInventory());
   AddTask(taskPause,"Пауза очереди",24,404,()=>{taskSession.OwnerRequest("/api/stop",new Dictionary<string,object>());return "Запрошена пауза";});
   AddTask(taskResume,"Продолжить",190,404,()=>{taskSession.OwnerRequest("/api/resume",new Dictionary<string,object>());return "Очередь возобновлена";});
@@ -58,7 +58,7 @@ internal sealed partial class PanelWindow {
  void TaskButtons(){
   bool running=taskSession.Running,ready=running&&taskSession.Url!=null;
   taskStart.Enabled=!taskBusy&&!running&&!taskSession.ClientRunning;
-  taskAttach.Enabled=!taskBusy&&ready&&taskSession.CanAttach;
+  taskAttach.Enabled=!taskBusy&&ready&&taskSession.CanAttach; if(taskSession.PluginConfigured)taskAttach.Text="Connect ChatGPT";
   taskInventory.Enabled=!taskBusy&&ready&&taskSession.ClientUsable;
   taskPause.Enabled=taskResume.Enabled=taskRefresh.Enabled=taskOpen.Enabled=!taskBusy&&ready;
   taskRevoke.Enabled=!taskBusy&&running&&taskSession.ClientGrantIssued&&!taskSession.ClientGrantRevoked;
