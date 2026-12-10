@@ -1,0 +1,71 @@
+{
+  "patchSha256": "7e9a82e29ecdfa5051b9535b1506deba1b0f0c02c4c02faa6743cfa1ea3b1d3f",
+  "lockSha256": "f7680611074e1d7d9f5ab6bc128552c961927633cb34232e0ddb9e61dce00744",
+  "typecheck": {
+    "exit": 0,
+    "diagnostics": "",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "oracle": {
+    "exit": 0,
+    "tests": [
+      {
+        "kind": "target",
+        "name": "paused_abort",
+        "status": "passed"
+      },
+      {
+        "kind": "target",
+        "name": "no_interval_debt",
+        "status": "passed"
+      },
+      {
+        "kind": "target",
+        "name": "preaborted",
+        "status": "passed"
+      },
+      {
+        "kind": "target",
+        "name": "priority_identity",
+        "status": "passed"
+      },
+      {
+        "kind": "target",
+        "name": "listener_cleanup",
+        "status": "passed"
+      },
+      {
+        "kind": "preserve",
+        "name": "running_abort",
+        "status": "passed"
+      },
+      {
+        "kind": "preserve",
+        "name": "normal_priority",
+        "status": "passed"
+      },
+      {
+        "kind": "preserve",
+        "name": "legacy_custom_queue",
+        "status": "passed"
+      },
+      {
+        "kind": "preserve",
+        "name": "timeout_and_rejection",
+        "status": "passed"
+      }
+    ],
+    "stdoutSha256": "801a96211c7445e96e3f5f441a8e8b7db7f048b503c15c3065cc20c497b7c2e2",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "upstream": {
+    "exit": 0,
+    "signal": null,
+    "error": null,
+    "passed": 53,
+    "failed": 0,
+    "namesSha256": "ec1265bd5b65a758d1e39067a98d827e5d54149b07b7297e6508421f16af3e64",
+    "stdoutSha256": "24ac2a1bc601662e2f1c6612ceab9bb83269027177da8a1841e9ea8481b116d3",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

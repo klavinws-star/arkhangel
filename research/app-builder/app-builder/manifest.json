@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -47,8 +47,10 @@
     "scripts/condition-wait.cjs",
     "scripts/context-packet.cjs",
     "scripts/edit-plan.cjs",
+    "scripts/python-symbols.py",
     "scripts/repair-gate.cjs",
     "scripts/repomix-adapter.cjs",
+    "scripts/structural-index.cjs",
     "scripts/test-events-reporter.cjs",
     "upstream/codex/LICENSE",
     "upstream/codex/NOTICE",

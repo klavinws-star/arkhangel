@@ -1,0 +1,31 @@
+{
+  "externalSourceFiles": 24,
+  "dependencyTarballs": 3,
+  "runtimeLockSha256": "f7680611074e1d7d9f5ab6bc128552c961927633cb34232e0ddb9e61dce00744",
+  "model": {
+    "attempted": 1,
+    "observed": 0,
+    "planned": 10,
+    "stop": "provider usage limit",
+    "rawEvidenceVerified": true
+  },
+  "originalTests": {
+    "baseline": 53,
+    "author": 53,
+    "identitySha256": "ec1265bd5b65a758d1e39067a98d827e5d54149b07b7297e6508421f16af3e64",
+    "skips": 0
+  },
+  "authorRepair": {
+    "targetBefore": 0,
+    "targetAfter": 5,
+    "preservationBefore": 4,
+    "preservationAfter": 4,
+    "typecheck": true,
+    "independentModel": false
+  },
+  "package": {
+    "members": 60,
+    "sha256": "738be3df70703933294ed97b5eb2086e56caf5212ef1ec65bf4be3ebdf377ad3"
+  },
+  "approval": false
+}

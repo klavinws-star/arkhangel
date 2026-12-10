@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "tokenizer": "o200k_base",
+  "budget": 3500,
+  "notes": "Anchor names and queries fixed before measuring. Full coverage is union of actual excerpt line ranges. Manual English hints; no gold anchors in query beyond natural task words. Six cases, two repos, author-selected not independent.",
+  "cases": [
+    {
+      "repo": "p-queue",
+      "id": "cancel-waiting",
+      "ru": "отмена ожидающей задачи, освобождение очереди и лимита запусков",
+      "en": "abort signal waiting queued task remove interval rate limit reject",
+      "anchors": [
+        [
+          "source/index.ts",
+          "PQueue.add"
+        ],
+        [
+          "source/index.ts",
+          "PQueue.#tryToStartAnother"
+        ],
+        [
+          "source/priority-queue.ts",
+          "PriorityQueue.dequeue"
+        ],
+        [
+          "test/test.ts",
+          "test:should skip an aborted job"
+        ]
+      ]
+    },
+    {
+      "repo": "p-queue",
+      "id": "reprioritize",
+      "ru": "изменение приоритета ожидающего задания по идентификатору",
+      "en": "priority update identifier ordering queue task",
+      "anchors": [
+        [
+          "source/index.ts",
+          "PQueue.setPriority"
+        ],
+        [
+          "source/priority-queue.ts",
+          "PriorityQueue.setPriority"
+        ],
+        [
+          "source/priority-queue.ts",
+          "PriorityQueue.enqueue"
+        ],
+        [
+          "source/lower-bound.ts",
+          "lowerBound"
+        ]
+      ]
+    },
+    {
+      "repo": "p-queue",
+      "id": "queue-lifecycle",
+      "ru": "дождаться освобождения очереди и завершения всех работающих заданий",
+      "en": "queue lifecycle wait empty idle size pending events",
+      "anchors": [
+        [
+          "source/index.ts",
+          "PQueue.onIdle"
+        ],
+        [
+          "source/index.ts",
+          "PQueue.onEmpty"
+        ],
+        [
+          "source/index.ts",
+          "PQueue.onSizeLessThan"
+        ],
+        [
+          "source/index.ts",
+          "PQueue.#onEvent"
+        ]
+      ]
+    },
+    {
+      "repo": "click",
+      "id": "options",
+      "ru": "разбор коротких и длинных параметров командной строки",
+      "en": "parse command options short long argument match",
+      "anchors": [
+        [
+          "src/click/parser.py",
+          "OptionParser._process_opts"
+        ],
+        [
+          "src/click/parser.py",
+          "OptionParser._match_long_opt"
+        ],
+        [
+          "src/click/parser.py",
+          "OptionParser._match_short_opt"
+        ],
+        [
+          "src/click/core.py",
+          "Command.parse_args"
+        ]
+      ]
+    },
+    {
+      "repo": "click",
+      "id": "completion",
+      "ru": "автодополнение параметров и неполного ввода во вложенных командах",
+      "en": "shell completion incomplete command context arguments option",
+      "anchors": [
+        [
+          "src/click/shell_completion.py",
+          "ShellComplete.get_completions"
+        ],
+        [
+          "src/click/shell_completion.py",
+          "_resolve_context"
+        ],
+        [
+          "src/click/shell_completion.py",
+          "_resolve_incomplete"
+        ],
+        [
+          "src/click/core.py",
+          "Command.shell_complete"
+        ]
+      ]
+    },
+    {
+      "repo": "click",
+      "id": "cli-test",
+      "ru": "изолированный запуск команды для теста, перенаправление ввода вывода",
+      "en": "CLI testing invoke isolated environment input output result",
+      "anchors": [
+        [
+          "src/click/testing.py",
+          "CliRunner.invoke"
+        ],
+        [
+          "src/click/testing.py",
+          "CliRunner.isolation"
+        ],
+        [
+          "src/click/testing.py",
+          "CliRunner.isolated_filesystem"
+        ],
+        [
+          "src/click/testing.py",
+          "Result.stdout"
+        ]
+      ]
+    }
+  ]
+}

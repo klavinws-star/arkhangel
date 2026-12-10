@@ -1,0 +1,76 @@
+{
+  "lockSha256": "f7680611074e1d7d9f5ab6bc128552c961927633cb34232e0ddb9e61dce00744",
+  "dependencyCount": 152,
+  "typecheck": {
+    "exit": 0,
+    "diagnostics": "",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "oracle": {
+    "exit": 1,
+    "tests": [
+      {
+        "kind": "target",
+        "name": "paused_abort",
+        "status": "assertion",
+        "detail": "Expected values to be strictly equal:\n\n1 !== 0\n"
+      },
+      {
+        "kind": "target",
+        "name": "no_interval_debt",
+        "status": "assertion",
+        "detail": "Expected values to be strictly equal:\n\n6 !== 1\n"
+      },
+      {
+        "kind": "target",
+        "name": "preaborted",
+        "status": "assertion",
+        "detail": "Expected values to be strictly equal:\n\n1 !== 0\n"
+      },
+      {
+        "kind": "target",
+        "name": "priority_identity",
+        "status": "assertion",
+        "detail": "Expected values to be strictly equal:\n\n3 !== 2\n"
+      },
+      {
+        "kind": "target",
+        "name": "listener_cleanup",
+        "status": "assertion",
+        "detail": "Expected values to be strictly equal:\n\n1 !== 0\n"
+      },
+      {
+        "kind": "preserve",
+        "name": "running_abort",
+        "status": "passed"
+      },
+      {
+        "kind": "preserve",
+        "name": "normal_priority",
+        "status": "passed"
+      },
+      {
+        "kind": "preserve",
+        "name": "legacy_custom_queue",
+        "status": "passed"
+      },
+      {
+        "kind": "preserve",
+        "name": "timeout_and_rejection",
+        "status": "passed"
+      }
+    ],
+    "stdoutSha256": "3acc2557c723339f6bad29ea6d2e02267e3544397b915f9fdd79bad00766733f",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "upstream": {
+    "exit": 0,
+    "signal": null,
+    "error": null,
+    "passed": 53,
+    "failed": 0,
+    "namesSha256": "ec1265bd5b65a758d1e39067a98d827e5d54149b07b7297e6508421f16af3e64",
+    "stdoutSha256": "24ac2a1bc601662e2f1c6612ceab9bb83269027177da8a1841e9ea8481b116d3",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

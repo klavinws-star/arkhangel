@@ -1,0 +1,7 @@
+{
+  "passed": 15,
+  "failed": 0,
+  "parser": "3.12.16",
+  "sqlite": "3.53.1",
+  "sourceSha256": "8194e87488ff2162179849687f762f0e783527cef9fdb49fec614c030ace59ea"
+}

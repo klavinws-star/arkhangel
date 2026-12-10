@@ -1,0 +1,333 @@
+{
+  "notice": "Author-engineered follow-up after usage limit; not part of independent model comparison. No upstream change.",
+  "edits": [
+    {
+      "path": "source/queue.ts",
+      "beforeSha256": "eb1b7a853b05393edeb5e2ffd6be0610590677d3dc6f0c7edabc782d3bd61964",
+      "search": [
+        "\tdequeue: () => Element | undefined;"
+      ],
+      "replace": [
+        "\tdequeue: () => Element | undefined;",
+        "\t// Optional: legacy custom queues are still supported.",
+        "\tremove?: (run: Element) => boolean;"
+      ]
+    },
+    {
+      "path": "source/priority-queue.ts",
+      "beforeSha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+      "search": [
+        "\tdequeue(): RunFunction | undefined {",
+        "\t\tconst item = this.#queue.shift();",
+        "\t\treturn item?.run;",
+        "\t}"
+      ],
+      "replace": [
+        "\tdequeue(): RunFunction | undefined {",
+        "\t\tconst item = this.#queue.shift();",
+        "\t\treturn item?.run;",
+        "\t}",
+        "",
+        "\tremove(run: RunFunction): boolean {",
+        "\t\tconst index = this.#queue.findIndex(element => element.run === run);",
+        "\t\tif (index === -1) {",
+        "\t\t\treturn false;",
+        "\t\t}",
+        "\t\tthis.#queue.splice(index, 1);",
+        "\t\treturn true;",
+        "\t}"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "type EventName = 'active' | 'idle' | 'empty' | 'add' | 'next' | 'completed' | 'error';"
+      ],
+      "replace": [
+        "type EventName = 'active' | 'idle' | 'empty' | 'add' | 'next' | 'completed' | 'error' | 'remove';"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\t#pending = 0;"
+      ],
+      "replace": [
+        "\t#pending = 0;",
+        "",
+        "\treadonly #waitingAbortCleanups = new Map<RunFunction, () => void>();",
+        "",
+        "\t#cancelDrainScheduled = false;"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\tasync #throwOnAbort(signal: AbortSignal): Promise<never> {",
+        "\t\treturn new Promise((_resolve, reject) => {",
+        "\t\t\tsignal.addEventListener('abort', () => {",
+        "\t\t\t\treject(signal.reason);",
+        "\t\t\t}, {once: true});",
+        "\t\t});",
+        "\t}"
+      ],
+      "replace": [
+        "\t#scheduleCancellationDrain(): void {",
+        "\t\tif (this.#cancelDrainScheduled) {",
+        "\t\t\treturn;",
+        "\t\t}",
+        "\t\tthis.#cancelDrainScheduled = true;",
+        "\t\tqueueMicrotask(() => {",
+        "\t\t\tthis.#cancelDrainScheduled = false;",
+        "\t\t\tthis.#processQueue();",
+        "\t\t});",
+        "\t}",
+        "",
+        "\tasync #raceWithAbort<T>(operation: T | PromiseLike<T>, signal: AbortSignal): Promise<T> {",
+        "\t\tlet onAbort!: () => void;",
+        "\t\tconst aborted = new Promise<never>((_resolve, reject) => {",
+        "\t\t\tonAbort = () => {",
+        "\t\t\t\treject(signal.reason);",
+        "\t\t\t};",
+        "\t\t\tsignal.addEventListener('abort', onAbort, {once: true});",
+        "\t\t\tif (signal.aborted) {",
+        "\t\t\t\tonAbort();",
+        "\t\t\t}",
+        "\t\t});",
+        "\t\ttry {",
+        "\t\t\treturn await Promise.race([aborted, operation]);",
+        "\t\t} finally {",
+        "\t\t\tsignal.removeEventListener('abort', onAbort);",
+        "\t\t}",
+        "\t}"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\t\treturn new Promise((resolve, reject) => {",
+        "\t\t\tthis.#queue.enqueue(async () => {",
+        "\t\t\t\tthis.#pending++;",
+        "\t\t\t\tthis.#intervalCount++;"
+      ],
+      "replace": [
+        "\t\tconst signal = options.signal;",
+        "\t\tsignal?.throwIfAborted();",
+        "",
+        "\t\treturn new Promise((resolve, reject) => {",
+        "\t\t\tlet waiting = true;",
+        "\t\t\tlet onWaitingAbort: (() => void) | undefined;",
+        "\t\t\tconst cleanupWaiting = () => {",
+        "\t\t\t\tif (signal && onWaitingAbort) {",
+        "\t\t\t\t\tsignal.removeEventListener('abort', onWaitingAbort);",
+        "\t\t\t\t\tonWaitingAbort = undefined;",
+        "\t\t\t\t}",
+        "\t\t\t\tthis.#waitingAbortCleanups.delete(run);",
+        "\t\t\t};",
+        "\t\t\tconst rejectWaiting = () => {",
+        "\t\t\t\twaiting = false;",
+        "\t\t\t\tcleanupWaiting();",
+        "\t\t\t\treject(signal!.reason);",
+        "\t\t\t\t// Defer scheduling until all listeners on a shared signal have run.",
+        "\t\t\t\tthis.#scheduleCancellationDrain();",
+        "\t\t\t\tthis.emit('remove');",
+        "\t\t\t\tthis.emit('error', signal!.reason);",
+        "\t\t\t};",
+        "\t\t\tconst run: RunFunction = async () => {",
+        "\t\t\t\twaiting = false;",
+        "\t\t\t\tcleanupWaiting();",
+        "\t\t\t\t// A signal may abort synchronously during the active event.",
+        "\t\t\t\tif (signal?.aborted) {",
+        "\t\t\t\t\trejectWaiting();",
+        "\t\t\t\t\treturn;",
+        "\t\t\t\t}",
+        "\t\t\t\tthis.#pending++;",
+        "\t\t\t\tthis.#intervalCount++;"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\t\t\t\t\tif (options.signal) {",
+        "\t\t\t\t\t\toperation = Promise.race([operation, this.#throwOnAbort(options.signal)]);",
+        "\t\t\t\t\t}"
+      ],
+      "replace": [
+        "\t\t\t\t\tif (signal) {",
+        "\t\t\t\t\t\toperation = this.#raceWithAbort(operation, signal);",
+        "\t\t\t\t\t}"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\t\t\t}, options);",
+        "",
+        "\t\t\tthis.emit('add');",
+        "",
+        "\t\t\tthis.#tryToStartAnother();"
+      ],
+      "replace": [
+        "\t\t\t};",
+        "\t\t\tthis.#queue.enqueue(run, options);",
+        "\t\t\tif (signal && this.#queue.remove) {",
+        "\t\t\t\tonWaitingAbort = () => {",
+        "\t\t\t\t\tif (waiting && this.#queue.remove?.(run)) {",
+        "\t\t\t\t\t\trejectWaiting();",
+        "\t\t\t\t\t}",
+        "\t\t\t\t};",
+        "\t\t\t\tthis.#waitingAbortCleanups.set(run, cleanupWaiting);",
+        "\t\t\t\tsignal.addEventListener('abort', onWaitingAbort, {once: true});",
+        "\t\t\t\tif (signal.aborted) {",
+        "\t\t\t\t\tonWaitingAbort();",
+        "\t\t\t\t}",
+        "\t\t\t}",
+        "",
+        "\t\t\tthis.emit('add');",
+        "",
+        "\t\t\tthis.#tryToStartAnother();"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\tclear(): void {",
+        "\t\tthis.#queue = new this.#queueClass();",
+        "\t}"
+      ],
+      "replace": [
+        "\tclear(): void {",
+        "\t\tfor (const cleanup of this.#waitingAbortCleanups.values()) {",
+        "\t\t\tcleanup();",
+        "\t\t}",
+        "\t\tthis.#queue = new this.#queueClass();",
+        "\t}"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\t\tawait this.#onEvent('next', () => this.#queue.size < limit);"
+      ],
+      "replace": [
+        "\t\tawait this.#onEvent(['next', 'remove'], () => this.#queue.size < limit);"
+      ]
+    },
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "search": [
+        "\tasync #onEvent(event: EventName, filter?: () => boolean): Promise<void> {",
+        "\t\treturn new Promise(resolve => {",
+        "\t\t\tconst listener = () => {",
+        "\t\t\t\tif (filter && !filter()) {",
+        "\t\t\t\t\treturn;",
+        "\t\t\t\t}",
+        "",
+        "\t\t\t\tthis.off(event, listener);",
+        "\t\t\t\tresolve();",
+        "\t\t\t};",
+        "",
+        "\t\t\tthis.on(event, listener);",
+        "\t\t});",
+        "\t}"
+      ],
+      "replace": [
+        "\tasync #onEvent(event: EventName | EventName[], filter?: () => boolean): Promise<void> {",
+        "\t\tconst events = Array.isArray(event) ? event : [event];",
+        "\t\treturn new Promise(resolve => {",
+        "\t\t\tconst listener = () => {",
+        "\t\t\t\tif (filter && !filter()) {",
+        "\t\t\t\t\treturn;",
+        "\t\t\t\t}",
+        "",
+        "\t\t\t\tfor (const name of events) {",
+        "\t\t\t\t\tthis.off(name, listener);",
+        "\t\t\t\t}",
+        "\t\t\t\tresolve();",
+        "\t\t\t};",
+        "",
+        "\t\t\tfor (const name of events) {",
+        "\t\t\t\tthis.on(name, listener);",
+        "\t\t\t}",
+        "\t\t});",
+        "\t}"
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "path": "source/index.ts",
+      "beforeSha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+      "afterSha256": "1eefd5fc333b64ca76f13bd9abe123118a72eb6888ad37a0881c343c2c59b194",
+      "edits": [
+        {
+          "first": 11,
+          "last": 11
+        },
+        {
+          "first": 37,
+          "last": 37
+        },
+        {
+          "first": 226,
+          "last": 232
+        },
+        {
+          "first": 289,
+          "last": 292
+        },
+        {
+          "first": 303,
+          "last": 305
+        },
+        {
+          "first": 321,
+          "last": 325
+        },
+        {
+          "first": 373,
+          "last": 375
+        },
+        {
+          "first": 404,
+          "last": 404
+        },
+        {
+          "first": 421,
+          "last": 434
+        }
+      ]
+    },
+    {
+      "path": "source/priority-queue.ts",
+      "beforeSha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+      "afterSha256": "6ae21e5067799d21f07a55745fd962ae4c91e81cc259c8dcc427d78fafef0ed5",
+      "edits": [
+        {
+          "first": 46,
+          "last": 49
+        }
+      ]
+    },
+    {
+      "path": "source/queue.ts",
+      "beforeSha256": "eb1b7a853b05393edeb5e2ffd6be0610590677d3dc6f0c7edabc782d3bd61964",
+      "afterSha256": "5d8e29b3206ba0aa8834d847b51c67a7b2dfb6c4c61117bae26098543d5cad40",
+      "edits": [
+        {
+          "first": 6,
+          "last": 6
+        }
+      ]
+    }
+  ]
+}

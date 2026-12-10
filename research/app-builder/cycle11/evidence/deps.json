@@ -1,0 +1,37 @@
+[
+  {
+    "name": "typescript",
+    "version": "5.9.3",
+    "filename": "typescript.tgz",
+    "sha256": "10e108c9cf7d5f2879053dff18515fb405abf2ccef63eaaf017d9c571687a1d3",
+    "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==",
+    "url": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+    "license": "Apache-2.0",
+    "dependencies": {},
+    "bytes": 4377468
+  },
+  {
+    "name": "js-tiktoken",
+    "version": "1.0.21",
+    "filename": "js-tiktoken.tgz",
+    "sha256": "3b1f24b185565ca9a8d8f51466dfc4f99d67f1f05bc009258710ddb7a8d810fa",
+    "integrity": "sha512-biOj/6M5qdgx5TKjDnFT1ymSpM5tbd3ylwDtrQvFQSu0Z7bBYko2dF+W/aUkXUPuk6IVpRxk/3Q2sHOzGlS36g==",
+    "url": "https://registry.npmjs.org/js-tiktoken/-/js-tiktoken-1.0.21.tgz",
+    "license": "MIT",
+    "dependencies": {
+      "base64-js": "^1.5.1"
+    },
+    "bytes": 10239044
+  },
+  {
+    "name": "base64-js",
+    "version": "1.5.1",
+    "filename": "base64-js.tgz",
+    "sha256": "b1b7a945b52685269083425216d6597e33d97bf21699d656e92fdb3eb5210a85",
+    "integrity": "sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==",
+    "url": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz",
+    "license": "MIT",
+    "dependencies": {},
+    "bytes": 4109
+  }
+]

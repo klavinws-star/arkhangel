@@ -1,0 +1,2992 @@
+{
+  "planSha256": "c1b320f262a48be76004706f79ae0ed84e901ba358dc55732fbb78eaef948689",
+  "tokenizer": "o200k_base (proxy, not model-native)",
+  "budget": 3500,
+  "totals": {
+    "ru": {
+      "start": 0,
+      "full": 0,
+      "tokens": 5137,
+      "total": 24,
+      "coveredLines": 0,
+      "totalLines": 741
+    },
+    "lexical": {
+      "start": 11,
+      "full": 6,
+      "tokens": 20492,
+      "total": 24,
+      "coveredLines": 262,
+      "totalLines": 741
+    },
+    "structural": {
+      "start": 13,
+      "full": 11,
+      "tokens": 20691,
+      "total": 24,
+      "coveredLines": 314,
+      "totalLines": 741
+    },
+    "graph": {
+      "start": 12,
+      "full": 11,
+      "tokens": 20631,
+      "total": 24,
+      "coveredLines": 314,
+      "totalLines": 741
+    }
+  },
+  "results": [
+    {
+      "id": "cancel-waiting",
+      "repo": "p-queue",
+      "variants": {
+        "ru": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 0,
+          "totalLines": 103,
+          "tokens": 501,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.add",
+              "first": 279,
+              "last": 327,
+              "key": "source/index.ts::PQueue.add@279",
+              "coverage": 0,
+              "lines": 49,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#tryToStartAnother",
+              "first": 138,
+              "last": 177,
+              "key": "source/index.ts::PQueue.#tryToStartAnother@138",
+              "coverage": 0,
+              "lines": 40,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.dequeue",
+              "first": 46,
+              "last": 49,
+              "key": "source/priority-queue.ts::PriorityQueue.dequeue@46",
+              "coverage": 0,
+              "lines": 4,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "test/test.ts",
+              "qualified": "test:should skip an aborted job",
+              "first": 1099,
+              "last": 1108,
+              "key": "test/test.ts::test:should skip an aborted job@1099",
+              "coverage": 0,
+              "lines": 10,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "lexical": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 46,
+          "totalLines": 103,
+          "tokens": 3293,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.add",
+              "first": 279,
+              "last": 327,
+              "key": "source/index.ts::PQueue.add@279",
+              "coverage": 36,
+              "lines": 49,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#tryToStartAnother",
+              "first": 138,
+              "last": 177,
+              "key": "source/index.ts::PQueue.#tryToStartAnother@138",
+              "coverage": 0,
+              "lines": 40,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.dequeue",
+              "first": 46,
+              "last": 49,
+              "key": "source/priority-queue.ts::PriorityQueue.dequeue@46",
+              "coverage": 0,
+              "lines": 4,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "test/test.ts",
+              "qualified": "test:should skip an aborted job",
+              "first": 1099,
+              "last": 1108,
+              "key": "test/test.ts::test:should skip an aborted job@1099",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "source/index.ts",
+              "first": 197,
+              "last": 232,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 57,
+              "last": 92,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "source/options.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 281,
+              "last": 316,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1093,
+              "last": 1128,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 393,
+              "last": 428,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 337,
+              "last": 372,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 1,
+              "last": 36,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            }
+          ]
+        },
+        "structural": {
+          "start": 2,
+          "full": 1,
+          "coveredLines": 50,
+          "totalLines": 103,
+          "tokens": 3467,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.add",
+              "first": 279,
+              "last": 327,
+              "key": "source/index.ts::PQueue.add@279",
+              "coverage": 40,
+              "lines": 49,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#tryToStartAnother",
+              "first": 138,
+              "last": 177,
+              "key": "source/index.ts::PQueue.#tryToStartAnother@138",
+              "coverage": 0,
+              "lines": 40,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.dequeue",
+              "first": 46,
+              "last": 49,
+              "key": "source/priority-queue.ts::PriorityQueue.dequeue@46",
+              "coverage": 0,
+              "lines": 4,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "test/test.ts",
+              "qualified": "test:should skip an aborted job",
+              "first": 1099,
+              "last": 1108,
+              "key": "test/test.ts::test:should skip an aborted job@1099",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "source/index.ts",
+              "first": 226,
+              "last": 232,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.#throwOnAbort",
+              "reason": "structural"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 79,
+              "last": 116,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "TaskOptions",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 279,
+              "last": 318,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.add",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1110,
+              "last": 1117,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should pass AbortSignal instance to job",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1119,
+              "last": 1136,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:aborting multiple jobs at the same time",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1099,
+              "last": 1108,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should skip an aborted job",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 398,
+              "last": 405,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onSizeLessThan",
+              "reason": "structural"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 17,
+              "last": 56,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "Options",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 817,
+              "last": 832,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:clear interval on pause",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 412,
+              "last": 419,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onIdle",
+              "reason": "structural"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 57,
+              "last": 63,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "Options",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 7,
+              "last": 9,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "Task",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 968,
+              "last": 970,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit add event when adding task",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1012,
+              "last": 1014,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit next event when completing task",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 342,
+              "last": 347,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.addAll",
+              "reason": "structural"
+            }
+          ]
+        },
+        "graph": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 59,
+          "totalLines": 103,
+          "tokens": 3424,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.add",
+              "first": 279,
+              "last": 327,
+              "key": "source/index.ts::PQueue.add@279",
+              "coverage": 49,
+              "lines": 49,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#tryToStartAnother",
+              "first": 138,
+              "last": 177,
+              "key": "source/index.ts::PQueue.#tryToStartAnother@138",
+              "coverage": 0,
+              "lines": 40,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.dequeue",
+              "first": 46,
+              "last": 49,
+              "key": "source/priority-queue.ts::PriorityQueue.dequeue@46",
+              "coverage": 0,
+              "lines": 4,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "test/test.ts",
+              "qualified": "test:should skip an aborted job",
+              "first": 1099,
+              "last": 1108,
+              "key": "test/test.ts::test:should skip an aborted job@1099",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "source/index.ts",
+              "first": 279,
+              "last": 318,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.add",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 226,
+              "last": 232,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.#throwOnAbort",
+              "reason": "graph"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 79,
+              "last": 116,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "TaskOptions",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1110,
+              "last": 1117,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should pass AbortSignal instance to job",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1119,
+              "last": 1136,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:aborting multiple jobs at the same time",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1099,
+              "last": 1108,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should skip an aborted job",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 7,
+              "last": 9,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "Task",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 398,
+              "last": 405,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onSizeLessThan",
+              "reason": "graph"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 17,
+              "last": 56,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "Options",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 817,
+              "last": 832,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:clear interval on pause",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 319,
+              "last": 327,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.add",
+              "reason": "graph"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 65,
+              "last": 77,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "QueueAddOptions",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 412,
+              "last": 419,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onIdle",
+              "reason": "graph"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 57,
+              "last": 63,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "Options",
+              "reason": "graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "reprioritize",
+      "repo": "p-queue",
+      "variants": {
+        "ru": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 0,
+          "totalLines": 53,
+          "tokens": 500,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.setPriority",
+              "first": 270,
+              "last": 272,
+              "key": "source/index.ts::PQueue.setPriority@270",
+              "coverage": 0,
+              "lines": 3,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.setPriority",
+              "first": 36,
+              "last": 44,
+              "key": "source/priority-queue.ts::PriorityQueue.setPriority@36",
+              "coverage": 0,
+              "lines": 9,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.enqueue",
+              "first": 12,
+              "last": 34,
+              "key": "source/priority-queue.ts::PriorityQueue.enqueue@12",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/lower-bound.ts",
+              "qualified": "lowerBound",
+              "first": 3,
+              "last": 20,
+              "key": "source/lower-bound.ts::lowerBound@3",
+              "coverage": 0,
+              "lines": 18,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "lexical": {
+          "start": 3,
+          "full": 2,
+          "coveredLines": 27,
+          "totalLines": 53,
+          "tokens": 3455,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.setPriority",
+              "first": 270,
+              "last": 272,
+              "key": "source/index.ts::PQueue.setPriority@270",
+              "coverage": 3,
+              "lines": 3,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.setPriority",
+              "first": 36,
+              "last": 44,
+              "key": "source/priority-queue.ts::PriorityQueue.setPriority@36",
+              "coverage": 1,
+              "lines": 9,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.enqueue",
+              "first": 12,
+              "last": 34,
+              "key": "source/priority-queue.ts::PriorityQueue.enqueue@12",
+              "coverage": 23,
+              "lines": 23,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/lower-bound.ts",
+              "qualified": "lowerBound",
+              "first": 3,
+              "last": 20,
+              "key": "source/lower-bound.ts::lowerBound@3",
+              "coverage": 0,
+              "lines": 18,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "source/options.ts",
+              "first": 57,
+              "last": 92,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "source/options.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 253,
+              "last": 288,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 1,
+              "last": 36,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 57,
+              "last": 92,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 309,
+              "last": 344,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 505,
+              "last": 540,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 1,
+              "last": 36,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "source/priority-queue.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/queue.ts",
+              "first": 1,
+              "last": 10,
+              "sha256": "eb1b7a853b05393edeb5e2ffd6be0610590677d3dc6f0c7edabc782d3bd61964",
+              "symbol": "source/queue.ts",
+              "reason": "lexical"
+            }
+          ]
+        },
+        "structural": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 9,
+          "totalLines": 53,
+          "tokens": 3427,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.setPriority",
+              "first": 270,
+              "last": 272,
+              "key": "source/index.ts::PQueue.setPriority@270",
+              "coverage": 0,
+              "lines": 3,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.setPriority",
+              "first": 36,
+              "last": 44,
+              "key": "source/priority-queue.ts::PriorityQueue.setPriority@36",
+              "coverage": 9,
+              "lines": 9,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.enqueue",
+              "first": 12,
+              "last": 34,
+              "key": "source/priority-queue.ts::PriorityQueue.enqueue@12",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/lower-bound.ts",
+              "qualified": "lowerBound",
+              "first": 3,
+              "last": 20,
+              "key": "source/lower-bound.ts::lowerBound@3",
+              "coverage": 0,
+              "lines": 18,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "source/options.ts",
+              "first": 65,
+              "last": 77,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "QueueAddOptions",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 72,
+              "last": 93,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.add() - update concurrency",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 7,
+              "last": 9,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "Task",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 968,
+              "last": 970,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit add event when adding task",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1012,
+              "last": 1014,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit next event when completing task",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 513,
+              "last": 532,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.add() - handle task promise failure",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 342,
+              "last": 347,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.addAll",
+              "reason": "structural"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 79,
+              "last": 116,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "TaskOptions",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 928,
+              "last": 967,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit add event when adding task",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 972,
+              "last": 1011,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit next event when completing task",
+              "reason": "structural"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 5,
+              "last": 7,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueueOptions",
+              "reason": "structural"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 9,
+              "last": 9,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueue",
+              "reason": "structural"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 57,
+              "last": 59,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueue.size",
+              "reason": "structural"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 46,
+              "last": 49,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueue.dequeue",
+              "reason": "structural"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 51,
+              "last": 55,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueue.filter",
+              "reason": "structural"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 36,
+              "last": 44,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueue.setPriority",
+              "reason": "structural"
+            }
+          ]
+        },
+        "graph": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 0,
+          "totalLines": 53,
+          "tokens": 3412,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.setPriority",
+              "first": 270,
+              "last": 272,
+              "key": "source/index.ts::PQueue.setPriority@270",
+              "coverage": 0,
+              "lines": 3,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.setPriority",
+              "first": 36,
+              "last": 44,
+              "key": "source/priority-queue.ts::PriorityQueue.setPriority@36",
+              "coverage": 0,
+              "lines": 9,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.enqueue",
+              "first": 12,
+              "last": 34,
+              "key": "source/priority-queue.ts::PriorityQueue.enqueue@12",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/lower-bound.ts",
+              "qualified": "lowerBound",
+              "first": 3,
+              "last": 20,
+              "key": "source/lower-bound.ts::lowerBound@3",
+              "coverage": 0,
+              "lines": 18,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "source/options.ts",
+              "first": 65,
+              "last": 77,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "QueueAddOptions",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 16,
+              "last": 16,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 7,
+              "last": 9,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "Task",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 279,
+              "last": 318,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.add",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 72,
+              "last": 93,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.add() - update concurrency",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 319,
+              "last": 327,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.add",
+              "reason": "graph"
+            },
+            {
+              "path": "source/options.ts",
+              "first": 79,
+              "last": 116,
+              "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+              "symbol": "TaskOptions",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 968,
+              "last": 970,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit add event when adding task",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 342,
+              "last": 347,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.addAll",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1012,
+              "last": 1014,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit next event when completing task",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 513,
+              "last": 532,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.add() - handle task promise failure",
+              "reason": "graph"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 5,
+              "last": 7,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueueOptions",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 456,
+              "last": 458,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.pending",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 928,
+              "last": 967,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit add event when adding task",
+              "reason": "graph"
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "first": 9,
+              "last": 9,
+              "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+              "symbol": "PriorityQueue",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 439,
+              "last": 441,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.size",
+              "reason": "graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "queue-lifecycle",
+      "repo": "p-queue",
+      "variants": {
+        "ru": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 0,
+          "totalLines": 38,
+          "tokens": 501,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onIdle",
+              "first": 412,
+              "last": 419,
+              "key": "source/index.ts::PQueue.onIdle@412",
+              "coverage": 0,
+              "lines": 8,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onEmpty",
+              "first": 382,
+              "last": 389,
+              "key": "source/index.ts::PQueue.onEmpty@382",
+              "coverage": 0,
+              "lines": 8,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onSizeLessThan",
+              "first": 398,
+              "last": 405,
+              "key": "source/index.ts::PQueue.onSizeLessThan@398",
+              "coverage": 0,
+              "lines": 8,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#onEvent",
+              "first": 421,
+              "last": 434,
+              "key": "source/index.ts::PQueue.#onEvent@421",
+              "coverage": 0,
+              "lines": 14,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "lexical": {
+          "start": 3,
+          "full": 2,
+          "coveredLines": 24,
+          "totalLines": 38,
+          "tokens": 3457,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onIdle",
+              "first": 412,
+              "last": 419,
+              "key": "source/index.ts::PQueue.onIdle@412",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onEmpty",
+              "first": 382,
+              "last": 389,
+              "key": "source/index.ts::PQueue.onEmpty@382",
+              "coverage": 0,
+              "lines": 8,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onSizeLessThan",
+              "first": 398,
+              "last": 405,
+              "key": "source/index.ts::PQueue.onSizeLessThan@398",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#onEvent",
+              "first": 421,
+              "last": 434,
+              "key": "source/index.ts::PQueue.#onEvent@421",
+              "coverage": 8,
+              "lines": 14,
+              "start": true,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "test/test.ts",
+              "first": 1037,
+              "last": 1072,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 393,
+              "last": 428,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 197,
+              "last": 232,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 981,
+              "last": 1016,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1093,
+              "last": 1128,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 141,
+              "last": 176,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "source/index.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 869,
+              "last": 904,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 533,
+              "last": 568,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test/test.ts",
+              "reason": "lexical"
+            }
+          ]
+        },
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 24,
+          "totalLines": 38,
+          "tokens": 3482,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onIdle",
+              "first": 412,
+              "last": 419,
+              "key": "source/index.ts::PQueue.onIdle@412",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onEmpty",
+              "first": 382,
+              "last": 389,
+              "key": "source/index.ts::PQueue.onEmpty@382",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onSizeLessThan",
+              "first": 398,
+              "last": 405,
+              "key": "source/index.ts::PQueue.onSizeLessThan@398",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#onEvent",
+              "first": 421,
+              "last": 434,
+              "key": "source/index.ts::PQueue.#onEvent@421",
+              "coverage": 0,
+              "lines": 14,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "test/test.ts",
+              "first": 1056,
+              "last": 1071,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit completed / error events",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1016,
+              "last": 1055,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit completed / error events",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 551,
+              "last": 577,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should resolve empty when size is zero",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 185,
+              "last": 205,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.onEmpty()",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 896,
+              "last": 926,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit empty event when empty",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 255,
+              "last": 262,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.onIdle() - no pending",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 11,
+              "last": 11,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "EventName",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 382,
+              "last": 389,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onEmpty",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 857,
+              "last": 894,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit idle event when idle",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 207,
+              "last": 227,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.onIdle()",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 412,
+              "last": 419,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onIdle",
+              "reason": "structural"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 398,
+              "last": 405,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onSizeLessThan",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 425,
+              "last": 436,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.start() - return this",
+              "reason": "structural"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 495,
+              "last": 495,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "queue",
+              "reason": "structural"
+            }
+          ]
+        },
+        "graph": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 24,
+          "totalLines": 38,
+          "tokens": 3476,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onIdle",
+              "first": 412,
+              "last": 419,
+              "key": "source/index.ts::PQueue.onIdle@412",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onEmpty",
+              "first": 382,
+              "last": 389,
+              "key": "source/index.ts::PQueue.onEmpty@382",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onSizeLessThan",
+              "first": 398,
+              "last": 405,
+              "key": "source/index.ts::PQueue.onSizeLessThan@398",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#onEvent",
+              "first": 421,
+              "last": 434,
+              "key": "source/index.ts::PQueue.#onEvent@421",
+              "coverage": 0,
+              "lines": 14,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "test/test.ts",
+              "first": 1056,
+              "last": 1071,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit completed / error events",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 551,
+              "last": 577,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should resolve empty when size is zero",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 439,
+              "last": 441,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.size",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 16,
+              "last": 16,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 1016,
+              "last": 1055,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit completed / error events",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 456,
+              "last": 458,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.pending",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 185,
+              "last": 205,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.onEmpty()",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 382,
+              "last": 389,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onEmpty",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 412,
+              "last": 419,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onIdle",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 279,
+              "last": 318,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.add",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 896,
+              "last": 926,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:should emit empty event when empty",
+              "reason": "graph"
+            },
+            {
+              "path": "test/test.ts",
+              "first": 255,
+              "last": 262,
+              "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+              "symbol": "test:.onIdle() - no pending",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 319,
+              "last": 327,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.add",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 11,
+              "last": 11,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "EventName",
+              "reason": "graph"
+            },
+            {
+              "path": "source/index.ts",
+              "first": 398,
+              "last": 405,
+              "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+              "symbol": "PQueue.onSizeLessThan",
+              "reason": "graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "options",
+      "repo": "click",
+      "variants": {
+        "ru": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 0,
+          "totalLines": 122,
+          "tokens": 1208,
+          "hits": [
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._process_opts",
+              "first": 499,
+              "last": 529,
+              "key": "click.parser.OptionParser._process_opts",
+              "coverage": 0,
+              "lines": 31,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_long_opt",
+              "first": 391,
+              "last": 419,
+              "key": "click.parser.OptionParser._match_long_opt",
+              "coverage": 0,
+              "lines": 29,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_short_opt",
+              "first": 421,
+              "last": 459,
+              "key": "click.parser.OptionParser._match_short_opt",
+              "coverage": 0,
+              "lines": 39,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.parse_args",
+              "first": 1399,
+              "last": 1421,
+              "key": "click.core.Command.parse_args",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "lexical": {
+          "start": 1,
+          "full": 0,
+          "coveredLines": 60,
+          "totalLines": 122,
+          "tokens": 3404,
+          "hits": [
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._process_opts",
+              "first": 499,
+              "last": 529,
+              "key": "click.parser.OptionParser._process_opts",
+              "coverage": 25,
+              "lines": 31,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_long_opt",
+              "first": 391,
+              "last": 419,
+              "key": "click.parser.OptionParser._match_long_opt",
+              "coverage": 27,
+              "lines": 29,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_short_opt",
+              "first": 421,
+              "last": 459,
+              "key": "click.parser.OptionParser._match_short_opt",
+              "coverage": 8,
+              "lines": 39,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.parse_args",
+              "first": 1399,
+              "last": 1421,
+              "key": "click.core.Command.parse_args",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/parser.py",
+              "first": 505,
+              "last": 530,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "src/click/parser.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "src/click/parser.py",
+              "first": 309,
+              "last": 344,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "src/click/parser.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "src/click/parser.py",
+              "first": 393,
+              "last": 428,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "src/click/parser.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_commands.py",
+              "first": 57,
+              "last": 92,
+              "sha256": "3824e14271f6ea6e15409e6c8a66ca71f99681acf7fd8adc736f614a05705166",
+              "symbol": "tests/test_commands.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "src/click/parser.py",
+              "first": 253,
+              "last": 288,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "src/click/parser.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_arguments.py",
+              "first": 393,
+              "last": 404,
+              "sha256": "36a87e185e08b52cec3fbe701d132194413d9b400fbcc9615a83272803585c94",
+              "symbol": "tests/test_arguments.py",
+              "reason": "lexical"
+            }
+          ]
+        },
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 99,
+          "totalLines": 122,
+          "tokens": 3452,
+          "hits": [
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._process_opts",
+              "first": 499,
+              "last": 529,
+              "key": "click.parser.OptionParser._process_opts",
+              "coverage": 31,
+              "lines": 31,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_long_opt",
+              "first": 391,
+              "last": 419,
+              "key": "click.parser.OptionParser._match_long_opt",
+              "coverage": 29,
+              "lines": 29,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_short_opt",
+              "first": 421,
+              "last": 459,
+              "key": "click.parser.OptionParser._match_short_opt",
+              "coverage": 39,
+              "lines": 39,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.parse_args",
+              "first": 1399,
+              "last": 1421,
+              "key": "click.core.Command.parse_args",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/parser.py",
+              "first": 499,
+              "last": 529,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "OptionParser._process_opts",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/parser.py",
+              "first": 421,
+              "last": 459,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "OptionParser._match_short_opt",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_commands.py",
+              "first": 79,
+              "last": 82,
+              "sha256": "3824e14271f6ea6e15409e6c8a66ca71f99681acf7fd8adc736f614a05705166",
+              "symbol": "test_auto_shorthelp.long",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/parser.py",
+              "first": 391,
+              "last": 419,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "OptionParser._match_long_opt",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/core.py",
+              "first": 1328,
+              "last": 1342,
+              "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+              "symbol": "Command.get_short_help_str",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/core.py",
+              "first": 3018,
+              "last": 3033,
+              "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+              "symbol": "Argument._parse_decls",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_options.py",
+              "first": 260,
+              "last": 265,
+              "sha256": "d4c5f0ffd3606fcf9c9e07846b6332a174a5df7a16ec147074b7185f8aa06667",
+              "symbol": "test_parse_multiple_default_composite_type.cmd",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/core.py",
+              "first": 2682,
+              "last": 2693,
+              "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+              "symbol": "Option._parse_decls",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_options.py",
+              "first": 26,
+              "last": 33,
+              "sha256": "d4c5f0ffd3606fcf9c9e07846b6332a174a5df7a16ec147074b7185f8aa06667",
+              "symbol": "test_invalid_option",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_commands.py",
+              "first": 71,
+              "last": 73,
+              "sha256": "3824e14271f6ea6e15409e6c8a66ca71f99681acf7fd8adc736f614a05705166",
+              "symbol": "test_auto_shorthelp.short",
+              "reason": "structural"
+            }
+          ]
+        },
+        "graph": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 99,
+          "totalLines": 122,
+          "tokens": 3439,
+          "hits": [
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._process_opts",
+              "first": 499,
+              "last": 529,
+              "key": "click.parser.OptionParser._process_opts",
+              "coverage": 31,
+              "lines": 31,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_long_opt",
+              "first": 391,
+              "last": 419,
+              "key": "click.parser.OptionParser._match_long_opt",
+              "coverage": 29,
+              "lines": 29,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_short_opt",
+              "first": 421,
+              "last": 459,
+              "key": "click.parser.OptionParser._match_short_opt",
+              "coverage": 39,
+              "lines": 39,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.parse_args",
+              "first": 1399,
+              "last": 1421,
+              "key": "click.core.Command.parse_args",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/parser.py",
+              "first": 499,
+              "last": 529,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "OptionParser._process_opts",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/parser.py",
+              "first": 421,
+              "last": 459,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "OptionParser._match_short_opt",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/parser.py",
+              "first": 391,
+              "last": 419,
+              "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+              "symbol": "OptionParser._match_long_opt",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_commands.py",
+              "first": 79,
+              "last": 82,
+              "sha256": "3824e14271f6ea6e15409e6c8a66ca71f99681acf7fd8adc736f614a05705166",
+              "symbol": "test_auto_shorthelp.long",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/core.py",
+              "first": 1328,
+              "last": 1342,
+              "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+              "symbol": "Command.get_short_help_str",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/core.py",
+              "first": 3018,
+              "last": 3033,
+              "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+              "symbol": "Argument._parse_decls",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/utils.py",
+              "first": 56,
+              "last": 95,
+              "sha256": "d78efa51db94358e9478f194e26d7cbb35472edd6c28cd8f3f7c96b1085b22d3",
+              "symbol": "make_default_short_help",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_options.py",
+              "first": 260,
+              "last": 265,
+              "sha256": "d4c5f0ffd3606fcf9c9e07846b6332a174a5df7a16ec147074b7185f8aa06667",
+              "symbol": "test_parse_multiple_default_composite_type.cmd",
+              "reason": "graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "completion",
+      "repo": "click",
+      "variants": {
+        "ru": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 0,
+          "totalLines": 147,
+          "tokens": 1214,
+          "hits": [
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "ShellComplete.get_completions",
+              "first": 263,
+              "last": 275,
+              "key": "click.shell_completion.ShellComplete.get_completions",
+              "coverage": 0,
+              "lines": 13,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_context",
+              "first": 495,
+              "last": 549,
+              "key": "click.shell_completion._resolve_context",
+              "coverage": 0,
+              "lines": 55,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_incomplete",
+              "first": 552,
+              "last": 596,
+              "key": "click.shell_completion._resolve_incomplete",
+              "coverage": 0,
+              "lines": 45,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.shell_complete",
+              "first": 1436,
+              "last": 1469,
+              "key": "click.core.Command.shell_complete",
+              "coverage": 0,
+              "lines": 34,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "lexical": {
+          "start": 2,
+          "full": 1,
+          "coveredLines": 67,
+          "totalLines": 147,
+          "tokens": 3406,
+          "hits": [
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "ShellComplete.get_completions",
+              "first": 263,
+              "last": 275,
+              "key": "click.shell_completion.ShellComplete.get_completions",
+              "coverage": 13,
+              "lines": 13,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_context",
+              "first": 495,
+              "last": 549,
+              "key": "click.shell_completion._resolve_context",
+              "coverage": 18,
+              "lines": 55,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_incomplete",
+              "first": 552,
+              "last": 596,
+              "key": "click.shell_completion._resolve_incomplete",
+              "coverage": 36,
+              "lines": 45,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.shell_complete",
+              "first": 1436,
+              "last": 1469,
+              "key": "click.core.Command.shell_complete",
+              "coverage": 0,
+              "lines": 34,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 561,
+              "last": 596,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "src/click/shell_completion.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 477,
+              "last": 512,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "src/click/shell_completion.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 1,
+              "last": 36,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "tests/test_shell_completion.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 253,
+              "last": 288,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "src/click/shell_completion.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 169,
+              "last": 204,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "tests/test_shell_completion.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_arguments.py",
+              "first": 393,
+              "last": 404,
+              "sha256": "36a87e185e08b52cec3fbe701d132194413d9b400fbcc9615a83272803585c94",
+              "symbol": "tests/test_arguments.py",
+              "reason": "lexical"
+            }
+          ]
+        },
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 92,
+          "totalLines": 147,
+          "tokens": 3436,
+          "hits": [
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "ShellComplete.get_completions",
+              "first": 263,
+              "last": 275,
+              "key": "click.shell_completion.ShellComplete.get_completions",
+              "coverage": 13,
+              "lines": 13,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_context",
+              "first": 495,
+              "last": 549,
+              "key": "click.shell_completion._resolve_context",
+              "coverage": 0,
+              "lines": 55,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_incomplete",
+              "first": 552,
+              "last": 596,
+              "key": "click.shell_completion._resolve_incomplete",
+              "coverage": 45,
+              "lines": 45,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.shell_complete",
+              "first": 1436,
+              "last": 1469,
+              "key": "click.core.Command.shell_complete",
+              "coverage": 34,
+              "lines": 34,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 592,
+              "last": 596,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_resolve_incomplete",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 190,
+              "last": 191,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "test_option_custom.custom",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 471,
+              "last": 492,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_is_incomplete_option",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 327,
+              "last": 328,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "test_context_settings.complete",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 263,
+              "last": 275,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "ShellComplete.get_completions",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/core.py",
+              "first": 1436,
+              "last": 1469,
+              "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+              "symbol": "Command.shell_complete",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 552,
+              "last": 591,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_resolve_incomplete",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/types.py",
+              "first": 743,
+              "last": 757,
+              "sha256": "4d9bf3de12af073b5ff87a5ad9e9ce98fe1ece748f2f38a38e28396ffd173311",
+              "symbol": "File.shell_complete",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/types.py",
+              "first": 309,
+              "last": 330,
+              "sha256": "4d9bf3de12af073b5ff87a5ad9e9ce98fe1ece748f2f38a38e28396ffd173311",
+              "symbol": "Choice.shell_complete",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 21,
+              "last": 22,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "_get_words",
+              "reason": "structural"
+            }
+          ]
+        },
+        "graph": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 92,
+          "totalLines": 147,
+          "tokens": 3464,
+          "hits": [
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "ShellComplete.get_completions",
+              "first": 263,
+              "last": 275,
+              "key": "click.shell_completion.ShellComplete.get_completions",
+              "coverage": 13,
+              "lines": 13,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_context",
+              "first": 495,
+              "last": 549,
+              "key": "click.shell_completion._resolve_context",
+              "coverage": 0,
+              "lines": 55,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_incomplete",
+              "first": 552,
+              "last": 596,
+              "key": "click.shell_completion._resolve_incomplete",
+              "coverage": 45,
+              "lines": 45,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.shell_complete",
+              "first": 1436,
+              "last": 1469,
+              "key": "click.core.Command.shell_complete",
+              "coverage": 34,
+              "lines": 34,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 592,
+              "last": 596,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_resolve_incomplete",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 471,
+              "last": 492,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_is_incomplete_option",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 263,
+              "last": 275,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "ShellComplete.get_completions",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 190,
+              "last": 191,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "test_option_custom.custom",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 552,
+              "last": 591,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_resolve_incomplete",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 327,
+              "last": 328,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "test_context_settings.complete",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/core.py",
+              "first": 1436,
+              "last": 1469,
+              "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+              "symbol": "Command.shell_complete",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 437,
+              "last": 459,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_is_incomplete_argument",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "first": 462,
+              "last": 468,
+              "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+              "symbol": "_start_of_option",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 21,
+              "last": 22,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "_get_words",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_shell_completion.py",
+              "first": 16,
+              "last": 18,
+              "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+              "symbol": "_get_completions",
+              "reason": "graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cli-test",
+      "repo": "click",
+      "variants": {
+        "ru": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 0,
+          "totalLines": 278,
+          "tokens": 1213,
+          "hits": [
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.invoke",
+              "first": 349,
+              "last": 448,
+              "key": "click.testing.CliRunner.invoke",
+              "coverage": 0,
+              "lines": 100,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolation",
+              "first": 206,
+              "last": 347,
+              "key": "click.testing.CliRunner.isolation",
+              "coverage": 0,
+              "lines": 142,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolated_filesystem",
+              "first": 450,
+              "last": 479,
+              "key": "click.testing.CliRunner.isolated_filesystem",
+              "coverage": 0,
+              "lines": 30,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "Result.stdout",
+              "first": 138,
+              "last": 143,
+              "key": "click.testing.Result.stdout",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "lexical": {
+          "start": 1,
+          "full": 0,
+          "coveredLines": 38,
+          "totalLines": 278,
+          "tokens": 3477,
+          "hits": [
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.invoke",
+              "first": 349,
+              "last": 448,
+              "key": "click.testing.CliRunner.invoke",
+              "coverage": 24,
+              "lines": 100,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolation",
+              "first": 206,
+              "last": 347,
+              "key": "click.testing.CliRunner.isolation",
+              "coverage": 11,
+              "lines": 142,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolated_filesystem",
+              "first": 450,
+              "last": 479,
+              "key": "click.testing.CliRunner.isolated_filesystem",
+              "coverage": 0,
+              "lines": 30,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "Result.stdout",
+              "first": 138,
+              "last": 143,
+              "key": "click.testing.Result.stdout",
+              "coverage": 3,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/testing.py",
+              "first": 337,
+              "last": 372,
+              "sha256": "d50778912e5bb9c9f586c34846bc9dd16b5332e0a9900f7782b916c53f0f3ac5",
+              "symbol": "src/click/testing.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 365,
+              "last": 400,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "tests/test_testing.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "src/click/testing.py",
+              "first": 141,
+              "last": 176,
+              "sha256": "d50778912e5bb9c9f586c34846bc9dd16b5332e0a9900f7782b916c53f0f3ac5",
+              "symbol": "src/click/testing.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 113,
+              "last": 148,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "tests/test_testing.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 29,
+              "last": 64,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "tests/test_testing.py",
+              "reason": "lexical"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 197,
+              "last": 232,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "tests/test_testing.py",
+              "reason": "lexical"
+            }
+          ]
+        },
+        "structural": {
+          "start": 1,
+          "full": 0,
+          "coveredLines": 40,
+          "totalLines": 278,
+          "tokens": 3427,
+          "hits": [
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.invoke",
+              "first": 349,
+              "last": 448,
+              "key": "click.testing.CliRunner.invoke",
+              "coverage": 40,
+              "lines": 100,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolation",
+              "first": 206,
+              "last": 347,
+              "key": "click.testing.CliRunner.isolation",
+              "coverage": 0,
+              "lines": 142,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolated_filesystem",
+              "first": 450,
+              "last": 479,
+              "key": "click.testing.CliRunner.isolated_filesystem",
+              "coverage": 0,
+              "lines": 30,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "Result.stdout",
+              "first": 138,
+              "last": 143,
+              "key": "click.testing.Result.stdout",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "tests/test_testing.py",
+              "first": 133,
+              "last": 160,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_getchar",
+              "reason": "structural"
+            },
+            {
+              "path": "src/click/testing.py",
+              "first": 349,
+              "last": 388,
+              "sha256": "d50778912e5bb9c9f586c34846bc9dd16b5332e0a9900f7782b916c53f0f3ac5",
+              "symbol": "CliRunner.invoke",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_arguments.py",
+              "first": 104,
+              "last": 124,
+              "sha256": "36a87e185e08b52cec3fbe701d132194413d9b400fbcc9615a83272803585c94",
+              "symbol": "test_file_args",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 111,
+              "last": 130,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_prompts",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 48,
+              "last": 85,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_echo_stdin_prompts",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 88,
+              "last": 108,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_runner_with_stream",
+              "reason": "structural"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 12,
+              "last": 27,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_runner",
+              "reason": "structural"
+            }
+          ]
+        },
+        "graph": {
+          "start": 1,
+          "full": 0,
+          "coveredLines": 40,
+          "totalLines": 278,
+          "tokens": 3416,
+          "hits": [
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.invoke",
+              "first": 349,
+              "last": 448,
+              "key": "click.testing.CliRunner.invoke",
+              "coverage": 40,
+              "lines": 100,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolation",
+              "first": 206,
+              "last": 347,
+              "key": "click.testing.CliRunner.isolation",
+              "coverage": 0,
+              "lines": 142,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolated_filesystem",
+              "first": 450,
+              "last": 479,
+              "key": "click.testing.CliRunner.isolated_filesystem",
+              "coverage": 0,
+              "lines": 30,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "Result.stdout",
+              "first": 138,
+              "last": 143,
+              "key": "click.testing.Result.stdout",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/click/testing.py",
+              "first": 159,
+              "last": 159,
+              "sha256": "d50778912e5bb9c9f586c34846bc9dd16b5332e0a9900f7782b916c53f0f3ac5",
+              "symbol": "CliRunner",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 133,
+              "last": 160,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_getchar",
+              "reason": "graph"
+            },
+            {
+              "path": "src/click/testing.py",
+              "first": 349,
+              "last": 388,
+              "sha256": "d50778912e5bb9c9f586c34846bc9dd16b5332e0a9900f7782b916c53f0f3ac5",
+              "symbol": "CliRunner.invoke",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_arguments.py",
+              "first": 104,
+              "last": 124,
+              "sha256": "36a87e185e08b52cec3fbe701d132194413d9b400fbcc9615a83272803585c94",
+              "symbol": "test_file_args",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 111,
+              "last": 130,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_prompts",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 48,
+              "last": 85,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_echo_stdin_prompts",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 88,
+              "last": 108,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_runner_with_stream",
+              "reason": "graph"
+            },
+            {
+              "path": "tests/test_testing.py",
+              "first": 396,
+              "last": 400,
+              "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+              "symbol": "test_isolated_runner",
+              "reason": "graph"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "corpora": {
+    "p-queue": {
+      "files": 6,
+      "entries": 102,
+      "links": 262,
+      "fileHashes": [
+        {
+          "path": "source/index.ts",
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "oid": "9a16cdba9285e4f8b05c706e963af67b259fdb59"
+        },
+        {
+          "path": "source/lower-bound.ts",
+          "sha256": "f5da31a5384648467beab7deba908b0c729c875823f7e6e578543837306a1f0b",
+          "oid": "5f0c927f88685a665d1acc1106f991827683f654"
+        },
+        {
+          "path": "source/options.ts",
+          "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+          "oid": "c1ae5a915dc2e8fc70beb2ac16aa78d3c6a5824d"
+        },
+        {
+          "path": "source/priority-queue.ts",
+          "sha256": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+          "oid": "944514a387014b31e9688a262c3edae4e194da13"
+        },
+        {
+          "path": "source/queue.ts",
+          "sha256": "eb1b7a853b05393edeb5e2ffd6be0610590677d3dc6f0c7edabc782d3bd61964",
+          "oid": "459d29beaf9d1072abda4977b44899b6c083e1cd"
+        },
+        {
+          "path": "test/test.ts",
+          "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+          "oid": "748ee2990ef5708d06db4fb6a89e166d259261cf"
+        }
+      ]
+    },
+    "click": {
+      "files": 15,
+      "entries": 779,
+      "links": 395,
+      "fileHashes": [
+        {
+          "path": "src/click/core.py",
+          "sha256": "8faa045ad1a01a76bc25aac3e96c615e6367c4b9df463c178256c173ef23afb5",
+          "oid": "cc65e896bf2d754d74b54a84ac501b80127f83ca"
+        },
+        {
+          "path": "src/click/decorators.py",
+          "sha256": "f9995b198815fa823c8ebfe81f8469b8bd4f152fb94267ae100b0b0c0620c6dc",
+          "oid": "d9bba9502ca353bca5136f43c92436ff584f06e1"
+        },
+        {
+          "path": "src/click/exceptions.py",
+          "sha256": "7f244e3bee3b1d61438eddaaba9a3b037277d9596933ea2f2677e8c2ef762b7b",
+          "oid": "fe68a3613f74e5e82da4e3eedc7d9451977838dd"
+        },
+        {
+          "path": "src/click/globals.py",
+          "sha256": "4cffaa33cf124f373b7f5dbb877e530ffbfddb41607ce0f6130cea034a04f175",
+          "oid": "480058f10dd6a8205d1bff0b94de7ae347a7629a"
+        },
+        {
+          "path": "src/click/parser.py",
+          "sha256": "2cac98404f592e3e4a8080d792b7131d045722081fa22bd7d78fd45489f9e980",
+          "oid": "5fa7adfac842bfa5689fd1a41ae4017be1ebff6f"
+        },
+        {
+          "path": "src/click/shell_completion.py",
+          "sha256": "4f2dd533fb6cd2c4218fabbb7854e22f01cfa1381c5d31840148363a92ea60ac",
+          "oid": "dc9e00b9b0c6f4903b674f03343e887bd490b081"
+        },
+        {
+          "path": "src/click/termui.py",
+          "sha256": "1fb43c16998f7a5849da8bce85f09186332d0a93728c55ebc8030b64e0eab1d7",
+          "oid": "db7a4b286174fdf26f3251631a2066eda2fa5bea"
+        },
+        {
+          "path": "src/click/testing.py",
+          "sha256": "d50778912e5bb9c9f586c34846bc9dd16b5332e0a9900f7782b916c53f0f3ac5",
+          "oid": "e0df0d2a657fe19523957b85964b9956e5c78a30"
+        },
+        {
+          "path": "src/click/types.py",
+          "sha256": "4d9bf3de12af073b5ff87a5ad9e9ce98fe1ece748f2f38a38e28396ffd173311",
+          "oid": "2b1d1797f2e115e9bc976bcaf7d8e1884a91e91c"
+        },
+        {
+          "path": "src/click/utils.py",
+          "sha256": "d78efa51db94358e9478f194e26d7cbb35472edd6c28cd8f3f7c96b1085b22d3",
+          "oid": "d536434f0bd00cd6fd910c506f5b85a8e485b964"
+        },
+        {
+          "path": "tests/test_arguments.py",
+          "sha256": "36a87e185e08b52cec3fbe701d132194413d9b400fbcc9615a83272803585c94",
+          "oid": "7f6629fbae38ad31e6f3b45b3433bc3dc49cc7ae"
+        },
+        {
+          "path": "tests/test_commands.py",
+          "sha256": "3824e14271f6ea6e15409e6c8a66ca71f99681acf7fd8adc736f614a05705166",
+          "oid": "ed9d96f3c5178d1f43bcadd8db89d3f3a3fd3f8b"
+        },
+        {
+          "path": "tests/test_options.py",
+          "sha256": "d4c5f0ffd3606fcf9c9e07846b6332a174a5df7a16ec147074b7185f8aa06667",
+          "oid": "91249b234f33718c985f4a75c582fb1988b4ad3e"
+        },
+        {
+          "path": "tests/test_shell_completion.py",
+          "sha256": "8c958cdf809a21e263e50c07d4917e0db8f556a5b832436d6f5e7d5b74b5eb45",
+          "oid": "3e7a2bd7fd1da8094046a131f07f53ed5939d6a0"
+        },
+        {
+          "path": "tests/test_testing.py",
+          "sha256": "a38b9e29bf97760bc95ae8c812698040f2fb0de15bf7fc1f330e28e1cd5201f4",
+          "oid": "9f294b3a133f81a02ffa3c6e092be5066bed2a12"
+        }
+      ]
+    }
+  }
+}

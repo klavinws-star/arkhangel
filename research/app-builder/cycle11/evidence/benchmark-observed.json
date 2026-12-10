@@ -1,0 +1,234 @@
+{
+  "planSha256": "98b2449501c34858809af01b71217d5adea372f81fe4b5edffc270b256e48e4c",
+  "oracleSha256": "2ef13244e7e770ae375d41170ee3671299b8dc77705b3d3f9559be4c5118c1a0",
+  "baselineSha256": "392f8ec7245972427ca56769c2400014d7b2602ded0e85506be0a1771dbff1cf",
+  "source": "70dd11f35ae1853f002e017f3ed06a2497715d99",
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "guidanceHashes": {
+    "baseline": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v090": "25300a3ab7873d1cfa11c8e796381ba6bff93bd452142fc82e2df78732e414b3",
+    "v010": "aefd4e15a55dbc034506504cde67e8e700093671dc5f9218d0f2995ef633b4dd",
+    "v011": "2cb96d516b55af0cbd26a1e88cbfcadbbb8021b9e33b67f0866238b18dbc054c",
+    "v011-lexical": "2cb96d516b55af0cbd26a1e88cbfcadbbb8021b9e33b67f0866238b18dbc054c"
+  },
+  "packetInfo": {
+    "lexical": {
+      "sha256": "612175c8dd2ad97ae9ba5fa32b318a701cfc47f485f127792a30eb102a6de7b9",
+      "tokens": 3432,
+      "excerpts": [
+        {
+          "path": "source/index.ts",
+          "first": 197,
+          "last": 232,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "source/index.ts",
+          "reason": "lexical"
+        },
+        {
+          "path": "source/options.ts",
+          "first": 57,
+          "last": 92,
+          "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+          "symbol": "source/options.ts",
+          "reason": "lexical"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 421,
+          "last": 456,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "source/index.ts",
+          "reason": "lexical"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 281,
+          "last": 316,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "source/index.ts",
+          "reason": "lexical"
+        },
+        {
+          "path": "test/test.ts",
+          "first": 1121,
+          "last": 1156,
+          "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+          "symbol": "test/test.ts",
+          "reason": "lexical"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 365,
+          "last": 400,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "source/index.ts",
+          "reason": "lexical"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 1,
+          "last": 36,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "source/index.ts",
+          "reason": "lexical"
+        },
+        {
+          "path": "source/queue.ts",
+          "first": 1,
+          "last": 10,
+          "sha256": "eb1b7a853b05393edeb5e2ffd6be0610590677d3dc6f0c7edabc782d3bd61964",
+          "symbol": "source/queue.ts",
+          "reason": "lexical"
+        }
+      ]
+    },
+    "graph": {
+      "sha256": "c2884feddec791b5b833b983438fd8b75c8aba75ce3b72f7c600c8237d060d2f",
+      "tokens": 3451,
+      "excerpts": [
+        {
+          "path": "source/index.ts",
+          "first": 279,
+          "last": 318,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "PQueue.add",
+          "reason": "graph"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 226,
+          "last": 232,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "PQueue.#throwOnAbort",
+          "reason": "graph"
+        },
+        {
+          "path": "source/options.ts",
+          "first": 79,
+          "last": 116,
+          "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+          "symbol": "TaskOptions",
+          "reason": "graph"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 421,
+          "last": 434,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "PQueue.#onEvent",
+          "reason": "graph"
+        },
+        {
+          "path": "test/test.ts",
+          "first": 1110,
+          "last": 1117,
+          "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+          "symbol": "test:should pass AbortSignal instance to job",
+          "reason": "graph"
+        },
+        {
+          "path": "test/test.ts",
+          "first": 1119,
+          "last": 1136,
+          "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+          "symbol": "test:aborting multiple jobs at the same time",
+          "reason": "graph"
+        },
+        {
+          "path": "test/test.ts",
+          "first": 1099,
+          "last": 1108,
+          "sha256": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3",
+          "symbol": "test:should skip an aborted job",
+          "reason": "graph"
+        },
+        {
+          "path": "source/options.ts",
+          "first": 65,
+          "last": 77,
+          "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+          "symbol": "QueueAddOptions",
+          "reason": "graph"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 398,
+          "last": 405,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "PQueue.onSizeLessThan",
+          "reason": "graph"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 7,
+          "last": 9,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "Task",
+          "reason": "graph"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 16,
+          "last": 16,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "PQueue",
+          "reason": "graph"
+        },
+        {
+          "path": "source/options.ts",
+          "first": 17,
+          "last": 56,
+          "sha256": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+          "symbol": "Options",
+          "reason": "graph"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 412,
+          "last": 419,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "PQueue.onIdle",
+          "reason": "graph"
+        },
+        {
+          "path": "source/index.ts",
+          "first": 319,
+          "last": 327,
+          "sha256": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+          "symbol": "PQueue.add",
+          "reason": "graph"
+        }
+      ]
+    }
+  },
+  "sourceHashes": {
+    "source/index.ts": "c7e5edff6c174375a438c4817b15df668314c53b42029f617148000e7d7e86df",
+    "source/lower-bound.ts": "f5da31a5384648467beab7deba908b0c729c875823f7e6e578543837306a1f0b",
+    "source/options.ts": "79b2a0bd51190a0d5f38bb10d63525f1772213aacf126e17726e3a3f5dad40c1",
+    "source/priority-queue.ts": "b9f49f9854c6a7356f8b24e4409bd9969ebd761bb8bf0391907ba93899b84228",
+    "source/queue.ts": "eb1b7a853b05393edeb5e2ffd6be0610590677d3dc6f0c7edabc782d3bd61964",
+    "test/test.ts": "ced9aad976a96c16d75a2e6ea7264052aae8b4ca28391353705552400fae3dc3"
+  },
+  "runs": [
+    {
+      "variant": "baseline",
+      "mode": "lexical",
+      "index": 1,
+      "freeMiB": 5644,
+      "elapsedMs": 4713,
+      "exitCode": 1,
+      "timedOut": false,
+      "rawHash": "bedca6ded3458df91bc8647847ef3dc27661c279a7141b774c5e227334df09a6",
+      "taskHash": "849835f855e3b646ef21cc7217e567fd671bc4630345fb964738a6d50b66a47a",
+      "packetHash": "612175c8dd2ad97ae9ba5fa32b318a701cfc47f485f127792a30eb102a6de7b9",
+      "guidanceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "promptHash": "aab26a780214df9b4aa781ce357192ef01fd337c850d124951c8ba8f16b66e1c",
+      "proxyPromptTokens": 3675,
+      "status": "unverified",
+      "reason": "Expected values to be strictly equal:\n\n1 !== 0\n"
+    }
+  ],
+  "stopReason": "unverified session; no retry",
+  "complete": false
+}
