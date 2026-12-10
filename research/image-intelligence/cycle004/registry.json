@@ -1,0 +1,40 @@
+{
+  "cycle": "004",
+  "status": "partial research checkpoint",
+  "newGenerations": 0,
+  "sourceBindingVerified": false,
+  "deterministicComposites": {
+    "count": 6,
+    "outsideExact": 6
+  },
+  "visualReview": "author only; river composites rejected; independent packet unscored",
+  "unitTests": {
+    "pass": 19,
+    "total": 19,
+    "environment": "session Python 3.13.5 Pillow 12.3.0 NumPy 2.3.5"
+  },
+  "cliTests": {
+    "pass": 3,
+    "total": 3
+  },
+  "previousRectTests": "6/6",
+  "windowsExecution": "not tested; prior policy and interpreter blockers unchanged",
+  "windowsTextTransfer": "three gzip JSON digests verified; source files hash matched",
+  "historicalArchiveImport": "not achieved",
+  "modelPin": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "modelWeights": "not acquired",
+  "reference": "preview viewed; binary acquisition blocked HTTP 429",
+  "evidenceArchive": {
+    "file": "ARKHANGEL_ImageIntelligence_004_Evidence.zip",
+    "sha256": "664169f8400295f59af28982dc77f165a27171da383e5f0d1d44aea8901a0728",
+    "bytes": 15631958,
+    "files": 39,
+    "location": "session archive"
+  },
+  "sourceHashes": {
+    "mask_gate.py": "89b4b5bc3654cc7db938b44089e5c5de677f0019355808e0f85436b545539042",
+    "test_mask_gate.py": "746c222d332707c3f671da544d650f3d30bc2ce2fc46f4b5af9bc16ab28e519d",
+    "test_cli.py": "dc5897a985839cfae714a91e3a40f2272368256ded575dd899ef4b612baf4001",
+    "experiment.py": "c0179516c2a87c4ace9bd66f1dc1de17d748d99b9aba408accd0f1000ae1dbf1"
+  }
+}

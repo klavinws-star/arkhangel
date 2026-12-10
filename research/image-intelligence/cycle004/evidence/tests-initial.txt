@@ -1,0 +1,37 @@
+test_alpha_rejected (test_mask_gate.MaskTests.test_alpha_rejected) ... ok
+test_dimensions (test_mask_gate.MaskTests.test_dimensions) ... ok
+test_edge_mask (test_mask_gate.MaskTests.test_edge_mask) ... ok
+test_empty (test_mask_gate.MaskTests.test_empty) ... ok
+test_feather_bounded (test_mask_gate.MaskTests.test_feather_bounded) ... ERROR
+test_full (test_mask_gate.MaskTests.test_full) ... ok
+test_global_spill (test_mask_gate.MaskTests.test_global_spill) ... ok
+test_half_alpha (test_mask_gate.MaskTests.test_half_alpha) ... ok
+test_hard_composite (test_mask_gate.MaskTests.test_hard_composite) ... ok
+test_icc_mismatch (test_mask_gate.MaskTests.test_icc_mismatch) ... ok
+test_identity (test_mask_gate.MaskTests.test_identity) ... ok
+test_invalid_feather (test_mask_gate.MaskTests.test_invalid_feather) ... ok
+test_mask_mode (test_mask_gate.MaskTests.test_mask_mode) ... ok
+test_one_pixel_spill (test_mask_gate.MaskTests.test_one_pixel_spill) ... ok
+test_orientation (test_mask_gate.MaskTests.test_orientation) ... ok
+test_protected_hole (test_mask_gate.MaskTests.test_protected_hole) ... ok
+test_thin_mask_erodes (test_mask_gate.MaskTests.test_thin_mask_erodes) ... ok
+test_zero_radius (test_mask_gate.MaskTests.test_zero_radius) ... ok
+
+======================================================================
+ERROR: test_feather_bounded (test_mask_gate.MaskTests.test_feather_bounded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ImageIntelligence_cycle004/test_mask_gate.py", line 41, in test_feather_bounded
+    self.assertTrue(compare_mask(self.a,composite(self.a,self.b,f),self.m)['outside_exact'])
+                                        ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/mnt/data/ImageIntelligence_cycle004/mask_gate.py", line 64, in composite
+    x, y, m = arrays(before, candidate, mask)
+              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/ImageIntelligence_cycle004/mask_gate.py", line 22, in arrays
+    raise ValueError('mask must contain editable and protected pixels')
+ValueError: mask must contain editable and protected pixels
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.007s
+
+FAILED (errors=1)

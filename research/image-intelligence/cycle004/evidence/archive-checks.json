@@ -1,0 +1,20 @@
+[
+  {
+    "archive": "ARKHANGEL_ImageIntelligence_001_Evidence.zip",
+    "sha256": "62a62fc8e73de2d01daa8ec32ae0430b70c553e3acbfcc0da1e0e3ebe2e7a18d",
+    "crc": "pass",
+    "entries_hash_checked": 3
+  },
+  {
+    "archive": "ARKHANGEL_ImageIntelligence_002_Evidence.zip",
+    "sha256": "08663a3f369bd77efc9bf2add819839991a33e97bc8ee9aed3dffb38dc933631",
+    "crc": "pass",
+    "entries_hash_checked": 6
+  },
+  {
+    "archive": "ARKHANGEL_ImageIntelligence_003_Evidence.zip",
+    "sha256": "22eada84e6c56911a86dd13b3c26c65a37c6ca609c33025f751b7a2e52468cb2",
+    "crc": "pass",
+    "entries_hash_checked": 18
+  }
+]

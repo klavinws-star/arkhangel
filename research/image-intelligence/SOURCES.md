@@ -24,3 +24,6 @@ No weights downloaded or executed. Pin, inspect licenses/code and check actual G
 - https://smarthistory.org/hay-wain/ — Constable, The Hay Wain: grouped tonal masses, selected accents, water and sky balance.
 - https://upload.wikimedia.org/wikipedia/commons/1/10/The_White_Horse_by_John_Constable_-_Google_Art_Project.jpg — The White Horse: selective detail, value grouping; study brushwork, not photographic target.
 The previews are visual references, not verified licensed training corpus. No independent benchmark.
+
+
+Cycle 004: see cycle004/SOURCES.md and REFERENCE.md for official mask limits, model pin/license and Pascal constraint, attributed preview with blocked acquisition.

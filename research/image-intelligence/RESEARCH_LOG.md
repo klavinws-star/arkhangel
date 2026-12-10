@@ -25,3 +25,7 @@ See cycle002/RESULTS.md: 6 subject matches, 5 ratio matches, 18 native crops; no
 
 ## Cycle 003
 E1 local preservation failed; RGB diagnostic 6/6 session tests, real output verified. Windows policy blocked PS test; six upstream license pins verified. See cycle003/RESULTS.md. Candidate 0.1.0-pre.3.
+
+
+## Cycle 004
+Six deterministic composites pass outside RGB gate; river corrections rejected visually. New mask gate 19/19 unit and 3/3 CLI in session, exact code/text transferred to Windows. Native source/mask control not qualified; no new generation. See cycle004/RESULTS.md. Candidate 0.1.0-pre.4.

@@ -1,0 +1,254 @@
+{
+  "fixture-candidate": {
+    "gate": {
+      "inside": {
+        "pixels": 12257,
+        "changed": 12257,
+        "fraction": 1.0,
+        "mae": 41.19958663076881
+      },
+      "outside": {
+        "pixels": 243743,
+        "changed": 243743,
+        "fraction": 1.0,
+        "mae": 15.338956742689362
+      },
+      "outside_exact": false,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 504,
+        "changed": 504
+      }
+    },
+    "boundary_jump": {
+      "samples": 1500,
+      "mean": 0.15,
+      "max": 11
+    },
+    "sha256": "1dcedec9977df9d3cf108dd39a821f224dfbcdc0b832ab7e1d584ce2b395f3d9"
+  },
+  "fixture-hard": {
+    "gate": {
+      "inside": {
+        "pixels": 12257,
+        "changed": 12257,
+        "fraction": 1.0,
+        "mae": 41.19958663076881
+      },
+      "outside": {
+        "pixels": 243743,
+        "changed": 0,
+        "fraction": 0.0,
+        "mae": 0.0
+      },
+      "outside_exact": true,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 504,
+        "changed": 0
+      }
+    },
+    "boundary_jump": {
+      "samples": 1500,
+      "mean": 40.653333333333336,
+      "max": 75
+    },
+    "sha256": "d7aa8bbaf385bb5a0bdf0ce50cdf6a34f42aac17153cc7113be59323fb2cd489"
+  },
+  "fixture-feather": {
+    "gate": {
+      "inside": {
+        "pixels": 12257,
+        "changed": 11653,
+        "fraction": 0.9507220363873705,
+        "mae": 23.23407032715999
+      },
+      "outside": {
+        "pixels": 243743,
+        "changed": 0,
+        "fraction": 0.0,
+        "mae": 0.0
+      },
+      "outside_exact": true,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 504,
+        "changed": 0
+      }
+    },
+    "boundary_jump": {
+      "samples": 1500,
+      "mean": 0.04533333333333334,
+      "max": 1
+    },
+    "sha256": "9af3e65dc65c6161af70323fcc58b55591fd30ac46a448897633825c193daeb3"
+  },
+  "object-aligned-candidate": {
+    "gate": {
+      "inside": {
+        "pixels": 30453,
+        "changed": 30453,
+        "fraction": 1.0,
+        "mae": 40.60202060005035
+      },
+      "outside": {
+        "pixels": 225547,
+        "changed": 225547,
+        "fraction": 1.0,
+        "mae": 13.333333333333334
+      },
+      "outside_exact": false,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 792,
+        "changed": 792
+      }
+    },
+    "boundary_jump": {
+      "samples": 2364,
+      "mean": 41.333333333333336,
+      "max": 58
+    },
+    "sha256": "1dcedec9977df9d3cf108dd39a821f224dfbcdc0b832ab7e1d584ce2b395f3d9"
+  },
+  "object-aligned-hard": {
+    "gate": {
+      "inside": {
+        "pixels": 30453,
+        "changed": 30453,
+        "fraction": 1.0,
+        "mae": 40.60202060005035
+      },
+      "outside": {
+        "pixels": 225547,
+        "changed": 0,
+        "fraction": 0.0,
+        "mae": 0.0
+      },
+      "outside_exact": true,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 792,
+        "changed": 0
+      }
+    },
+    "boundary_jump": {
+      "samples": 2364,
+      "mean": 40.0,
+      "max": 64
+    },
+    "sha256": "19c69e861371da9f3b0153f380eb42d618cb5b1e2faa60c6e2b85eb1c96f0d92"
+  },
+  "object-aligned-feather": {
+    "gate": {
+      "inside": {
+        "pixels": 30453,
+        "changed": 29585,
+        "fraction": 0.9714970610448889,
+        "mae": 28.948291903370222
+      },
+      "outside": {
+        "pixels": 225547,
+        "changed": 0,
+        "fraction": 0.0,
+        "mae": 0.0
+      },
+      "outside_exact": true,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 792,
+        "changed": 0
+      }
+    },
+    "boundary_jump": {
+      "samples": 2364,
+      "mean": 0.06598984771573604,
+      "max": 1
+    },
+    "sha256": "785c504ab89eec2b38c5e1339a65a8b9b836bcdfc896da9d5d9c26f2fe6e07cc"
+  },
+  "river-negative-candidate": {
+    "gate": {
+      "inside": {
+        "pixels": 80388,
+        "changed": 80388,
+        "fraction": 1.0,
+        "mae": 32.499747060091885
+      },
+      "outside": {
+        "pixels": 1492964,
+        "changed": 1492917,
+        "fraction": 0.9999685189997883,
+        "mae": 44.40493764975802
+      },
+      "outside_exact": false,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 1284,
+        "changed": 1284
+      }
+    },
+    "boundary_jump": {
+      "samples": 3840,
+      "mean": 19.443229166666665,
+      "max": 116
+    },
+    "sha256": "e16db7c9e5e50c3eeac2b656c7557778eba179913ad87f37538b68ce680bda19"
+  },
+  "river-negative-hard": {
+    "gate": {
+      "inside": {
+        "pixels": 80388,
+        "changed": 80388,
+        "fraction": 1.0,
+        "mae": 32.499747060091885
+      },
+      "outside": {
+        "pixels": 1492964,
+        "changed": 0,
+        "fraction": 0.0,
+        "mae": 0.0
+      },
+      "outside_exact": true,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 1284,
+        "changed": 0
+      }
+    },
+    "boundary_jump": {
+      "samples": 3840,
+      "mean": 33.922916666666666,
+      "max": 195
+    },
+    "sha256": "5cee20f00db44f25adfae78047181d383bd91504d3e4c849c4477c8f1d82d0f9"
+  },
+  "river-negative-feather": {
+    "gate": {
+      "inside": {
+        "pixels": 80388,
+        "changed": 77458,
+        "fraction": 0.9635517738966015,
+        "mae": 26.458152958152958
+      },
+      "outside": {
+        "pixels": 1492964,
+        "changed": 0,
+        "fraction": 0.0,
+        "mae": 0.0
+      },
+      "outside_exact": true,
+      "changed_inside": true,
+      "protected_boundary": {
+        "pixels": 1284,
+        "changed": 0
+      }
+    },
+    "boundary_jump": {
+      "samples": 3840,
+      "mean": 0.07369791666666667,
+      "max": 3
+    },
+    "sha256": "dfefbad3d81623a7ea0efe734af64784a143b63ba22933832f7410a94ed5596b"
+  }
+}
