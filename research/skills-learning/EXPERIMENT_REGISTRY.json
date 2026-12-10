@@ -812,6 +812,34 @@
                             "seconds":  9.1,
                             "sha256":  "8ffee79da7dc914e0c99720c2f2c9ffa162b955c04b47af22b59eb58ade46e4c",
                             "artifact":  "artistic-engine-v01/evidence/night-revised.png"
+                        },
+                        {
+                            "id":  "E75a",
+                            "status":  "pass-reusable-api-routing",
+                            "artifact":  "artistic-engine-v02/api-test-results.json"
+                        },
+                        {
+                            "id":  "E75b",
+                            "status":  "technical-pass-art-unqualified",
+                            "strokes":  150,
+                            "reviewedStages":  5,
+                            "thumbnails":  3,
+                            "milliseconds":  10190,
+                            "artifact":  "artistic-engine-v02/plan-tonal-revised/05-correction.png"
+                        },
+                        {
+                            "id":  "E75c",
+                            "status":  "pass-browser-live-replay-exact-rgba",
+                            "operations":  154,
+                            "frames":  72,
+                            "differentBytes":  0,
+                            "milliseconds":  9537.20000000298,
+                            "artifact":  "artistic-engine-v02/plan-tonal-revised/replay-results.json"
+                        },
+                        {
+                            "id":  "E75d",
+                            "status":  "verified-source-runtime-blocked",
+                            "artifact":  "artistic-engine-v02/upstream-sources.json"
                         }
                     ],
     "release":  "experimental",

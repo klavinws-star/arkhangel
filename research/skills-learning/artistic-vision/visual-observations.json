@@ -1,7 +1,7 @@
 {
     "phase":  "artistic-vision",
     "goalUnique":  3000,
-    "visualPreviews":  25,
+    "visualPreviews":  28,
     "fullSizeReviews":  0,
     "demonstrationsViewed":  0,
     "entries":  [
@@ -284,6 +284,42 @@
                         "transfer":  "Scale contrast and rhythmic repetitions; thumbnail not video.",
                         "review":  "recovered from recorded pass 002 preview review",
                         "rights":  "link and original notes only"
+                    },
+                    {
+                        "id":  "AV032",
+                        "title":  "Pat Hines — Boston Cityscape",
+                        "source":  "https://blogs.microsoft.com/newengland/2014/01/22/pats-old-school-art-with-microsoft-paint/",
+                        "image":  "https://blogs.microsoft.com/wp-content/uploads/sites/140/2014/01/Boston.jpg",
+                        "provenance":  "attributed-publication",
+                        "genre":  "cityscape",
+                        "observation":  "Vivid magenta clouds, dark riverbank silhouette, cool central skyscraper and broken vertical reflection. Dense stipple selectively placed; architecture keeps crisp large shapes.",
+                        "transfer":  "Keep building silhouettes crisp; separate reflection direction from cloud shapes. Use high saturation selectively.",
+                        "review":  "visual-preview-inspected",
+                        "rights":  "link and original notes only"
+                    },
+                    {
+                        "id":  "AV033",
+                        "title":  "Pat Hines — Peter\u0027s Hill, Boston",
+                        "source":  "https://www.businessinsider.com/ms-paint-artworks-2014-7",
+                        "image":  "https://i.insider.com/53c0220869beddbc7b78d751?auto=webp\u0026format=jpeg\u0026width=800",
+                        "provenance":  "attributed-publication",
+                        "genre":  "twilight landscape",
+                        "observation":  "Two small dark figures, broad uninterrupted blue-violet sky, warm narrow horizon, distant city and bare tree silhouettes. Strong negative space.",
+                        "transfer":  "For atmospheric scene establish horizon and negative space before stars or figure detail; reserve brightest band for distance.",
+                        "review":  "visual-preview-inspected",
+                        "rights":  "link and original notes only"
+                    },
+                    {
+                        "id":  "AV034",
+                        "title":  "Concha García Zaera attributed — Mary Poppins",
+                        "source":  "https://www.elperiodicodeaqui.com/epda-noticias/una-octogenaria-de-vall-de-almonacid-disena-el-rostro-de-mary-poppins/172331",
+                        "image":  "https://www.elperiodicodeaqui.com/netpublisher/minfo/imagenes/8549_concha-garcia-poppins.jpg",
+                        "provenance":  "secondary-attribution",
+                        "genre":  "graphic portrait",
+                        "observation":  "Red hat cropped diagonally, blue eye and red mouth are accents, skin uses few related flat planes, hair reduced to brown silhouette. Page inaccessible; attribution based on indexed preview.",
+                        "transfer":  "Deliberate graphic style: asymmetric crop, few color planes, one eye as focal point; do not add skin noise.",
+                        "review":  "visual-preview-inspected",
+                        "rights":  "link and original notes only"
                     }
                 ],
     "provisionalEntries":  [
@@ -352,7 +388,7 @@
                      "pass002Recovered":  15,
                      "pass003Unreconciled":  7,
                      "pass004Provisional":  6,
-                     "confirmedIndividualRecords":  25,
-                     "note":  "previews with variable attribution; no full videos or full-size reviews; earlier 7 unitemized and 6 provisional excluded from count"
+                     "confirmedIndividualRecords":  28,
+                     "note":  "28 individually documented preview observations with variable attribution; no full videos or full-size reviews; earlier 7 unitemized and 6 provisional excluded from count"
                  }
 }

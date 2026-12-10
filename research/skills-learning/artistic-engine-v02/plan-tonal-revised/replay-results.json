@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "mode": "browser live stroke playback, isolated headless verification, not native Paint",
+  "mid": {
+    "index": 31,
+    "done": false,
+    "frames": 28,
+    "elapsedMs": 6213
+  },
+  "end": {
+    "index": 154,
+    "done": true,
+    "frames": 72,
+    "elapsedMs": 9537.20000000298
+  },
+  "browserSha256": "6e3f36886df35f146d6fd984c01fdf9fdcd194e3a585c541559db09f43a46934",
+  "hiddenSha256": "6e3f36886df35f146d6fd984c01fdf9fdcd194e3a585c541559db09f43a46934",
+  "differentBytes": 0,
+  "exact": true
+}

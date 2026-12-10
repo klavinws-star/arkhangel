@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "style": "tonal-oil",
+  "strokes": 150,
+  "ms": 10190,
+  "stages": [
+    {
+      "name": "01-masses",
+      "sha256": "2761c6694b916d247317b15438fb42a34852974f2b1c7fb3fe411f939aaa95ed",
+      "rawSha256": "fac025f1259ebe109d64ffaf79b65c4fde4a48d6f51a896f1280d155965d7d95",
+      "ops": 38
+    },
+    {
+      "name": "02-form",
+      "sha256": "db6b2a6c7f97df09d3da768dbb351085be835d1961d91b0e7d3bfd09605f9bdd",
+      "rawSha256": "977c167644587792047b1cae4d4e920e93091e84626697323fbb84fe28718cdb",
+      "ops": 98
+    },
+    {
+      "name": "03-cloth",
+      "sha256": "f50f4cec09fbf32eb1b5b77abe0cd0735109f9c6af3c37125dff8de4b9ee872d",
+      "rawSha256": "be0071037dee40e14d1d25ec92cd9430678b0c1b0407f3a9a5e20df52bed96d7",
+      "ops": 109
+    },
+    {
+      "name": "04-accents",
+      "sha256": "55dfa5c4e56b20a417f1e8646bac6cc9ce5b91137d51aee1c9761244e7dff924",
+      "rawSha256": "177ae2ccb1bceb5935ca9ae5430d0cbf72ca1ca50b69ebd0fcef542c4bd07a44",
+      "ops": 123
+    },
+    {
+      "name": "05-correction",
+      "sha256": "680e1797d4a46557ab9039f8440b18467f5ecfe145eb53a826ee9e3c0f392bb3",
+      "rawSha256": "6e3f36886df35f146d6fd984c01fdf9fdcd194e3a585c541559db09f43a46934",
+      "ops": 154
+    }
+  ],
+  "rawSha256": "6e3f36886df35f146d6fd984c01fdf9fdcd194e3a585c541559db09f43a46934"
+}

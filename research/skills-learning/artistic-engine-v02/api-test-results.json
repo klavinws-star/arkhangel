@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "routingCases": 6,
+  "deterministicPlan": true,
+  "fieldReplayEqual": true,
+  "profilesDiffer": true,
+  "hashes": [
+    "bb8d1a8a7dc6f4a86f078b92182ea697ea653b87674b38bacc1ec4a2c1788fe1",
+    "7867e1db4bb527caf0dd8c42ce37aacccfecd0f9b474c6d9e206e5d61b45b527"
+  ],
+  "scope": "synthetic API test, not artistic qualification"
+}

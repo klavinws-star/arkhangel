@@ -1,0 +1,9 @@
+{
+  "name": "03-cloth",
+  "sha256": "f50f4cec09fbf32eb1b5b77abe0cd0735109f9c6af3c37125dff8de4b9ee872d",
+  "rawSha256": "be0071037dee40e14d1d25ec92cd9430678b0c1b0407f3a9a5e20df52bed96d7",
+  "ops": 109,
+  "renderMs": 8026,
+  "width": 450,
+  "height": 300
+}

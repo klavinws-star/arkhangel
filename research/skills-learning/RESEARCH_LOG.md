@@ -102,3 +102,6 @@ E73 identical baseline, 12/12 accepted both arms, RGB old/new 34.491/35.466, exc
 
 # Artistic Engine 0.1.0 - architecture reset
 E74a pinned oil-paint-agents original v4 sample 826 strokes/225.1s. E74b v6 two distinct profiles rendered at 450x300, 1114/820 strokes, 8.292/7.960s; E74c actual visual correction 1059 strokes/9.1s. No artistic qualification; 25 documented previews. See artistic-engine-v01/LESSONS_RU.md.
+
+# Artistic Engine 0.2 — reviewed transfer and live replay
+E75a reusable API and six routing checks PASS. E75b new pears motif, three thumbnails, five inspected stages, 150 strokes/10.190 s, self-review limited art. E75c browser live replay 154 ops/72 frames/9.537s, exact RGBA. E75d pinned procedural-art sources verified; missing Python deps, stage/watercolour/native not launched. 28 documented previews. See artistic-engine-v02/LESSONS_RU.md.

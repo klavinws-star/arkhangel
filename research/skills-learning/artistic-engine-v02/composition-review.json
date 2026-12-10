@@ -1,0 +1,32 @@
+{
+  "choice": "B",
+  "reviewed": true,
+  "reason": "Viewed actual three 4-value thumbnails. B uses overlapping diagonal placement, unequal silhouettes and a cloth triangle connecting lower left. A reads as separate parallel pair, C distributes weight too widely. Keep quiet dark upper field; soften far fruit edge, avoid evenly spaced highlights.",
+  "references": [
+    {
+      "artist": "Édouard Manet",
+      "title": "Two Pears",
+      "source": "https://www.tallengestore.com/products/two-pears-deux-poires-edward-manet-canvas-prints",
+      "observation": "Two different silhouettes, contact shadows, yellow-green light family."
+    },
+    {
+      "artist": "Pierre-Auguste Renoir",
+      "title": "Pears",
+      "source": "https://www.meisterdrucke.it/stampe-d-arte/Pierre-Auguste-Renoir/1316502/Pere.html",
+      "observation": "White cloth folds use quiet gray masses, warm fruit against cool shadows."
+    },
+    {
+      "artist": "Sanford Robinson Gifford",
+      "title": "Two Pears on a Tabletop",
+      "source": "https://www.nga.gov/artworks/123386-two-pears-tabletop",
+      "observation": "Asymmetric upright fruit, coherent upper-left light and dark background."
+    },
+    {
+      "artist": "Carol Forbes Croad",
+      "title": "Autumn Pears",
+      "source": "https://bluethumb.com.au/carol-croad/Artwork/autumn-pears-1170776",
+      "observation": "Cloth stripes follow fold geometry; observed preview only."
+    }
+  ],
+  "note": "References for looking only, no copied pixels. Not Paint provenance; do not increment MS Paint count."
+}

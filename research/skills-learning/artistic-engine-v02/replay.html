@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><title>ARKHANGEL Studio — replay</title>
+<style>body{margin:0;background:#252722;color:#e5dfd1;font:15px Georgia,serif;display:grid;place-items:center;min-height:100vh}main{max-width:90vw}canvas{display:block;width:min(760px,85vw);height:auto;box-shadow:0 12px 35px #121411;background:#51483d}header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}button{background:#e5dfd1;color:#282b25;border:0;padding:9px 16px;font:inherit;cursor:pointer}footer{margin-top:12px;display:flex;gap:12px;align-items:center}progress{flex:1;accent-color:#b9a67c}small{color:#c6bbab}</style>
+<main><header><span>ARKHANGEL / Studio</span><small>Процедурная живопись · не MS Paint</small></header><canvas id="canvas"></canvas><footer><button id="play">Воспроизвести</button><progress id="bar"></progress><span id="status">Готово к запуску</span></footer></main>
+<script src="../artistic-engine-v01/upstream/oilpaint.js"></script><script src="replay-data.js"></script>
+<script>
+const data=window.REPLAY_DATA,canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false}),button=document.querySelector('#play'),bar=document.querySelector('#bar'),status=document.querySelector('#status');
+const ops=data.passes.flatMap(pass=>pass.ops.map(op=>({op,stage:pass.name})));canvas.width=data.width;canvas.height=data.height;bar.max=ops.length;
+let model,index=0,start=0,frames=0;
+function paint(){let b=model.renderTo(new Uint8ClampedArray(data.width*data.height*4));ctx.putImageData(new ImageData(b,data.width,data.height),0,0)}
+function reset(){model=new OilPaint.OilPainting(data.width,data.height,{ground:data.ground,seed:data.seed,impasto:data.impasto});index=0;frames=0;paint();bar.value=0;window.replayState={index:0,done:false,frames:0};status.textContent='Готово к запуску'}
+function tick(){try{const until=performance.now()+30;let n=0;do{let {op}=ops[index++];if(op.dry===1)model.dry();else model.stroke(op);n++}while(index<ops.length&&n<6&&performance.now()<until);paint();frames++;bar.value=index;status.textContent=ops[index-1].stage+' · '+index+'/'+ops.length;window.replayState={index,done:index===ops.length,frames,elapsedMs:performance.now()-start};if(index<ops.length)requestAnimationFrame(tick);else button.disabled=false}catch(e){window.replayState={error:String(e),done:false};status.textContent=String(e);button.disabled=false}}
+button.addEventListener('click',()=>{reset();button.disabled=true;start=performance.now();requestAnimationFrame(tick)});reset();
+</script></html>
