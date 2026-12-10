@@ -3,7 +3,7 @@ name: image-intelligence
 description: Translate visual intent into suitable image generation or editing, inspect actual output, diagnose artifacts, preserve required properties, refine deliberately, and deliver visuals with evidence. Use for photographs, artwork, game assets, image editing, or visual quality review.
 compatibility: ARKHANGEL research candidate; existing authorized image and file tools only.
 metadata:
-  version: "0.1.0-pre.6"
+  version: "0.1.0-pre.7"
   status: "research-candidate"
 ---
 # Image Intelligence
@@ -20,3 +20,4 @@ Cycle 003: read references/local-preservation.md before source-specific edits. T
 Cycle 004: read references/mask-preservation.md for separately authorized deterministic composition. Require pixel gate AND semantic/visual review; do not treat exact outside pixels as evidence of good image generation.
 Cycle 005: read references/art-direction-practice.md for source-based art direction and rejection of generated report claims. No efficacy claim from failed scene gates.
 Cycle 006: read references/material-and-medium-gate.md. A plausible object is not proof of correct material or genre; require strict gates before A/B.
+Cycle 007: read references/paint-medium-fidelity.md. Check visual medium independently of correct scene; require actual isolated inputs before further repeated trials.

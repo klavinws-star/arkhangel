@@ -1,3 +1,3 @@
 # ARKHANGEL Image Intelligence
-Cycle 006 — research candidate 0.1.0-pre.6, not activated.
-See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle006. Fourteen cumulative generator outputs. Mug subject restored in one control; strict material failed and subsequent illustration attempt returned another mug. No valid new A/B or proven artistic improvement. Two museum assets verified on Windows; archives in session. Research only.
+Cycle 007 — research candidate 0.1.0-pre.7, not activated.
+See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle007. Fifteen cumulative generator outputs; new illustration scene restored, strict visual medium not accepted, no new A/B. No proven artistic improvement. Research only.

@@ -31,3 +31,5 @@ Cycle 004: see cycle004/SOURCES.md and REFERENCE.md for official mask limits, mo
 Cycle 005: see cycle005/REFERENCES.md for two acquired public-domain Met assets and professional art-direction sources.
 
 Cycle 006: see cycle006/REFERENCES.md for source verification and material contrast.
+
+Cycle 007: see cycle007/REFERENCES.md for source verification and narrow matte finish cue.

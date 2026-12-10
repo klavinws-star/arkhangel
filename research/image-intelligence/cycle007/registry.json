@@ -1,0 +1,112 @@
+{
+  "cycle": "007",
+  "outputs": [
+    {
+      "id": "I-A",
+      "generation_id": "fb47b789-e405-4a55-bb03-f671007dff42",
+      "sha256": "0286c3201455c99afaac76e558bbc54b771bbc14348e923208135917f3ad4319",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "enginePrompt": null,
+      "seed": null,
+      "parent": null,
+      "edit": null,
+      "subjectPass": true,
+      "ratioPass": true,
+      "strictGate": false,
+      "mediumAssessment": "not accepted; oil-like relief cues in synthetic image",
+      "crops": {
+        "sky": [
+          800,
+          30,
+          1120,
+          350
+        ],
+        "pine": [
+          150,
+          80,
+          470,
+          400
+        ],
+        "roof": [
+          860,
+          330,
+          1180,
+          650
+        ],
+        "hills": [
+          420,
+          420,
+          740,
+          740
+        ],
+        "path": [
+          670,
+          690,
+          990,
+          1010
+        ],
+        "meadow": [
+          15,
+          690,
+          335,
+          1010
+        ]
+      }
+    }
+  ],
+  "ceramicTrial": "not run; strict illustration gate failed",
+  "validPairs": 0,
+  "independentReview": null,
+  "isolatedChat": false,
+  "engineInputVerified": false,
+  "archiveChecks": [
+    {
+      "cycle": "001",
+      "sha256": "62a62fc8e73de2d01daa8ec32ae0430b70c553e3acbfcc0da1e0e3ebe2e7a18d",
+      "members": 15,
+      "crc_ok": true
+    },
+    {
+      "cycle": "002",
+      "sha256": "08663a3f369bd77efc9bf2add819839991a33e97bc8ee9aed3dffb38dc933631",
+      "members": 28,
+      "crc_ok": true
+    },
+    {
+      "cycle": "003",
+      "sha256": "22eada84e6c56911a86dd13b3c26c65a37c6ca609c33025f751b7a2e52468cb2",
+      "members": 19,
+      "crc_ok": true
+    },
+    {
+      "cycle": "004",
+      "sha256": "664169f8400295f59af28982dc77f165a27171da383e5f0d1d44aea8901a0728",
+      "members": 39,
+      "crc_ok": true
+    },
+    {
+      "cycle": "005",
+      "sha256": "f2b0b29b308837610297e22ad13cad92489e4b788f01aa78325365b394b49c81",
+      "members": 16,
+      "crc_ok": true
+    },
+    {
+      "cycle": "006",
+      "sha256": "e5685e0ea86e867ee95658453bc5750a4b46435f716be64cf2e43f679ef4b8b4",
+      "members": 17,
+      "crc_ok": true
+    }
+  ],
+  "archiveImportWindows": false,
+  "binaryLocation": "session only",
+  "evidenceArchive": {
+    "file": "ARKHANGEL_ImageIntelligence_007_Evidence.zip",
+    "sha256": "18d72a2c8c4ff84e52263f766f6e940bc295cdedfd4a732b10ca98745c61c756",
+    "bytes": 5930683,
+    "files": 16
+  }
+}

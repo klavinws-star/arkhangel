@@ -1,6 +1,6 @@
 {
     "name":  "image-intelligence",
-    "version":  "0.1.0-pre.6",
+    "version":  "0.1.0-pre.7",
     "status":  "research-candidate",
     "entry":  "SKILL.md",
     "scope":  "advisory image-generation and visual-quality competence",
@@ -13,7 +13,8 @@
                        "references/local-preservation.md",
                        "references/mask-preservation.md",
                        "references/art-direction-practice.md",
-                       "references/material-and-medium-gate.md"
+                       "references/material-and-medium-gate.md",
+                       "references/paint-medium-fidelity.md"
                    ],
     "evidence":  [
                      "../RESEARCH_LOG.md",
@@ -32,7 +33,10 @@
                      "../cycle005/registry.json",
                      "../cycle006/RESULTS.md",
                      "../cycle006/REFERENCES.md",
-                     "../cycle006/registry.json"
+                     "../cycle006/registry.json",
+                     "../cycle007/RESULTS.md",
+                     "../cycle007/REFERENCES.md",
+                     "../cycle007/registry.json"
                  ],
     "hostIntegration":  "candidate; not approved or activated; no runtime validation",
     "id":  "ark.image-intelligence",
@@ -47,6 +51,7 @@
                    "references/local-preservation.md",
                    "references/mask-preservation.md",
                    "references/art-direction-practice.md",
-                   "references/material-and-medium-gate.md"
+                   "references/material-and-medium-gate.md",
+                   "references/paint-medium-fidelity.md"
                ]
 }
