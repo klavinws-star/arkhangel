@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "checks": [],
+  "groups": 0,
+  "memory": [
+    1168
+  ],
+  "error": "low RAM before browser (1250 MiB required)"
+}

@@ -1,5 +1,5 @@
 {
-    "cycle":  6,
+    "cycle":  7,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -225,6 +225,21 @@
                             "groups":  41,
                             "checks":  3,
                             "artifact":  "paint-skill/v06/house-partial.png"
+                        },
+                        {
+                            "id":  "E27",
+                            "status":  "pass-observational",
+                            "samples":  10,
+                            "largeFirst":  8,
+                            "artifact":  "paint-skill/v07/bird-demonstrations.json"
+                        },
+                        {
+                            "id":  "E28",
+                            "status":  "blocked-before-browser",
+                            "groups":  0,
+                            "freeMiB":  1168,
+                            "thresholdMiB":  1250,
+                            "artifact":  "paint-skill/v07/bird-results.json"
                         }
                     ],
     "release":  "experimental",

@@ -10,3 +10,5 @@ Cycle 04: artistic training candidate in paint-skill/v04. See ART_TRAINING_RU.md
 Cycle 05: see paint-skill/v05/LESSONS_RU.md, stage1/2 and still-life-export.png. Export verified, run interrupted, artistic defect retained; no new house.
 
 Cycle 06: see paint-skill/v06/LESSONS_RU.md, actual cup correction and cat PNG. New house is an interrupted partial screenshot, not a completed export.
+
+Cycle 07: see paint-skill/v07/LESSONS_RU.md and bird candidate. Source study and human stroke observations completed; drawing blocked by RAM guard, no new artwork.

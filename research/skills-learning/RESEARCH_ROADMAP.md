@@ -16,3 +16,6 @@ Human stroke demonstrations and staged still life completed with documented defe
 
 ## Cycle 06
 Actual in-canvas correction and first animal illustration complete; low-RAM interrupted house. Study existing art methods, shorter high-value exercises, finish control subject only within resource budget.
+
+## Cycle 07
+Professional art lessons and 10 bird demonstrations studied; real practice blocked by RAM before launch. Prioritize executing the bird candidate and a completed compact control landscape when safe. No new artwork.

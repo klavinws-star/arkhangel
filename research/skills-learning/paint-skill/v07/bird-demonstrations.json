@@ -1,0 +1,852 @@
+{
+  "source": "Google Quick, Draw! simplified public dataset, CC BY 4.0",
+  "sourceUrl": "https://github.com/googlecreativelab/quickdraw-dataset",
+  "method": "first five recognized complete records in each 64 KiB prefix; convenience sample, not representative",
+  "categories": {
+    "bird": [
+      {
+        "strokes": 1,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 11,
+            "width": 255,
+            "height": 71,
+            "closure": 255,
+            "span": 265,
+            "bounds": [
+              0,
+              0,
+              255,
+              71
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 6,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 16,
+            "width": 200,
+            "height": 92,
+            "closure": 13,
+            "span": 220,
+            "bounds": [
+              55,
+              94,
+              255,
+              186
+            ]
+          },
+          {
+            "points": 2,
+            "width": 5,
+            "height": 5,
+            "closure": 7,
+            "span": 7,
+            "bounds": [
+              211,
+              133,
+              216,
+              138
+            ]
+          },
+          {
+            "points": 3,
+            "width": 3,
+            "height": 10,
+            "closure": 6,
+            "span": 10,
+            "bounds": [
+              205,
+              154,
+              208,
+              164
+            ]
+          },
+          {
+            "points": 9,
+            "width": 90,
+            "height": 107,
+            "closure": 70,
+            "span": 140,
+            "bounds": [
+              74,
+              143,
+              164,
+              250
+            ]
+          },
+          {
+            "points": 10,
+            "width": 74,
+            "height": 92,
+            "closure": 71,
+            "span": 118,
+            "bounds": [
+              107,
+              0,
+              181,
+              92
+            ]
+          },
+          {
+            "points": 4,
+            "width": 42,
+            "height": 55,
+            "closure": 69,
+            "span": 69,
+            "bounds": [
+              0,
+              39,
+              42,
+              94
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 8,
+        "firstLarge": false,
+        "details": [
+          {
+            "points": 10,
+            "width": 96,
+            "height": 23,
+            "closure": 96,
+            "span": 99,
+            "bounds": [
+              159,
+              0,
+              255,
+              23
+            ]
+          },
+          {
+            "points": 15,
+            "width": 83,
+            "height": 78,
+            "closure": 6,
+            "span": 114,
+            "bounds": [
+              96,
+              37,
+              179,
+              115
+            ]
+          },
+          {
+            "points": 3,
+            "width": 38,
+            "height": 19,
+            "closure": 19,
+            "span": 42,
+            "bounds": [
+              169,
+              78,
+              207,
+              97
+            ]
+          },
+          {
+            "points": 2,
+            "width": 7,
+            "height": 0,
+            "closure": 7,
+            "span": 7,
+            "bounds": [
+              175,
+              83,
+              182,
+              83
+            ]
+          },
+          {
+            "points": 7,
+            "width": 19,
+            "height": 21,
+            "closure": 5,
+            "span": 28,
+            "bounds": [
+              163,
+              44,
+              182,
+              65
+            ]
+          },
+          {
+            "points": 6,
+            "width": 69,
+            "height": 92,
+            "closure": 115,
+            "span": 115,
+            "bounds": [
+              42,
+              97,
+              111,
+              189
+            ]
+          },
+          {
+            "points": 2,
+            "width": 3,
+            "height": 25,
+            "closure": 25,
+            "span": 25,
+            "bounds": [
+              162,
+              110,
+              165,
+              135
+            ]
+          },
+          {
+            "points": 9,
+            "width": 154,
+            "height": 60,
+            "closure": 38,
+            "span": 165,
+            "bounds": [
+              0,
+              88,
+              154,
+              148
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 13,
+        "firstLarge": false,
+        "details": [
+          {
+            "points": 3,
+            "width": 9,
+            "height": 55,
+            "closure": 56,
+            "span": 56,
+            "bounds": [
+              72,
+              138,
+              81,
+              193
+            ]
+          },
+          {
+            "points": 2,
+            "width": 29,
+            "height": 35,
+            "closure": 45,
+            "span": 45,
+            "bounds": [
+              87,
+              174,
+              116,
+              209
+            ]
+          },
+          {
+            "points": 3,
+            "width": 10,
+            "height": 21,
+            "closure": 23,
+            "span": 23,
+            "bounds": [
+              58,
+              191,
+              68,
+              212
+            ]
+          },
+          {
+            "points": 3,
+            "width": 5,
+            "height": 60,
+            "closure": 60,
+            "span": 60,
+            "bounds": [
+              156,
+              136,
+              161,
+              196
+            ]
+          },
+          {
+            "points": 3,
+            "width": 19,
+            "height": 22,
+            "closure": 29,
+            "span": 29,
+            "bounds": [
+              130,
+              192,
+              149,
+              214
+            ]
+          },
+          {
+            "points": 2,
+            "width": 31,
+            "height": 24,
+            "closure": 39,
+            "span": 39,
+            "bounds": [
+              169,
+              190,
+              200,
+              214
+            ]
+          },
+          {
+            "points": 17,
+            "width": 158,
+            "height": 105,
+            "closure": 5,
+            "span": 190,
+            "bounds": [
+              46,
+              47,
+              204,
+              152
+            ]
+          },
+          {
+            "points": 3,
+            "width": 59,
+            "height": 69,
+            "closure": 91,
+            "span": 91,
+            "bounds": [
+              0,
+              71,
+              59,
+              140
+            ]
+          },
+          {
+            "points": 5,
+            "width": 78,
+            "height": 64,
+            "closure": 101,
+            "span": 101,
+            "bounds": [
+              6,
+              82,
+              84,
+              146
+            ]
+          },
+          {
+            "points": 3,
+            "width": 66,
+            "height": 41,
+            "closure": 78,
+            "span": 78,
+            "bounds": [
+              0,
+              99,
+              66,
+              140
+            ]
+          },
+          {
+            "points": 2,
+            "width": 12,
+            "height": 30,
+            "closure": 32,
+            "span": 32,
+            "bounds": [
+              194,
+              50,
+              206,
+              80
+            ]
+          },
+          {
+            "points": 12,
+            "width": 51,
+            "height": 64,
+            "closure": 28,
+            "span": 82,
+            "bounds": [
+              190,
+              0,
+              241,
+              64
+            ]
+          },
+          {
+            "points": 4,
+            "width": 32,
+            "height": 19,
+            "closure": 20,
+            "span": 37,
+            "bounds": [
+              223,
+              24,
+              255,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 2,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 14,
+            "width": 255,
+            "height": 57,
+            "closure": 259,
+            "span": 261,
+            "bounds": [
+              0,
+              0,
+              255,
+              57
+            ]
+          },
+          {
+            "points": 12,
+            "width": 222,
+            "height": 67,
+            "closure": 227,
+            "span": 232,
+            "bounds": [
+              2,
+              133,
+              224,
+              200
+            ]
+          }
+        ]
+      }
+    ],
+    "duck": [
+      {
+        "strokes": 7,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 8,
+            "width": 126,
+            "height": 52,
+            "closure": 127,
+            "span": 136,
+            "bounds": [
+              13,
+              68,
+              139,
+              120
+            ]
+          },
+          {
+            "points": 14,
+            "width": 140,
+            "height": 129,
+            "closure": 135,
+            "span": 190,
+            "bounds": [
+              0,
+              69,
+              140,
+              198
+            ]
+          },
+          {
+            "points": 2,
+            "width": 5,
+            "height": 56,
+            "closure": 56,
+            "span": 56,
+            "bounds": [
+              73,
+              199,
+              78,
+              255
+            ]
+          },
+          {
+            "points": 2,
+            "width": 4,
+            "height": 46,
+            "closure": 46,
+            "span": 46,
+            "bounds": [
+              104,
+              203,
+              108,
+              249
+            ]
+          },
+          {
+            "points": 13,
+            "width": 61,
+            "height": 88,
+            "closure": 11,
+            "span": 107,
+            "bounds": [
+              127,
+              0,
+              188,
+              88
+            ]
+          },
+          {
+            "points": 2,
+            "width": 41,
+            "height": 4,
+            "closure": 41,
+            "span": 41,
+            "bounds": [
+              182,
+              40,
+              223,
+              44
+            ]
+          },
+          {
+            "points": 2,
+            "width": 38,
+            "height": 4,
+            "closure": 38,
+            "span": 38,
+            "bounds": [
+              194,
+              63,
+              232,
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 1,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 30,
+            "width": 255,
+            "height": 131,
+            "closure": 36,
+            "span": 287,
+            "bounds": [
+              0,
+              0,
+              255,
+              131
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 10,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 18,
+            "width": 173,
+            "height": 94,
+            "closure": 7,
+            "span": 197,
+            "bounds": [
+              1,
+              85,
+              174,
+              179
+            ]
+          },
+          {
+            "points": 2,
+            "width": 1,
+            "height": 34,
+            "closure": 34,
+            "span": 34,
+            "bounds": [
+              59,
+              189,
+              60,
+              223
+            ]
+          },
+          {
+            "points": 7,
+            "width": 43,
+            "height": 18,
+            "closure": 45,
+            "span": 47,
+            "bounds": [
+              58,
+              227,
+              101,
+              245
+            ]
+          },
+          {
+            "points": 5,
+            "width": 63,
+            "height": 17,
+            "closure": 63,
+            "span": 65,
+            "bounds": [
+              45,
+              238,
+              108,
+              255
+            ]
+          },
+          {
+            "points": 2,
+            "width": 20,
+            "height": 48,
+            "closure": 52,
+            "span": 52,
+            "bounds": [
+              126,
+              162,
+              146,
+              210
+            ]
+          },
+          {
+            "points": 6,
+            "width": 42,
+            "height": 44,
+            "closure": 47,
+            "span": 61,
+            "bounds": [
+              135,
+              206,
+              177,
+              250
+            ]
+          },
+          {
+            "points": 6,
+            "width": 15,
+            "height": 42,
+            "closure": 42,
+            "span": 45,
+            "bounds": [
+              172,
+              206,
+              187,
+              248
+            ]
+          },
+          {
+            "points": 14,
+            "width": 80,
+            "height": 97,
+            "closure": 16,
+            "span": 126,
+            "bounds": [
+              117,
+              0,
+              197,
+              97
+            ]
+          },
+          {
+            "points": 7,
+            "width": 44,
+            "height": 36,
+            "closure": 30,
+            "span": 57,
+            "bounds": [
+              188,
+              11,
+              232,
+              47
+            ]
+          },
+          {
+            "points": 7,
+            "width": 60,
+            "height": 44,
+            "closure": 72,
+            "span": 74,
+            "bounds": [
+              44,
+              115,
+              104,
+              159
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 6,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 7,
+            "width": 136,
+            "height": 59,
+            "closure": 138,
+            "span": 148,
+            "bounds": [
+              81,
+              108,
+              217,
+              167
+            ]
+          },
+          {
+            "points": 9,
+            "width": 39,
+            "height": 42,
+            "closure": 11,
+            "span": 57,
+            "bounds": [
+              99,
+              149,
+              138,
+              191
+            ]
+          },
+          {
+            "points": 7,
+            "width": 59,
+            "height": 62,
+            "closure": 8,
+            "span": 86,
+            "bounds": [
+              118,
+              155,
+              177,
+              217
+            ]
+          },
+          {
+            "points": 9,
+            "width": 148,
+            "height": 55,
+            "closure": 141,
+            "span": 158,
+            "bounds": [
+              67,
+              84,
+              215,
+              139
+            ]
+          },
+          {
+            "points": 7,
+            "width": 43,
+            "height": 24,
+            "closure": 10,
+            "span": 49,
+            "bounds": [
+              212,
+              111,
+              255,
+              135
+            ]
+          },
+          {
+            "points": 14,
+            "width": 97,
+            "height": 141,
+            "closure": 28,
+            "span": 171,
+            "bounds": [
+              1,
+              0,
+              98,
+              141
+            ]
+          }
+        ]
+      },
+      {
+        "strokes": 6,
+        "firstLarge": true,
+        "details": [
+          {
+            "points": 35,
+            "width": 198,
+            "height": 166,
+            "closure": 18,
+            "span": 258,
+            "bounds": [
+              0,
+              0,
+              198,
+              166
+            ]
+          },
+          {
+            "points": 7,
+            "width": 61,
+            "height": 18,
+            "closure": 18,
+            "span": 64,
+            "bounds": [
+              191,
+              5,
+              252,
+              23
+            ]
+          },
+          {
+            "points": 8,
+            "width": 6,
+            "height": 11,
+            "closure": 11,
+            "span": 13,
+            "bounds": [
+              169,
+              8,
+              175,
+              19
+            ]
+          },
+          {
+            "points": 9,
+            "width": 55,
+            "height": 68,
+            "closure": 25,
+            "span": 87,
+            "bounds": [
+              73,
+              157,
+              128,
+              225
+            ]
+          },
+          {
+            "points": 2,
+            "width": 9,
+            "height": 40,
+            "closure": 41,
+            "span": 41,
+            "bounds": [
+              99,
+              183,
+              108,
+              223
+            ]
+          },
+          {
+            "points": 5,
+            "width": 35,
+            "height": 98,
+            "closure": 96,
+            "span": 104,
+            "bounds": [
+              142,
+              156,
+              177,
+              254
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "status": "PASS"
+}
