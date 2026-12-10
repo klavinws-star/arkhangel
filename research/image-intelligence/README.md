@@ -1,3 +1,3 @@
 # ARKHANGEL Image Intelligence
-Cycle 005 — research candidate 0.1.0-pre.5, not activated.
-See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle005. Twelve cumulative generator outputs, two newly rejected report infographics, zero new valid artistic pairs. Two acquired museum reference images on Windows. Prior mask results retained. No proven artistic improvement. Research only.
+Cycle 006 — research candidate 0.1.0-pre.6, not activated.
+See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle006. Fourteen cumulative generator outputs. Mug subject restored in one control; strict material failed and subsequent illustration attempt returned another mug. No valid new A/B or proven artistic improvement. Two museum assets verified on Windows; archives in session. Research only.

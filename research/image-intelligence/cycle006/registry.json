@@ -1,0 +1,136 @@
+{
+  "cycle": "006",
+  "outputs": [
+    {
+      "id": "P0",
+      "sha256": "1b12a49f39abeec70914a37b0b0d95aa789bfccc9e8d210f5de9ee5b39633b56",
+      "generation_id": "1c528bc3-6e11-450c-981c-ccb29f377fea",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "crops": [
+        [
+          500,
+          185,
+          820,
+          505
+        ],
+        [
+          510,
+          420,
+          830,
+          740
+        ],
+        [
+          920,
+          250,
+          1240,
+          570
+        ],
+        [
+          690,
+          700,
+          1010,
+          1020
+        ]
+      ],
+      "enginePrompt": null,
+      "seed": null,
+      "parent": null,
+      "edit": null,
+      "subjectPass": true,
+      "strictGate": false,
+      "ratioPass": true
+    },
+    {
+      "id": "F1",
+      "sha256": "83207899f68f894025b65d55d989ee99e0d8d00eb79698e9e0cfdd1a02f7a16b",
+      "generation_id": "7b8c4027-3ad6-4e3b-be6a-2c56012e5464",
+      "size": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "crops": [
+        [
+          520,
+          190,
+          840,
+          510
+        ],
+        [
+          530,
+          420,
+          850,
+          740
+        ],
+        [
+          930,
+          260,
+          1250,
+          580
+        ],
+        [
+          690,
+          700,
+          1010,
+          1020
+        ]
+      ],
+      "enginePrompt": null,
+      "seed": null,
+      "parent": null,
+      "edit": null,
+      "subjectPass": false,
+      "strictGate": false,
+      "ratioPass": true
+    }
+  ],
+  "validPairs": 0,
+  "independentReview": null,
+  "isolatedChat": false,
+  "engineInputVerified": false,
+  "archiveChecks": [
+    {
+      "file": "ARKHANGEL_ImageIntelligence_001_Evidence.zip",
+      "sha256": "62a62fc8e73de2d01daa8ec32ae0430b70c553e3acbfcc0da1e0e3ebe2e7a18d",
+      "members": 15,
+      "crc_ok": true
+    },
+    {
+      "file": "ARKHANGEL_ImageIntelligence_002_Evidence.zip",
+      "sha256": "08663a3f369bd77efc9bf2add819839991a33e97bc8ee9aed3dffb38dc933631",
+      "members": 28,
+      "crc_ok": true
+    },
+    {
+      "file": "ARKHANGEL_ImageIntelligence_003_Evidence.zip",
+      "sha256": "22eada84e6c56911a86dd13b3c26c65a37c6ca609c33025f751b7a2e52468cb2",
+      "members": 19,
+      "crc_ok": true
+    },
+    {
+      "file": "ARKHANGEL_ImageIntelligence_004_Evidence.zip",
+      "sha256": "664169f8400295f59af28982dc77f165a27171da383e5f0d1d44aea8901a0728",
+      "members": 39,
+      "crc_ok": true
+    },
+    {
+      "file": "ARKHANGEL_ImageIntelligence_005_Evidence.zip",
+      "sha256": "f2b0b29b308837610297e22ad13cad92489e4b788f01aa78325365b394b49c81",
+      "members": 16,
+      "crc_ok": true
+    }
+  ],
+  "referenceHashesVerifiedOnWindows": true,
+  "archiveImportWindows": false,
+  "evidenceArchive": {
+    "file": "ARKHANGEL_ImageIntelligence_006_Evidence.zip",
+    "sha256": "e5685e0ea86e867ee95658453bc5750a4b46435f716be64cf2e43f679ef4b8b4",
+    "bytes": 7777625,
+    "files": 17,
+    "location": "session only"
+  }
+}

@@ -33,3 +33,7 @@ Six deterministic composites pass outside RGB gate; river corrections rejected v
 
 ## Cycle 005
 Two intended P-A attempts failed scene gate, both report infographics; zero valid A/B. Two attributed Met assets acquired and professional techniques studied. See cycle005/RESULTS.md and REFERENCES.md. Candidate 0.1.0-pre.5.
+
+
+## Cycle 006
+Mug subject pass but matte material fail; illustration attempt returned mug. No valid pair. Eight native crops inspected, two museum hashes reverified. See cycle006/RESULTS.md. Candidate 0.1.0-pre.6.

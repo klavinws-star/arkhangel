@@ -1,0 +1,4 @@
+# Cycle 006 source verification
+https://www.metmuseum.org/art/collection/search/671538 — Elers Mug, ca. 1695, public domain; museum describes unglazed red stoneware and lists red earthenware. Refer to cycle005 for exact asset metadata and visual observations. Both source JPEG hashes confirmed on Windows.
+https://www.metmuseum.org/art/collection/search/339156 — Bentley, View on the coast at Deal, ca. 1846, public domain, watercolor with gouache over graphite; use broad sky, selected edges and restrained marks as a future visual study, not proof of generated illustration quality.
+Blender Principled BSDF documentation request failed; no claims attributed to that source. No newly acquired source image. Previous upstream pins and model constraints unchanged.
