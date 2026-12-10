@@ -84,3 +84,5 @@ Actual two-Agent owner-ledger transport of guard v2 stop receipt PASS 8510.3257m
 
 ## Checkpoint 021
 Actual owner-ledger cloud plans: initial enabled and two opt-out runs PASS, final hardened inventory and Chromium-audit10/10 runs PASS, exact approval/receipts and scope verified. Synthetic malformed JS and Go wire tests PASS. Final standalone UI repeat skipped2923 MiB. Official Railway CLI installed only in local staged directory, existing auth and production metadata confirmed, fresh backup integrity ok. No production deployment. See CLOUD_PLANS_021.md, RAILWAY_ACCESS_021.md, NEXT_STAGE_022.md.
+
+Final021: actual old-new-old same-copy release rehearsal PASS, original4 tasks plus new v2 receipt preserved after rollback. Final standalone UI1/1 PASS4102.4246ms at4579 MiB. Staged release not deployed; owner grant required.
