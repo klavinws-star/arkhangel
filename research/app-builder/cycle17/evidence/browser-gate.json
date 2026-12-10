@@ -1,0 +1,7 @@
+{
+  "status": "blocked",
+  "reason": "free memory below 3072 MiB",
+  "reportedFreeMiB": 2130,
+  "nodeFreeMiB": 2113,
+  "sourceSha256": "d7f9ade4d4eca0dc3a9b6ef3d32e0d8355a355e38f35c506759ee02389a0807e"
+}

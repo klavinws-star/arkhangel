@@ -1,0 +1,98 @@
+{
+  "passed": [
+    "all eight actual embedded images decoded",
+    "curated rows match source aspect ratios without letterboxing",
+    "curated rows preserve catalogue DOM order",
+    "identical artwork IDs and selection in alternative contact layout",
+    "Russian search and empty state",
+    "actual compare pair distinct after selecting opposite side",
+    "tone switch actual computed image filter",
+    "detail image and actual canvas pixel",
+    "note, saved work and keyboard focus return",
+    "real origin reload restores saved selection and note",
+    "actual JSON download contains note and original hash",
+    "wall outer reflow 320",
+    "compare outer reflow 320",
+    "wall outer reflow 390",
+    "compare outer reflow 390",
+    "mobile comparison exposes artwork above fold",
+    "wall outer reflow 768",
+    "compare outer reflow 768",
+    "reduced motion disables decorative transition",
+    "no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "curated-desktop.png",
+      "sha256": "3a39437c5774634928596acc5ca0d966d31055ddfabf59e9b280fd9492064cb0",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "contact-desktop.png",
+      "sha256": "53f155c171499e25f3cff709dd276d9fa11835e2557ba9f5de71abdd6fb3a725",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "compare-desktop.png",
+      "sha256": "aeaefda3a43c599cbbd2e549d9a556e3acc00bdfeed068ac51c34d7e5c2bf81e",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "compare-mobile.png",
+      "sha256": "72ff52f4731f3893baec08ce33f87cc1ba316805b2c6480ea8715512ac95a1a8",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [
+    {
+      "width": 1440,
+      "mode": "wall",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "wall",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 1440,
+      "mode": "compare",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "width": 390,
+      "mode": "compare",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "sourceSha256": "857f31d23e9d0b62b99b520baa690014d9a4d6ce11ab062a7b40985635d7f62e",
+  "scope": "actual browser tests; no independent aesthetic evaluation"
+}

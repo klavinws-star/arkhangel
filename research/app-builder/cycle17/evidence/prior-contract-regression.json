@@ -1,0 +1,153 @@
+{
+  "passed": [
+    "brief atlas compares distinct workflow directions",
+    "brief interval compares distinct workflow directions",
+    "brief match compares distinct workflow directions",
+    "same structure with new colors is not an alternative",
+    "fixed product structure requires explicit exception",
+    "generic reference without transfer or rejection refused",
+    "actual baseline common cluster detected, not AI detector",
+    "observed structural contrast on identical task data",
+    "palette-only geometry cannot pass structural comparison",
+    "mismatched viewport cannot compare",
+    "empty primary surface is not evidence",
+    "unrelated briefs have no duplicate declared structure",
+    "portfolio repetition warning, not forced novelty",
+    "actual geometry atlas-showcase",
+    "actual geometry atlas-agenda-study",
+    "actual geometry interval",
+    "actual geometry match"
+  ],
+  "comparison": {
+    "before": {
+      "name": "atlas-showcase",
+      "navigation": "vertical",
+      "globalRail": true,
+      "hero": true,
+      "metricTiles": 4,
+      "primary": [
+        0.1986111111111111,
+        0.2314,
+        0.7722222222222223,
+        0.208
+      ],
+      "primaryAction": [
+        0.9049305555555555,
+        0.015,
+        0.06590277777777778,
+        0.039
+      ],
+      "outerOverflow": false,
+      "commonSaasCluster": true,
+      "manualReview": true
+    },
+    "after": {
+      "name": "atlas-agenda-study",
+      "navigation": "horizontal",
+      "globalRail": false,
+      "hero": false,
+      "metricTiles": 0,
+      "primary": [
+        0.04861111111111111,
+        0.39,
+        0.5709722222222222,
+        0.591
+      ],
+      "primaryAction": [
+        0.8913194444444444,
+        0.0208,
+        0.060069444444444446,
+        0.038
+      ],
+      "outerOverflow": false,
+      "commonSaasCluster": false,
+      "manualReview": true
+    },
+    "changed": [
+      "navigation",
+      "globalRail",
+      "hero",
+      "metricTiles"
+    ],
+    "geometryDelta": 0.383,
+    "structuralDifferenceObserved": true,
+    "manualReview": true,
+    "note": "Selector geometry and a common SaaS cluster are diagnostics only. A legitimate sidebar/dashboard can be the correct design."
+  },
+  "briefs": [
+    {
+      "id": "atlas",
+      "selected": "agenda",
+      "contrasts": [
+        {
+          "alternative": "dashboard",
+          "axes": [
+            "navigation",
+            "workSurface",
+            "ordering",
+            "interaction",
+            "actionPlacement",
+            "density"
+          ]
+        },
+        {
+          "alternative": "dependency",
+          "axes": [
+            "navigation",
+            "workSurface",
+            "ordering",
+            "interaction",
+            "actionPlacement",
+            "density"
+          ]
+        }
+      ],
+      "decision": "For this specific scenario, the agenda brings real task dates to the main surface, and separates the immediately startable tasks from blocked work. Same backend and data compared with original dashboard.",
+      "manualReview": true
+    },
+    {
+      "id": "interval",
+      "selected": "focus",
+      "contrasts": [
+        {
+          "alternative": "library",
+          "axes": [
+            "navigation",
+            "workSurface",
+            "ordering",
+            "interaction",
+            "actionPlacement",
+            "density"
+          ]
+        }
+      ],
+      "decision": "The user is practicing, not managing a collection. Avoid navigation chrome; progressive disclosure preserves the actual recall task.",
+      "manualReview": true
+    },
+    {
+      "id": "match",
+      "selected": "paired-register",
+      "contrasts": [
+        {
+          "alternative": "wizard",
+          "axes": [
+            "navigation",
+            "workSurface",
+            "ordering",
+            "interaction",
+            "actionPlacement",
+            "density"
+          ]
+        }
+      ],
+      "decision": "Both sources must be available for direct comparison; use table semantics and aligned tabular numbers, not a dashboard.",
+      "manualReview": true
+    }
+  ],
+  "portfolio": {
+    "warnings": [],
+    "manualReview": true
+  },
+  "contractSha256": "48f7684902c63faafc160995f3b6e815759ace62f315231682f61317c958c2a5",
+  "note": "Author-defined contracts and named actual DOM regions. No independent aesthetics, no detector of AI authorship."
+}

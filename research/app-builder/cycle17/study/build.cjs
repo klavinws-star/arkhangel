@@ -1,0 +1,12 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{createHash}=require('node:crypto');
+const root=__dirname,sha=b=>createHash('sha256').update(b).digest('hex'),raw=JSON.parse(fs.readFileSync(path.join(root,'catalog.json'),'utf8')),origin=JSON.parse(fs.readFileSync(path.join(root,'cleveland-source.json'),'utf8'));
+const order=[136510,135382,130391,95272,125234,157104,444535,128363],ru={136510:'Клод Моне Кувшинки Агапантус',135382:'Клод Моне Красный платок',130391:'Клод Моне Весенние цветы',95272:'Клод Моне Дом садовника в Антибе',125234:'Клод Моне Отлив в Пурвиле',157104:'Йохан Бартолд Йонгкинд Сена',444535:'Фредерик Базиль Портрет Ренуара',128363:'Шарль Франсуа Добиньи Виллервиль'};
+assert.equal(raw.length,8);assert.equal(new Set(raw.map(x=>x.id)).size,8);
+const c=order.map(id=>{const x=raw.find(a=>a.id===id),s=origin.data.find(a=>a.id===id);assert.ok(x&&s&&x.rights==='CC0'&&s.share_license_status==='CC0');assert.equal(x.url,s.images.web.url);assert.equal(x.title,s.title);assert.equal(x.image,'assets/'+id+'.jpg');assert.ok(/^https:\/\/clevelandart\.org\/art\/[0-9.]+$/.test(x.source));const b=fs.readFileSync(path.join(root,x.image));assert.equal(sha(b),x.sha256);assert.equal(b.length,x.bytes);assert.equal(b.readUInt16BE(0),0xffd8);return {...x,ru:ru[id],data:'data:image/jpeg;base64,'+b.toString('base64')}});
+const catalog='globalThis.CATALOG='+JSON.stringify(c)+';\n';fs.writeFileSync(path.join(root,'catalog.js'),catalog);
+let html=fs.readFileSync(path.join(root,'index.html'),'utf8');const replace=(a,b)=>{assert.equal(html.split(a).length,2,a);html=html.replace(a,()=>b)};
+replace('<link rel="stylesheet" href="style.css">','<style>'+fs.readFileSync(path.join(root,'style.css'),'utf8')+'</style>');
+for(const n of ['catalog.js','model.js','gallery-layout.js','app.js']){const code=fs.readFileSync(path.join(root,n),'utf8');assert.ok(!/<\/script/i.test(code));replace('<script src="'+n+'"></script>','<script>'+code+'</script>')}
+const notice=fs.readFileSync(path.join(root,'../upstream/flickr/LICENSE'),'utf8');assert.ok(!notice.includes('--'));html=html.replace('</head>','<!-- Flickr justified-layout / original MIT license:\n'+notice+'\n-->\n</head>');
+fs.writeFileSync(path.join(root,'optika.html'),html);console.log('BUILD',JSON.stringify({images:c.length,imageBytes:raw.reduce((n,x)=>n+x.bytes,0),standaloneBytes:Buffer.byteLength(html),sha256:sha(Buffer.from(html)),catalogSha256:sha(Buffer.from(catalog))}));

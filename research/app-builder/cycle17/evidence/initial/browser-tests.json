@@ -1,0 +1,58 @@
+{
+  "passed": [
+    "all eight actual embedded images decoded",
+    "identical artwork IDs and selection in alternative contact layout",
+    "Russian search and empty state",
+    "actual compare pair distinct after selecting opposite side",
+    "tone switch actual computed image filter",
+    "detail image and actual canvas pixel",
+    "note, saved work and keyboard focus return",
+    "real origin reload restores saved selection and note",
+    "actual JSON download contains note and original hash",
+    "wall outer reflow 320",
+    "compare outer reflow 320",
+    "wall outer reflow 390",
+    "compare outer reflow 390",
+    "wall outer reflow 768",
+    "compare outer reflow 768",
+    "reduced motion disables decorative transition",
+    "no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "curated-desktop.png",
+      "sha256": "5a8beb2eb8ab89c0ca65f9c094c8eca8813f74d1f9be6b379ff20f89d56ff644",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "contact-desktop.png",
+      "sha256": "53f155c171499e25f3cff709dd276d9fa11835e2557ba9f5de71abdd6fb3a725",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "compare-desktop.png",
+      "sha256": "e4657de4dbe7cfae67b65205ef46ced385a125a801af1c755f8252d031f0c60f",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "compare-mobile.png",
+      "sha256": "9ed777eda6a30ba9b0a7be95b4e1eb503a1ecb4f4f1ad2774c7b1a72f0c4ef85",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [],
+  "sourceSha256": "d7f9ade4d4eca0dc3a9b6ef3d32e0d8355a355e38f35c506759ee02389a0807e",
+  "scope": "actual browser tests; no independent aesthetic evaluation"
+}

@@ -1,0 +1,27 @@
+{
+  "passed": [
+    "exact eight museum source assets and rights flags",
+    "original four Flickr source and license blobs",
+    "standalone includes original library license and exact assets",
+    "current state and browser tests refer to same exact build",
+    "before and after screenshot bytes match recorded receipts",
+    "four tested accessibility states; incomplete manual checks retained",
+    "brief valid but retrospective, not independent trial",
+    "prior contract checks retained",
+    "isolated host exact modules and package candidate"
+  ],
+  "stateChecks": 33,
+  "browserChecks": 20,
+  "priorContractChecks": 17,
+  "hostChecks": 32,
+  "packageChecks": 3,
+  "museumAssets": 8,
+  "sourceBlobs": 4,
+  "screens": 8,
+  "sourceSha256": "857f31d23e9d0b62b99b520baa690014d9a4d6ce11ab062a7b40985635d7f62e",
+  "candidateHash": "56da9084102e10a13820895f9bbfe73f5444d81d4231d18e50721a0cbbe9bef8",
+  "packageSha256": "2d8661d4ae16bf87e45d17986be7564cabfd23adfabca6918e84e749fe2c824b",
+  "members": 64,
+  "independentReview": false,
+  "approved": false
+}
