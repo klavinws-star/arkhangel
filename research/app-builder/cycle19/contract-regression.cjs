@@ -1,0 +1,18 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{createHash}=require('node:crypto'),M=require('../app-builder/scripts/design-contract.cjs'),plans=require('../cycle15/design-study/briefs.json'),obs=require('../cycle15/evidence/design-observed.json'),passed=[];
+const check=(n,fn)=>{fn();passed.push(n);console.log('PASS '+n)};
+for(const p of plans)check('brief '+p.id+' compares distinct workflow directions',()=>assert.equal(M.validateBrief(p).manualReview,true));
+check('same structure with new colors is not an alternative',()=>{const p=structuredClone(plans[0]),d=structuredClone(p.directions[1]);d.id='palette-only';d.thesis='Different beautiful accent colors and fonts.';p.directions=[d,p.directions[1]];assert.throws(()=>M.validateBrief(p),/palette/)});
+check('fixed product structure requires explicit exception',()=>{const p=structuredClone(plans[0]),d=structuredClone(p.directions[1]);d.id='fixed-existing';p.directions=[d,p.directions[1]];p.fixedStructureException='Existing product mandates this exact layout and established keyboard workflow.';assert.equal(M.validateBrief(p).manualReview,true)});
+check('generic reference without transfer or rejection refused',()=>{const p=structuredClone(plans[0]);delete p.references[0].reject;assert.throws(()=>M.validateBrief(p),/reference/)});
+const a=obs.geometry.find(x=>x.name==='atlas-showcase'),b=obs.geometry.find(x=>x.name==='atlas-agenda-study'),c=M.compareObserved(a,b);
+check('actual baseline common cluster detected, not AI detector',()=>{assert.equal(c.before.commonSaasCluster,true);assert.equal(c.after.commonSaasCluster,false)});
+check('observed structural contrast on identical task data',()=>{assert.equal(c.structuralDifferenceObserved,true);assert.deepEqual(c.changed,['navigation','globalRail','hero','metricTiles']);assert.equal(c.before.outerOverflow,false);assert.equal(c.after.outerOverflow,false)});
+check('palette-only geometry cannot pass structural comparison',()=>assert.equal(M.compareObserved(a,structuredClone(a)).structuralDifferenceObserved,false));
+check('mismatched viewport cannot compare',()=>assert.throws(()=>M.compareObserved(a,{...b,viewport:{...b.viewport,width:1000}})));
+check('empty primary surface is not evidence',()=>{const x=structuredClone(b);x.elements.primary={count:0,rects:[]};assert.throws(()=>M.observed(x),/empty/)});
+check('unrelated briefs have no duplicate declared structure',()=>assert.deepEqual(M.portfolio(plans).warnings,[]));
+check('portfolio repetition warning, not forced novelty',()=>{const p=structuredClone(plans[0]);p.id='other-project';p.reuseJustification='Same validated task and established organization; preserve learned navigation.';const r=M.portfolio([plans[0],p]);assert.equal(r.warnings.length,1);assert.ok(r.warnings[0].justification);assert.equal(r.manualReview,true)});
+for(const x of obs.geometry)check('actual geometry '+x.name,()=>assert.ok(!M.observed(x).outerOverflow));
+const receipt={passed,comparison:c,briefs:plans.map(M.validateBrief),portfolio:M.portfolio(plans),contractSha256:createHash('sha256').update(fs.readFileSync(path.join(__dirname,'../app-builder/scripts/design-contract.cjs'))).digest('hex'),note:'Author-defined contracts and named actual DOM regions. No independent aesthetics, no detector of AI authorship.'};
+fs.writeFileSync(path.join(__dirname,'evidence/prior-contract-regression.json'),JSON.stringify(receipt,null,2)+'\n');console.log('CHECKS '+passed.length);

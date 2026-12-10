@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "frozenBeforeCode": true,
+  "seed": "seed.json",
+  "scope": "Author-designed matched comparison, no independent model or human performance result",
+  "tasks": [
+    {
+      "id": "t1",
+      "action": "Open exact initial manuscript and publication",
+      "expected": "seed text, actual artwork and attribution"
+    },
+    {
+      "id": "t2",
+      "action": "Replace title in real CodeMirror",
+      "expected": "live proof exact new title"
+    },
+    {
+      "id": "t3",
+      "action": "Undo then redo edit",
+      "expected": "exact seed then edited title"
+    },
+    {
+      "id": "t4",
+      "action": "Switch layout",
+      "expected": "same editor state and native history"
+    },
+    {
+      "id": "t5",
+      "action": "Checkpoint edited manuscript",
+      "expected": "explicit checkpoint exact editor state"
+    },
+    {
+      "id": "t6",
+      "action": "Edit again and restore checkpoint",
+      "expected": "checkpoint restored and displaced draft recoverable"
+    },
+    {
+      "id": "t7",
+      "action": "Reload and undo",
+      "expected": "persisted state and genuine history"
+    },
+    {
+      "id": "t8",
+      "action": "Export publication",
+      "expected": "current content safely escaped, image exact, no editor shell"
+    }
+  ]
+}

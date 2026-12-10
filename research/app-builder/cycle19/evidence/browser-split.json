@@ -1,0 +1,64 @@
+{
+  "passed": [
+    "split T1 exact initial manuscript and publication",
+    "split T2 actual edit and live proof",
+    "split T3 native undo and redo",
+    "split T4 layout preserves actual native editor state",
+    "split T5 actual explicit checkpoint",
+    "split T6 restore and recover displaced draft",
+    "split T7 reload exact current, checkpoint and actual undo",
+    "split T8 safe actual exported publication",
+    "split mobile outer reflow 320",
+    "split mobile outer reflow 390",
+    "split mobile outer reflow 768",
+    "split no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "split-desktop.png",
+      "sha256": "90e6e5b5e00ce2b5be263f596e1ee7c19db90f368040b1162f9e07ddefaca395",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "split-mobile.png",
+      "sha256": "75289e795e43f857cd53cd837467ceff786bef12e81e8b8907618841bbf66834",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [
+    {
+      "mode": "split",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "split",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "mode": "split",
+      "task": "T1",
+      "stateSha256": "0b63cfed91ec16930cc157a0f365e177e42cf705ab6f95f8bcc2721ac0e402a0",
+      "docSha256": "0f1ba56b3262cfe31f8c2db175606a61acffb56a82623181ce96b8670f6d0a32",
+      "imageSha256": "4c20ffad9fe2dadf335e825bce3d0983d9b65193fb23097dce659d4505fd8c2b"
+    }
+  ],
+  "sourceSha256": "fad1cda2bf9a3f8217d62780768952ae3311a458dca593702a06888f79a13644",
+  "scope": "Actual authored matched layout task runs; no independent aesthetic acceptance"
+}

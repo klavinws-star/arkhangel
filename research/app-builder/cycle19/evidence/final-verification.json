@@ -1,0 +1,29 @@
+{
+  "passed": [
+    "all transfer and prior regression receipts match actual helper",
+    "current eight Engineering Git blobs and actual isolated host tests",
+    "official package exact 64 member bytes, inactive candidate"
+  ],
+  "candidateHash": "1de7925ae2b9f7c87806b3b1443db992a543b0889abe536e3774e5d2dd5eb51a",
+  "packageSha256": "1874326942052d65bb5c8bbd475eec7209666e707afd474035892530304c5840",
+  "hostRevision": "f1ddbfba1a0e92a459bc1478a9116ea7adeae22e",
+  "hostBlobs": {
+    "app-review-runner.cjs": "dabed6cddeebee9a7ab9563713cac6e852fe3178",
+    "dispatch-contract.cjs": "7c2f9e36e886a2c8dd27d5aa1e8cc0019fa35274",
+    "learning-registry.cjs": "a7ea777daad073fee80638f8d5872bbb97a42587",
+    "owner-lease.cjs": "3972adafeff8c0965e9a44a4c7e1ae2a07f6b1af",
+    "resource-keys.cjs": "0d9b3824fcf081390ed27bea5c4c12da7d32c70c",
+    "review-access.cjs": "dc41ec0d1095a239094f0f019f157273c98990fb",
+    "skill-bundle.cjs": "e8e4ee8c7a39913bdc3ab74bfff99d9d02bc521c",
+    "skill-review.cjs": "af1686d8518976d6f7422e6acff2627448f403da"
+  },
+  "productChecks": 35,
+  "transferChecks": 12,
+  "priorContractChecks": 17,
+  "priorMatchedChecks": 15,
+  "hostChecks": 32,
+  "packageChecks": 3,
+  "members": 64,
+  "independentReview": false,
+  "approved": false
+}

@@ -1,0 +1,179 @@
+{
+  "lockSha256": "e775d2e7463e113fd6b3ccc1d5d11df21c692b680c9a1ca5c9a1002f5d003f15",
+  "modules": [
+    {
+      "package": "@marijn/find-cluster-break",
+      "version": "1.0.4",
+      "file": "src/index.js",
+      "sha256": "4e9e441fac9db54e09e4e3b1cb0b0393da207ebe943f2ff9efc577821fc03751"
+    },
+    {
+      "package": "@codemirror/state",
+      "version": "6.6.0",
+      "file": "dist/index.js",
+      "sha256": "1adb0b0ad37781dc26f5fd61ecd2b7528017c267e624856aa34ce14c32033c86"
+    },
+    {
+      "package": "style-mod",
+      "version": "4.1.5",
+      "file": "src/style-mod.js",
+      "sha256": "9ef4f1f242d438a2bb9ba8b7d580cc4aa7ea00734223468fcedecacbd961aa3b"
+    },
+    {
+      "package": "w3c-keyname",
+      "version": "2.2.8",
+      "file": "index.js",
+      "sha256": "b649dec4f01c7c5eb05be4641b5b698c6938231ee50b38e17a2f0f822ca3df2e"
+    },
+    {
+      "package": "crelt",
+      "version": "1.0.7",
+      "file": "index.js",
+      "sha256": "924800defa2bf95a0bfd16dde589ecebbcd9e36b03635274da84968c77a3721e"
+    },
+    {
+      "package": "@codemirror/view",
+      "version": "6.38.6",
+      "file": "dist/index.js",
+      "sha256": "7930b18bf9b09add3a6cb117affe4302ed08ca9f06a7c8ce3ce3baec5fdb587a"
+    },
+    {
+      "package": "@lezer/common",
+      "version": "1.5.7",
+      "file": "dist/index.js",
+      "sha256": "4abb5d4d85574df1b4f8c2e509c5d67fee4aa7b0ff4666b641481e7a5fe0f40f"
+    },
+    {
+      "package": "@lezer/highlight",
+      "version": "1.2.5",
+      "file": "dist/index.js",
+      "sha256": "8984bb2887a6354d3e5ac79bdd7e522948f1cee1dda16aac77d9473f10696d7c"
+    },
+    {
+      "package": "@codemirror/language",
+      "version": "6.11.3",
+      "file": "dist/index.js",
+      "sha256": "6f0bd35f42ac417f4025307f927d07680f92e767f60884d69797cd7c081fdd46"
+    },
+    {
+      "package": "@codemirror/commands",
+      "version": "6.10.3",
+      "file": "dist/index.js",
+      "sha256": "3fcda17c48666d4ef4b7fe5cda448a488cc4e5a79388eb6149be9a3490ddedf4"
+    }
+  ],
+  "notices": [
+    {
+      "package": "@marijn/find-cluster-break",
+      "version": "1.0.4",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "9360b00fdd091f05c783b568bdd46c679c41b72415599252de98949462ea1acb"
+        }
+      ]
+    },
+    {
+      "package": "@codemirror/state",
+      "version": "6.6.0",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+        }
+      ]
+    },
+    {
+      "package": "style-mod",
+      "version": "4.1.5",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "cb4474e26547397169061d3586c00022cda5330a1b64fa13e872319f3b63aff1"
+        }
+      ]
+    },
+    {
+      "package": "w3c-keyname",
+      "version": "2.2.8",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "869c30f368eb08735e779027b9f4bc9fea2f39624351856aebe42741f0bc0884"
+        }
+      ]
+    },
+    {
+      "package": "crelt",
+      "version": "1.0.7",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "23852ebf6aef7fadffc92514b3c5df163a8651f2c3ed0dbb494cb49d93bd5de5"
+        }
+      ]
+    },
+    {
+      "package": "@codemirror/view",
+      "version": "6.38.6",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+        }
+      ]
+    },
+    {
+      "package": "@lezer/common",
+      "version": "1.5.7",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+        }
+      ]
+    },
+    {
+      "package": "@lezer/highlight",
+      "version": "1.2.5",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+        }
+      ]
+    },
+    {
+      "package": "@codemirror/language",
+      "version": "6.11.3",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+        }
+      ]
+    },
+    {
+      "package": "@codemirror/commands",
+      "version": "6.10.3",
+      "license": "MIT",
+      "files": [
+        {
+          "file": "LICENSE",
+          "sha256": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+        }
+      ]
+    }
+  ],
+  "bundleSha256": "a2757366bda9391ad5777c55c60967e98cb27c390f9dd745c108a2f5dd528e67",
+  "scope": "Installed module bytes and license pins verified against prior inventory; tarballs absent, no fresh tarball reconstruction"
+}

@@ -1,0 +1,22 @@
+{
+  "passed": [
+    "exact frozen input bytes",
+    "valid initial title and three paragraphs",
+    "real native state transaction",
+    "actual native undo and redo",
+    "actual history serialization and exact restoration",
+    "bad selection and oversized documents refused",
+    "bad history shape refused",
+    "empty publication refused",
+    "actual asset SHA and embed",
+    "export escapes hostile manuscript as text",
+    "export has actual current text, no editor shell"
+  ],
+  "frozen": {
+    "brief.json": "4acafefcee5638f39989bca8f4e8893ec7f4b2904fe35f43b82833d53da8467b",
+    "seed.json": "9970f6ca690b494ab382d31be87a8f565e1609ef453dcee22cba816185441e7c",
+    "protocol.json": "e2e4bec70e5d5b40fd735b152b018328323984a9e825f9b39dc7e15ce4f597d2"
+  },
+  "sourceSha256": "f8b76e53a748a0eac3542dd61ed7c083f179fcfdbe4a49bafee6298a84af06b2",
+  "scope": "Actual CodeMirror EditorState and commands; no DOM claim"
+}

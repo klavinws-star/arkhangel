@@ -1,0 +1,122 @@
+{
+  "passed": [
+    "actual initial and final matched tasks, exact builds and capture bytes",
+    "actual document and artwork digest match frozen expected content",
+    "same editor state and exact image across both layouts",
+    "reject changed observed editor state",
+    "reject identical wrong document in both observations",
+    "reject missing observed task",
+    "reject duplicate layout observation",
+    "reject unknown digest",
+    "initial scrollability audit failure retained and final corrected",
+    "real portfolio screenshot bytes and fresh replay provenance",
+    "actual installed CodeMirror module and license pins",
+    "museum original asset in final standalone exact"
+  ],
+  "initial": {
+    "brief": "folio-press",
+    "sourceSha256": "f8b76e53a748a0eac3542dd61ed7c083f179fcfdbe4a49bafee6298a84af06b2",
+    "pins": {
+      "brief.json": "4acafefcee5638f39989bca8f4e8893ec7f4b2904fe35f43b82833d53da8467b",
+      "seed.json": "9970f6ca690b494ab382d31be87a8f565e1609ef453dcee22cba816185441e7c",
+      "protocol.json": "e2e4bec70e5d5b40fd735b152b018328323984a9e825f9b39dc7e15ce4f597d2"
+    },
+    "perLayout": [
+      {
+        "mode": "proof",
+        "tasks": 8,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "mode": "split",
+        "tasks": 8,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      }
+    ],
+    "screens": 4,
+    "manualReview": true,
+    "independentReview": false,
+    "note": "Checks byte identity and recorded task coverage only. Declared pre-code freeze requires external chronology; receipts and filenames do not prove execution, matched state, usability or aesthetic quality."
+  },
+  "final": {
+    "brief": "folio-press",
+    "sourceSha256": "fad1cda2bf9a3f8217d62780768952ae3311a458dca593702a06888f79a13644",
+    "pins": {
+      "brief.json": "4acafefcee5638f39989bca8f4e8893ec7f4b2904fe35f43b82833d53da8467b",
+      "seed.json": "9970f6ca690b494ab382d31be87a8f565e1609ef453dcee22cba816185441e7c",
+      "protocol.json": "e2e4bec70e5d5b40fd735b152b018328323984a9e825f9b39dc7e15ce4f597d2"
+    },
+    "perLayout": [
+      {
+        "mode": "proof",
+        "tasks": 8,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "mode": "split",
+        "tasks": 8,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      }
+    ],
+    "screens": 4,
+    "manualReview": true,
+    "independentReview": false,
+    "note": "Checks byte identity and recorded task coverage only. Declared pre-code freeze requires external chronology; receipts and filenames do not prove execution, matched state, usability or aesthetic quality."
+  },
+  "initialObserved": {
+    "taskId": "T1",
+    "layouts": [
+      "proof",
+      "split"
+    ],
+    "digests": {
+      "stateSha256": "0b63cfed91ec16930cc157a0f365e177e42cf705ab6f95f8bcc2721ac0e402a0",
+      "docSha256": "0f1ba56b3262cfe31f8c2db175606a61acffb56a82623181ce96b8670f6d0a32",
+      "imageSha256": "4c20ffad9fe2dadf335e825bce3d0983d9b65193fb23097dce659d4505fd8c2b"
+    },
+    "expectedFields": [
+      "docSha256",
+      "imageSha256"
+    ],
+    "manualReview": true,
+    "independentReview": false,
+    "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+  },
+  "finalObserved": {
+    "taskId": "T1",
+    "layouts": [
+      "proof",
+      "split"
+    ],
+    "digests": {
+      "stateSha256": "0b63cfed91ec16930cc157a0f365e177e42cf705ab6f95f8bcc2721ac0e402a0",
+      "docSha256": "0f1ba56b3262cfe31f8c2db175606a61acffb56a82623181ce96b8670f6d0a32",
+      "imageSha256": "4c20ffad9fe2dadf335e825bce3d0983d9b65193fb23097dce659d4505fd8c2b"
+    },
+    "expectedFields": [
+      "docSha256",
+      "imageSha256"
+    ],
+    "manualReview": true,
+    "independentReview": false,
+    "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+  },
+  "stateChecks": 11,
+  "browserChecks": 24,
+  "portfolioScreens": 10,
+  "screens": 8,
+  "contractSha256": "f51128b1b4681eb97281404d658735db0df4a396e38fd3191c887b1dc0c13ae6",
+  "independentReview": false
+}

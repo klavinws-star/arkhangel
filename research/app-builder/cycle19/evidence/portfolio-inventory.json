@@ -1,0 +1,78 @@
+[
+  {
+    "id": "atlas",
+    "file": "cycle15/evidence/atlas-agenda-study-clean.png",
+    "sha256": "9a04388c13d5f9c0a4c44f33be0449f3f77f42dc48448ae389c3681047a05807",
+    "status": "prior exact capture"
+  },
+  {
+    "id": "interval",
+    "file": "cycle15/evidence/interval-desktop.png",
+    "sha256": "b7921d37c3d7b2b13af5eda8639bc7fa5f54fb02c74bce14308cd6af9b056657",
+    "status": "prior exact capture"
+  },
+  {
+    "id": "match",
+    "file": "cycle15/evidence/match-desktop.png",
+    "sha256": "744746694a790b9605008ed837fae6eb76c858140558c0b188b9860af7311e65",
+    "status": "prior exact capture"
+  },
+  {
+    "id": "optika",
+    "file": "cycle17/evidence/curated-desktop.png",
+    "sha256": "3a39437c5774634928596acc5ca0d966d31055ddfabf59e9b280fd9492064cb0",
+    "status": "prior exact capture"
+  },
+  {
+    "id": "patchbay",
+    "file": "cycle18/evidence/timeline-desktop.png",
+    "sha256": "5c80f74368a9836e25ae2cbcbf6060891092ca8c928f88f105bf123eecee59df",
+    "status": "prior exact capture"
+  },
+  {
+    "id": "window",
+    "file": "cycle18/consumer/evidence/scene-desktop.png",
+    "sha256": "d506913ea9e21c4a513783116d011e001b584c8c3cbea590cb3571e8eea4352a",
+    "status": "prior exact capture"
+  },
+  {
+    "id": "silt",
+    "file": "cycle19/evidence/replay-silt.png",
+    "sha256": "0994779949e19263a2e51944d25327b85daf4befbcbb55897f42dc9ec6be24d6",
+    "source": "cycle16/silt/silt.html",
+    "sourceSha256": "e3a07507015fa67c93305681c115d92bb169a8898e1919f074d0a1a410ac8878",
+    "status": "new Windows default-state replay, not original Linux screenshot",
+    "errors": [],
+    "blocked": []
+  },
+  {
+    "id": "sechenie",
+    "file": "cycle19/evidence/replay-sechenie.png",
+    "sha256": "a2e91f83a67b912023a4de8d0e193cf0f2c041b486471e363d910bcf0a2560a0",
+    "source": "cycle16/commerce/sechenie.html",
+    "sourceSha256": "d92a35f50137354ccc11311a92700334c5f2fd096ccbad0e644363f8b4448e63",
+    "status": "new Windows default-state replay, not original Linux screenshot",
+    "errors": [],
+    "blocked": []
+  },
+  {
+    "id": "sever",
+    "file": "cycle19/evidence/replay-sever.png",
+    "sha256": "9f7756f872ea439164f8aded9e53b3e6a9daa29d7c21f295b9fa6af2d6fe318b",
+    "source": "cycle16/spatial/sever.html",
+    "sourceSha256": "b8a4b909aac764468af8e269c9118c436d0cf7680b2aae31e4837fbf16232dbe",
+    "status": "new Windows default-state replay, not original Linux screenshot",
+    "errors": [],
+    "blocked": []
+  },
+  {
+    "id": "relay",
+    "file": "cycle19/evidence/replay-relay.png",
+    "sha256": "a3947522477299a60fe8f2670ad246019dee658888e595437ec774e4ce37c731",
+    "source": "cycle16/motion/relay.html",
+    "sourceSha256": "c78909ae363f1b27a2cfae98f6d795b71832834db68849dfa58995fb71a3a16e",
+    "status": "new Windows default-state replay, not original Linux screenshot",
+    "errors": [],
+    "blocked": []
+  }
+]
