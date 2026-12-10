@@ -1,0 +1,154 @@
+{
+  "tag": "after",
+  "checks": [
+    {
+      "name": "1280 no page overflow",
+      "pass": true
+    },
+    {
+      "name": "1280 nine rows",
+      "pass": true
+    },
+    {
+      "name": "768 no page overflow",
+      "pass": true
+    },
+    {
+      "name": "768 nine rows",
+      "pass": true
+    },
+    {
+      "name": "390 no page overflow",
+      "pass": true
+    },
+    {
+      "name": "390 nine rows",
+      "pass": true
+    },
+    {
+      "name": "320 no page overflow",
+      "pass": true
+    },
+    {
+      "name": "320 nine rows",
+      "pass": true
+    },
+    {
+      "name": "real typing focus",
+      "pass": true
+    },
+    {
+      "name": "empty result",
+      "pass": true
+    },
+    {
+      "name": "collection and focus",
+      "pass": true
+    },
+    {
+      "name": "arrow independent of selection",
+      "pass": true
+    },
+    {
+      "name": "inspector opens",
+      "pass": true
+    },
+    {
+      "name": "end navigation",
+      "pass": true
+    },
+    {
+      "name": "home navigation",
+      "pass": true
+    },
+    {
+      "name": "range three",
+      "pass": true
+    },
+    {
+      "name": "partial checkbox",
+      "pass": true
+    },
+    {
+      "name": "batch updates all selected",
+      "pass": true
+    },
+    {
+      "name": "undo restores original",
+      "pass": true
+    },
+    {
+      "name": "redo",
+      "pass": true
+    },
+    {
+      "name": "select all visible only",
+      "pass": true
+    },
+    {
+      "name": "retains only selected visible ids",
+      "pass": true
+    },
+    {
+      "name": "remove two only",
+      "pass": true
+    },
+    {
+      "name": "undo remove",
+      "pass": true
+    },
+    {
+      "name": "sort by name",
+      "pass": true
+    },
+    {
+      "name": "modal and focus",
+      "pass": true
+    },
+    {
+      "name": "invalid focus",
+      "pass": true
+    },
+    {
+      "name": "add and focus restored",
+      "pass": true
+    },
+    {
+      "name": "edit saved",
+      "pass": true
+    },
+    {
+      "name": "reload persisted",
+      "pass": true
+    },
+    {
+      "name": "Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "tab inside modal",
+      "pass": true
+    },
+    {
+      "name": "export actual download",
+      "pass": true
+    },
+    {
+      "name": "stale write blocked draft retained",
+      "pass": true
+    },
+    {
+      "name": "damaged storage unchanged",
+      "pass": true
+    },
+    {
+      "name": "no JS errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "unlisted route denied",
+      "pass": true
+    }
+  ]
+}

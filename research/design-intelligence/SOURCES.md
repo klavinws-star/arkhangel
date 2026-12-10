@@ -19,3 +19,6 @@ Radix UI, React Aria, Carbon, GOV.UK, Apple HIG, Material Design, Nielsen Norman
 
 ## Cycle 002 update
 See [cycle02/SOURCE_AUDIT.md](cycle02/SOURCE_AUDIT.md) for exact pinned source paths, licenses, original engine tests and limitations. Python blocker resolved; UI/UX Pro Max is now actually tested, not merely archived. Radix, React Aria, Carbon and GOV.UK studied at selected component level. No upstream library code copied in cycle002.
+
+## Cycle 003
+See cycle03/SOURCE_AUDIT.md.

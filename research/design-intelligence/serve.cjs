@@ -2,6 +2,9 @@ const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
 const routes={'/':['atlas/index.html','text/html'], '/atlas/':['atlas/index.html','text/html'], '/atlas/catalog.json':['atlas/catalog.json','application/json'], '/demo/':['demo/index.html','text/html'], '/cycle02/gallery.html':['cycle02/gallery.html','text/html']};
 for(const [file,type] of Object.entries({'index.html':'text/html','agenda.html':'text/html','style.css':'text/css','data.js':'text/javascript','app.js':'text/javascript'}))routes['/cycle02/atelier/'+file]=['cycle02/atelier/'+file,type];
 for(const v of ["index","agenda"])for(const w of [390,768,1280]){const n="after-"+v+"-"+w+".png";routes["/cycle02/evidence/"+n]=["cycle02/evidence/"+n,"image/png"]}
+for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.js":"text/javascript"}))routes["/cycle03/workspace/"+f]=["cycle03/workspace/"+f,t];
+routes["/cycle03/gallery.html"]=["cycle03/gallery.html","text/html"];
+for(const t of ["before","after"])for(const w of [320,390,768,1280]){const n=t+"-"+w+".png";routes["/cycle03/evidence/"+n]=["cycle03/evidence/"+n,"image/png"]}
 const server=http.createServer((req,res)=>{const entry=req.method==='GET'&&Object.hasOwn(routes,req.url)&&routes[req.url];if(!entry){res.writeHead(404);res.end('Not found');return}try{const bytes=fs.readFileSync(path.join(__dirname,entry[0]));res.writeHead(200,{'Content-Type':entry[1]+'; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(bytes)}catch{res.writeHead(503);res.end('Missing local asset')}});
 server.on('error',e=>{console.error(e.message);process.exitCode=1});
 server.listen(Number(process.env.DESIGN_PORT||0),'127.0.0.1',()=>console.log('http://127.0.0.1:'+server.address().port+'/'));

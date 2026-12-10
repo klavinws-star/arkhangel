@@ -13,3 +13,6 @@ Make the primary result adjacent to its inputs and relevant action; hide optiona
 
 ## Cycle 002
 DI-002A: original UUPM engine exercised with installed Python; 33 selected upstream tests PASS, 11 retrieval cases and 5 generated designs. Russian-only zero results and generic fallback, clinical category mismatch. Advisory lookup 8 tests PASS after path correction. DI-002B: Atelier two structures; initial 52/54 then 54/54 after focus fix; visual revisions based on screenshots. DI-002C: gallery with real screenshots and state specimens; final 57/57, baseline regression 30/30. See cycle02/SOURCE_AUDIT.md, LESSONS.md and COMPETENCY_MAP.md. No production changes.
+
+## Cycle 003 recovered checkpoint
+See cycle03/LESSONS.md. 54 final checks and 87 regressions recorded; 12 retrieval cases. No independent review.

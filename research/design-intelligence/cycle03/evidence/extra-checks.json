@@ -1,0 +1,78 @@
+{
+  "checks": [
+    {
+      "name": "last row visible at desktop",
+      "pass": true
+    },
+    {
+      "name": "role contrast #252d32 / #faf8f3",
+      "pass": true,
+      "details": 13.19
+    },
+    {
+      "name": "role contrast #596269 / #eeeae2",
+      "pass": true,
+      "details": 5.18
+    },
+    {
+      "name": "role contrast #ffffff / #923d24",
+      "pass": true,
+      "details": 7.2
+    },
+    {
+      "name": "role contrast #365543 / #e8d9c9",
+      "pass": true,
+      "details": 5.99
+    },
+    {
+      "name": "role contrast #8b4b17 / #e8d9c9",
+      "pass": true,
+      "details": 4.88
+    },
+    {
+      "name": "role contrast #155e9b / #faf8f3",
+      "pass": true,
+      "details": 6.37
+    },
+    {
+      "name": "exact ascending order",
+      "pass": true
+    },
+    {
+      "name": "exact descending order",
+      "pass": true
+    },
+    {
+      "name": "mobile inspector receives focus",
+      "pass": true
+    },
+    {
+      "name": "mobile modal fits",
+      "pass": true
+    },
+    {
+      "name": "CSS 200% zoom no page overflow",
+      "pass": true
+    },
+    {
+      "name": "reduced motion preference",
+      "pass": true
+    },
+    {
+      "name": "gallery 320 images",
+      "pass": true
+    },
+    {
+      "name": "gallery partial selection",
+      "pass": true
+    },
+    {
+      "name": "gallery select all",
+      "pass": true
+    },
+    {
+      "name": "gallery clear and focus",
+      "pass": true
+    }
+  ]
+}

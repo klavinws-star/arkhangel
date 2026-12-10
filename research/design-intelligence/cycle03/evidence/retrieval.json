@@ -1,0 +1,447 @@
+{
+  "summary": {
+    "raw_top1": 1,
+    "raw_top3": 1,
+    "keywords_top1": 7,
+    "keywords_top3": 8,
+    "total": 12
+  },
+  "cases": [
+    {
+      "id": "ru-library",
+      "brief": "Каталог библиотечных книг с поиском",
+      "keywords": "library book catalog",
+      "domain": "product",
+      "expect": [
+        "library",
+        "book"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Book & Reading Tracker",
+          "Design System/Component Library",
+          "Online Course/E-learning"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-asset",
+      "brief": "Архив дизайн материалов, метаданные",
+      "keywords": "digital asset management",
+      "domain": "product",
+      "expect": [
+        "asset",
+        "file",
+        "digital library"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Digital Products/Downloads",
+          "Drawing & Sketching Canvas",
+          "Digital Signage / Kiosk"
+        ],
+        "top1": false,
+        "top3": false
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-clinic",
+      "brief": "Расписание пациентов без лендинга",
+      "keywords": "medical appointment scheduling",
+      "domain": "product",
+      "expect": [
+        "health",
+        "medical",
+        "clinic",
+        "appointment"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Patient Portal / Health Records",
+          "Calendar & Scheduling App",
+          "Medical Clinic"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-access",
+      "brief": "Клавиатурный фокус в таблице",
+      "keywords": "keyboard focus table",
+      "domain": "ux",
+      "expect": [
+        "focus",
+        "keyboard"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Focus States / Interaction",
+          "Focus Not Obscured (Enhanced) / Accessibility",
+          "Focus Not Obscured (Minimum) / Accessibility"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-contrast",
+      "brief": "Контраст текста и фона",
+      "keywords": "text contrast wcag",
+      "domain": "ux",
+      "expect": [
+        "contrast"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Contrast Readability / Typography",
+          "Color Contrast / Accessibility",
+          "Focus Appearance / Accessibility"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "unknown",
+      "brief": "crystalline quantum whisker barter",
+      "keywords": "crystalline quantum whisker barter",
+      "domain": "product",
+      "expect": [],
+      "expect_empty": true,
+      "raw": {
+        "names": [
+          "Quantum Computing Interface"
+        ],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Quantum Computing Interface"
+        ],
+        "top1": false,
+        "top3": false
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "negative",
+      "brief": "No glassmorphism, minimal interface",
+      "keywords": "minimalism",
+      "domain": "style",
+      "expect": [
+        "minimalism"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [
+          "Minimalism & Swiss Style"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "keywords_result": {
+        "names": [
+          "Minimalism & Swiss Style"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ambiguity",
+      "brief": "editorial typography for finance dashboard",
+      "keywords": "editorial typography finance dashboard",
+      "domain": "typography",
+      "expect": [
+        "editorial",
+        "finance",
+        "financial"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [
+          "Bold Typography Mobile (Inter Poster)",
+          "Dashboard Data",
+          "Corporate Trust"
+        ],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Bold Typography Mobile (Inter Poster)",
+          "Dashboard Data",
+          "Corporate Trust"
+        ],
+        "top1": false,
+        "top3": false
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-palette",
+      "brief": "Тёплая палитра для музея",
+      "keywords": "museum gallery",
+      "domain": "color",
+      "expect": [
+        "museum",
+        "gallery"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Museum/Gallery"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-chart",
+      "brief": "Временной ряд температуры",
+      "keywords": "time series chart",
+      "domain": "chart",
+      "expect": [
+        "line",
+        "time series"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          " / Trend Over Time / ",
+          " / Anomaly Detection / ",
+          " / Time-Series Forecast / "
+        ],
+        "top1": false,
+        "top3": false
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-file",
+      "brief": "Файловый менеджер",
+      "keywords": "file manager",
+      "domain": "product",
+      "expect": [
+        "file manager",
+        "file management"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "File Manager & Transfer",
+          "Scanner & Document Manager",
+          "Autonomous Drone Fleet Manager"
+        ],
+        "top1": true,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    },
+    {
+      "id": "ru-form",
+      "brief": "Ошибки при заполнении формы",
+      "keywords": "form validation error",
+      "domain": "ux",
+      "expect": [
+        "error",
+        "validation"
+      ],
+      "expect_empty": false,
+      "raw": {
+        "names": [],
+        "top1": false,
+        "top3": false
+      },
+      "keywords_result": {
+        "names": [
+          "Preserve Input After Failed Submit / Forms",
+          "Focusable Error Summary / Forms / Accessibility",
+          "Premature Validation / Forms"
+        ],
+        "top1": false,
+        "top3": true
+      },
+      "advisory_status": "candidate_review_required",
+      "automatic_design": false
+    }
+  ],
+  "designs": [
+    {
+      "query": "clinical scheduling dashboard no dark mode",
+      "category": "RPA / Automation Dashboard",
+      "style": "Dark Mode (OLED)",
+      "mode": "dark",
+      "activated": [
+        {
+          "condition": "must_have",
+          "actions": [
+            "constraint:bot-status-grid",
+            "constraint:queue-depth",
+            "constraint:process-flow",
+            "constraint:exception-alerts",
+            "constraint:roi-metrics"
+          ]
+        },
+        {
+          "condition": "if_dashboard",
+          "actions": [
+            "constraint:virtualize-lists"
+          ]
+        }
+      ],
+      "contrast": {
+        "foreground/background": 19.28,
+        "on_primary/primary": 17.85,
+        "on_accent/accent": 5.42
+      }
+    },
+    {
+      "query": "digital asset management dense dashboard",
+      "category": "Digital Products/Downloads",
+      "style": "Vibrant & Block-based",
+      "mode": "light",
+      "activated": [
+        {
+          "condition": "must_have",
+          "actions": [
+            "constraint:product-preview",
+            "constraint:instant-delivery"
+          ]
+        }
+      ],
+      "contrast": {
+        "foreground/background": 10.22,
+        "on_primary/primary": 4.7,
+        "on_accent/accent": 6.37
+      }
+    },
+    {
+      "query": "museum gallery light mode",
+      "category": "Museum/Gallery",
+      "style": "Minimalism & Swiss Style",
+      "mode": "light",
+      "activated": [
+        {
+          "condition": "must_have",
+          "actions": [
+            "constraint:virtual-tour",
+            "constraint:exhibition-info"
+          ]
+        }
+      ],
+      "contrast": {
+        "foreground/background": 19.06,
+        "on_primary/primary": 17.72,
+        "on_accent/accent": 17.72
+      }
+    },
+    {
+      "query": "no glassmorphism minimal dashboard",
+      "category": "Smart Home/IoT Dashboard",
+      "style": "Glassmorphism",
+      "mode": "light",
+      "activated": [
+        {
+          "condition": "must_have",
+          "actions": [
+            "constraint:real-time-controls",
+            "constraint:energy-monitoring"
+          ]
+        }
+      ],
+      "contrast": {
+        "foreground/background": 17.06,
+        "on_primary/primary": 14.63,
+        "on_accent/accent": 7.83
+      }
+    }
+  ],
+  "precedence": {
+    "activated": [
+      {
+        "condition": "must_have",
+        "actions": [
+          "mode:light"
+        ]
+      },
+      {
+        "condition": "if_dashboard",
+        "actions": [
+          "mode:dark"
+        ]
+      }
+    ],
+    "style_ids": [],
+    "constraints": [],
+    "pattern": null,
+    "mode": "dark"
+  }
+}

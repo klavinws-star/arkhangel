@@ -8,3 +8,5 @@ Cycle 002 — research candidate 0.2.0, not production. Read CURRENT_STATE.md, S
 - Tests: `node tests/browser.cjs after`, `node tests/atlas.cjs`, `node cycle02/test.cjs final`. Existing installed Playwright Core and Chrome paths are lab-specific. Tests create isolated contexts and ephemeral loopback servers; no current browser profile used. Historical screenshots can be restored via Git if regression run overwrites them.
 - Python: run approved installed Python with -B cycle02/probe.py or -B cycle02/lookup_test.py, pinned upstream clone in DesignLab/upstream-uupm. No dependency installation. lookup.py uses explicit brief/keywords/domain; original BM25 preserved. See source audit for details.
 - Research only; no full accessibility conformance, independent user study, live skill registration or production integration.
+
+Cycle 003: [Fond](cycle03/workspace/index.html), [gallery](cycle03/gallery.html), [lessons](cycle03/LESSONS.md). Run node cycle03/test.cjs and node cycle03/extra.cjs.
