@@ -45,3 +45,7 @@ Correct cottage subject, visual gouache medium not accepted, six native crops. O
 
 ## Cycle 008
 Two ordinary-chat PNGs, both author visual material gates passed, eight native crops, evidence archive verified on Windows. Zero controlled pairs. Candidate 0.1.0-pre.8.
+
+
+## Cycle 009
+12 repeated A/B ordinary-chat outputs plus three one-shot transfers; 15 originals, 60 native crops, 155 evidence file hashes verified. Repeated matte-paper cues in B; both ceramic arms matte. No independent preference or causal claim. Candidate 0.1.0-pre.9.

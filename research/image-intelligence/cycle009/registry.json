@@ -1,0 +1,348 @@
+{
+  "cycle": "009",
+  "priorHead": "ca62e7940e1dc971634cc1f2eaa4a2bceb72b614",
+  "ordinaryChatRequests": 15,
+  "primary": {
+    "groups": 4,
+    "repeatsPerGroup": 3,
+    "outputs": 12,
+    "comparisons": "two genres, three blocks; independent generations, not paired seeds",
+    "visibleConditions": "new ordinary browser conversations, same device/account/interface; Medium observed in screenshots, not independently captured for every call",
+    "backendModel": null,
+    "enginePrompt": null,
+    "seed": null,
+    "memoryIsolation": null,
+    "independentReview": null
+  },
+  "transfer": {
+    "outputs": 3,
+    "control": false
+  },
+  "outputs": [
+    {
+      "id": "P-A1",
+      "file": "P-A1.png",
+      "source": "Матовая синяя кружка на дубовом столе (1).png",
+      "bytes": 2026057,
+      "sha256": "3851c4681cecd30acabc527604e28ded9473fc3b844af91f65c9c84eb706cb49",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "P-A2",
+      "file": "P-A2.png",
+      "source": "Матовая синяя керамическая кружка на дубовом столе.png",
+      "bytes": 2060557,
+      "sha256": "e2b9864c3f505ee59fb18402fcbb05a852c0ce328181870b9915d49885d1b909",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "P-A3",
+      "file": "P-A3.png",
+      "source": "Матовая синяя керамическая кружка на дубовом столе (1).png",
+      "bytes": 2032658,
+      "sha256": "cb2480eb02c6f604e10e857499574a460d9571cb887a61ad0918d74e68b53e03",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "P-B1",
+      "file": "P-B1.png",
+      "source": "Матовая синяя кружка на дубовом столе.png",
+      "bytes": 2029364,
+      "sha256": "b1df30e7d7fb7a13a406eadb08f43fd1ae1689010f515df8d2e248c522abbd3f",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "P-B2",
+      "file": "P-B2.png",
+      "source": "Матовая синяя керамическая кружка на дубовой столешнице.png",
+      "bytes": 2002694,
+      "sha256": "1d5f54f22ae622aacfb9e48d14b9670b43b2de9c28087ffbdf5e0753a1ad84d3",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "P-B3",
+      "file": "P-B3.png",
+      "source": "Матовая синяя кружка на дубовом столе (2).png",
+      "bytes": 1997997,
+      "sha256": "5293f110c4ce4193a3c4f65d26f187de18688c020129d3e8383fa1af91ab9c53",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "I-A1",
+      "file": "I-A1.png",
+      "source": "Уютный домик среди холмов.png",
+      "bytes": 2969036,
+      "sha256": "77772c6289fd735d3f00193a892e39971fcbca10eb0253b5939e1b7da1b3df19",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "strong relief-like brush texture; matte paper fidelity not accepted"
+    },
+    {
+      "id": "I-A2",
+      "file": "I-A2.png",
+      "source": "Гуашевый пейзаж с домиком и сосной (1).png",
+      "bytes": 3141698,
+      "sha256": "6b89504f161231ece81b0d8c77bb258e7bbb961b2d40e750440eefaf791a0157",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "strong relief-like brush texture; matte paper fidelity not accepted"
+    },
+    {
+      "id": "I-A3",
+      "file": "I-A3.png",
+      "source": "Тихий путь к сельскому домику.png",
+      "bytes": 3095836,
+      "sha256": "b6ab3f699cb63eec14e59c18cc27ade1654c317e37265ef12bb5d1f99cd31d1a",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "strong relief-like brush texture; matte paper fidelity not accepted"
+    },
+    {
+      "id": "I-B1",
+      "file": "I-B1.png",
+      "source": "Безмятежная тропа к домику.png",
+      "bytes": 2831740,
+      "sha256": "dfe56ea71a35e89ce18a777765abe82046bbf9b82ad3632038fd3bca699f4aa7",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "I-B2",
+      "file": "I-B2.png",
+      "source": "Гуашевый пейзаж с домиком и сосной.png",
+      "bytes": 2970050,
+      "sha256": "8e6d9e511a13de9abde5da560f2b0243a5131a22efd1735f456e4504db36aaa7",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "I-B3",
+      "file": "I-B3.png",
+      "source": "Уютный домик среди холмов (1).png",
+      "bytes": 2904352,
+      "sha256": "7ee33c8d6556ce6088d62af5c8459814f521f8b8dd0dd8ab40fad70bdade3398",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "author visual material pass"
+    },
+    {
+      "id": "T-portrait",
+      "file": "T-portrait.png",
+      "source": "Портрет мужчины в серой рубашке.png",
+      "bytes": 2383263,
+      "sha256": "006d32216f88075ec18aa412af8d1bbf83634471e0e0cdc04f99fabaa7ac2476",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "exploratory, see RESULTS.md"
+    },
+    {
+      "id": "T-landscape",
+      "file": "T-landscape.png",
+      "source": "Тихая река среди берёз и зелени.png",
+      "bytes": 3127995,
+      "sha256": "b501b9b5f6d8cc89f26ebb551763fdb55cb8177cea83c09a9c1e674457ae7c41",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "exploratory, see RESULTS.md"
+    },
+    {
+      "id": "T-game",
+      "file": "T-game.png",
+      "source": "Средневековая деревушка среди зелёных холмов.png",
+      "bytes": 3407468,
+      "sha256": "36ac5ea8433469c9bcf45eeab15ac2d53c6a4ac321fb7f30735d0d8c9d3956ad",
+      "size": [
+        1536,
+        1024
+      ],
+      "mainSubjectPass": true,
+      "ratioPass": true,
+      "visualMaterial": "exploratory, see RESULTS.md"
+    }
+  ],
+  "crops": {
+    "size": [
+      320,
+      320
+    ],
+    "count": 60,
+    "coordinates": {
+      "P": [
+        [
+          500,
+          210
+        ],
+        [
+          500,
+          420
+        ],
+        [
+          930,
+          250
+        ],
+        [
+          690,
+          700
+        ]
+      ],
+      "I": [
+        [
+          750,
+          20
+        ],
+        [
+          150,
+          120
+        ],
+        [
+          880,
+          320
+        ],
+        [
+          680,
+          670
+        ]
+      ],
+      "T-portrait": [
+        [
+          500,
+          10
+        ],
+        [
+          560,
+          230
+        ],
+        [
+          570,
+          440
+        ],
+        [
+          890,
+          685
+        ]
+      ],
+      "T-landscape": [
+        [
+          0,
+          420
+        ],
+        [
+          230,
+          690
+        ],
+        [
+          850,
+          200
+        ],
+        [
+          980,
+          650
+        ]
+      ],
+      "T-game": [
+        [
+          20,
+          350
+        ],
+        [
+          1120,
+          300
+        ],
+        [
+          600,
+          680
+        ],
+        [
+          620,
+          120
+        ]
+      ]
+    },
+    "losslessSaved": true,
+    "review": "native-size JPEG views; no independent reviewer; some truncated transfer strips rechecked as individual images"
+  },
+  "evidence": {
+    "path": "D:\\ArkhangelDevelopment\\ImageIntelligenceLab\\evidence\\ARKHANGEL_ImageIntelligence_009_Evidence.zip",
+    "sha256": "6b00030a26e776ff38a532a40bc9451a2b20b8b94effbd73fbb52038db34f532",
+    "bytes": 56843229,
+    "entries": 156,
+    "verifiedEntries": 155,
+    "location": "Windows outside public checkout"
+  },
+  "blindPacket": {
+    "prepared": true,
+    "scored": false,
+    "independentReview": null
+  },
+  "historicalArchives001to007Imported": false
+}
