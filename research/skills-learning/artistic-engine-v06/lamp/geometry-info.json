@@ -1,0 +1,24 @@
+{
+  "sha256": "3301efab6fddb0ce2e24b5581af84e48e3dc469ba3dbda975bcbc3c4f2f2a80d",
+  "groups": {
+    "lamp": {
+      "pixels": 12380,
+      "bbox": [
+        173,
+        20,
+        294,
+        273
+      ]
+    },
+    "books": {
+      "pixels": 7144,
+      "bbox": [
+        54,
+        189,
+        179,
+        261
+      ]
+    }
+  },
+  "source": "authored 3D geometry, not an imported image"
+}

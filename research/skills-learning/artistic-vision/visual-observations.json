@@ -1,7 +1,7 @@
 {
     "phase":  "artistic-vision",
     "goalUnique":  3000,
-    "visualPreviews":  28,
+    "visualPreviews":  29,
     "fullSizeReviews":  0,
     "demonstrationsViewed":  0,
     "entries":  [
@@ -320,6 +320,19 @@
                         "transfer":  "Deliberate graphic style: asymmetric crop, few color planes, one eye as focal point; do not add skin noise.",
                         "review":  "visual-preview-inspected",
                         "rights":  "link and original notes only"
+                    },
+                    {
+                        "id":  "AV035",
+                        "title":  "TTArtx — Study of Arwen on MS Paint",
+                        "source":  "https://www.deviantart.com/ttartx/art/Study-of-Arwen-on-MS-Paint-959052213",
+                        "process":  "https://www.youtube.com/watch?v=Ij7jJKHgZRs",
+                        "provenance":  "creator-post",
+                        "genre":  "realist portrait",
+                        "observation":  "Long dark hair reads as connected masses; warm copper rim light picks out one side of the silhouette, selected cool fine strands on the other. Eyes and lips carry sharpest features while cheek-to-neck transitions and background are soft. Cloth texture is local, with broad folds.",
+                        "transfer":  "Plan face planes and hair groups first; preserve smooth cheek gradients, add strand highlights only along light-facing curves, and use differentiated edges instead of evenly sharp detail.",
+                        "review":  "visual-preview-inspected",
+                        "rights":  "link and original notes only",
+                        "technique":  "visual inference; video located, not watched"
                     }
                 ],
     "provisionalEntries":  [
@@ -388,7 +401,7 @@
                      "pass002Recovered":  15,
                      "pass003Unreconciled":  7,
                      "pass004Provisional":  6,
-                     "confirmedIndividualRecords":  28,
-                     "note":  "28 individually documented preview observations with variable attribution; no full videos or full-size reviews; earlier 7 unitemized and 6 provisional excluded from count"
+                     "confirmedIndividualRecords":  29,
+                     "note":  "29 individual Paint preview records; 6 provisional and 7 unreconciled excluded. Separate historical art and animal reference observations in v04-v07, not counted as Paint."
                  }
 }

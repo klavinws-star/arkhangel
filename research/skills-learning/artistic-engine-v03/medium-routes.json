@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "version": "0.3-candidate",
+  "routes": [
+    {
+      "id": "oil-v6",
+      "medium": "oil",
+      "status": "previous exact browser playback verified",
+      "entry": "../artistic-engine-v02/scene-api.cjs"
+    },
+    {
+      "id": "stage-atelier",
+      "medium": "oil",
+      "status": "technical render and tape export verified; browser playback pending",
+      "entry": "reader-study.py oil"
+    },
+    {
+      "id": "stage-aquarelle",
+      "medium": "watercolor",
+      "status": "four reviewed deterministic stages verified; no live replay",
+      "entry": "reader-study.py 1..4"
+    }
+  ],
+  "native": {
+    "enabled": false,
+    "reason": "isolation not established"
+  },
+  "policy": "Explicit separate medium; never silently fall back. These routes documented, common dispatcher not yet integrated.",
+  "artQualified": 0
+}

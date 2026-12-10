@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>Atelier stroke tape</title><style>body{background:#242521;color:#eee;font:16px Georgia;display:grid;place-items:center;min-height:95vh}canvas{width:360px;height:456px;display:block}button{margin:12px;padding:8px}main{text-align:center}</style><main><canvas id="easel"></canvas><button id="play">Play</button><span id="status">Ready</span></main><script src="/atelier.js"></script><script>
+const c=document.querySelector('canvas'),ctx=c.getContext('2d'),status=document.querySelector('#status'),button=document.querySelector('#play');
+window.state={ready:false};let tape;
+(async()=>{tape=await Atelier.loadTape('/reader.tape');window.state={ready:true,strokes:tape.strokes};})().catch(e=>window.state={error:String(e)});
+button.onclick=()=>{try{button.disabled=true;const p=new Atelier.Painting(tape,tape.height);c.width=p.W;c.height=p.H;p.paint(ctx,true);let t=performance.now(),frames=0;
+function frame(){try{p.advance(1.00001,10);p.paint(ctx);frames++;window.state={ready:true,done:p.done,finished:p.finished,frames,elapsedMs:performance.now()-t};status.textContent=p.done+'/'+tape.strokes;if(!p.finished)requestAnimationFrame(frame);else{p.paint(ctx,true);button.disabled=false}}catch(e){window.state={error:String(e)}}}requestAnimationFrame(frame)}catch(e){window.state={error:String(e)}}};
+</script>

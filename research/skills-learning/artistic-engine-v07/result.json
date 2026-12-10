@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "seconds": 8.087287299999844,
+  "size": [
+    480,
+    360
+  ],
+  "sha256": "7b794ebbd261b185a840e85603e0bceb08fff69f6f0f708bfc99b39dfb60c7d2",
+  "artQualified": false,
+  "route": "atelier",
+  "mode": "procedural-studio"
+}

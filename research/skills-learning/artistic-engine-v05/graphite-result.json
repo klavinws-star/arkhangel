@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "seconds": 8.478363700000045,
+  "size": [
+    360,
+    300
+  ],
+  "sha256": "504746134478db40fa7bc912621940f77173a8b96977e193ad5c2647459d0094",
+  "medium": "graphite",
+  "artQualified": false
+}

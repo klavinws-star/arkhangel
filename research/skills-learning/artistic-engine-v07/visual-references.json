@@ -1,0 +1,50 @@
+{
+  "scope": "Five actual indexed image previews of historical paintings, not MS Paint. Original paintings old masters/public domain by age; reproduction rights not verified, no image files copied, redistributed, or sampled.",
+  "entries": [
+    {
+      "id": "V07-R01",
+      "artist": "Vilhelm Hammershøi",
+      "title": "Interior, viewed Thyssen exhibition preview",
+      "url": "https://www.museothyssen.org/exposiciones",
+      "observation": "Successive door frames make a sequence of nested rectangles; dark figure is one quiet mass against the illuminated distant opening. Chair and frame have sharper edges than shaded wall. Palette near-neutral olive and grey.",
+      "transfer": "Nested spatial planes, reserve highest contrast for one opening; no figure copied."
+    },
+    {
+      "id": "V07-R02",
+      "artist": "Vilhelm Hammershøi",
+      "title": "Sunbeams or Sunlight. Dust Motes Dancing in the Sunbeams",
+      "url": "https://www.artsy.net/artwork/vilhelm-hammershoi-sunbeams-or-sunlight-dust-motes-dancing-in-the-sunbeams",
+      "observation": "Dark floor occupies substantial area; light is a coherent geometric event crossing the room, not many spots. Window panes brightest, surrounding grey wall reads as a single mass.",
+      "transfer": "Warm light patch and muted surroundings, preserve spacious dark mass."
+    },
+    {
+      "id": "V07-R03",
+      "artist": "Vilhelm Hammershøi",
+      "title": "Bedroom, Strandgade 30",
+      "url": "https://www.christies.com/en/lot/lot-5740352",
+      "observation": "The partly off-centre door and right chair balance unequal weights; floor sunlight leads into the room, edges vary by illumination.",
+      "transfer": "Asymmetric door/chair placement, larger wall negative space, foreground-to-background connection."
+    },
+    {
+      "id": "V07-R04",
+      "artist": "Pieter de Hooch",
+      "title": "The Courtyard of a House in Delft",
+      "url": "https://www.nationalgallery.org.uk/paintings/pieter-de-hooch-the-courtyard-of-a-house-in-delft",
+      "observation": "Brick arch leads to a shaded passage and distant bright doorway; broad near and far masses organize architecture; warm brick versus grey stone contrasts.",
+      "transfer": "Depth through visible spaces, scale and grounded contact before material details."
+    },
+    {
+      "id": "V07-R05",
+      "artist": "Pieter de Hooch",
+      "title": "Man Handing a Letter to a Woman in the Entrance Hall of a House",
+      "url": "https://commons.wikimedia.org/wiki/File:Man_hands_a_letter_to_a_woman_in_a_hall,_by_Pieter_de_Hooch.jpg",
+      "observation": "Bright outside seen through left arch, dark room contains selective light on seated woman. Floor perspective converges into space; foreground dark dog is subordinate to figures.",
+      "transfer": "Subordinate secondary silhouettes, warm/cool contrast, perspective-guided negative space."
+    }
+  ],
+  "supplementary": [
+    "https://www.rijksmuseum.nl/en/story/pieter-de-hooch-10",
+    "https://www.nationalgallery.org.uk/paintings/vilhelm-hammershoi-interior",
+    "https://hammershoi.smk.dk/artwork/interior-sunshine-in-the-drawing-room-iii/"
+  ]
+}

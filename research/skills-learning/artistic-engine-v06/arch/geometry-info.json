@@ -1,0 +1,33 @@
+{
+  "sha256": "47ed32d7854316cff5686baa087d9eb23b86e8f44f7e3105ac5ab26cc5e7deac",
+  "groups": {
+    "arch": {
+      "pixels": 11821,
+      "bbox": [
+        106,
+        39,
+        294,
+        273
+      ]
+    },
+    "wall": {
+      "pixels": 63502,
+      "bbox": [
+        0,
+        0,
+        369,
+        276
+      ]
+    },
+    "step": {
+      "pixels": 2636,
+      "bbox": [
+        135,
+        243,
+        267,
+        270
+      ]
+    }
+  },
+  "source": "authored 3D geometry, not an imported image"
+}

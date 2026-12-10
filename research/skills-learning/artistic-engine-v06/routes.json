@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "mode": "procedural-studio",
+  "routes": [
+    {
+      "id": "oil-v6",
+      "medium": "oil",
+      "style": [
+        "tonal-oil",
+        "night-impasto"
+      ],
+      "input": "explicit-stroke-plan",
+      "backend": "artistic-engine-v02/render-checkpoints.cjs",
+      "state": "existing exact replay"
+    },
+    {
+      "id": "atelier",
+      "medium": "oil",
+      "style": [
+        "spatial-oil"
+      ],
+      "input": "stage-scene",
+      "backend": "atelier",
+      "state": "original stage painter and browser tape"
+    },
+    {
+      "id": "aquarelle",
+      "medium": "watercolor",
+      "style": [
+        "transparent-wash"
+      ],
+      "input": "stage-scene",
+      "backend": "aquarelle",
+      "state": "reviewed deterministic stages"
+    },
+    {
+      "id": "fusain-charcoal",
+      "medium": "charcoal",
+      "style": [
+        "tonal-charcoal"
+      ],
+      "input": "stage-scene",
+      "backend": "fusain",
+      "state": "original medium verified"
+    },
+    {
+      "id": "fusain-graphite",
+      "medium": "graphite",
+      "style": [
+        "tonal-graphite"
+      ],
+      "input": "stage-scene",
+      "backend": "fusain",
+      "state": "original medium verified"
+    }
+  ],
+  "native": {
+    "enabled": false,
+    "reason": "native isolation not established"
+  },
+  "fallback": "forbidden",
+  "artQualified": 0
+}

@@ -840,6 +840,86 @@
                             "id":  "E75d",
                             "status":  "verified-source-runtime-blocked",
                             "artifact":  "artistic-engine-v02/upstream-sources.json"
+                        },
+                        {
+                            "id":  "E76a",
+                            "status":  "pass-original-watercolour-local-target",
+                            "artifact":  "artistic-engine-v03/sample-result.json"
+                        },
+                        {
+                            "id":  "E76b",
+                            "status":  "pass-stage-geometry-three-reviewed-alternatives",
+                            "artifact":  "artistic-engine-v03/figure-geometry.png"
+                        },
+                        {
+                            "id":  "E76c",
+                            "status":  "technical-pass-four-reviewed-exact-repeat-art-unqualified",
+                            "artifact":  "artistic-engine-v03/04-correction.png"
+                        },
+                        {
+                            "id":  "E76d",
+                            "status":  "pass-atelier-render-tape-export",
+                            "artifact":  "artistic-engine-v03/stage-oil-result.json"
+                        },
+                        {
+                            "id":  "E77a",
+                            "status":  "pass-browser-repeat-exact-cross-engine-different",
+                            "artifact":  "artistic-engine-v04/replay-result.json"
+                        },
+                        {
+                            "id":  "E77b",
+                            "status":  "technical-pass-four-reviewed-stages-art-unqualified",
+                            "artifact":  "artistic-engine-v04/river-04-materials.png"
+                        },
+                        {
+                            "id":  "E77c",
+                            "status":  "pass-original-estuary-and-three-material-recipes-limited-art",
+                            "artifact":  "artistic-engine-v04/qualification.json"
+                        },
+                        {
+                            "id":  "E78a",
+                            "status":  "pass-original-crow-benchmark",
+                            "artifact":  "artistic-engine-v05/original-crow-result.json"
+                        },
+                        {
+                            "id":  "E78b",
+                            "status":  "pass-original-dog-benchmark",
+                            "artifact":  "artistic-engine-v05/original-dog-result.json"
+                        },
+                        {
+                            "id":  "E78c",
+                            "status":  "technical-pass-charcoal-graphite-six-reviews-art-unqualified",
+                            "artifact":  "artistic-engine-v05/qualification.json"
+                        },
+                        {
+                            "id":  "E79a",
+                            "status":  "pass-explicit-five-route-dispatch-and-oil-regression",
+                            "artifact":  "artistic-engine-v06/route-tests.json"
+                        },
+                        {
+                            "id":  "E79b",
+                            "status":  "pass-two-spatial-scenes-six-thumbnails",
+                            "artifact":  "artistic-engine-v06/scenes.json"
+                        },
+                        {
+                            "id":  "E79c",
+                            "status":  "technical-pass-four-render-routes-art-unqualified",
+                            "artifact":  "artistic-engine-v06/LESSONS_RU.md"
+                        },
+                        {
+                            "id":  "E80a",
+                            "status":  "five-historical-preview-observations",
+                            "artifact":  "artistic-engine-v07/visual-references.json"
+                        },
+                        {
+                            "id":  "E80b",
+                            "status":  "three-alternatives-reviewed-geometry-and-value-plan",
+                            "artifact":  "artistic-engine-v07/geometry-review.json"
+                        },
+                        {
+                            "id":  "E80c",
+                            "status":  "technical-pass-three-reviewed-paint-stages-art-unqualified",
+                            "artifact":  "artistic-engine-v07/result.json"
                         }
                     ],
     "release":  "experimental",

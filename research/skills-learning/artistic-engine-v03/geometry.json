@@ -1,0 +1,41 @@
+{
+  "choice": "C",
+  "size": [
+    240,
+    304
+  ],
+  "masks": [
+    "floor",
+    "wall",
+    "bench",
+    "bench-leg-0.34",
+    "bench-leg0.34",
+    "reader.skin.hand_l",
+    "reader.skin.hand_r",
+    "reader.bottom",
+    "reader.shoes",
+    "reader.top",
+    "reader.skin",
+    "reader.hair",
+    "reader.eyes",
+    "reader.brows",
+    "reader.lips",
+    "book-cover",
+    "book-pages",
+    "backdrop"
+  ],
+  "handGrips": [
+    [
+      0.48843252658843994,
+      0.9951332211494446,
+      0.8448445796966553
+    ],
+    [
+      0.32425758242607117,
+      1.0118800401687622,
+      0.5877528190612793
+    ]
+  ],
+  "bookHalfWidth": 0.1680248036980629,
+  "source": "original geometry with pinned stage.py, not a Paint drawing"
+}

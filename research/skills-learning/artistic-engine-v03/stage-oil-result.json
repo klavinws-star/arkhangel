@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "seconds": 5.750743599994166,
+  "strokes": 10187,
+  "ops": 63,
+  "tapeBytes": 352498,
+  "sha256": "2d8eb08de1c6e5be663b50cc9ce7c51c46a37f03b862d56c7f522b728910e421",
+  "tapeSha256": "d9b3daf35257c7b3a8be067d5f0206d3c1dab2acfccf9bfe85373e7b8cb80ab9",
+  "scope": "original stage painter and tape export, not browser playback"
+}

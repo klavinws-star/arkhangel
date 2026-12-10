@@ -1,0 +1,72 @@
+{
+  "version": "0.4-candidate",
+  "base": "221ffdbd9fbb4c57625c771e7b70bedff8f11fe1",
+  "upstream": {
+    "repo": "https://github.com/dogum/procedural-art",
+    "pin": "6da017e35e474dab30dfe1ea25ed441f9c2b8125",
+    "license": "Apache-2.0",
+    "playerBlob": "583fcbff7e493fcb4a8a4745ecb4df5800114283",
+    "estuaryBlob": "4652ceee1d38cc3a309c68a7d7c4d2ff6de45220"
+  },
+  "replay": {
+    "status": "PASS",
+    "strokes": 10187,
+    "firstMs": 1138.4,
+    "secondMs": 864,
+    "firstFrames": 73,
+    "secondFrames": 59,
+    "browserExact": true,
+    "pythonRGB": {
+      "mae": 6.2479303728070175,
+      "changedPixels": 71796,
+      "pixels": 72960,
+      "maxChannel": 132
+    },
+    "scope": "browser internal repeat, not Python parity or native Paint"
+  },
+  "river": {
+    "status": "technical PASS; art unqualified",
+    "stages": 4,
+    "selected": "C",
+    "size": [
+      480,
+      320
+    ],
+    "baseSeconds": 7.9120243,
+    "correctedSeconds": 9.8799455,
+    "baseSha256": "1b6bbff12b036d1be0c8bed78b0e8b617d6ac4b11d6591feceeb7007cd0e8793",
+    "correctedSha256": "4918d8344cc4ad4be0a13329fafcd39f727698e8a4aac8bcc84d538c43c2fc22"
+  },
+  "originalEstuary": {
+    "status": "PASS",
+    "size": [
+      427,
+      320
+    ],
+    "seconds": 9.6177855,
+    "sha256": "9e8593ed98d1c5881dbf4e9c6e5dae59afa07b49d1f42e5943f62159087a9943",
+    "authorship": "upstream original study, not our painting"
+  },
+  "materialRecipes": [
+    {
+      "id": "water-glints",
+      "status": "executed; pale streak, needs refinement"
+    },
+    {
+      "id": "crown-planes",
+      "status": "executed; shape still weak"
+    },
+    {
+      "id": "bank-variation",
+      "status": "executed; subtle improvement"
+    }
+  ],
+  "artQualified": 0,
+  "publication": "local only; v03/v04 not published following previous safety block",
+  "visualCount": {
+    "published": 28,
+    "localSeparatelyRecorded": 1,
+    "provisional": 6,
+    "unreconciled": 7
+  }
+}

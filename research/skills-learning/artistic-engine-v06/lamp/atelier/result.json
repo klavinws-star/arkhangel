@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "route": "atelier",
+  "scene": "lamp",
+  "size": [
+    360,
+    300
+  ],
+  "seconds": 4.281048200000441,
+  "sha256": "cbfae2662a81a0ae2c49ae3bace1214a39c76e63eb049c36f2202f5cff36d28f",
+  "artQualified": false,
+  "mode": "procedural-studio"
+}

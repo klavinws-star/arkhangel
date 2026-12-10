@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "medium": "watercolor",
+  "mode": "procedural studio",
+  "size": [
+    240,
+    304
+  ],
+  "stages": 4,
+  "sha256": "873c48f4c8e1cd8242dbe797475a69eee10c11ecb2a726dc4dd99de034459a14",
+  "geometry": "stage.py",
+  "artQualified": false
+}

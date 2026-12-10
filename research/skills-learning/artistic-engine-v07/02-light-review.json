@@ -1,0 +1,5 @@
+{
+  "reviewed": true,
+  "sha256": "e318f72b6db6ec96f143fcc1a21f4b6e9d4e0ef0ff98eebe4d3a913f8115488c",
+  "note": "Actual full-frame preview viewed. Stage 2 had negligible visible effect: logs show only one wall glaze stroke. Focal window is good but coarse diagonal strokes on wall compete with it. Chair legs and far wall marks weak. Disable color-error refinement for broad quiet wall glazes; retain selective focal edges."
+}

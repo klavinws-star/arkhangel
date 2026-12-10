@@ -1,0 +1,110 @@
+{
+  "reviewed": true,
+  "note": "Stage 03 viewed in full. Ground shadow now anchors the bench; figure is compact but clothing has weak fold separation, hair is a single dark block, book needs a restrained dark lower edge. Add transparent cool shadow washes to clothes and warm shadow to hair/bench; minimal book edge and sleeve accents. Avoid outlining whole body.",
+  "washes": [
+    {
+      "group": "reader.top",
+      "threshold": 0.56,
+      "scale": 0.7,
+      "max": 0.28,
+      "color": "ultramarine",
+      "wetness": 0.42
+    },
+    {
+      "group": "reader.bottom",
+      "threshold": 0.51,
+      "scale": 0.75,
+      "max": 0.26,
+      "color": "burnt umber",
+      "wetness": 0.43
+    },
+    {
+      "group": "reader.hair",
+      "threshold": 0.4,
+      "scale": 0.6,
+      "max": 0.23,
+      "color": "burnt umber",
+      "wetness": 0.38
+    },
+    {
+      "group": "bench",
+      "threshold": 0.42,
+      "scale": 0.65,
+      "max": 0.18,
+      "color": "raw umber",
+      "wetness": 0.42
+    }
+  ],
+  "strokes": [
+    {
+      "color": "raw umber",
+      "size": 0.004,
+      "strength": 0.36,
+      "lines": [
+        [
+          [
+            145,
+            154
+          ],
+          [
+            151,
+            150
+          ],
+          [
+            161,
+            144
+          ]
+        ],
+        [
+          [
+            43,
+            220
+          ],
+          [
+            82,
+            221
+          ],
+          [
+            105,
+            222
+          ]
+        ]
+      ]
+    },
+    {
+      "color": "ultramarine",
+      "size": 0.005,
+      "strength": 0.24,
+      "lines": [
+        [
+          [
+            95,
+            141
+          ],
+          [
+            100,
+            153
+          ],
+          [
+            110,
+            160
+          ]
+        ],
+        [
+          [
+            114,
+            162
+          ],
+          [
+            124,
+            159
+          ],
+          [
+            133,
+            153
+          ]
+        ]
+      ]
+    }
+  ]
+}

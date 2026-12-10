@@ -105,3 +105,6 @@ E74a pinned oil-paint-agents original v4 sample 826 strokes/225.1s. E74b v6 two 
 
 # Artistic Engine 0.2 — reviewed transfer and live replay
 E75a reusable API and six routing checks PASS. E75b new pears motif, three thumbnails, five inspected stages, 150 strokes/10.190 s, self-review limited art. E75c browser live replay 154 ops/72 frames/9.537s, exact RGBA. E75d pinned procedural-art sources verified; missing Python deps, stage/watercolour/native not launched. 28 documented previews. See artistic-engine-v02/LESSONS_RU.md.
+
+# Cumulative artistic engine 0.3-0.7 handover
+E76a-d, E77a-c, E78a-c, E79a-c, E80a-c recovered from local evidence. No new artistic tests or qualification claimed. See individual version lessons and manifest. 29 documented Paint previews.

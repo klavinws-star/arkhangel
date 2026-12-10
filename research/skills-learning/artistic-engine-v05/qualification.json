@@ -1,0 +1,83 @@
+{
+  "version": "0.5-candidate",
+  "base": "221ffdbd9fbb4c57625c771e7b70bedff8f11fe1",
+  "source": {
+    "repo": "https://github.com/dogum/procedural-art",
+    "pin": "6da017e35e474dab30dfe1ea25ed441f9c2b8125",
+    "license": "Apache-2.0",
+    "blobs": {
+      "skills/procedural-painting/scripts/fusain.py": "e4a19589b29a931c7f8568222267b113305745c1",
+      "skills/procedural-painting/references/fusain.md": "cb5ace4a0f37ca8c3a1e44430d01123cb870973f",
+      "skills/procedural-painting/studies/sketch_crow.py": "63d0fceaf6d8b1fcf4ebdb469c92df826b7f4b0f",
+      "skills/procedural-painting/studies/sketch_dog.py": "1a4f2a25f107876c290e272afd6c1c2ea1fd17dc"
+    }
+  },
+  "dependency": {
+    "package": "contourpy",
+    "version": "1.4.0",
+    "license": "BSD-3-Clause",
+    "url": "https://files.pythonhosted.org/packages/68/c1/a59df0754bf83a6f3e153cc19d550a5b01f607e389b1c4d57f436f9139e0/contourpy-1.4.0-cp313-cp313-win_amd64.whl",
+    "sha256": "6507a016976a75a15aee47809a34605de6244ccc056e6164bf9fb14b27eecad4",
+    "metadataRequires": "numpy>=2.0",
+    "pypiReportedVulnerabilities": 0,
+    "scope": "isolated target only; base contourpy absent after install"
+  },
+  "benchmarks": [
+    {
+      "id": "E78a",
+      "name": "original crow",
+      "strokes": 10859,
+      "seconds": 12.0576905,
+      "size": [
+        180,
+        240
+      ],
+      "sha256": "e0431b6ba37c6e3bf382f372902a6269963d3c01b8a7d98043196edfa991da2a"
+    },
+    {
+      "id": "E78b",
+      "name": "original dog",
+      "strokes": 2296,
+      "seconds": 4.4985894,
+      "size": [
+        180,
+        240
+      ],
+      "sha256": "2232376fa2c81be77d75f6eef3d55d2f6af3fd5a7dbae472359911740056b48c"
+    }
+  ],
+  "transfer": {
+    "id": "E78c",
+    "motif": "perched raven with folded wing",
+    "size": [
+      360,
+      300
+    ],
+    "thumbnailsReviewed": 3,
+    "choice": "B",
+    "results": [
+      {
+        "medium": "charcoal",
+        "seconds": 8.0739275,
+        "strokes": 9412,
+        "sha256": "b1b411944d28239ebfe8f80d5a54a6732485bc45056edddbdd2286350ddacd3d"
+      },
+      {
+        "medium": "graphite",
+        "seconds": 8.4783637,
+        "strokes": 9412,
+        "sha256": "504746134478db40fa7bc912621940f77173a8b96977e193ad5c2647459d0094"
+      }
+    ],
+    "stagesReviewed": 6,
+    "artQualified": false,
+    "scope": "two medium configurations, paper and tooth also differ; earlier stage PNGs checked exact when rendering next stage"
+  },
+  "visualStudy": {
+    "animalPhotoPreviews": 5,
+    "msPaintNew": 0,
+    "publishedMsPaint": 28,
+    "separateLocalAV035": 1
+  },
+  "publication": "local only; common registry unchanged; no retry of earlier blocked publication"
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "positive": 6,
+  "negative": 4,
+  "scope": "selection tests, not rendering qualification"
+}

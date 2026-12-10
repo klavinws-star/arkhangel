@@ -1,0 +1,38 @@
+{
+  "id": "tonal-interior",
+  "status": "experimental, one original composition",
+  "engine": "atelier",
+  "references": [
+    "V07-R01",
+    "V07-R02",
+    "V07-R03",
+    "V07-R04",
+    "V07-R05"
+  ],
+  "composition": {
+    "primary": "luminous distant opening",
+    "secondary": "small chair and warm book",
+    "negativeSpace": "large quiet wall",
+    "depth": "near dark plane -> door -> far room -> window",
+    "principles": [
+      "Three distinct camera/layout alternatives",
+      "Correct occluding door and wall boundary before painting",
+      "Use four main value families; no uniform detail",
+      "Quiet field and small strong accents",
+      "Separate primary and secondary silhouettes"
+    ]
+  },
+  "material": {
+    "wall": "large low-contrast matte planes",
+    "wood": "coherent darker silhouettes, selective edges",
+    "floor": "directional broad strokes, light patch needs softer transition",
+    "window": "reserved small brightest warm plane"
+  },
+  "negativeEvidence": [
+    "RGB-based refinement admitted only one wall glaze stroke despite visible unwanted texture.",
+    "Removing refine enabled a broad correction but did not make wall sufficiently quiet; avoid implying a controlled single-variable trial.",
+    "Scene lighting is art-directed, floor patch authored, not physical raytrace.",
+    "A beautiful rendering cannot be guaranteed by correct construction or stroke count."
+  ],
+  "next": "Transfer to a completely distinct subject; do not make a second variation of the same room. Prefer original expressive figure or landscape with explicit value planning and differentiated texture. Ask owner to review actual paintings."
+}

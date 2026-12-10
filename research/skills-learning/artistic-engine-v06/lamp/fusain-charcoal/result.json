@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "route": "fusain-charcoal",
+  "scene": "lamp",
+  "size": [
+    360,
+    300
+  ],
+  "seconds": 6.641207600000598,
+  "sha256": "2f1fed6644344ad6ff5f48441b1ba04a9c6efc8f69d69ba3d28f2bccb6dca3cc",
+  "artQualified": false,
+  "mode": "procedural-studio"
+}

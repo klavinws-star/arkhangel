@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "seconds": 4.498589400000128,
+  "size": [
+    180,
+    240
+  ],
+  "sha256": "2232376fa2c81be77d75f6eef3d55d2f6af3fd5a7dbae472359911740056b48c",
+  "authorship": "upstream dogum/procedural-art, not ARKHANGEL"
+}

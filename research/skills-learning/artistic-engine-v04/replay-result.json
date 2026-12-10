@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "scope": "original Atelier browser engine; local offline test; no native Paint",
+  "mid": {
+    "ready": true,
+    "done": 724,
+    "finished": false,
+    "frames": 43,
+    "elapsedMs": 721.5
+  },
+  "first": {
+    "ready": true,
+    "done": 10187,
+    "finished": true,
+    "frames": 73,
+    "elapsedMs": 1138.3999999985099
+  },
+  "browserSha256": "c1db208c998b6ebadd1649264718c040952435786a15ef8ea554f8fc4724cbb4",
+  "second": {
+    "ready": true,
+    "done": 10187,
+    "finished": true,
+    "frames": 59,
+    "elapsedMs": 864
+  },
+  "exact": true
+}

@@ -1,0 +1,50 @@
+{
+    "repo":  "https://github.com/dogum/procedural-art",
+    "pin":  "6da017e35e474dab30dfe1ea25ed441f9c2b8125",
+    "license":  "Apache-2.0",
+    "downloadedAndVerified":  [
+                                  {
+                                      "path":  "LICENSE",
+                                      "blob":  "b25667c2ed881010b9b1322d8dfa9ce9e7322b8b"
+                                  },
+                                  {
+                                      "path":  "skills/procedural-painting/scripts/aquarelle.py",
+                                      "blob":  "0fb78d904c4c01f0ad38ac9c2388f05b837771a7"
+                                  },
+                                  {
+                                      "path":  "skills/procedural-painting/scripts/atelier.py",
+                                      "blob":  "94554fcf88682436544a13c8f0afbabc972ac159"
+                                  },
+                                  {
+                                      "path":  "skills/procedural-painting/scripts/stage.py",
+                                      "blob":  "cf2aa0a0097701994b69b12f47fd4115fb159f90"
+                                  },
+                                  {
+                                      "path":  "skills/procedural-painting/scripts/tape.py",
+                                      "blob":  "ef14f50b0e9511f01ee0b855d16d18db8bf03de3"
+                                  },
+                                  {
+                                      "path":  "skills/procedural-painting/studies/poppies_in_watercolour.py",
+                                      "blob":  "04ea295d7f52fa5d75149bccfa2dad59df4dd104"
+                                  },
+                                  {
+                                      "path":  "skills/procedural-painting/references/aquarelle.md",
+                                      "blob":  "3224705accd5a421914084c3ce1fc3bd33ecb310"
+                                  }
+                              ],
+    "runtime":  {
+                    "windowsPython":  "3.13.17",
+                    "numpy":  false,
+                    "scipy":  false,
+                    "PIL":  false,
+                    "mcp":  false,
+                    "pywinauto":  false,
+                    "status":  "v03 lab-local hashed wheels installed and original samples executed; base interpreter unchanged"
+                },
+    "native":  {
+                   "repo":  "https://github.com/wahaibi0/ms-paint-mcp",
+                   "pin":  "5c5b36ba483ff63f0597c88542db08c26e7e0f97",
+                   "license":  "MIT",
+                   "status":  "not launched, isolation and dependencies not established"
+               }
+}

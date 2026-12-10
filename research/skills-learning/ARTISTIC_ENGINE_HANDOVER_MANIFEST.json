@@ -1,0 +1,1000 @@
+{
+    "base":  "221ffdbd9fbb4c57625c771e7b70bedff8f11fe1",
+    "files":  [
+                  {
+                      "path":  "artistic-engine-v03/01-wash-info.json",
+                      "bytes":  104,
+                      "sha256":  "936ef9db62d3b6ab0f493cb2112b3c9f790351bbe2c29aee88adb06e55f58b71"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/01-wash-review.json",
+                      "bytes":  327,
+                      "sha256":  "7b2ea2f1132fb74b5d3bf88df2a837ba5f554d69a58ddf0b5a706b34e5a21f6d"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/01-wash.png",
+                      "bytes":  115314,
+                      "sha256":  "68aa107e8a207cf580816033779fe87a9fcfe58293e4a53b289fbb84e414cafc"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/02-local-colour-info.json",
+                      "bytes":  112,
+                      "sha256":  "17a85ca253cd8377d9c6ef79d4c56a8748fb0d117f83607f7931fd63cafadf19"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/02-local-colour-review.json",
+                      "bytes":  388,
+                      "sha256":  "43016a7cc368b1d7c23047b96217af9ef86f45dfe7611a2a8bc58d5022a08284"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/02-local-colour.png",
+                      "bytes":  120647,
+                      "sha256":  "b22ea5919dc46ee0a0589c8c37272bc9eac20d6569f9303da58705ffef8c12ad"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/03-form-info.json",
+                      "bytes":  104,
+                      "sha256":  "50fe033e88be61eafbd646b186f293264574c085e0327f7e8f02f604182dc8a1"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/03-form-review.json",
+                      "bytes":  297,
+                      "sha256":  "5a53212c2ad41fcb4e156e344c3a70028d40b373f6ea5bf1be2ed95091e0586f"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/03-form.png",
+                      "bytes":  121702,
+                      "sha256":  "9e6fe2b1e39344af6f6ccf91f9cd48be9a54baabbb97d651c01210fb7642bc05"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/04-correction-info.json",
+                      "bytes":  110,
+                      "sha256":  "841f49d96f5180fe6d0b847f1dc4bbb5c34afe49bdfaaff1c7654cfd68e89830"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/04-correction-review.json",
+                      "bytes":  359,
+                      "sha256":  "77b3161891177cb1f904afbdd9ea9cb0fba48c71d275e5337b71ac6f25fb8624"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/04-correction.png",
+                      "bytes":  121791,
+                      "sha256":  "873c48f4c8e1cd8242dbe797475a69eee10c11ecb2a726dc4dd99de034459a14"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/benchmarks.py",
+                      "bytes":  2973,
+                      "sha256":  "b3747a4b8767042984178e51b9cab0ffe38778ae3411fa2cb241f4a0e5227bc7"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/correction.json",
+                      "bytes":  2029,
+                      "sha256":  "6e29c5205d828a3487eb89522bd5c352fe05976f7870eb8a30eae25e9bd867c8"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/dependencies.json",
+                      "bytes":  1643,
+                      "sha256":  "5cca7e71b63d7f422cc05be575be6eb1f5dec177faa01b77d3da883a4742a0d8"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/environment-ready.json",
+                      "bytes":  73,
+                      "sha256":  "9e0a16e336da1af0449914ee2596f2b5e52105e173fbfe5ec53d930691540815"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/figure-geometry.png",
+                      "bytes":  25781,
+                      "sha256":  "3ba456011deb0d901f5ddee189060e751d1a2e57e2524f7865df4536d3418533"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/figure-options.json",
+                      "bytes":  677,
+                      "sha256":  "b12da199c8712ab8c8de078e7273c7d4b1ba7431ecba5cd9b2a0978be7602c60"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/figure-thumbnails.png",
+                      "bytes":  35705,
+                      "sha256":  "4e43f6df8d71b1f1454dcdcf64dfea73981be57614969d473c445747761f7c08"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/geometry-review.json",
+                      "bytes":  448,
+                      "sha256":  "5cb42a9d225b2fde90b7fea855b6f444202406c789bf24cd417f990d7436ff27"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/geometry.json",
+                      "bytes":  767,
+                      "sha256":  "a72a67157381d1dd4eb5aa045e52ff41f38c04adda602d90f496e4f46f0dfbdd"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/geometry.npz",
+                      "bytes":  320204,
+                      "sha256":  "122d7667c4395eaa1f942d454640cb8941b5f36fff57417ffa681b856bd4e7bf"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/LESSONS_RU.md",
+                      "bytes":  5786,
+                      "sha256":  "4d304c61fe5cecfc366daaebf45f4f2b8be0f05cbbfee2b064b4bb34bdc81133"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/medium-routes.json",
+                      "bytes":  851,
+                      "sha256":  "bc826ca69aec9a6564ad943183286713966cd82b01dda1e591cb2240abc702e3"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/reader-study.py",
+                      "bytes":  7607,
+                      "sha256":  "9d8d5741e37c6bdf613816f80ac2e7c407be3af82ad393ed0947533ca9275ef8"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/reproduce-env.ps1",
+                      "bytes":  1229,
+                      "sha256":  "06a53f979109b27504af97c2e992793abb0d04bea2232aec8650356883c8a064"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/sample-result.json",
+                      "bytes":  177,
+                      "sha256":  "d548095b3fb75fb493055a40ac53edc1f3b88163054a4f3513b892295dd933cf"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/stage-oil-result.json",
+                      "bytes":  358,
+                      "sha256":  "7027945217252afa08f07ca8877dae44843a665ac8b91b28e46cdf738372e8be"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/stage-oil.png",
+                      "bytes":  104554,
+                      "sha256":  "2d8eb08de1c6e5be663b50cc9ce7c51c46a37f03b862d56c7f522b728910e421"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/stage-oil.tape",
+                      "bytes":  352498,
+                      "sha256":  "d9b3daf35257c7b3a8be067d5f0206d3c1dab2acfccf9bfe85373e7b8cb80ab9"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/study-result.json",
+                      "bytes":  271,
+                      "sha256":  "cfbb7c2044b9e33ee55dbf9432ced6038f72057294a540a811af84940b53c0a1"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/thumb-A.png",
+                      "bytes":  6753,
+                      "sha256":  "8e34bba3c00e07164e0b6939c61f901a00bb48ae6b6c534b4dbee2d67f959a35"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/thumb-B.png",
+                      "bytes":  7157,
+                      "sha256":  "f627dde68f31aa5ddb165e11dd0c4b7dd763d2077ca59bb86b13b4da795d71d3"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/thumb-C.png",
+                      "bytes":  7328,
+                      "sha256":  "cfcfbf5fd53ca5fc80c7740ccd1d0f13716e87445da8cae488b01e86997b4808"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-poppies.png",
+                      "bytes":  209739,
+                      "sha256":  "e97548afbebc65dbbfdc3bd4d4efa96fb885f4f7e1e57c3ba2a7070643db9ac3"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/vision-addition.json",
+                      "bytes":  936,
+                      "sha256":  "de6ee88d396d7b86a68d36812ee9026625eabc7b29c6ee08ad4504a03fd1819e"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/watercolor-repeat.json",
+                      "bytes":  93,
+                      "sha256":  "6cdd19578e65c87b5ca23f02fe5d276e9a0e429f658294166801857ca0aa0a6c"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/.gitattributes",
+                      "bytes":  8,
+                      "sha256":  "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/LICENSE",
+                      "bytes":  11300,
+                      "sha256":  "4abe53ec57be5e8b102607a30a6fcba7a5d994f78d7b10d445b62f20e46a80d7"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/references/aquarelle.md",
+                      "bytes":  10420,
+                      "sha256":  "bec15e88f7a096177c2a9c03117f882828993cf04b109e3ec9d38f2abbe2e9e0"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/scripts/aquarelle.py",
+                      "bytes":  39109,
+                      "sha256":  "e06a1b91cb892a68a4018bf91ea9d871cb5bcf65e030fde853b9ae8dd8dfdc66"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/scripts/atelier.py",
+                      "bytes":  62266,
+                      "sha256":  "8761ea8ea5a368df74603cfa8ec0674f1f83f3503f52805f96f6acfc16e58525"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/scripts/stage.py",
+                      "bytes":  58351,
+                      "sha256":  "1b611b49a7e2c5913a8457db5806363be3d2c621d1bddf2e7621eb6c53293db8"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/scripts/tape.py",
+                      "bytes":  7257,
+                      "sha256":  "8df07dd50da10903da6a67bfc02f27870fe94e6ececccfdc2d8c400da4e58a04"
+                  },
+                  {
+                      "path":  "artistic-engine-v03/upstream-water/studies/poppies_in_watercolour.py",
+                      "bytes":  7111,
+                      "sha256":  "738d6aeb96480c8de4c26866adb34d61f6d07da399b446e22ec31406e2267218"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/aquarelle-materials.py",
+                      "bytes":  2276,
+                      "sha256":  "c274f9119c373f8b947b1dd01c730ed4580fa4a507791a2b76f0153ceba10001"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/benchmark-estuary.py",
+                      "bytes":  804,
+                      "sha256":  "513eeedccea7981c0bf2c8d5a1939e86818234f8cb87ec92c0ecd76a9563b8c2"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/estuary_in_watercolour.py",
+                      "bytes":  7871,
+                      "sha256":  "5d65990990cf405450bb374fb6b713d2c2d4b5b22409c91f824df53ebe70a61c"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/LESSONS_RU.md",
+                      "bytes":  4887,
+                      "sha256":  "7ca391ef19b24e055f738d21ef9fc91f01859e0f558d614fdc80a586c270376b"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/player.html",
+                      "bytes":  1348,
+                      "sha256":  "0c1456ca920664b7e87db8b311d9404b65dbe81ff60bcd3e59ae6ba765b9215b"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/qualification.json",
+                      "bytes":  1942,
+                      "sha256":  "90094bb91cbcd63cb2821177732ea4faae059a7ae4fde0993fa8225c32e4ee91"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/replay-final.png",
+                      "bytes":  130030,
+                      "sha256":  "b55d2d53c6b9aeb0ca0803b6aec0f073f6d2f05a9ed80ace851a161a67ac826a"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/replay-mid.png",
+                      "bytes":  181881,
+                      "sha256":  "5a72fb161454868d4508e4845ef42275f5b09cac29f72d9eda80593d7fcfbc05"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/replay-result.json",
+                      "bytes":  575,
+                      "sha256":  "8a4b8e9fa32e4a2e0bc9d99b62558af89a02b289f813ac5b98fd9244b0491798"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-01-atmosphere-info.json",
+                      "bytes":  110,
+                      "sha256":  "0a2a3ece13db61d9ded2124ccc584bce3261389c4934ce6b22fd8b9863cfbfe9"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-01-atmosphere-review.json",
+                      "bytes":  349,
+                      "sha256":  "abfefad934be0b39b155618940f242d3daecb5789e24cc97259ba81d1681be65"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-01-atmosphere.png",
+                      "bytes":  225605,
+                      "sha256":  "8295b1f5a0d8b188a96bc5a09ccedce5aff5773d93383745b8049368199d4821"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-02-masses-info.json",
+                      "bytes":  106,
+                      "sha256":  "936e68169bfbcb374dbf0f85837c0137bfffccceaab6c927ba192de3326d88d1"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-02-masses-review.json",
+                      "bytes":  397,
+                      "sha256":  "9ab19d07bea1a57fc9f06d3c611e4193bdccf56b85c0476c15321a2051c43e8f"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-02-masses.png",
+                      "bytes":  244301,
+                      "sha256":  "6f8f80afd0af3aa14c31cb265e8bb3e35ce67966287e54ea6d399c4bea9c3f75"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-03-accents-info.json",
+                      "bytes":  107,
+                      "sha256":  "14998dbd741a79a59be68291f57888e4f049d53f8e464634312082c885ed7f02"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-03-accents-review.json",
+                      "bytes":  463,
+                      "sha256":  "b0f6ea9cd39692652f48b316b36326de836a297c90df08be12f18ac09dee362e"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-03-accents.png",
+                      "bytes":  251071,
+                      "sha256":  "1b6bbff12b036d1be0c8bed78b0e8b617d6ac4b11d6591feceeb7007cd0e8793"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-04-materials-info.json",
+                      "bytes":  109,
+                      "sha256":  "a14372a95fcbc7d8afa8b2a8c0d3411f0576a4d2d951f349bd4dab46b6383b9b"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-04-materials-review.json",
+                      "bytes":  466,
+                      "sha256":  "bca53bd3ffef2e62200aaee191c8be11af1c6e7520cbc68f3823abb28dd1e598"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-04-materials.png",
+                      "bytes":  252497,
+                      "sha256":  "4918d8344cc4ad4be0a13329fafcd39f727698e8a4aac8bcc84d538c43c2fc22"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-choice.json",
+                      "bytes":  229,
+                      "sha256":  "4665dfa999456e8d2731a2b2cbcb1d7d1b1bf828cdeb9cb80dc800d9f033e369"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-materials-result.json",
+                      "bytes":  229,
+                      "sha256":  "fde2b2d94b3dd00ef9bfbf258bc5ed9c742fdfb2b25a2d3224618cfe90834ba9"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-options.json",
+                      "bytes":  302,
+                      "sha256":  "4a6e5491c8b7a86818c4231b42bd6ea22f364c6f285df379ece88a53c61a1dbc"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-result.json",
+                      "bytes":  229,
+                      "sha256":  "be9262741a45b6ec1705091e15a27d91b2aa631f86c2228479aa6fa7e0547829"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-study.py",
+                      "bytes":  8783,
+                      "sha256":  "22dbb971dc7b723a00b430e0d810a63d39dc3648311e60e550a043a6b7f48bd4"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/river-thumbnails.png",
+                      "bytes":  2788,
+                      "sha256":  "c1cb574c0c29e68399f23d4f9f4147a70a4aace5f90d800d0806b9d5ebd9eb7f"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/test-player.cjs",
+                      "bytes":  2641,
+                      "sha256":  "5434ddd8a8156e349dbcb35b8c73288b2613d5cd4a5b232fbbab81c151d06371"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/upstream-estuary-result.json",
+                      "bytes":  247,
+                      "sha256":  "7bd4b1193acd0aa2e0aec5fe7e69960a4c62d8a764e65bb32c69a91bbba91fad"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/upstream-estuary.png",
+                      "bytes":  254633,
+                      "sha256":  "9e8593ed98d1c5881dbf4e9c6e5dae59afa07b49d1f42e5943f62159087a9943"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/upstream-player/app.js",
+                      "bytes":  13416,
+                      "sha256":  "95719f1401283cdb5018996abd89461ba1f6fa89a18e19a2f868dccae0d73162"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/upstream-player/atelier.js",
+                      "bytes":  37629,
+                      "sha256":  "b8518032e04f12a72f9daa929463a67997892658c581b6dbec56578a630e119e"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/upstream-player/index.html",
+                      "bytes":  4629,
+                      "sha256":  "6ddcad36cb8db0a2672c5379674d9c5217dfcfa862b557e2e66f47dfa0046256"
+                  },
+                  {
+                      "path":  "artistic-engine-v04/upstream-player/paint.css",
+                      "bytes":  6638,
+                      "sha256":  "b7fad3051bfb63ba40ab49954f1ee2db2ca76f4dbda5c340d3f6fc4cc87f157c"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/benchmark.py",
+                      "bytes":  1129,
+                      "sha256":  "35892717162dd96662adbef0e3cfedb1c41030f03c01cae83dff4f5dfa31482b"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-01-masses-info.json",
+                      "bytes":  106,
+                      "sha256":  "8d2d89c7fffcf1c91ffbcaafad8c568e3780ca7fa9536186aee4351582688e48"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-01-masses-review.json",
+                      "bytes":  388,
+                      "sha256":  "78d5ea5e80962fe89e1a34a9d26ca5fedd493284a22b8aec0a0c2857283629fb"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-01-masses.png",
+                      "bytes":  123862,
+                      "sha256":  "3f6673ec1b6ddd04a2a8d432927af9d2a5873b52c97c7496ca48ca1524331519"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-02-feathers-info.json",
+                      "bytes":  108,
+                      "sha256":  "e26c6998d1efdfdb62ea621e60370d3e2a16683bfca7b5df7b81bef6a76fa713"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-02-feathers-review.json",
+                      "bytes":  445,
+                      "sha256":  "339bf24a3875e6b68a3071f1ebccbb2fecf0782420e8991af51fcaf33d90c940"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-02-feathers.png",
+                      "bytes":  126781,
+                      "sha256":  "128fceea7c4af2a2b3f0c60b9af25babd438d0cd168b3d9cc947cfef47861420"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-03-accents-info.json",
+                      "bytes":  107,
+                      "sha256":  "63edd42875e312174a7489f6b19466d5f1946d4f800f7544bf66d55eba33e645"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-03-accents-review.json",
+                      "bytes":  448,
+                      "sha256":  "02355c91978cd86647ab61e28df1e41554a91c9413e5e85e396936e49ca267c6"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-03-accents.png",
+                      "bytes":  127133,
+                      "sha256":  "b1b411944d28239ebfe8f80d5a54a6732485bc45056edddbdd2286350ddacd3d"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/charcoal-result.json",
+                      "bytes":  227,
+                      "sha256":  "29b8a19b68e24bb5f00bedd548a5d1d7474b404950a1c3780c26fb489765e002"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-01-masses-info.json",
+                      "bytes":  106,
+                      "sha256":  "7719ca028f39d667ddc269fe6bb2bcd4128638e9d14ad6444b8b0d2060eaa5f4"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-01-masses-review.json",
+                      "bytes":  310,
+                      "sha256":  "1413ba48eb1d1526678d1e5300332ddb4d6ada55d730bf4b4527d5dc460eb012"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-01-masses.png",
+                      "bytes":  123937,
+                      "sha256":  "4afd39dd46b29a241ec9fdfc0998651b7387c75813fc5e5fb9642a89b8813825"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-02-feathers-info.json",
+                      "bytes":  108,
+                      "sha256":  "c84b1e2677f50a9c10b0fc9a56a7c38478a5bab64a214370c401da51e105f344"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-02-feathers-review.json",
+                      "bytes":  323,
+                      "sha256":  "d2d2ddc5ffd89258be4e8a46023d741a815b413e8c9a41a28d2c60f0e2923c45"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-02-feathers.png",
+                      "bytes":  125597,
+                      "sha256":  "caed3cfd5b13fb3d6a7cd69b0ddf3d831f2bf4f2e0b8571d02c47955f0548d24"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-03-accents-info.json",
+                      "bytes":  107,
+                      "sha256":  "b3b2ab8acc115eef1e058424628b352e0070019cea8f628f3583089852cc31a8"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-03-accents-review.json",
+                      "bytes":  408,
+                      "sha256":  "131680b5c72d8baba145a6c1acad53ab21d253597748020963a9b7944e4e6fb7"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-03-accents.png",
+                      "bytes":  125798,
+                      "sha256":  "504746134478db40fa7bc912621940f77173a8b96977e193ad5c2647459d0094"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/graphite-result.json",
+                      "bytes":  227,
+                      "sha256":  "16cc9fa9684b4d85c84702f68aa6941283c5a491317ab9d138fa3b056573614e"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/LESSONS_RU.md",
+                      "bytes":  4665,
+                      "sha256":  "d464cde97669678965c2b79a7e6da2427ed2542db2f9c4819937a2c34ef991ae"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/original-crow-result.json",
+                      "bytes":  242,
+                      "sha256":  "21d44f75bd5430a832e72d5a58cb4e26fbda5490296f9290b006ad23ced06f85"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/original-crow-study.png",
+                      "bytes":  1210,
+                      "sha256":  "9786da207951b8197eb6782c1f97d87c64695fa60fa46f612c98e0c28f83ff88"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/original-crow.png",
+                      "bytes":  59564,
+                      "sha256":  "e0431b6ba37c6e3bf382f372902a6269963d3c01b8a7d98043196edfa991da2a"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/original-dog-result.json",
+                      "bytes":  241,
+                      "sha256":  "fc75837f277c28b758891c51b63621ac4cc8fc11eef8e74c1136376b95bd9285"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/original-dog-study.png",
+                      "bytes":  1108,
+                      "sha256":  "ba87b54d4078b8654b3410ad16489fb60f94bec1c21bb794d61a510c11b2ab14"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/original-dog.png",
+                      "bytes":  56719,
+                      "sha256":  "2232376fa2c81be77d75f6eef3d55d2f6af3fd5a7dbae472359911740056b48c"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/qualification.json",
+                      "bytes":  2672,
+                      "sha256":  "aba384b4e0672d2c6288c15c4de90839801ee11bdbdeb79288f5a9cfd18a0daa"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/raven-choice.json",
+                      "bytes":  1086,
+                      "sha256":  "705e2740f8b7b5c14fa5b0bf3eabd82b197ed0aff91a9491a43c6aba2b3a6e7c"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/raven-options.json",
+                      "bytes":  244,
+                      "sha256":  "2fbc5b7733f0849855e5c88f267a8534a6b1c0818afe6c179ba95ae37ba2477b"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/raven-study.py",
+                      "bytes":  7981,
+                      "sha256":  "39fc4b660122c5dc5c11fdee047ceb53e75d7a19d39293e9b52e7c48e4943c16"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/raven-thumbnails.png",
+                      "bytes":  3901,
+                      "sha256":  "acd78442a8fc1c347568b97ffe8894f0390a2eb892c1e4f459e2f52e27d8abdc"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/upstream/fusain.md",
+                      "bytes":  17112,
+                      "sha256":  "5f69bbc5050d1b895866ccc8917d9d847dd2ccf80511410d39f9541e3fc2e597"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/upstream/fusain.py",
+                      "bytes":  59434,
+                      "sha256":  "a272d90e48383ea952e17bac39395c8de288eea5a3aa29d2eba0a1e62801734b"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/upstream/LICENSE",
+                      "bytes":  11300,
+                      "sha256":  "4abe53ec57be5e8b102607a30a6fcba7a5d994f78d7b10d445b62f20e46a80d7"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/upstream/sketch_crow.py",
+                      "bytes":  11414,
+                      "sha256":  "2c448fb069b924a6b74369a6b59109bdd51884c3d3abf723373c8eacbecaf611"
+                  },
+                  {
+                      "path":  "artistic-engine-v05/upstream/sketch_dog.py",
+                      "bytes":  10952,
+                      "sha256":  "0bb734a99e46bbcac6d202847d6be6e9434d45e9cd8d084afd672f891cb92cd5"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/LESSONS_RU.md",
+                      "bytes":  1292,
+                      "sha256":  "2df5a1b279d841f4b8a8803b64d84ffd9b1e7fe712d00e2624ed1ddaf06d77da"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/oil-v6-regression-result.json",
+                      "bytes":  249,
+                      "sha256":  "674a0fe4b2c0622c8128fe48a4c404b12c420dc59b7312c707b2b59848823d2c"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/route-tests.json",
+                      "bytes":  120,
+                      "sha256":  "deb6e8a6726e94d089a0a20fe854de812254ba0adc7fe5dcf8dfccc947b1ece3"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/routes.json",
+                      "bytes":  1368,
+                      "sha256":  "cec3d9ee6a156f60547d5591bbf756f5de4bc16f4f6a32241d061e027f391e0f"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/scenes.json",
+                      "bytes":  2654,
+                      "sha256":  "9b3c49eeeca9d71ef12cb3162714d2df6f1aa550114da9ef1661df43b5902e0c"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/studio.py",
+                      "bytes":  12128,
+                      "sha256":  "651d2b8507b175bbba0dbd023e17cdc2175081cb7320db0c2e547e41dd7d889f"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/v06-route-regression.json",
+                      "bytes":  122036,
+                      "sha256":  "8477a585ac0a1d9bd05ad19cd383af558503c757e7a4196e5e52347b246f8f0a"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/choice.json",
+                      "bytes":  340,
+                      "sha256":  "f912c49627ff3653e330c0ed2eecab5f5d918dc96223fc3907809c7923e5f21a"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/geometry-info.json",
+                      "bytes":  542,
+                      "sha256":  "94d8feba7be07e206ac5c277e4dbda732ad2a9760e2f46af5ea9dd0c93917658"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/geometry-review.json",
+                      "bytes":  458,
+                      "sha256":  "034d47cc41b9706c2df8e2fd3fcf91f3d32601d8c5ea175b4eace4da15f5ce7a"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/geometry.png",
+                      "bytes":  33378,
+                      "sha256":  "47ed32d7854316cff5686baa087d9eb23b86e8f44f7e3105ac5ab26cc5e7deac"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/thumb-A.png",
+                      "bytes":  7682,
+                      "sha256":  "d044f8697e05fd23485ea9f9b98bf85c1254bc86ffcc1422dac3190fe742f398"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/thumb-B.png",
+                      "bytes":  8284,
+                      "sha256":  "f6c152a26a9087fab718b99fad548f25d504f94b99f33121e68d3f9c8b11664d"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/thumb-C.png",
+                      "bytes":  9074,
+                      "sha256":  "691581d956ecc8a0bbf1d03a28a54500e1f2312f7da83926fef984ad4bd7f27b"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/thumbnails.png",
+                      "bytes":  24874,
+                      "sha256":  "ae10f91a9af91d908bbf78a3692e4374415a7c7e27cfe5fb7e86ec84bfdc8a55"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/aquarelle/01-wash-info.json",
+                      "bytes":  104,
+                      "sha256":  "8d13f81af9073329b84c75d95d5db7ae22e12c06178fb7a4e9c09bdf0be1596b"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/aquarelle/01-wash-review.json",
+                      "bytes":  368,
+                      "sha256":  "0041e231a08ff530cd13a3a2a11079d51e9cde22b5662942768ab3a5b0790df9"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/aquarelle/01-wash.png",
+                      "bytes":  180168,
+                      "sha256":  "97c56b9af6756a4c2fd02ff2067b130b2432838ffb371549816a49257400386d"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/aquarelle/02-finish-info.json",
+                      "bytes":  106,
+                      "sha256":  "b8d434546017b4e25f1acd47456cad7b5d4b00479b3bd65ce5ede69e3d645f9e"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/aquarelle/02-finish-review.json",
+                      "bytes":  378,
+                      "sha256":  "549376082ad7547539dcbcb048d8d7631851298c8088ab58485bbd88bc6538c8"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/aquarelle/02-finish.png",
+                      "bytes":  185233,
+                      "sha256":  "76514de33dd44fbf917645c2df191099acb5465301df2a46e7d81e9ab5cc7b4c"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/arch/aquarelle/result.json",
+                      "bytes":  279,
+                      "sha256":  "03c2e174d537a8127fa9426da616bf583c8b86a4854432887b0b796757f02088"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/choice.json",
+                      "bytes":  348,
+                      "sha256":  "f4d86cdade752b18f405741903d823ce2bbf436de1338457b0a1184ab484fc7b"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/geometry-info.json",
+                      "bytes":  418,
+                      "sha256":  "79b546878ee4c2e4189da43ff5f1cd081c54b007eb47df8fd0f55a2d00b690cd"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/geometry-review.json",
+                      "bytes":  461,
+                      "sha256":  "a9e965dd6f44ef5fcdc60b732e91ef488e93d434df5b25d3cea18cb39ae0013f"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/geometry.png",
+                      "bytes":  29183,
+                      "sha256":  "3301efab6fddb0ce2e24b5581af84e48e3dc469ba3dbda975bcbc3c4f2f2a80d"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/thumb-A.png",
+                      "bytes":  5052,
+                      "sha256":  "738af00d56594ad36b152f1f2fdd3246068baff0df2f97e844b45fbf17fd0864"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/thumb-B.png",
+                      "bytes":  4690,
+                      "sha256":  "958be532ff049d51b353b3c1f3ac69839a2ed8510b6444d12ccbbfe776b692b3"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/thumb-C.png",
+                      "bytes":  5761,
+                      "sha256":  "db4e97bcc2f80ef3b53b1faa9b1f6a189b2b45a350b89ee415240dcf8e2fa228"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/thumbnails.png",
+                      "bytes":  15315,
+                      "sha256":  "cb65464cf85281fb97e1963dded721c66a6cfd76cbf87d20c4805c0a714f32a6"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/01-forms-info.json",
+                      "bytes":  105,
+                      "sha256":  "3dd01e7ae672aeade822c7b0cc9dfdee239fcd914df4760e989e3e40f813a607"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/01-forms-review.json",
+                      "bytes":  406,
+                      "sha256":  "45408e13c3f55930836c1445b3066fb17eb8cc281169bae9e6cc8ac6a4c725c5"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/01-forms.png",
+                      "bytes":  143486,
+                      "sha256":  "bf876d4abdb7ae9ed004260bda0c4c285a30db938bb16b24a8c40ffdeb458db1"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/02-finish-info.json",
+                      "bytes":  106,
+                      "sha256":  "59fab1abfc49496f0b8c129a766f94f9d0acbe5fb1bf6248d23e55f51b29a7f5"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/02-finish-review.json",
+                      "bytes":  424,
+                      "sha256":  "1af3e50d18381f3059bd50cb14f2db9c856221bb7cf83ec07f8524e4f056ee67"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/02-finish.png",
+                      "bytes":  146392,
+                      "sha256":  "cbfae2662a81a0ae2c49ae3bace1214a39c76e63eb049c36f2202f5cff36d28f"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/finish.tape",
+                      "bytes":  381739,
+                      "sha256":  "fc4b5e52bfbb3b9c6f633a9b4a9d6c8bcbfcefecd303ed4999265703b8e63e99"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/atelier/result.json",
+                      "bytes":  277,
+                      "sha256":  "330c3c322f5c63963c6eaa398f3836b49271683b60e21a11b362d380fe542927"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-charcoal/01-forms-info.json",
+                      "bytes":  105,
+                      "sha256":  "7e72dea73a4e9128a5352676440fea0a881494e8418d09448189ecfab62d7124"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-charcoal/01-forms-review.json",
+                      "bytes":  365,
+                      "sha256":  "bbc44fbffe14d9f8662b1e3b94f0b9cf9930cab8e0a71e7e22f0af9939708192"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-charcoal/01-forms.png",
+                      "bytes":  144594,
+                      "sha256":  "56925e924cc8a6e8a2124316be31bab5f2fe331f2ebcfa8d9691e2d00d37b672"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-charcoal/02-finish-info.json",
+                      "bytes":  106,
+                      "sha256":  "0aa030e7e3e176c28236a0fe2913fbd8dbd77e931b4cf104144a27f752c539d2"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-charcoal/02-finish-review.json",
+                      "bytes":  388,
+                      "sha256":  "2115ded1bac5d9cd8aa2c12ff48407b665579fbd7eb715c78a2337aee294015b"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-charcoal/02-finish.png",
+                      "bytes":  144594,
+                      "sha256":  "2f1fed6644344ad6ff5f48441b1ba04a9c6efc8f69d69ba3d28f2bccb6dca3cc"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-charcoal/result.json",
+                      "bytes":  285,
+                      "sha256":  "5f8013c67c338b4f623097d7941699396cf997bdf5f235e5075e0c2b730ee36e"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-graphite/01-forms-info.json",
+                      "bytes":  105,
+                      "sha256":  "f57b3632e2ea2910d1d4770e07cec4a5f027c6ce7ca286bb1cd162bb85e2db5a"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-graphite/01-forms-review.json",
+                      "bytes":  331,
+                      "sha256":  "24689297a846c90c440f60f003847463e5f5b13c9a9f39e97e46d4218954273b"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-graphite/01-forms.png",
+                      "bytes":  138839,
+                      "sha256":  "04e8e8bd1f75f4ad1d025475b1020403e2aaca565fd8eaae2ce38ada02e1c008"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-graphite/02-finish-info.json",
+                      "bytes":  106,
+                      "sha256":  "3b6744161b2a725190cdd867c3bbb90759fd9ffb7a24d7ce75991d12976d9d2f"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-graphite/02-finish-review.json",
+                      "bytes":  372,
+                      "sha256":  "3080bd7ca0fb9515214c30f8a84bfab96177cbac112797c7764eec11f390c351"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-graphite/02-finish.png",
+                      "bytes":  138841,
+                      "sha256":  "dd03d24ff9fd14b786b52fd0f891b90b121252696eca2b0458d40da0c468b26d"
+                  },
+                  {
+                      "path":  "artistic-engine-v06/lamp/fusain-graphite/result.json",
+                      "bytes":  285,
+                      "sha256":  "6c90d43fd722760d91b84b9fbc3714db246405c43cad70ba9f0437f3ac7ce925"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/01-masses-info.json",
+                      "bytes":  106,
+                      "sha256":  "25c5c79e24065cb75b739ca85f0fa01259b9842a2bd3309725138d7fd4c52d3d"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/01-masses-review.json",
+                      "bytes":  466,
+                      "sha256":  "55db0cc10718da3bb26a0230aad9e8b2851c43713bd30ebdb8867cecd6ebbbff"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/01-masses.png",
+                      "bytes":  237640,
+                      "sha256":  "0ce7f81e94168d8d1cdb8879c8f252fa0904e8fa01babeb0606e50c9c255cf9b"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/02-light-info.json",
+                      "bytes":  105,
+                      "sha256":  "f13396069453431deb1380035dbf3f6968a96a4e062c5d255e769b9cf34c6465"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/02-light-review.json",
+                      "bytes":  426,
+                      "sha256":  "c8642462447702739545d068b60b3e460c1add3fd0f7824c51ec24703d125986"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/02-light.png",
+                      "bytes":  237953,
+                      "sha256":  "e318f72b6db6ec96f143fcc1a21f4b6e9d4e0ef0ff98eebe4d3a913f8115488c"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/03-finish-info.json",
+                      "bytes":  106,
+                      "sha256":  "cc800d71700f1d73d42647880024590d09913557ec2decd0d12e651519c90e9f"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/03-finish-review.json",
+                      "bytes":  551,
+                      "sha256":  "b4c6e14b2194b1fe80493d9b99827025553356cbc66ab7e3a3d0e839ba4b072a"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/03-finish.png",
+                      "bytes":  223043,
+                      "sha256":  "7b794ebbd261b185a840e85603e0bceb08fff69f6f0f708bfc99b39dfb60c7d2"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/art-direction.json",
+                      "bytes":  1665,
+                      "sha256":  "95612fc2f2701d24b081b7125b565710db3fdf2ceefa93384e1452d8be07b456"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/choice.json",
+                      "bytes":  506,
+                      "sha256":  "58ee3b846f52c724b143cea51c846cbda183f7fb03ebe292c9cd41e2f34961d0"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/correction.json",
+                      "bytes":  1483,
+                      "sha256":  "e365d9a4d6dcb9caaa617cd90f98ddaf0b939c6db8d75543fff70ec325b847fa"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/finish.tape",
+                      "bytes":  828843,
+                      "sha256":  "c75fb24c535f60487b1a8908d245553d5ecf278b4e442ca759a94ac239e1ca71"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/geometry-info.json",
+                      "bytes":  279,
+                      "sha256":  "f703be34bc5066d4907af31c1fb6e84b2efe045c6f3f9cfa3ba4b2e7c6340953"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/geometry-review.json",
+                      "bytes":  579,
+                      "sha256":  "154cde9e8b5ff4d0c3a0b90b4de4f2456ac50b98e81fb5d2efb6d8f05be5c4d6"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/geometry.png",
+                      "bytes":  51290,
+                      "sha256":  "6b7a0eb4f21774ca8b049b29cb29565c42828c96faee2e000237b2c096aeeeac"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/interior.py",
+                      "bytes":  9516,
+                      "sha256":  "6b10d588b081a844b46419d1c10e655060006b19cb713deb865f28167d16b0e4"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/LESSONS_RU.md",
+                      "bytes":  3726,
+                      "sha256":  "096d03b9099b304e3e6203f8200497665799b125efd2d7a27d4a2c8a30809f3d"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/options.json",
+                      "bytes":  664,
+                      "sha256":  "46c5c27a4056c1dc439808cd22c30cc78f215a95848007c71efda3c2ee402484"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/result.json",
+                      "bytes":  257,
+                      "sha256":  "66b44ed4ce534e7a27e65a9a4e3f34f3c98bc333e293871da9d95c83432338da"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/thumb-A.png",
+                      "bytes":  14645,
+                      "sha256":  "8355730a82a5ed3357304e73ac891217c1e22c2f4e19af4f8650a5aae8f2c44b"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/thumb-B.png",
+                      "bytes":  12856,
+                      "sha256":  "00df3ef0d524e9be429289aa8b6ba992cc24e47b4a7caddaf3e1a549c1973525"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/thumb-C.png",
+                      "bytes":  14079,
+                      "sha256":  "99c826719d2bb7b59eb4b24351f2b32ae3b5bc7eeee4f58ad988df6a85d180f8"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/thumbnails.png",
+                      "bytes":  41195,
+                      "sha256":  "efc1783f20273dc8fa1f91e774c9750cd8c514fadd791c80de8eadf4926ad4c8"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/value-plan.png",
+                      "bytes":  50108,
+                      "sha256":  "c430ab3cc90daffd98d192fc87e9a8851bcdfeeabcfa69d6e1044b2209498f99"
+                  },
+                  {
+                      "path":  "artistic-engine-v07/visual-references.json",
+                      "bytes":  3155,
+                      "sha256":  "52cd8b3c0f207e0a2d25016e3baa6311356e3c94935eb13d39d2be4b9d3045bf"
+                  }
+              ],
+    "upstreamGitBlobs":  {
+                             "artistic-engine-v05/upstream/sketch_crow.py":  "63d0fceaf6d8b1fcf4ebdb469c92df826b7f4b0f",
+                             "artistic-engine-v05/upstream/fusain.py":  "e4a19589b29a931c7f8568222267b113305745c1",
+                             "artistic-engine-v03/upstream-water/scripts/atelier.py":  "94554fcf88682436544a13c8f0afbabc972ac159",
+                             "artistic-engine-v03/upstream-water/studies/poppies_in_watercolour.py":  "04ea295d7f52fa5d75149bccfa2dad59df4dd104",
+                             "artistic-engine-v05/upstream/sketch_dog.py":  "1a4f2a25f107876c290e272afd6c1c2ea1fd17dc",
+                             "artistic-engine-v03/upstream-water/LICENSE":  "b25667c2ed881010b9b1322d8dfa9ce9e7322b8b",
+                             "artistic-engine-v04/upstream-player/app.js":  "08a859124a0ce63a80092a87c84fc78ef3dd3138",
+                             "artistic-engine-v04/upstream-player/atelier.js":  "583fcbff7e493fcb4a8a4745ecb4df5800114283",
+                             "artistic-engine-v03/upstream-water/references/aquarelle.md":  "3224705accd5a421914084c3ce1fc3bd33ecb310",
+                             "artistic-engine-v04/upstream-player/paint.css":  "9f91262972f98cb83fda9d500c2d063680c11ec6",
+                             "artistic-engine-v05/upstream/LICENSE":  "b25667c2ed881010b9b1322d8dfa9ce9e7322b8b",
+                             "artistic-engine-v03/upstream-water/scripts/tape.py":  "ef14f50b0e9511f01ee0b855d16d18db8bf03de3",
+                             "artistic-engine-v03/upstream-water/scripts/stage.py":  "cf2aa0a0097701994b69b12f47fd4115fb159f90",
+                             "artistic-engine-v05/upstream/fusain.md":  "cb5ace4a0f37ca8c3a1e44430d01123cb870973f",
+                             "artistic-engine-v04/upstream-player/index.html":  "49d0ccaed42454d7ea354fb8d082c586f294f7b3",
+                             "artistic-engine-v04/estuary_in_watercolour.py":  "4652ceee1d38cc3a309c68a7d7c4d2ff6de45220",
+                             "artistic-engine-v03/upstream-water/scripts/aquarelle.py":  "0fb78d904c4c01f0ad38ac9c2388f05b837771a7"
+                         },
+    "scope":  "Research only; excludes installed libraries, wheels, temporary logs and private paths; original benchmark works attributed in lessons"
+}
