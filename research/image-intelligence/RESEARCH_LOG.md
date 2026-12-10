@@ -41,3 +41,7 @@ Mug subject pass but matte material fail; illustration attempt returned mug. No 
 
 ## Cycle 007
 Correct cottage subject, visual gouache medium not accepted, six native crops. Optional ceramic trial not run. No A/B, no independent review. Candidate 0.1.0-pre.7.
+
+
+## Cycle 008
+Two ordinary-chat PNGs, both author visual material gates passed, eight native crops, evidence archive verified on Windows. Zero controlled pairs. Candidate 0.1.0-pre.8.

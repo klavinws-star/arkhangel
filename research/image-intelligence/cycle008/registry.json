@@ -1,0 +1,96 @@
+{
+  "cycle": "008",
+  "ordinaryChats": 2,
+  "temporaryChats": {
+    "attempted": 2,
+    "imageOutputs": 0,
+    "observedResponse": "text stated generation unavailable"
+  },
+  "separateConversationViews": true,
+  "memoryIsolation": null,
+  "enginePrompt": null,
+  "seed": null,
+  "modelVersion": null,
+  "outputs": [
+    {
+      "id": "I-B",
+      "file": "I-B.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2911285,
+      "sha256": "85726d2577caa1163098f5f82bd4cdb0e6efe7dbdf87b2748e4763551d163a04",
+      "subjectPass": true,
+      "ratioPass": true,
+      "visualMediumPass": true,
+      "review": "author only",
+      "cropXY": [
+        [
+          780,
+          20
+        ],
+        [
+          150,
+          120
+        ],
+        [
+          880,
+          320
+        ],
+        [
+          680,
+          670
+        ]
+      ]
+    },
+    {
+      "id": "P-B",
+      "file": "P-B.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2203443,
+      "sha256": "e697df970b101a273e66629415084138113a11024610f3573a047cddb4b504c6",
+      "subjectPass": true,
+      "ratioPass": true,
+      "visualMediumPass": true,
+      "review": "author only",
+      "cropXY": [
+        [
+          500,
+          210
+        ],
+        [
+          500,
+          420
+        ],
+        [
+          930,
+          250
+        ],
+        [
+          690,
+          700
+        ]
+      ]
+    }
+  ],
+  "cropSize": [
+    320,
+    320
+  ],
+  "validControlledPairs": 0,
+  "independentReview": null,
+  "ownerApproval": null,
+  "evidence": {
+    "path": "D:\\ArkhangelDevelopment\\ImageIntelligenceLab\\evidence\\ARKHANGEL_ImageIntelligence_008_Evidence.zip",
+    "sha256": "b0261fe9956821f1987d1882d3bb447301ba967c7325bd2cfdc09c56e3843cf4",
+    "bytes": 6814517,
+    "entries": 23,
+    "verifiedEntries": 22,
+    "location": "Windows; outside public checkout"
+  },
+  "historicalArchivesImported": false
+}
