@@ -1,0 +1,65 @@
+{
+  "cycle": "011",
+  "priorHead": "75e565b620badea73a2ae9d73077b17ad3212869",
+  "priorEvidenceSHA256": "aff3c78ea5f924dc1dbcbeb7aa30eca4dd6c68f5c4d030ba4468dddc73be560d",
+  "newGenerations": 0,
+  "sourceCommit": "2c1251f4ec9686d4819203aade66b1d9d8d3e970",
+  "codeBlob": "bf49b41792dee2065881b9c52c76033f7ab08058",
+  "licenseBlob": "76ab288e1340ac98bd445a6cea2fbe7ba08c86ec",
+  "inputs": [
+    "R01",
+    "R02",
+    "R03"
+  ],
+  "inputSHA256": [
+    "f50f8168a0c97c5367e0d6d388ba82690b8a98c2573c610197687e8d7f104500",
+    "48fab75f96cb4ae7fbe7f9205be5678ea4698bce82f5656ae58a2b78eee63c04",
+    "508e683f0603006429f9fdb7053cf7f94ed20a783ac78de4b407c6e6961599f2"
+  ],
+  "presets": [
+    "daylight",
+    "portrait",
+    "daylight"
+  ],
+  "strengths": [
+    0,
+    0.35,
+    1
+  ],
+  "seed": 7,
+  "outputs": 9,
+  "nativeCrops": 36,
+  "highpassStdRatios": [
+    [
+      1.0186734,
+      0.9622163,
+      0.7227395
+    ],
+    [
+      0.9630979,
+      0.8979039,
+      0.6851321
+    ],
+    [
+      1.0194432,
+      0.9619434,
+      0.7398764
+    ]
+  ],
+  "zeroMAE": [
+    6.1845932,
+    2.0893495,
+    2.1632812
+  ],
+  "automaticUse": "rejected",
+  "independentReview": null,
+  "evidence": {
+    "file": "ARKHANGEL_ImageIntelligence_011_Evidence.zip",
+    "sha256": "fda6be7a56b133dec29005a5b929619a885a57c1e38daded76ff3941d4b0538b",
+    "bytes": 27525989,
+    "entries": 63,
+    "verifiedEntries": 62,
+    "location": "session only"
+  },
+  "historical001to007ImportVerified": false
+}
