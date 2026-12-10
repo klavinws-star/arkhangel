@@ -1,0 +1,14 @@
+[
+    {
+        "A":  "figure\\winter-figure-export.png",
+        "B":  "figure\\intrinsic.png",
+        "Pixels":  184800,
+        "Different":  0
+    },
+    {
+        "A":  "figure\\before-intrinsic.png",
+        "B":  "figure\\intrinsic.png",
+        "Pixels":  184800,
+        "Different":  1154
+    }
+]

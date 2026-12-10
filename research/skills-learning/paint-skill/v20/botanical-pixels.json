@@ -1,0 +1,20 @@
+[
+    {
+        "A":  "replay\\botanical-export.png",
+        "B":  "replay\\intrinsic.png",
+        "Pixels":  226800,
+        "Different":  0
+    },
+    {
+        "A":  "replay\\before-intrinsic.png",
+        "B":  "replay\\intrinsic.png",
+        "Pixels":  226800,
+        "Different":  2323
+    },
+    {
+        "A":  "before-intrinsic.png",
+        "B":  "replay\\before-intrinsic.png",
+        "Pixels":  226800,
+        "Different":  0
+    }
+]

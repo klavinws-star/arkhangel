@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "groups": 511,
+  "needleStrokes": 377,
+  "scaleCount": 33,
+  "corrections": 41,
+  "memory": [
+    4966,
+    5263
+  ],
+  "baseMs": 189166,
+  "waitMs": 44962,
+  "review": "Viewed complete baseline. The needles read as individually attached, but exposed woody axes and sparse clusters remain. Cone is too columnar because same-color scale polygons merge; add curved staggered contact shadows below individual visible scales and selective edge highlights, keeping right side quieter. Add localized fine green needles rather than thick lumps. Correct the existing canvas, no replacement or imported image.",
+  "error": "deadline"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "groups": 532,
+  "needleStrokes": 377,
+  "scaleCount": 33,
+  "corrections": 18,
+  "memory": [
+    5549,
+    4440,
+    4324
+  ],
+  "baseMs": 141377,
+  "replayedCorrections": 44,
+  "waitMs": 33279,
+  "review": "Viewed the replayed complete correction stage. Individual scales now read, but thin outlines look scratchy and left-side highlights are weak. Add selective measured 4px shadow pockets and short ochre plane highlights instead of more 1px contour tracing, plus four pale needles. Keep botanical paper composition. This is a new post-replay visual correction.",
+  "saved": {
+    "filename": "botanical-export.png",
+    "bytes": 15435,
+    "sha256": "f6805b3bd4db0c873f9b934bc2662eb83af7eff2010066f35d50c5a4c16a649c",
+    "width": 540,
+    "height": 420,
+    "exactCanvasEncoding": false
+  },
+  "ms": 285416
+}

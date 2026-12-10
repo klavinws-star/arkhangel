@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "groups": 80,
+  "corrections": 18,
+  "memory": [
+    5943,
+    5673
+  ],
+  "model": {
+    "seed": 1903,
+    "sourcePoints": 84,
+    "retainedBeforeResample": 34,
+    "transformedPoints": 24,
+    "scale": [
+      1.45,
+      1.35
+    ],
+    "rotationDegrees": 55
+  },
+  "baseMs": 65154,
+  "waitMs": 50688,
+  "review": "Viewed complete baseline. Figure has coherent walking silhouette and separate legs, but stiff pose, sparse facial features and scarf/mitten overlap obscure the glove. Reinforce the bent-elbow fold, differentiate the mitten rim from scarf, add selective vertical coat folds and small highlights on boots, profile and hat. Keep the existing model-derived silhouette rather than substituting a generic hand.",
+  "saved": {
+    "filename": "winter-figure-export.png",
+    "bytes": 4280,
+    "sha256": "37b0700b13b3a631efcd5297c0878b4aaac09bd07665b1abdc749796ec240d63",
+    "width": 440,
+    "height": 420,
+    "exactCanvasEncoding": false
+  },
+  "ms": 141794
+}

@@ -1,5 +1,5 @@
 {
-    "cycle":  19,
+    "cycle":  20,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -552,6 +552,40 @@
                             "pixels":  190400,
                             "different":  0,
                             "artifact":  "paint-skill/v19/hand-transfer-export.png"
+                        },
+                        {
+                            "id":  "E64",
+                            "status":  "pass-live-brush-measurement",
+                            "options":  12,
+                            "pixels":  198000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v20/brush-atlas-export.png"
+                        },
+                        {
+                            "id":  "E65a",
+                            "status":  "fail-correction-deadline",
+                            "groups":  511,
+                            "corrections":  41,
+                            "artifact":  "paint-skill/v20/partial.png"
+                        },
+                        {
+                            "id":  "E65b",
+                            "status":  "pass-editor-replay-art-limited",
+                            "groups":  532,
+                            "corrections":  18,
+                            "replayedCorrections":  44,
+                            "pixels":  226800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v20/replay/botanical-export.png"
+                        },
+                        {
+                            "id":  "E66",
+                            "status":  "pass-editor-figure-transfer-art-limited",
+                            "groups":  80,
+                            "corrections":  18,
+                            "pixels":  184800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v20/figure/winter-figure-export.png"
                         }
                     ],
     "release":  "experimental",
