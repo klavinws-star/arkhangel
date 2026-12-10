@@ -49,3 +49,7 @@ Two ordinary-chat PNGs, both author visual material gates passed, eight native c
 
 ## Cycle 009
 12 repeated A/B ordinary-chat outputs plus three one-shot transfers; 15 originals, 60 native crops, 155 evidence file hashes verified. Repeated matte-paper cues in B; both ceramic arms matte. No independent preference or causal claim. Candidate 0.1.0-pre.9.
+
+
+## Cycle 010
+12 requests, 13 PNGs, 52 native crops. Three genres; portrait and landscape two repeats per arm, G dual response excluded from single-output comparison. Conditional detail hierarchy, lighting and geometry confounds, no universal improvement. Three attributed reference previews; independent review unknown. 163 archived payload hashes verified. Candidate 0.1.0-pre.10.

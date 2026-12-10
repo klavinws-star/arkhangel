@@ -1,3 +1,3 @@
 # ARKHANGEL Image Intelligence
-Cycle 009 — research candidate 0.1.0-pre.9, not activated.
-32 cumulative known generated images; 15 new outputs, 12 repeated A/B samples in two genres and 3 exploratory transfers. Promising repeated matte-paper cues in gouache, ceramic baseline already sufficient; no universal or causal improvement claim. Evidence009 verified on Windows. See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle009. Research only.
+Cycle 010 — research candidate 0.1.0-pre.10, not activated.
+45 cumulative known generated image files; 13 new PNGs from 12 requests, including two alternatives from one game request. Genre-specific observations, not causal or universal improvement. Evidence010 verified on Windows. See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle010. Research only.

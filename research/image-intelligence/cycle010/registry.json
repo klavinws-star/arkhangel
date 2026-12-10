@@ -1,0 +1,580 @@
+{
+    "cycle":  "010",
+    "priorHead":  "e2b91ecb20f77c7eeb11ba29b5a56198941b70e1",
+    "priorEvidenceSHA256":  "6b00030a26e776ff38a532a40bc9451a2b20b8b94effbd73fbb52038db34f532",
+    "ordinaryChatRequests":  12,
+    "singleOutputRequests":  11,
+    "dualOutputRequest":  "G-A2",
+    "excludedAlternatives":  [
+                                 "G-A2-choice1",
+                                 "G-A2-choice2"
+                             ],
+    "outputs":  [
+                    {
+                        "source":  "Уютная средневековая деревня в долине.png",
+                        "sha256":  "5d4d6055787e87e9543f0d24ac249e4700fc68cedef6c2151c726e0eeeabc2cc",
+                        "id":  "G-A1",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  3415778
+                    },
+                    {
+                        "source":  "browser save image as, choice display",
+                        "sha256":  "034569c4647d4e1d6f08c280e9b5e54cbb0ee803bc6fc8181a2234bc33765c4e",
+                        "id":  "G-A2-choice1",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  3452128
+                    },
+                    {
+                        "source":  "browser save image as, choice display",
+                        "sha256":  "94c9da240c9a471856568dfc50e8c0d2faa144278331c9cd8af4409678ee2ef5",
+                        "id":  "G-A2-choice2",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  3389460
+                    },
+                    {
+                        "source":  "Средневековая деревенская улица с колодцем.png",
+                        "sha256":  "14597a324d0e1bbaeafeb01b5ef71b38d00e6b9d75133539f8b81792384b8051",
+                        "id":  "G-B1",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  2858140
+                    },
+                    {
+                        "source":  "Средневековая деревенская улица.png",
+                        "sha256":  "02ab2f292d41c7d4178ead6e7a3960fb0eaec97d50ba5c7409d29054a65939c1",
+                        "id":  "G-B2",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  2851979
+                    },
+                    {
+                        "source":  "Тихая река в берёзовом лесу.png",
+                        "sha256":  "cbf303ec82b526cc123b00ff33fafb38b20ca87777a4fe30ce25b22317cd91df",
+                        "id":  "L-A1",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  3295658
+                    },
+                    {
+                        "source":  "Тихая лесная река под облачным небом.png",
+                        "sha256":  "06120ff0a93a5a92954177cae2757e1823ba6429376c46c42db3e5f836baf682",
+                        "id":  "L-A2",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  3226046
+                    },
+                    {
+                        "source":  "Тихая река среди берёз и зелени (1).png",
+                        "sha256":  "d8ea7db41b58ab65cba9ac2990b517f425c2e51d91d2439e909036323fc55c89",
+                        "id":  "L-B1",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  3156189
+                    },
+                    {
+                        "source":  "Тихая река среди берёз и зелени (2).png",
+                        "sha256":  "ab05d57087dc16d4271df0525a69d308f7331fd9c0823ba1477322ec33dbff3b",
+                        "id":  "L-B2",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  3089575
+                    },
+                    {
+                        "source":  "Спокойный портрет у окна.png",
+                        "sha256":  "f1697bcbae2f814ba866d8c42976c8fe5413c823bfdc1aeeb6a0a43a09cd3015",
+                        "id":  "P-A1",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  2191046
+                    },
+                    {
+                        "source":  "Портрет мужчины у окна.png",
+                        "sha256":  "412c74d29da226f4c202f281c0789d4dea9d0ec2b3a6cf20eb8e45e326b1350c",
+                        "id":  "P-A2",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  2245717
+                    },
+                    {
+                        "source":  "Спокойный портрет мужчины у окна.png",
+                        "sha256":  "c34b6e2452f4bd8398c0d3af2efe48f9419a224e1d7282d8c27ea7e96e42d065",
+                        "id":  "P-B1",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  2243697
+                    },
+                    {
+                        "source":  "Портрет мужчины в мягком оконном свете.png",
+                        "sha256":  "ee694cffc8551c6a969f9af4afde6253e252117e091a7ad5a16efd6510ee1950",
+                        "id":  "P-B2",
+                        "size":  [
+                                     1536,
+                                     1024
+                                 ],
+                        "bytes":  2183781
+                    }
+                ],
+    "nativeCrops":  52,
+    "cropCoordinates":  [
+                            {
+                                "id":  "G-A1",
+                                "width":  256,
+                                "y":  390,
+                                "crop":  1,
+                                "x":  100,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A1",
+                                "width":  256,
+                                "y":  360,
+                                "crop":  2,
+                                "x":  1150,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A1",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  3,
+                                "x":  610,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A1",
+                                "width":  256,
+                                "y":  130,
+                                "crop":  4,
+                                "x":  670,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice1",
+                                "width":  256,
+                                "y":  390,
+                                "crop":  1,
+                                "x":  100,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice1",
+                                "width":  256,
+                                "y":  360,
+                                "crop":  2,
+                                "x":  1150,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice1",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  3,
+                                "x":  610,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice1",
+                                "width":  256,
+                                "y":  130,
+                                "crop":  4,
+                                "x":  670,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice2",
+                                "width":  256,
+                                "y":  390,
+                                "crop":  1,
+                                "x":  100,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice2",
+                                "width":  256,
+                                "y":  360,
+                                "crop":  2,
+                                "x":  1150,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice2",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  3,
+                                "x":  610,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-A2-choice2",
+                                "width":  256,
+                                "y":  130,
+                                "crop":  4,
+                                "x":  670,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B1",
+                                "width":  256,
+                                "y":  390,
+                                "crop":  1,
+                                "x":  100,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B1",
+                                "width":  256,
+                                "y":  360,
+                                "crop":  2,
+                                "x":  1150,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B1",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  3,
+                                "x":  610,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B1",
+                                "width":  256,
+                                "y":  130,
+                                "crop":  4,
+                                "x":  670,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B2",
+                                "width":  256,
+                                "y":  390,
+                                "crop":  1,
+                                "x":  100,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B2",
+                                "width":  256,
+                                "y":  360,
+                                "crop":  2,
+                                "x":  1150,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B2",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  3,
+                                "x":  610,
+                                "height":  256
+                            },
+                            {
+                                "id":  "G-B2",
+                                "width":  256,
+                                "y":  130,
+                                "crop":  4,
+                                "x":  670,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A1",
+                                "width":  256,
+                                "y":  440,
+                                "crop":  1,
+                                "x":  0,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A1",
+                                "width":  256,
+                                "y":  700,
+                                "crop":  2,
+                                "x":  220,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A1",
+                                "width":  256,
+                                "y":  210,
+                                "crop":  3,
+                                "x":  920,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A1",
+                                "width":  256,
+                                "y":  650,
+                                "crop":  4,
+                                "x":  1040,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A2",
+                                "width":  256,
+                                "y":  440,
+                                "crop":  1,
+                                "x":  0,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A2",
+                                "width":  256,
+                                "y":  700,
+                                "crop":  2,
+                                "x":  220,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A2",
+                                "width":  256,
+                                "y":  210,
+                                "crop":  3,
+                                "x":  920,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-A2",
+                                "width":  256,
+                                "y":  650,
+                                "crop":  4,
+                                "x":  1040,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B1",
+                                "width":  256,
+                                "y":  440,
+                                "crop":  1,
+                                "x":  0,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B1",
+                                "width":  256,
+                                "y":  700,
+                                "crop":  2,
+                                "x":  220,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B1",
+                                "width":  256,
+                                "y":  210,
+                                "crop":  3,
+                                "x":  920,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B1",
+                                "width":  256,
+                                "y":  650,
+                                "crop":  4,
+                                "x":  1040,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B2",
+                                "width":  256,
+                                "y":  440,
+                                "crop":  1,
+                                "x":  0,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B2",
+                                "width":  256,
+                                "y":  700,
+                                "crop":  2,
+                                "x":  220,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B2",
+                                "width":  256,
+                                "y":  210,
+                                "crop":  3,
+                                "x":  920,
+                                "height":  256
+                            },
+                            {
+                                "id":  "L-B2",
+                                "width":  256,
+                                "y":  650,
+                                "crop":  4,
+                                "x":  1040,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A1",
+                                "width":  256,
+                                "y":  0,
+                                "crop":  1,
+                                "x":  600,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A1",
+                                "width":  256,
+                                "y":  185,
+                                "crop":  2,
+                                "x":  640,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A1",
+                                "width":  256,
+                                "y":  385,
+                                "crop":  3,
+                                "x":  625,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A1",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  4,
+                                "x":  900,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A2",
+                                "width":  256,
+                                "y":  0,
+                                "crop":  1,
+                                "x":  600,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A2",
+                                "width":  256,
+                                "y":  185,
+                                "crop":  2,
+                                "x":  640,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A2",
+                                "width":  256,
+                                "y":  385,
+                                "crop":  3,
+                                "x":  625,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-A2",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  4,
+                                "x":  900,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B1",
+                                "width":  256,
+                                "y":  0,
+                                "crop":  1,
+                                "x":  600,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B1",
+                                "width":  256,
+                                "y":  185,
+                                "crop":  2,
+                                "x":  640,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B1",
+                                "width":  256,
+                                "y":  385,
+                                "crop":  3,
+                                "x":  625,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B1",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  4,
+                                "x":  900,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B2",
+                                "width":  256,
+                                "y":  0,
+                                "crop":  1,
+                                "x":  600,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B2",
+                                "width":  256,
+                                "y":  185,
+                                "crop":  2,
+                                "x":  640,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B2",
+                                "width":  256,
+                                "y":  385,
+                                "crop":  3,
+                                "x":  625,
+                                "height":  256
+                            },
+                            {
+                                "id":  "P-B2",
+                                "width":  256,
+                                "y":  690,
+                                "crop":  4,
+                                "x":  900,
+                                "height":  256
+                            }
+                        ],
+    "review":  "author: complete views and native-size JPEG strips; PNG originals and crops retained",
+    "referencePreviewCount":  3,
+    "referenceNativeImported":  false,
+    "independentReview":  null,
+    "backendModel":  null,
+    "enginePrompt":  null,
+    "seed":  null,
+    "memoryEffect":  null,
+    "evidence":  {
+                     "path":  "D:\\ArkhangelDevelopment\\ImageIntelligenceLab\\evidence\\ARKHANGEL_ImageIntelligence_010_Evidence.zip",
+                     "bytes":  45708318,
+                     "sha256":  "aff3c78ea5f924dc1dbcbeb7aa30eca4dd6c68f5c4d030ba4468dddc73be560d",
+                     "entries":  164,
+                     "verified":  163
+                 },
+    "historical001to007ImportVerified":  false,
+    "status":  "research-candidate-not-activated"
+}

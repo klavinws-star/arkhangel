@@ -1,6 +1,6 @@
 {
     "name":  "image-intelligence",
-    "version":  "0.1.0-pre.9",
+    "version":  "0.1.0-pre.10",
     "status":  "research-candidate",
     "entry":  "SKILL.md",
     "scope":  "advisory image-generation and visual-quality competence",
@@ -16,7 +16,8 @@
                        "references/material-and-medium-gate.md",
                        "references/paint-medium-fidelity.md",
                        "references/standalone-art-direction.md",
-                       "references/repeated-art-direction.md"
+                       "references/repeated-art-direction.md",
+                       "references/complex-scene-naturalness.md"
                    ],
     "evidence":  [
                      "../RESEARCH_LOG.md",
@@ -45,7 +46,11 @@
                      "../cycle009/protocol.json",
                      "../cycle009/transfer-protocol.json",
                      "../cycle009/RESULTS.md",
-                     "../cycle009/registry.json"
+                     "../cycle009/registry.json",
+                     "../cycle010/protocol.json",
+                     "../cycle010/REFERENCES.md",
+                     "../cycle010/RESULTS.md",
+                     "../cycle010/registry.json"
                  ],
     "hostIntegration":  "candidate; not approved or activated; no runtime validation",
     "id":  "ark.image-intelligence",
@@ -63,6 +68,7 @@
                    "references/material-and-medium-gate.md",
                    "references/paint-medium-fidelity.md",
                    "references/standalone-art-direction.md",
-                   "references/repeated-art-direction.md"
+                   "references/repeated-art-direction.md",
+                   "references/complex-scene-naturalness.md"
                ]
 }

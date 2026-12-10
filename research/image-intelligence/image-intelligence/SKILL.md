@@ -3,7 +3,7 @@ name: image-intelligence
 description: Translate visual intent into suitable image generation or editing, inspect actual output, diagnose artifacts, preserve required properties, refine deliberately, and deliver visuals with evidence. Use for photographs, artwork, game assets, image editing, or visual quality review.
 compatibility: ARKHANGEL research candidate; existing authorized image and file tools only.
 metadata:
-  version: "0.1.0-pre.9"
+  version: "0.1.0-pre.10"
   status: "research-candidate"
 ---
 # Image Intelligence
@@ -23,3 +23,4 @@ Cycle 006: read references/material-and-medium-gate.md. A plausible object is no
 Cycle 007: read references/paint-medium-fidelity.md. Check visual medium independently of correct scene; require actual isolated inputs before further repeated trials.
 Cycle 008: read references/standalone-art-direction.md for first positive visual examples and limits; matched independent comparisons still required.
 Cycle 009: read references/repeated-art-direction.md for repeated genre-specific observations and exploratory transfers; do not generalize A/B results or alter silhouette unintentionally.
+Cycle 010: read references/complex-scene-naturalness.md for conditional genre cues, light/geometry confounds, and incomplete dual-response comparison. Do not universalize smoothing.
