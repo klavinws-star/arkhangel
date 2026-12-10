@@ -1,0 +1,6 @@
+{
+  "failed": "browser create: database committed but refresh skipped",
+  "observed": "HTTP 200 add, notice $(...).reset is not a function, total 7",
+  "cause": "form child id reset shadows HTMLFormElement.reset",
+  "fix": "rename id resetBtn; add receipt reconciliation UI"
+}

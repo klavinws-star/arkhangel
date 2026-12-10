@@ -1,0 +1,3 @@
+# Independent skill evaluation
+Not run. No independent model-session runner available in current environment. Baselines 0.1.0 and 0.2.0 remain frozen in Git history, and candidate 0.3.0 can be pinned after this commit. Do not compare the number of product assertions across cycles as evidence of relative model skill.
+Prior evals.json retained unmodified. Order-management task is no longer held-out because it was implemented this cycle; future evaluation must use new unseen tasks and frozen fixtures/criteria. Compare without skill, 0.1.0, 0.2.0 and current version under identical budgets, tools and independent context. Use actual variance and failures only when runs exist.

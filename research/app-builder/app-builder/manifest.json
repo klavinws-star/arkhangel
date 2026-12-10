@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -11,9 +11,14 @@
     "visual-review",
     "file-preview",
     "file-commit",
-    "file-recovery"
+    "file-recovery",
+    "db-read",
+    "db-preview",
+    "db-commit",
+    "db-reconcile"
   ],
   "assets": [
+    "references/database-apps.md",
     "references/evaluation.md",
     "references/stateful-operations.md",
     "references/workflow.md",
