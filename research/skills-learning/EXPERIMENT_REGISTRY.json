@@ -367,6 +367,20 @@
                             "id":  "E41",
                             "status":  "candidate-and-protocol-prepared-not-run",
                             "artifact":  "paint-skill/v13/TRANSFER_EXECUTION.md"
+                        },
+                        {
+                            "id":  "E42",
+                            "status":  "intermediate-owner-critique",
+                            "groups":  121,
+                            "repairGroups":  34,
+                            "pixels":  558000,
+                            "different":  0,
+                            "artifact":  "paint-skill/live-demo-2027/new-year-2027-fixed.png"
+                        },
+                        {
+                            "id":  "E43",
+                            "status":  "external-sources-acquired-not-run",
+                            "artifact":  "paint-skill/live-demo-2027/EXTERNAL_METHODS.md"
                         }
                     ],
     "release":  "experimental",

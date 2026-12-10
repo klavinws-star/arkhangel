@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "groups": 121,
+  "memory": [
+    3597,
+    1592
+  ],
+  "saved": {
+    "filename": "new-year-2027.png",
+    "bytes": 13625,
+    "sha256": "54025ca85060ac4742ceb547cb0feec483d0aaa2728b2a410ed4e359b7fe42ab",
+    "width": 900,
+    "height": 620,
+    "exactCanvasEncoding": false
+  },
+  "ms": 174133
+}

@@ -51,3 +51,6 @@ E38a invalid point after 7 construction groups. E38b native portrait 520x600, 64
 
 # Cycle 13 — connected tonal masses and three-quarter portrait
 E40 native portrait 480x520, 58 groups including construction, 16 visually motivated corrections, 249600 pixels match intrinsic before/after and screenshot, 133.814s incl review, exit 0. No isolated cheek rings, proportions and stepped tones remain imperfect. E41 candidate profile 0.3 and transfer execution addendum prepared, A/B not run. See v13/LESSONS_RU.md. No new house or production changes.
+
+# Live demo between cycles 13 and 14
+Visible secondary-monitor JSPaint, initial image and repaired intermediate preserved; export checks pass but serious owner artistic critique recorded. Earliest original not found. Three external source projects acquired, not executed. See live-demo-2027/OWNER_REVIEW.md and EXTERNAL_METHODS.md.

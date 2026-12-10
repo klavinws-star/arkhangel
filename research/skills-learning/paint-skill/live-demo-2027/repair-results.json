@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "groups": 34,
+  "ms": 29686,
+  "saved": {
+    "filename": "new-year-2027-fixed.png",
+    "bytes": 13675,
+    "sha256": "fa3e13fff5493ac86cf6d2e464a53112bde1567d4ddadda433850ad55a4b2e60",
+    "width": 900,
+    "height": 620,
+    "exactCanvasEncoding": false
+  },
+  "guardPixel": [
+    175,
+    204,
+    217,
+    255
+  ]
+}
