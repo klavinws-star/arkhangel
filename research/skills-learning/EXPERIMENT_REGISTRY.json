@@ -1,5 +1,5 @@
 {
-    "cycle":  14,
+    "cycle":  15,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -399,6 +399,26 @@
                             "pixels":  172800,
                             "different":  0,
                             "artifact":  "paint-skill/v14/cabin-export.png"
+                        },
+                        {
+                            "id":  "E46",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  71,
+                            "corrections":  11,
+                            "pixels":  176000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v15/robot-export.png"
+                        },
+                        {
+                            "id":  "E47",
+                            "status":  "pass-protected-spray-single-trial",
+                            "groups":  10,
+                            "checkedCentres":  405,
+                            "changed":  4146,
+                            "outside":  0,
+                            "pixels":  105600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v15/snow-comparison-export.png"
                         }
                     ],
     "release":  "experimental",

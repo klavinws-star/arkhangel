@@ -1,0 +1,251 @@
+{
+  "note": "Viewed actual robot-before: head is opaque and friendly, but lower leg plates have snow-colour flecks, chest outline has gaps at bottom, right shoulder reads hollow, fingers are indistinct, highlights too isolated. Cover leg holes with solid armour plates and close chest seam, add highlights on joints, preserve independent feet and face.",
+  "operations": [
+    {
+      "type": "ellipse",
+      "color": [
+        49,
+        106,
+        144
+      ],
+      "box": [
+        150,
+        302,
+        199,
+        338
+      ]
+    },
+    {
+      "type": "ellipse",
+      "color": [
+        35,
+        67,
+        92
+      ],
+      "box": [
+        234,
+        302,
+        286,
+        338
+      ]
+    },
+    {
+      "type": "stroke",
+      "color": [
+        77,
+        150,
+        179
+      ],
+      "points": [
+        [
+          157,
+          310
+        ],
+        [
+          167,
+          306
+        ],
+        [
+          182,
+          309
+        ],
+        [
+          191,
+          316
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "stroke",
+      "color": [
+        49,
+        106,
+        144
+      ],
+      "points": [
+        [
+          241,
+          311
+        ],
+        [
+          252,
+          306
+        ],
+        [
+          268,
+          309
+        ],
+        [
+          277,
+          316
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "stroke",
+      "color": [
+        35,
+        67,
+        92
+      ],
+      "points": [
+        [
+          155,
+          272
+        ],
+        [
+          179,
+          283
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          247,
+          283
+        ],
+        [
+          275,
+          273
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "ellipse",
+      "color": [
+        49,
+        106,
+        144
+      ],
+      "box": [
+        293,
+        192,
+        329,
+        218
+      ]
+    },
+    {
+      "type": "stroke",
+      "color": [
+        130,
+        194,
+        209
+      ],
+      "points": [
+        [
+          302,
+          197
+        ],
+        [
+          312,
+          195
+        ],
+        [
+          319,
+          198
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "type": "stroke",
+      "color": [
+        94,
+        115,
+        128
+      ],
+      "points": [
+        [
+          36,
+          155
+        ],
+        [
+          44,
+          160
+        ],
+        [
+          50,
+          157
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "type": "stroke",
+      "color": [
+        94,
+        115,
+        128
+      ],
+      "points": [
+        [
+          54,
+          145
+        ],
+        [
+          57,
+          157
+        ],
+        [
+          65,
+          160
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "type": "stroke",
+      "color": [
+        77,
+        150,
+        179
+      ],
+      "points": [
+        [
+          347,
+          286
+        ],
+        [
+          357,
+          289
+        ],
+        [
+          360,
+          297
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "type": "stroke",
+      "color": [
+        153,
+        175,
+        179
+      ],
+      "points": [
+        [
+          190,
+          166
+        ],
+        [
+          207,
+          170
+        ],
+        [
+          227,
+          169
+        ],
+        [
+          245,
+          166
+        ]
+      ],
+      "opt": 2
+    }
+  ]
+}

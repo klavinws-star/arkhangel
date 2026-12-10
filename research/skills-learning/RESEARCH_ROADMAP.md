@@ -37,3 +37,6 @@ Three-quarter portrait complete; connected masses applied, candidate art profile
 
 ## Cycle 14
 Ready-made stroke method transferred to two real studies. Next: brush edge protection, soft snow and light, character construction, isolated native Paint only when safe.
+
+## Cycle 15
+Robot and protected spray completed. Next: winter-clothed human and creeper reference studies, interior fill continuity, light and snow, safe model execution only when feasible.

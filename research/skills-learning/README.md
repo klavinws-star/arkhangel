@@ -26,3 +26,5 @@ Cycle 13: original three-quarter portrait, connected tonal masses, all decoded e
 Live demonstration between cycles 13 and 14: original run and corrected intermediate, owner critique and ready-made external source research. Earliest pre-lab image not recovered.
 
 Cycle 14: two real JSPaint studies, external method adaptation and native Paint safety audit; profile candidate 0.4. See paint-skill/v14/LESSONS_RU.md.
+
+Cycle 15: articulated robot, protected airbrush comparison, neural stroke source audit, art profile candidate 0.5. See paint-skill/v15/LESSONS_RU.md.

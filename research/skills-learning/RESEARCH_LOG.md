@@ -57,3 +57,6 @@ Visible secondary-monitor JSPaint, initial image and repaired intermediate prese
 
 # Cycle 14 — ready-made brush method and targeted studies
 E44 Chaikin/distance sampling adaptation, mitten matched contours, 27 groups/8 corrections, intrinsic export 153600 pixels equal. E45 cabin, 58 groups/11 corrections, intrinsic export 172800 pixels equal. Siding and trim improve, snow/cloth/lighting remain limited. Native Paint audit only; external model candidates not run. Profile 0.4. No full redraw, independent transfer or production changes.
+
+# Cycle 15 — articulated robot and protected airbrush
+E46 native JSPaint robot, 71 groups/11 post-review changes, 176000 decoded pixels match intrinsic. E47 four near-colour spray passes, 405 centre checks, 4146 changed pixels, zero outside mask in one trial, 105600 decoded pixels match intrinsic. Source code audited for three neural planners; no weight execution. Native Paint isolation not established. Profile candidate 0.5. Artistic limits and deferred objects recorded in v15/LESSONS_RU.md.

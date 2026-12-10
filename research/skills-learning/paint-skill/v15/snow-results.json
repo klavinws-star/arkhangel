@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "groups": 10,
+  "memory": [
+    1780,
+    1465
+  ],
+  "samples": [
+    {
+      "color": [
+        164,
+        187,
+        204
+      ],
+      "checkedCentres": 121,
+      "margin": 14
+    },
+    {
+      "color": [
+        180,
+        199,
+        213
+      ],
+      "checkedCentres": 121,
+      "margin": 14
+    },
+    {
+      "color": [
+        189,
+        206,
+        217
+      ],
+      "checkedCentres": 91,
+      "margin": 14
+    },
+    {
+      "color": [
+        197,
+        211,
+        218
+      ],
+      "checkedCentres": 72,
+      "margin": 14
+    }
+  ],
+  "changed": 4146,
+  "outside": 0,
+  "saved": {
+    "filename": "snow-comparison-export.png",
+    "bytes": 3345,
+    "sha256": "5b447e91de10b9fb3b5c98db99b47752b75e8b3a60619666e4340883d99afefe",
+    "width": 440,
+    "height": 240,
+    "exactCanvasEncoding": false
+  },
+  "ms": 16647
+}

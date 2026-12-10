@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 71,
+  "memory": [
+    1952,
+    1101,
+    1390
+  ],
+  "review": "Viewed actual robot-before: head is opaque and friendly, but lower leg plates have snow-colour flecks, chest outline has gaps at bottom, right shoulder reads hollow, fingers are indistinct, highlights too isolated. Cover leg holes with solid armour plates and close chest seam, add highlights on joints, preserve independent feet and face.",
+  "corrections": 11,
+  "saved": {
+    "filename": "robot-export.png",
+    "bytes": 6903,
+    "sha256": "44c1ff6aed893b63a5ee7aa83967449ad6741b1c178702c00ea9fae574668393",
+    "width": 440,
+    "height": 400,
+    "exactCanvasEncoding": false
+  },
+  "ms": 94197
+}
