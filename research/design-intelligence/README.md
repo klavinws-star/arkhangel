@@ -16,3 +16,5 @@ Cycle 004: [Sloy](cycle04/exhibit/index.html), [visual gallery](cycle04/gallery.
 Cycle 005: [Verstack](cycle05/editor/index.html), [visual gallery](cycle05/gallery.html), [transfer protocol](cycle05/PROTOCOL.md). Run node cycle05/test.cjs after and node cycle05/extra.cjs. Python gate_test.py and gate_probe.py in cycle05.
 
 Cycle 006: [Meridian](cycle06/map/index.html), [visual gallery](cycle06/gallery.html), [source registry](cycle06/registry.json). Run node cycle06/model-test.cjs, node cycle06/render-map.cjs after, and Python registry_test.py in cycle06. Browser qualification pending.
+
+Cycle 007: [Night Air](cycle07/edition/index.html), [visual gallery](cycle07/gallery.html), [portable identity checker](design-intelligence/references/identity-audit.py). Run node cycle07/model-test.cjs, node cycle07/audio-fixture.cjs, and Python cycle07/identity_test.py; browser pending resource gate.

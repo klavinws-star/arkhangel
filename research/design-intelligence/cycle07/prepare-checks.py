@@ -1,0 +1,11 @@
+from pathlib import Path
+r=Path(__file__).parent
+s=(r.parent/'cycle06'/'host-check.cjs').read_text(encoding='utf-8')
+s=s.replace('0064bd8e410fbdcd2dc867f9c63fc6bcf188043b','d32f00bbcd2328718c4af526c32fb7d6447b25c9').replace('dac65a83124e186ab877be32b7f5a8117233d9d1','ed23099f9761ba4ed23a913f9983d5c848f53693').replace('host-fixture006-','host-fixture007-').replace("'0.6.0'","'0.7.0'").replace("'0.5.0'","'0.6.0'").replace('55ff76e71d961d6999ebb3c23b5ea14930be5df0fa2fba58033c149444f833ab','9e247d52ae6666910e76593bcc2755a122a5285d1891d101be6842661bd8603e').replace('../cycle06/evidence/model-checks.json','../cycle07/evidence/model-checks.json')
+s=s.replace("test('exact staged inventory matches manifest'", "test('standalone checker declared and readable',()=>{const p=fixture();assert.ok(manifest.assets.includes('references/identity-audit.py'));assert.ok(p.read('references/identity-audit.py').toString('utf8').includes('def evaluate('))});\ntest('exact staged inventory matches manifest'")
+(r/'host-check.cjs').write_bytes(s.encode('utf-8'))
+s=(r.parent/'cycle06'/'http-regression.cjs').read_text(encoding='utf-8').replace('dac65a83124e186ab877be32b7f5a8117233d9d1','ed23099f9761ba4ed23a913f9983d5c848f53693')
+s=s.replace("'cycle05/gallery.html'];","'cycle05/gallery.html','cycle06/map/index.html','cycle06/map/model.js','cycle06/map/app.js','cycle06/map/style.css','cycle06/gallery.html','cycle06/evidence/before-map.svg','cycle06/evidence/after-map.svg'];")
+s=s.replace("['cycle06/map/index.html','cycle06/map/model.js','cycle06/map/app.js','cycle06/map/style.css','cycle06/gallery.html','cycle06/evidence/before-map.svg','cycle06/evidence/after-map.svg'])","['cycle07/edition/index.html','cycle07/edition/model.js','cycle07/edition/app.js','cycle07/edition/style.css','cycle07/edition/rain.svg','cycle07/edition/dawn.svg','cycle07/gallery.html','cycle07/evidence/rain-before.svg','cycle07/evidence/dawn-before.svg'])")
+s=s.replace("atlas.includes('/cycle06/gallery.html')&&atlas.includes('/cycle05/gallery.html')","atlas.includes('/cycle07/gallery.html')&&atlas.includes('/cycle06/gallery.html')&&atlas.includes('/cycle05/gallery.html')")
+(r/'http-regression.cjs').write_bytes(s.encode('utf-8'))

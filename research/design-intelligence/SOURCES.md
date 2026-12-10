@@ -31,3 +31,6 @@ See cycle05/SOURCE_AUDIT.md.
 
 ## Cycle 006
 See cycle06/SOURCE_AUDIT.md.
+
+## Cycle 007
+See cycle07/SOURCE_AUDIT.md.

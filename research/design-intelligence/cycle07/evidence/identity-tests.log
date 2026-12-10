@@ -1,0 +1,18 @@
+﻿test_ambiguous (__main__.Tests.test_ambiguous) ... ok
+test_deprecated (__main__.Tests.test_deprecated) ... ok
+test_invalid_id (__main__.Tests.test_invalid_id) ... ok
+test_known (__main__.Tests.test_known) ... ok
+test_mismatch_unrequested (__main__.Tests.test_mismatch_unrequested) ... ok
+test_missing_id (__main__.Tests.test_missing_id) ... ok
+test_no_approval (__main__.Tests.test_no_approval) ... ok
+test_requirement_violation (__main__.Tests.test_requirement_violation) ... ok
+test_source_absent (__main__.Tests.test_source_absent) ... ok
+test_source_conflict (__main__.Tests.test_source_conflict) ... ok
+test_supplemental (__main__.Tests.test_supplemental) ... ok
+test_synthetic (__main__.Tests.test_synthetic) ... ok
+test_unknown (__main__.Tests.test_unknown) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 13 tests in 0.025s
+System.Management.Automation.RemoteException
+OK

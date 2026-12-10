@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "name": "two unique chapter IDs",
+      "pass": true
+    },
+    {
+      "name": "next",
+      "pass": true
+    },
+    {
+      "name": "previous",
+      "pass": true
+    },
+    {
+      "name": "bounds",
+      "pass": true
+    },
+    {
+      "name": "bookmark round trip",
+      "pass": true
+    },
+    {
+      "name": "bad bookmark",
+      "pass": true
+    },
+    {
+      "name": "unknown bookmark rejected",
+      "pass": true
+    },
+    {
+      "name": "bounded volume",
+      "pass": true
+    },
+    {
+      "name": "envelope bounded for both scenes",
+      "pass": true
+    },
+    {
+      "name": "different sound envelopes",
+      "pass": true
+    },
+    {
+      "name": "invalid audio arguments",
+      "pass": true
+    }
+  ]
+}

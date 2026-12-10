@@ -1,0 +1,596 @@
+[
+  {
+    "query": "podcast archive episode listening library light mode only",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Podcast Platform"
+        ]
+      },
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "style_id": "minimalism-and-swiss-style",
+      "category": "Podcast Platform",
+      "pattern": "Scroll-Triggered Storytelling",
+      "product_source": "Podcast Platform",
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "manual_review_required",
+        "violations": [],
+        "missing": [],
+        "unresolved": {},
+        "resolved": {
+          "category": "category.local.83ac807df71027f9bb2c",
+          "mode": "mode.light"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          },
+          "category": {
+            "status": "active",
+            "id": "category.local.83ac807df71027f9bb2c",
+            "source_status": "matched"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.scroll-triggered-storytelling"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          }
+        },
+        "issues": [],
+        "status": "manual_review_required",
+        "automatic_approval": false
+      },
+      "status": "manual_review_required",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "music instrument learning practice app no glassmorphism",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Music Instrument Learning"
+        ]
+      },
+      "style": {
+        "deny": [
+          "glassmorphism"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Vibrant & Block-based",
+      "style_id": "vibrant-and-block-based",
+      "category": "Music Instrument Learning",
+      "pattern": "Product Demo + Features",
+      "product_source": "Music Instrument Learning",
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "manual_review_required",
+        "violations": [],
+        "missing": [],
+        "unresolved": {},
+        "resolved": {
+          "category": "category.local.57b22122c28672cafdcf",
+          "style": "style.upstream.vibrant-and-block-based"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.vibrant-and-block-based"
+          },
+          "category": {
+            "status": "active",
+            "id": "category.local.57b22122c28672cafdcf",
+            "source_status": "matched"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.product-demo-features"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.vibrant-and-block-based"
+          }
+        },
+        "issues": [],
+        "status": "manual_review_required",
+        "automatic_approval": false
+      },
+      "status": "manual_review_required",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "погодный дашборд прогноз осадков только светлая тема",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Weather App"
+        ]
+      },
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "style_id": "minimalism-and-swiss-style",
+      "category": "General",
+      "pattern": "Hero + Features + CTA",
+      "product_source": null,
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "blocked",
+        "violations": [],
+        "missing": [],
+        "unresolved": {
+          "category": "unknown"
+        },
+        "resolved": {
+          "mode": "mode.light"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          },
+          "category": {
+            "status": "unknown",
+            "source_status": "no_source"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.hero-features-cta"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          }
+        },
+        "issues": [
+          "category"
+        ],
+        "status": "blocked",
+        "automatic_approval": false
+      },
+      "status": "blocked",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "hotel booking reservation app dark mode only",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Hotel/Hospitality"
+        ]
+      },
+      "mode": {
+        "allow": [
+          "dark"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "dark",
+      "style": "Liquid Glass",
+      "style_id": "liquid-glass",
+      "category": "Hotel/Hospitality",
+      "pattern": "Hero + Testimonials + CTA",
+      "product_source": "Hotel/Hospitality",
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "manual_review_required",
+        "violations": [],
+        "missing": [],
+        "unresolved": {},
+        "resolved": {
+          "category": "category.local.c9ccfe3411c6cfa3af0e",
+          "mode": "mode.dark"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.dark"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.liquid-glass"
+          },
+          "category": {
+            "status": "active",
+            "id": "category.local.c9ccfe3411c6cfa3af0e",
+            "source_status": "matched"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.hero-testimonials-cta"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.liquid-glass"
+          }
+        },
+        "issues": [],
+        "status": "manual_review_required",
+        "automatic_approval": false
+      },
+      "status": "manual_review_required",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "legal services lawyer appointment site no hero testimonials",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Legal Services"
+        ]
+      },
+      "pattern": {
+        "deny": [
+          "Hero + Testimonials + CTA"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Accessible & Ethical",
+      "style_id": "accessible-and-ethical",
+      "category": "Legal Services",
+      "pattern": "Trust & Authority + Conversion",
+      "product_source": "Legal Services",
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "manual_review_required",
+        "violations": [],
+        "missing": [],
+        "unresolved": {},
+        "resolved": {
+          "category": "category.local.6492fc02aaee9e5ab4bd",
+          "pattern": "pattern.upstream.trust-authority-conversion"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.accessible-and-ethical"
+          },
+          "category": {
+            "status": "active",
+            "id": "category.local.6492fc02aaee9e5ab4bd",
+            "source_status": "matched"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.trust-authority-conversion"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.accessible-and-ethical"
+          }
+        },
+        "issues": [],
+        "status": "manual_review_required",
+        "automatic_approval": false
+      },
+      "status": "manual_review_required",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "word crossword puzzle game no glassmorphism",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Word & Crossword Game"
+        ]
+      },
+      "style": {
+        "deny": [
+          "glassmorphism"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "style_id": "minimalism-and-swiss-style",
+      "category": "Word & Crossword Game",
+      "pattern": "Product Demo + Features",
+      "product_source": "Word & Crossword Game",
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "manual_review_required",
+        "violations": [],
+        "missing": [],
+        "unresolved": {},
+        "resolved": {
+          "category": "category.local.e0f35458322e2bdf1fd3",
+          "style": "style.upstream.minimalism-and-swiss-style"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          },
+          "category": {
+            "status": "active",
+            "id": "category.local.e0f35458322e2bdf1fd3",
+            "source_status": "matched"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.product-demo-features"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          }
+        },
+        "issues": [],
+        "status": "manual_review_required",
+        "automatic_approval": false
+      },
+      "status": "manual_review_required",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "photography studio portrait portfolio booking",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Photography Studio"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Motion-Driven",
+      "style_id": "motion-driven",
+      "category": "Photography Studio",
+      "pattern": "Scroll-Triggered Storytelling",
+      "product_source": "Photography Studio",
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "manual_review_required",
+        "violations": [],
+        "missing": [],
+        "unresolved": {},
+        "resolved": {
+          "category": "category.local.9bf25f8df20ccd5d65eb"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.motion-driven"
+          },
+          "category": {
+            "status": "active",
+            "id": "category.local.9bf25f8df20ccd5d65eb",
+            "source_status": "matched"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.scroll-triggered-storytelling"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.motion-driven"
+          }
+        },
+        "issues": [],
+        "status": "manual_review_required",
+        "automatic_approval": false
+      },
+      "status": "manual_review_required",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "xqz jvkk blorp fzz",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Weather App"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "style_id": "minimalism-and-swiss-style",
+      "category": "General",
+      "pattern": "Hero + Features + CTA",
+      "product_source": null,
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "blocked",
+        "violations": [],
+        "missing": [],
+        "unresolved": {
+          "category": "unknown"
+        },
+        "resolved": {},
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          },
+          "category": {
+            "status": "unknown",
+            "source_status": "no_source"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.hero-features-cta"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.minimalism-and-swiss-style"
+          }
+        },
+        "issues": [
+          "category"
+        ],
+        "status": "blocked",
+        "automatic_approval": false
+      },
+      "status": "blocked",
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "educational app student lessons no dark mode",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Educational App"
+        ]
+      },
+      "mode": {
+        "deny": [
+          "dark"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Claymorphism",
+      "style_id": "claymorphism",
+      "category": "Educational App",
+      "pattern": "Feature-Rich Showcase",
+      "product_source": "Educational App",
+      "pattern_derivation": null
+    },
+    "result": {
+      "requirements": {
+        "status": "manual_review_required",
+        "violations": [],
+        "missing": [],
+        "unresolved": {},
+        "resolved": {
+          "category": "category.local.0e6f1c0c0e66cd16c033",
+          "mode": "mode.light"
+        },
+        "automatic_approval": false
+      },
+      "identity": {
+        "identities": {
+          "mode": {
+            "status": "active",
+            "id": "mode.light"
+          },
+          "style": {
+            "status": "active",
+            "id": "style.upstream.claymorphism"
+          },
+          "category": {
+            "status": "active",
+            "id": "category.local.0e6f1c0c0e66cd16c033",
+            "source_status": "matched"
+          },
+          "pattern": {
+            "status": "active",
+            "id": "pattern.upstream.feature-rich-showcase"
+          },
+          "style_id": {
+            "status": "active",
+            "id": "style.upstream.claymorphism"
+          }
+        },
+        "issues": [],
+        "status": "manual_review_required",
+        "automatic_approval": false
+      },
+      "status": "manual_review_required",
+      "automatic_approval": false
+    }
+  }
+]

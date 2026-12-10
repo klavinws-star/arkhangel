@@ -27,3 +27,6 @@ Integration overlay regressions 193/193; host fixture 9/9 with 19 members; prior
 
 ## Cycle 006
 Meridian: 17/17 model tests, 36 ordered pairs versus Floyd-Warshall; static SVG review and revisions with exact hashes. 16/16 canonical registry tests, 8 real repeated probes, 21/21 HTTP/byte regression, 10/10 host fixture. Browser qualification blocked (Windows 1753.61 MiB, Linux administrator policy); no independent model or Paint trial. See cycle06 docs/evidence.
+
+## Cycle 007
+Night Air: two original hand-authored scenes, exact static SVG review before/after, art-first mobile source order, optional synthesized sound. 11 model + 9 mocked lifecycle checks, 13 portable identity tests, nine held-out generator probes (2 blocked/7 manual), 30 HTTP/byte and 11 host fixture checks. Windows browser guard both blocked; no independent model/paint or actual audio proof. See cycle07 docs/evidence.

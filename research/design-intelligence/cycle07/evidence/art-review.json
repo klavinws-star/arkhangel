@@ -1,0 +1,26 @@
+{
+  "method": "Linux CairoSVG rasterization of actual source bytes; verified SHA256 before/after against remote source, self-reviewed all four images; no browser screenshots.",
+  "dimensions": [
+    1000,
+    760
+  ],
+  "source": {
+    "rain_before": "19d43fa218d37a0930f9c4a6303040a3bc15786d82a1b28333d32325faf76f4c",
+    "rain_after": "4bb4696e73ff3e57ee590512522e4acf7807a64746edb247c22c93aa64024a8c",
+    "dawn_before": "1616cd1c34c4806e122e9be6679001047fd15912864ab243380b4b86a3dcfe59",
+    "dawn_after": "971d36f2badbc024a4dd7fe24091ec8dad5a682de0435d6a6496f8208d2ad345"
+  },
+  "raster": {
+    "rain_before": "6203ae0e92ffa752e932adeed20a3638757fabd12a6ad4ca0f97db28a8c5a2c7",
+    "rain_after": "2e93210f5a18e99004834153ae238b4d1498e508ed999e72db90e4ad20ace660",
+    "dawn_before": "ad5b8dc834070e11990cf087498d9008a058bcfef335629a5b8ab93d11698646",
+    "dawn_after": "79e4fe41afa48ed3776e1a1cac448240c28ee576fce1b8e27fe07453ef61fab6"
+  },
+  "observations": [
+    "rain: heavy underbody appears floating; regular rain and broad angular reflection",
+    "rain revision: contact shadow/wheel edges and thin reflection strokes; perspective and silhouette still stylized/toy-like",
+    "dawn: repeated grain dominates and reflections polygonal",
+    "dawn revision: lower grain and reflection contrast; pier ripples; still flat stylized buildings and bridge"
+  ],
+  "provenance": "Original manually authored vector shapes; no external images or font redistribution. PNGs delivered in chat; exact SVGs retained in Git."
+}

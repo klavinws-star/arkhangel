@@ -1,0 +1,41 @@
+{
+  "scope": "mocked WebAudio/DOM control-flow fixture, not browser or acoustic test",
+  "checks": [
+    {
+      "name": "no autoplay",
+      "pass": true
+    },
+    {
+      "name": "play stop releases every constructed node",
+      "pass": true
+    },
+    {
+      "name": "switch while playing stops",
+      "pass": true
+    },
+    {
+      "name": "switch during async resume does not create nodes",
+      "pass": true
+    },
+    {
+      "name": "deny resume fallback",
+      "pass": true
+    },
+    {
+      "name": "no audio implementation fallback",
+      "pass": true
+    },
+    {
+      "name": "bookmark explicit and restored without sound",
+      "pass": true
+    },
+    {
+      "name": "storage blocked leaves story accessible",
+      "pass": true
+    },
+    {
+      "name": "pagehide stops and clears timer",
+      "pass": true
+    }
+  ]
+}
