@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "tools": [
+    "Free-Form Select",
+    "Select",
+    "Eraser/Color Eraser",
+    "Fill With Color",
+    "Pick Color",
+    "Magnifier",
+    "Pencil",
+    "Brush",
+    "Airbrush",
+    "Text",
+    "Line",
+    "Curve",
+    "Rectangle",
+    "Polygon",
+    "Ellipse",
+    "Rounded Rectangle"
+  ],
+  "brush": [
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\" style=\"background-color: rgb(51, 153, 255);\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\"><canvas width=\"10\" height=\"10\"></canvas></div>"
+    }
+  ],
+  "spray": [
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\" style=\"background-color: rgb(51, 153, 255);\"><canvas width=\"16\" height=\"23\" style=\"filter: invert();\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\" style=\"background-color: rgb(192, 192, 192);\"><canvas width=\"16\" height=\"23\"></canvas></div>"
+    },
+    {
+      "title": "",
+      "outer": "<div class=\"chooser-option\" style=\"background-color: rgb(192, 192, 192);\"><canvas width=\"24\" height=\"23\"></canvas></div>"
+    }
+  ],
+  "coverage": [
+    128,
+    420,
+    817
+  ],
+  "saved": {
+    "filename": "brush-study-export.png",
+    "bytes": 445,
+    "sha256": "5bb4ff42fb4869dea37d4beef6b460884a99812ed91ac276b79ab819154e388b",
+    "width": 360,
+    "height": 240,
+    "exactCanvasEncoding": false
+  }
+}

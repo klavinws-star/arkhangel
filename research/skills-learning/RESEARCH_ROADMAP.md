@@ -22,3 +22,6 @@ Professional art lessons and 10 bird demonstrations studied; real practice block
 
 ## Cycle 08
 Bird with visual correction and finished control house. Next focus soft/hard edges, tonal transitions and texture; avoid merely increasing shape count.
+
+## Cycle 09
+Native brush and airbrush studied, two original works finished after visual review. Next focus believable volume and controlled stippling without overspray.

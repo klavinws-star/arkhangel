@@ -14,3 +14,5 @@ Cycle 06: see paint-skill/v06/LESSONS_RU.md, actual cup correction and cat PNG. 
 Cycle 07: see paint-skill/v07/LESSONS_RU.md and bird candidate. Source study and human stroke observations completed; drawing blocked by RAM guard, no new artwork.
 
 Cycle 08: two original completed JSPaint drawings, bird correction and new house. See paint-skill/v08/LESSONS_RU.md and house-evolution.png. Native export/intrinsic checks pass; house screenshot mismatch 71 pixels.
+
+Cycle 09: native brush and airbrush study, original flower and control house with visual correction. See paint-skill/v09/LESSONS_RU.md and cycle09-gallery.png. Export/intrinsic checks pass; screenshot comparison not run.

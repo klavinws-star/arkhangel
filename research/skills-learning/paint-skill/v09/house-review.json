@@ -1,0 +1,270 @@
+{
+  "note": "Viewed house-before: roof has no timber/shingle accent, water lines look mechanically straight, near tree spray is concentrated in isolated spots and grass spray crosses path. Preserve composition, restore path edge with small same-tone polygon, add broken short water strokes and modest roof/window details. Do not blanket-spray.",
+  "operations": [
+    {
+      "type": "polygon",
+      "color": [
+        159,
+        149,
+        112
+      ],
+      "points": [
+        [
+          0.231,
+          0.75
+        ],
+        [
+          0.268,
+          0.75
+        ],
+        [
+          0.304,
+          0.79
+        ],
+        [
+          0.331,
+          0.817
+        ],
+        [
+          0.32,
+          0.835
+        ],
+        [
+          0.286,
+          0.802
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "pen",
+      "color": [
+        154,
+        161,
+        143
+      ],
+      "points": [
+        [
+          0.269,
+          0.407
+        ],
+        [
+          0.3,
+          0.397
+        ],
+        [
+          0.343,
+          0.375
+        ],
+        [
+          0.403,
+          0.446
+        ],
+        [
+          0.459,
+          0.5
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "pen",
+      "color": [
+        81,
+        103,
+        101
+      ],
+      "points": [
+        [
+          0.166,
+          0.539
+        ],
+        [
+          0.266,
+          0.421
+        ],
+        [
+          0.362,
+          0.539
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "pen",
+      "color": [
+        145,
+        103,
+        72
+      ],
+      "points": [
+        [
+          0.19,
+          0.603
+        ],
+        [
+          0.198,
+          0.603
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "pen",
+      "color": [
+        111,
+        78,
+        59
+      ],
+      "points": [
+        [
+          0.205,
+          0.626
+        ],
+        [
+          0.241,
+          0.626
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "pen",
+      "color": [
+        111,
+        78,
+        59
+      ],
+      "points": [
+        [
+          0.291,
+          0.626
+        ],
+        [
+          0.327,
+          0.626
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "brush",
+      "color": [
+        130,
+        163,
+        161
+      ],
+      "points": [
+        [
+          0.58,
+          0.775
+        ],
+        [
+          0.607,
+          0.776
+        ],
+        [
+          0.623,
+          0.775
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "brush",
+      "color": [
+        130,
+        163,
+        161
+      ],
+      "points": [
+        [
+          0.68,
+          0.78
+        ],
+        [
+          0.71,
+          0.78
+        ],
+        [
+          0.727,
+          0.779
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "pen",
+      "color": [
+        166,
+        186,
+        174
+      ],
+      "points": [
+        [
+          0.78,
+          0.875
+        ],
+        [
+          0.818,
+          0.874
+        ],
+        [
+          0.84,
+          0.875
+        ]
+      ]
+    },
+    {
+      "type": "stroke",
+      "kind": "pen",
+      "color": [
+        166,
+        186,
+        174
+      ],
+      "points": [
+        [
+          0.86,
+          0.877
+        ],
+        [
+          0.89,
+          0.877
+        ]
+      ]
+    },
+    {
+      "type": "spray",
+      "color": [
+        63,
+        91,
+        73
+      ],
+      "size": 1,
+      "dwell": 35,
+      "points": [
+        [
+          0.077,
+          0.55
+        ],
+        [
+          0.082,
+          0.575
+        ],
+        [
+          0.079,
+          0.6
+        ],
+        [
+          0.075,
+          0.625
+        ],
+        [
+          0.078,
+          0.65
+        ]
+      ]
+    }
+  ]
+}

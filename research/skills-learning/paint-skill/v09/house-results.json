@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 52,
+  "checks": [],
+  "memory": [
+    4311,
+    3335,
+    3436
+  ],
+  "review": "Viewed house-before: roof has no timber/shingle accent, water lines look mechanically straight, near tree spray is concentrated in isolated spots and grass spray crosses path. Preserve composition, restore path edge with small same-tone polygon, add broken short water strokes and modest roof/window details. Do not blanket-spray.",
+  "saved": {
+    "filename": "house-export.png",
+    "bytes": 10129,
+    "sha256": "c57087010aeeb008cb0894e7316b4c160b5b6a387f910933f09a0e9934fe52f3",
+    "width": 640,
+    "height": 420,
+    "exactCanvasEncoding": false
+  },
+  "ms": 92002
+}

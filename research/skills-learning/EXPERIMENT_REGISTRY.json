@@ -1,5 +1,5 @@
 {
-    "cycle":  8,
+    "cycle":  9,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -264,6 +264,34 @@
                             "intrinsicDifferent":  0,
                             "screenDifferent":  71,
                             "artifact":  "paint-skill/v08/house-export.png"
+                        },
+                        {
+                            "id":  "E31",
+                            "status":  "pass-single-run",
+                            "coverage":  [
+                                             128,
+                                             420,
+                                             817
+                                         ],
+                            "artifact":  "paint-skill/v09/brush-results.json"
+                        },
+                        {
+                            "id":  "E32",
+                            "status":  "export-intrinsic-pass",
+                            "groups":  26,
+                            "corrections":  12,
+                            "pixels":  172800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v09/flower-export.png"
+                        },
+                        {
+                            "id":  "E33",
+                            "status":  "export-intrinsic-pass",
+                            "groups":  52,
+                            "corrections":  10,
+                            "pixels":  268800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v09/house-export.png"
                         }
                     ],
     "release":  "experimental",

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 26,
+  "checks": [],
+  "memory": [
+    4489,
+    3884,
+    3748
+  ],
+  "review": "Viewed flower-before: strong asymmetrical silhouette, flat separate lobes; centre is half hidden appropriately but gold disc is featureless. Left-facing petals need light close to upper edges, right foreground petal needs shading at its base. Add sparse stipple with closely related colors, curved highlights and stamen clusters. Keep spray centers inside boundaries.",
+  "saved": {
+    "filename": "flower-export.png",
+    "bytes": 5578,
+    "sha256": "4a414277634301e0e201b37ac10d35c8932112a1d27ab3c7a973a54750413b84",
+    "width": 480,
+    "height": 360,
+    "exactCanvasEncoding": false
+  },
+  "ms": 53041
+}
