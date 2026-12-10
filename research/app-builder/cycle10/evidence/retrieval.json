@@ -1,0 +1,1056 @@
+{
+  "revision": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+  "planSha256": "c78d7c3ea053ef9633b2fc131067ff3b47a06fb0ec88d0bed85d6d227739c963",
+  "snapshotCommit": "be63068cd4444f284d969ddec4c17130e1b54ac1",
+  "totals": {
+    "ru": {
+      "found": 0,
+      "full": 0,
+      "total": 10
+    },
+    "fts-en": {
+      "found": 6,
+      "full": 2,
+      "total": 10
+    },
+    "ast-en": {
+      "found": 7,
+      "full": 7,
+      "total": 10
+    }
+  },
+  "results": [
+    {
+      "id": "requirement-url",
+      "variants": {
+        "ru": {
+          "found": 0,
+          "full": 0,
+          "total": 3,
+          "bytes": 2575,
+          "hits": [
+            {
+              "p": "src/packaging/_parser.py",
+              "name": "_parse_requirement_details",
+              "ranges": [
+                [
+                  86,
+                  134
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "src/packaging/requirements.py",
+              "name": "__init__",
+              "ranges": [
+                [
+                  34,
+                  47
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "tests/test_requirements.py",
+              "name": "test_error_no_space_after_url",
+              "ranges": [
+                [
+                  365,
+                  379
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "fts-en": {
+          "found": 2,
+          "full": 0,
+          "total": 3,
+          "bytes": 11750,
+          "hits": [
+            {
+              "p": "src/packaging/_parser.py",
+              "name": "_parse_requirement_details",
+              "ranges": [
+                [
+                  86,
+                  134
+                ]
+              ],
+              "found": true,
+              "full": false
+            },
+            {
+              "p": "src/packaging/requirements.py",
+              "name": "__init__",
+              "ranges": [
+                [
+                  34,
+                  47
+                ]
+              ],
+              "found": true,
+              "full": false
+            },
+            {
+              "p": "tests/test_requirements.py",
+              "name": "test_error_no_space_after_url",
+              "ranges": [
+                [
+                  365,
+                  379
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/packaging/_parser.py",
+              "first": 57,
+              "last": 92,
+              "sha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/_parser.py",
+              "first": 113,
+              "last": 148,
+              "sha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/requirements.py",
+              "first": 1,
+              "last": 36,
+              "sha256": "818c9148075bac8c8a0d8ebaba02035108d132fc641f600b8a84e65f7b672faa",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 141,
+              "last": 176,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 617,
+              "last": 652,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 393,
+              "last": 428,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_version.py",
+              "first": 1,
+              "last": 36,
+              "sha256": "1fe8506784512c6195b512bc41b52202d43c5787785b5d46af7737a53f73c22c",
+              "reason": "fts5-bm25"
+            }
+          ]
+        },
+        "ast-en": {
+          "found": 2,
+          "full": 2,
+          "total": 3,
+          "bytes": 11620,
+          "hits": [
+            {
+              "p": "src/packaging/_parser.py",
+              "name": "_parse_requirement_details",
+              "ranges": [
+                [
+                  86,
+                  134
+                ]
+              ],
+              "found": true,
+              "full": true
+            },
+            {
+              "p": "src/packaging/requirements.py",
+              "name": "__init__",
+              "ranges": [
+                [
+                  34,
+                  47
+                ]
+              ],
+              "found": true,
+              "full": true
+            },
+            {
+              "p": "tests/test_requirements.py",
+              "name": "test_error_no_space_after_url",
+              "ranges": [
+                [
+                  365,
+                  379
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/packaging/_parser.py",
+              "first": 65,
+              "last": 83,
+              "sha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_parse_requirement"
+            },
+            {
+              "path": "src/packaging/_parser.py",
+              "first": 86,
+              "last": 134,
+              "sha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_parse_requirement_details"
+            },
+            {
+              "path": "src/packaging/requirements.py",
+              "first": 34,
+              "last": 47,
+              "sha256": "818c9148075bac8c8a0d8ebaba02035108d132fc641f600b8a84e65f7b672faa",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Requirement.__init__"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 615,
+              "last": 635,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestRequirementBehaviour.test_str_and_repr"
+            },
+            {
+              "path": "src/packaging/_parser.py",
+              "first": 137,
+              "last": 154,
+              "sha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_parse_requirement_marker"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 167,
+              "last": 184,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestRequirementParsing.test_file_url"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 398,
+              "last": 412,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestRequirementParsing.test_error_no_url_after_at"
+            },
+            {
+              "path": "src/packaging/requirements.py",
+              "first": 81,
+              "last": 91,
+              "sha256": "818c9148075bac8c8a0d8ebaba02035108d132fc641f600b8a84e65f7b672faa",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Requirement.__eq__"
+            },
+            {
+              "path": "src/packaging/requirements.py",
+              "first": 49,
+              "last": 65,
+              "sha256": "818c9148075bac8c8a0d8ebaba02035108d132fc641f600b8a84e65f7b672faa",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Requirement._iter_parts"
+            },
+            {
+              "path": "src/packaging/_tokenizer.py",
+              "first": 110,
+              "last": 113,
+              "sha256": "27abf91fb273bdbfa0f35c69ff640008ac0eecbc47400ea292bc8c53bcd7c0df",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Tokenizer.consume"
+            },
+            {
+              "path": "src/packaging/_parser.py",
+              "first": 61,
+              "last": 62,
+              "sha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+              "reason": "ast-fts5-name-link",
+              "symbol": "parse_requirement"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 593,
+              "last": 605,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestRequirementBehaviour.test_types_with_specifier_and_marker"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "marker-extra",
+      "variants": {
+        "ru": {
+          "found": 0,
+          "full": 0,
+          "total": 3,
+          "bytes": 2625,
+          "hits": [
+            {
+              "p": "src/packaging/markers.py",
+              "name": "_normalize",
+              "ranges": [
+                [
+                  192,
+                  201
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "src/packaging/markers.py",
+              "name": "_evaluate_markers",
+              "ranges": [
+                [
+                  204,
+                  231
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "tests/test_markers.py",
+              "name": "test_extra_str_normalization",
+              "ranges": [
+                [
+                  383,
+                  390
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "fts-en": {
+          "found": 2,
+          "full": 2,
+          "total": 3,
+          "bytes": 11852,
+          "hits": [
+            {
+              "p": "src/packaging/markers.py",
+              "name": "_normalize",
+              "ranges": [
+                [
+                  192,
+                  201
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "src/packaging/markers.py",
+              "name": "_evaluate_markers",
+              "ranges": [
+                [
+                  204,
+                  231
+                ]
+              ],
+              "found": true,
+              "full": true
+            },
+            {
+              "p": "tests/test_markers.py",
+              "name": "test_extra_str_normalization",
+              "ranges": [
+                [
+                  383,
+                  390
+                ]
+              ],
+              "found": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/packaging/markers.py",
+              "first": 197,
+              "last": 232,
+              "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 365,
+              "last": 400,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 253,
+              "last": 288,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 309,
+              "last": 344,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/markers.py",
+              "first": 281,
+              "last": 316,
+              "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_requirements.py",
+              "first": 393,
+              "last": 428,
+              "sha256": "a555616f069fac576ec83b22d4c2d66e7dd81da349b506fbd37f5ef9b248bdfd",
+              "reason": "fts5-bm25"
+            }
+          ]
+        },
+        "ast-en": {
+          "found": 2,
+          "full": 2,
+          "total": 3,
+          "bytes": 11865,
+          "hits": [
+            {
+              "p": "src/packaging/markers.py",
+              "name": "_normalize",
+              "ranges": [
+                [
+                  192,
+                  201
+                ]
+              ],
+              "found": true,
+              "full": true
+            },
+            {
+              "p": "src/packaging/markers.py",
+              "name": "_evaluate_markers",
+              "ranges": [
+                [
+                  204,
+                  231
+                ]
+              ],
+              "found": true,
+              "full": true
+            },
+            {
+              "p": "tests/test_markers.py",
+              "name": "test_extra_str_normalization",
+              "ranges": [
+                [
+                  383,
+                  390
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/packaging/markers.py",
+              "first": 301,
+              "last": 321,
+              "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Marker.evaluate"
+            },
+            {
+              "path": "src/packaging/markers.py",
+              "first": 121,
+              "last": 134,
+              "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_normalize_extra_values"
+            },
+            {
+              "path": "src/packaging/markers.py",
+              "first": 204,
+              "last": 231,
+              "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_evaluate_markers"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 262,
+              "last": 263,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestMarker.test_environment_assumes_empty_extra"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 265,
+              "last": 277,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestMarker.test_environment_with_extra_none"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 378,
+              "last": 381,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestMarker.test_evaluate_setuptools_legacy_markers"
+            },
+            {
+              "path": "src/packaging/markers.py",
+              "first": 192,
+              "last": 201,
+              "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_normalize"
+            },
+            {
+              "path": "src/packaging/requirements.py",
+              "first": 34,
+              "last": 47,
+              "sha256": "818c9148075bac8c8a0d8ebaba02035108d132fc641f600b8a84e65f7b672faa",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Requirement.__init__"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 279,
+              "last": 324,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestMarker.test_evaluates"
+            },
+            {
+              "path": "tests/test_markers.py",
+              "first": 80,
+              "last": 81,
+              "sha256": "88f62f76c26c4e22baed155b9c1dc7a3255b083b73e946d3663e6ad80a30e39d",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestOperatorEvaluation.test_prefers_pep440"
+            },
+            {
+              "path": "src/packaging/tags.py",
+              "first": 552,
+              "last": 553,
+              "sha256": "085aab2730337365cd19ec5eac7fff4fe639230abb59bb185ec88b1112d6c58d",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_generic_platforms"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "version-compatible",
+      "variants": {
+        "ru": {
+          "found": 0,
+          "full": 0,
+          "total": 2,
+          "bytes": 2594,
+          "hits": [
+            {
+              "p": "src/packaging/specifiers.py",
+              "name": "_compare_compatible",
+              "ranges": [
+                [
+                  368,
+                  386
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "src/packaging/specifiers.py",
+              "name": "contains",
+              "ranges": [
+                [
+                  83,
+                  87
+                ],
+                [
+                  521,
+                  563
+                ],
+                [
+                  886,
+                  941
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "fts-en": {
+          "found": 2,
+          "full": 0,
+          "total": 2,
+          "bytes": 11370,
+          "hits": [
+            {
+              "p": "src/packaging/specifiers.py",
+              "name": "_compare_compatible",
+              "ranges": [
+                [
+                  368,
+                  386
+                ]
+              ],
+              "found": true,
+              "full": false
+            },
+            {
+              "p": "src/packaging/specifiers.py",
+              "name": "contains",
+              "ranges": [
+                [
+                  83,
+                  87
+                ],
+                [
+                  521,
+                  563
+                ],
+                [
+                  886,
+                  941
+                ]
+              ],
+              "found": true,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 645,
+              "last": 680,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 505,
+              "last": 540,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 701,
+              "last": 736,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 337,
+              "last": 372,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 897,
+              "last": 932,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "fts5-bm25"
+            }
+          ]
+        },
+        "ast-en": {
+          "found": 1,
+          "full": 1,
+          "total": 2,
+          "bytes": 11649,
+          "hits": [
+            {
+              "p": "src/packaging/specifiers.py",
+              "name": "_compare_compatible",
+              "ranges": [
+                [
+                  368,
+                  386
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "src/packaging/specifiers.py",
+              "name": "contains",
+              "ranges": [
+                [
+                  83,
+                  87
+                ],
+                [
+                  521,
+                  563
+                ],
+                [
+                  886,
+                  941
+                ]
+              ],
+              "found": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 890,
+              "last": 893,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifierSet.test_contains_with_compatible_operator"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 693,
+              "last": 702,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifierSet.test_specifier_contains_prereleases"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 704,
+              "last": 711,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifierSet.test_specifier_contains_installed_prereleases"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 521,
+              "last": 563,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Specifier.contains"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 665,
+              "last": 691,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifierSet.test_specifier_prereleases_explicit"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 83,
+              "last": 87,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "ast-fts5-name-link",
+              "symbol": "BaseSpecifier.contains"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 500,
+              "last": 519,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Specifier.__contains__"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 650,
+              "last": 657,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifierSet.test_empty_specifier"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 865,
+              "last": 884,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "ast-fts5-name-link",
+              "symbol": "SpecifierSet.__contains__"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 642,
+              "last": 643,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifier.test_specifier_equal_for_compatible_operator"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 645,
+              "last": 646,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifier.test_specifier_hash_for_compatible_operator"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 272,
+              "last": 274,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Specifier.prereleases"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "version-order",
+      "variants": {
+        "ru": {
+          "found": 0,
+          "full": 0,
+          "total": 2,
+          "bytes": 2618,
+          "hits": [
+            {
+              "p": "src/packaging/version.py",
+              "name": "_cmpkey",
+              "ranges": [
+                [
+                  523,
+                  582
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "src/packaging/version.py",
+              "name": "__init__",
+              "ranges": [
+                [
+                  188,
+                  224
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": []
+        },
+        "fts-en": {
+          "found": 0,
+          "full": 0,
+          "total": 2,
+          "bytes": 11819,
+          "hits": [
+            {
+              "p": "src/packaging/version.py",
+              "name": "_cmpkey",
+              "ranges": [
+                [
+                  523,
+                  582
+                ]
+              ],
+              "found": false,
+              "full": false
+            },
+            {
+              "p": "src/packaging/version.py",
+              "name": "__init__",
+              "ranges": [
+                [
+                  188,
+                  224
+                ]
+              ],
+              "found": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/packaging/version.py",
+              "first": 197,
+              "last": 232,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/version.py",
+              "first": 533,
+              "last": 568,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/version.py",
+              "first": 113,
+              "last": 148,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 141,
+              "last": 176,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "src/packaging/markers.py",
+              "first": 169,
+              "last": 204,
+              "sha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 869,
+              "last": 894,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "fts5-bm25"
+            },
+            {
+              "path": "tests/test_version.py",
+              "first": 757,
+              "last": 768,
+              "sha256": "1fe8506784512c6195b512bc41b52202d43c5787785b5d46af7737a53f73c22c",
+              "reason": "fts5-bm25"
+            }
+          ]
+        },
+        "ast-en": {
+          "found": 2,
+          "full": 2,
+          "total": 2,
+          "bytes": 11846,
+          "hits": [
+            {
+              "p": "src/packaging/version.py",
+              "name": "_cmpkey",
+              "ranges": [
+                [
+                  523,
+                  582
+                ]
+              ],
+              "found": true,
+              "full": true
+            },
+            {
+              "p": "src/packaging/version.py",
+              "name": "__init__",
+              "ranges": [
+                [
+                  188,
+                  224
+                ]
+              ],
+              "found": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "src/packaging/version.py",
+              "first": 188,
+              "last": 224,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Version.__init__"
+            },
+            {
+              "path": "src/packaging/version.py",
+              "first": 523,
+              "last": 582,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_cmpkey"
+            },
+            {
+              "path": "tests/test_specifiers.py",
+              "first": 876,
+              "last": 888,
+              "sha256": "417f0db966e3a4f79ff0684ea83fb390bbc53f01a6b23b70aaa4eb20d74b6af7",
+              "reason": "ast-fts5-name-link",
+              "symbol": "TestSpecifierSet.test_comparison_ignores_local"
+            },
+            {
+              "path": "src/packaging/version.py",
+              "first": 234,
+              "last": 265,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Version.__str__"
+            },
+            {
+              "path": "src/packaging/specifiers.py",
+              "first": 388,
+              "last": 426,
+              "sha256": "186d703cd31c2f47cc24eebcbc5e77c0a31dc277de84371a23eafd3694df8a50",
+              "reason": "ast-fts5-name-link",
+              "symbol": "Specifier._compare_equal"
+            },
+            {
+              "path": "src/packaging/version.py",
+              "first": 511,
+              "last": 520,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_parse_local_version"
+            },
+            {
+              "path": "src/packaging/version.py",
+              "first": 72,
+              "last": 73,
+              "sha256": "a257f2ba4fc33db7e5364278c0159eb57435edcef8c770c1e74d5d7a052fec36",
+              "reason": "ast-fts5-name-link",
+              "symbol": "_BaseVersion.__hash__"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "notice": "External public source subset; author-selected anchors; overloaded names may match any same-name function in file; manual English hints; same serialized byte ceiling, not token budget or blind benchmark."
+}

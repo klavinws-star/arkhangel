@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -43,6 +43,7 @@
     "references/repository-evidence.md",
     "references/stateful-operations.md",
     "references/workflow.md",
+    "scripts/ast-packet.py",
     "scripts/condition-wait.cjs",
     "scripts/context-packet.cjs",
     "scripts/edit-plan.cjs",

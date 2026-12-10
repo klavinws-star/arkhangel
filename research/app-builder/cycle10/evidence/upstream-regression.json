@@ -1,0 +1,164 @@
+{
+  "baseline": {
+    "exit": 0,
+    "counts": {
+      "passed": 7511,
+      "failed": 0,
+      "error": 0,
+      "skipped": 0
+    },
+    "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+    "nonpassing": []
+  },
+  "rows": [
+    {
+      "index": 1,
+      "task": "nested",
+      "variant": "baseline",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    },
+    {
+      "index": 2,
+      "task": "url",
+      "variant": "v010",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    },
+    {
+      "index": 3,
+      "task": "nested",
+      "variant": "v090",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    },
+    {
+      "index": 4,
+      "task": "url",
+      "variant": "v080",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    },
+    {
+      "index": 5,
+      "task": "nested",
+      "variant": "v010",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    },
+    {
+      "index": 6,
+      "task": "url",
+      "variant": "baseline",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    },
+    {
+      "index": 7,
+      "task": "nested",
+      "variant": "v080",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    },
+    {
+      "index": 8,
+      "task": "url",
+      "variant": "v090",
+      "preserved": true,
+      "result": {
+        "exit": 0,
+        "counts": {
+          "passed": 7511,
+          "failed": 0,
+          "error": 0,
+          "skipped": 0
+        },
+        "identitiesSha256": "38b96c40c71322fb6612f0775f83ac55cf08ecf4701827b17a497a948666034f",
+        "nonpassing": []
+      }
+    }
+  ],
+  "observationSha256": "93b4941003d16966dc585bc2334feba6715bb0a7266c1bbc16db7013b3d78737",
+  "executionSha256": "34c338657534faa58294a309a842f07854e0dd4ab8a11c564efe29a820f25ecf",
+  "sourceTestFiles": [
+    {
+      "path": "tests/test_markers.py",
+      "blob": "cf08b99ea981a57668511cdfc6f57e5d29c5f953"
+    },
+    {
+      "path": "tests/test_requirements.py",
+      "blob": "9907b9c94ef7ea0eedbc4d11121887983449ad6f"
+    }
+  ],
+  "notice": "Post-hoc original upstream preservation suite, not a change to the frozen oracle. Actual pytest 8.3.5, exact original test_markers.py and test_requirements.py. No whole repository or full dependency audit."
+}

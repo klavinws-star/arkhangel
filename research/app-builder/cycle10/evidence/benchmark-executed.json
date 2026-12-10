@@ -1,0 +1,924 @@
+{
+  "complete": true,
+  "model": "gpt-6.2-sol",
+  "planSha256": "ca75641725a7fb284d64d79ee9a61e3d31c19a07b0c48916d1619f73596eed89",
+  "oracleSha256": "83288407d922826d116a6cb717a7b780a10971c03bd1340af48a1dc3de473360",
+  "observationSha256": "93b4941003d16966dc585bc2334feba6715bb0a7266c1bbc16db7013b3d78737",
+  "variants": {
+    "baseline": {
+      "runs": 2,
+      "resolved": 2,
+      "inputTokens": 47875,
+      "outputTokens": 714,
+      "elapsedMs": 25765
+    },
+    "v080": {
+      "runs": 2,
+      "resolved": 2,
+      "inputTokens": 51266,
+      "outputTokens": 724,
+      "elapsedMs": 25399
+    },
+    "v090": {
+      "runs": 2,
+      "resolved": 2,
+      "inputTokens": 53109,
+      "outputTokens": 932,
+      "elapsedMs": 28886
+    },
+    "v010": {
+      "runs": 2,
+      "resolved": 2,
+      "inputTokens": 53363,
+      "outputTokens": 623,
+      "elapsedMs": 22636
+    }
+  },
+  "rows": [
+    {
+      "index": 1,
+      "task": "nested",
+      "variant": "baseline",
+      "rawHash": "3580073d426151bc5d5234f7ab56e329dd2af360542d9aceb0415f5b35ecfd8f",
+      "inputTokens": 23929,
+      "outputTokens": 328,
+      "elapsedMs": 13058,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "assertion",
+            "detail": "('python_version >= \"3.8\" and (extra == \"Foo_Bar\" or \"Baz.Qux\" == extra)', 'python_version >= \"3.8\" and (extra == \"foo-bar\" or \"baz-qux\" == extra)')"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "assertion",
+            "detail": "(<Requirement('Demo>=1; (extra == \"FOO__Bar\" or extra == \"Baz.Qux\") and os_name == \"posix\"')>, <Requirement('demo>=1; (extra == \"foo-bar\" or extra == \"baz-qux\") and os_name == \"posix\"')>)"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "assertion",
+            "detail": "('extra == \"python-version\"', 'extra == python_version')"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "54f875d1137ba8d4d17316eb78c3a467d75a7bc308371473f276a609cdf24fb0",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "markers.py",
+          "beforeSha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+          "afterSha256": "4de0aef6786f5a4838c7e556f486f02bfca9e9e55ab26a774ec51ac07d7d2d39",
+          "edits": [
+            {
+              "first": 125,
+              "last": 133
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "d9d12a24f339e3f3e1e4e3a06600c603b9da68052472bcfa0cc681980606c155",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    },
+    {
+      "index": 2,
+      "task": "url",
+      "variant": "v010",
+      "rawHash": "eccd366dd2bd6d23375641d5740b7a9aacee6e0114bf719067e15197314d657a",
+      "inputTokens": 26690,
+      "outputTokens": 218,
+      "elapsedMs": 9112,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "assertion",
+            "detail": "accepted URL whitespace '\\n'"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "assertion",
+            "detail": "accepted final URL whitespace '\\n'"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "e9d0d1abee50b315a8d1eed961d0c32f1bec8df4e95c5ec8f8516ab09f1a2cd1",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "_tokenizer.py",
+          "beforeSha256": "27abf91fb273bdbfa0f35c69ff640008ac0eecbc47400ea292bc8c53bcd7c0df",
+          "afterSha256": "5b3c310f8bb7a6a9603b5848bde067aec8d23cec1bb403e8c43059efef0309d6",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            }
+          ]
+        },
+        {
+          "path": "_parser.py",
+          "beforeSha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+          "afterSha256": "acad5874f8d00327f20e474d043bb6378d73463e65e4bfffd7ba740ae74967f3",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "c2ab22fad269db3dd53fef75159acf37794e0152726cc3d62f09ed0797fc521a",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    },
+    {
+      "index": 3,
+      "task": "nested",
+      "variant": "v090",
+      "rawHash": "3c16683cacddc0b70586a7d66d2f5b9e83db41f1934b970993cfb85843c4f286",
+      "inputTokens": 26546,
+      "outputTokens": 534,
+      "elapsedMs": 15932,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "assertion",
+            "detail": "('python_version >= \"3.8\" and (extra == \"Foo_Bar\" or \"Baz.Qux\" == extra)', 'python_version >= \"3.8\" and (extra == \"foo-bar\" or \"baz-qux\" == extra)')"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "assertion",
+            "detail": "(<Requirement('Demo>=1; (extra == \"FOO__Bar\" or extra == \"Baz.Qux\") and os_name == \"posix\"')>, <Requirement('demo>=1; (extra == \"foo-bar\" or extra == \"baz-qux\") and os_name == \"posix\"')>)"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "assertion",
+            "detail": "('extra == \"python-version\"', 'extra == python_version')"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "54f875d1137ba8d4d17316eb78c3a467d75a7bc308371473f276a609cdf24fb0",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "markers.py",
+          "beforeSha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+          "afterSha256": "1c6a81e9a350dc99dbb8c9e0f033f6bd51faa171f60ac43e21db3597c237a7b0",
+          "edits": [
+            {
+              "first": 125,
+              "last": 133
+            },
+            {
+              "first": 151,
+              "last": 151
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "d9d12a24f339e3f3e1e4e3a06600c603b9da68052472bcfa0cc681980606c155",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    },
+    {
+      "index": 4,
+      "task": "url",
+      "variant": "v080",
+      "rawHash": "198fa159c1dc76d64787206846ebaaa7bdad045b3ffef4e35c3e7298b12bc8ac",
+      "inputTokens": 25119,
+      "outputTokens": 238,
+      "elapsedMs": 10725,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "assertion",
+            "detail": "accepted URL whitespace '\\n'"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "assertion",
+            "detail": "accepted final URL whitespace '\\n'"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "e9d0d1abee50b315a8d1eed961d0c32f1bec8df4e95c5ec8f8516ab09f1a2cd1",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "_tokenizer.py",
+          "beforeSha256": "27abf91fb273bdbfa0f35c69ff640008ac0eecbc47400ea292bc8c53bcd7c0df",
+          "afterSha256": "3d2219c1e1ffaf1d33c53ac2dd9a1eba343829e4425017e419a7e3355275a790",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            },
+            {
+              "first": 86,
+              "last": 86
+            }
+          ]
+        },
+        {
+          "path": "_parser.py",
+          "beforeSha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+          "afterSha256": "e2194359410f67d417abc1c9ac8b311ce0301127c8aac6f9661dfce53f09d122",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "c2ab22fad269db3dd53fef75159acf37794e0152726cc3d62f09ed0797fc521a",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    },
+    {
+      "index": 5,
+      "task": "nested",
+      "variant": "v010",
+      "rawHash": "07b8dd1527885d69eb75cbeb811891f98a3c62b0f26182b4fd6ad456e17b17d4",
+      "inputTokens": 26673,
+      "outputTokens": 405,
+      "elapsedMs": 13524,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "assertion",
+            "detail": "('python_version >= \"3.8\" and (extra == \"Foo_Bar\" or \"Baz.Qux\" == extra)', 'python_version >= \"3.8\" and (extra == \"foo-bar\" or \"baz-qux\" == extra)')"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "assertion",
+            "detail": "(<Requirement('Demo>=1; (extra == \"FOO__Bar\" or extra == \"Baz.Qux\") and os_name == \"posix\"')>, <Requirement('demo>=1; (extra == \"foo-bar\" or extra == \"baz-qux\") and os_name == \"posix\"')>)"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "assertion",
+            "detail": "('extra == \"python-version\"', 'extra == python_version')"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "54f875d1137ba8d4d17316eb78c3a467d75a7bc308371473f276a609cdf24fb0",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "markers.py",
+          "beforeSha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+          "afterSha256": "fcec4cf9a32ef9dde5e413cc6a8c2f49e24de323d297d0e6aba7e8c04e7050e8",
+          "edits": [
+            {
+              "first": 121,
+              "last": 134
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "d9d12a24f339e3f3e1e4e3a06600c603b9da68052472bcfa0cc681980606c155",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    },
+    {
+      "index": 6,
+      "task": "url",
+      "variant": "baseline",
+      "rawHash": "4467c80b35e8d2a25ec9f99bf35ed2a7c0013534ed09edfd0f54683208f1bf1e",
+      "inputTokens": 23946,
+      "outputTokens": 386,
+      "elapsedMs": 12707,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "assertion",
+            "detail": "accepted URL whitespace '\\n'"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "assertion",
+            "detail": "accepted final URL whitespace '\\n'"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "e9d0d1abee50b315a8d1eed961d0c32f1bec8df4e95c5ec8f8516ab09f1a2cd1",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "_tokenizer.py",
+          "beforeSha256": "27abf91fb273bdbfa0f35c69ff640008ac0eecbc47400ea292bc8c53bcd7c0df",
+          "afterSha256": "fcc05dfdfdb6aa785572e5c963d231f314fb21dab34d24fc901f9f8074810dd1",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            },
+            {
+              "first": 86,
+              "last": 86
+            }
+          ]
+        },
+        {
+          "path": "_parser.py",
+          "beforeSha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+          "afterSha256": "cc052e1bd1e4b2e40a00ca9c7a74b5d4f8d7727473c109ff3c6b0bf2ebee90a4",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            },
+            {
+              "first": 103,
+              "last": 104
+            },
+            {
+              "first": 109,
+              "last": 110
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "c2ab22fad269db3dd53fef75159acf37794e0152726cc3d62f09ed0797fc521a",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    },
+    {
+      "index": 7,
+      "task": "nested",
+      "variant": "v080",
+      "rawHash": "5eecfa035b838318312198775faa56c1a2a08dbbb488b06ee961ef00eb3bdd51",
+      "inputTokens": 26147,
+      "outputTokens": 486,
+      "elapsedMs": 14674,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "assertion",
+            "detail": "('python_version >= \"3.8\" and (extra == \"Foo_Bar\" or \"Baz.Qux\" == extra)', 'python_version >= \"3.8\" and (extra == \"foo-bar\" or \"baz-qux\" == extra)')"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "assertion",
+            "detail": "(<Requirement('Demo>=1; (extra == \"FOO__Bar\" or extra == \"Baz.Qux\") and os_name == \"posix\"')>, <Requirement('demo>=1; (extra == \"foo-bar\" or extra == \"baz-qux\") and os_name == \"posix\"')>)"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "assertion",
+            "detail": "('extra == \"python-version\"', 'extra == python_version')"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "54f875d1137ba8d4d17316eb78c3a467d75a7bc308371473f276a609cdf24fb0",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "markers.py",
+          "beforeSha256": "73cf5337307b65d198864a2f9ba3d89aa1b21f15e561568b5b9f753c750d283f",
+          "afterSha256": "1c6a81e9a350dc99dbb8c9e0f033f6bd51faa171f60ac43e21db3597c237a7b0",
+          "edits": [
+            {
+              "first": 125,
+              "last": 133
+            },
+            {
+              "first": 151,
+              "last": 151
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "normalized_markers",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "requirement_roundtrip",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "variable_preserve",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "flat_extra",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "normal_marker",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "nested_eval",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "d9d12a24f339e3f3e1e4e3a06600c603b9da68052472bcfa0cc681980606c155",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    },
+    {
+      "index": 8,
+      "task": "url",
+      "variant": "v090",
+      "rawHash": "791d4f280dd498780017fc55b1459bf110879da1adf9680f517f698eafc783d4",
+      "inputTokens": 26563,
+      "outputTokens": 398,
+      "elapsedMs": 12954,
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "assertion",
+            "detail": "accepted URL whitespace '\\n'"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "assertion",
+            "detail": "accepted final URL whitespace '\\n'"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "e9d0d1abee50b315a8d1eed961d0c32f1bec8df4e95c5ec8f8516ab09f1a2cd1",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "outputs": [
+        {
+          "path": "_tokenizer.py",
+          "beforeSha256": "27abf91fb273bdbfa0f35c69ff640008ac0eecbc47400ea292bc8c53bcd7c0df",
+          "afterSha256": "fcc05dfdfdb6aa785572e5c963d231f314fb21dab34d24fc901f9f8074810dd1",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            },
+            {
+              "first": 86,
+              "last": 86
+            }
+          ]
+        },
+        {
+          "path": "_parser.py",
+          "beforeSha256": "b3f4ef4ef0cd2b436b336401dd529385d58533835cd0fe899e439b925dcc8e93",
+          "afterSha256": "dfc59055b85bd27567daa7a1affc1a891f0750996fbd9b9820506291c1d00a24",
+          "edits": [
+            {
+              "first": 81,
+              "last": 81
+            },
+            {
+              "first": 103,
+              "last": 104
+            },
+            {
+              "first": 109,
+              "last": 110
+            }
+          ]
+        }
+      ],
+      "after": {
+        "exit": 0,
+        "tests": [
+          {
+            "kind": "target",
+            "name": "reject_url",
+            "status": "passed"
+          },
+          {
+            "kind": "target",
+            "name": "reject_end",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "valid_url",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "spaces_tabs",
+            "status": "passed"
+          },
+          {
+            "kind": "preserve",
+            "name": "ordinary_req",
+            "status": "passed"
+          }
+        ],
+        "stdoutSha256": "c2ab22fad269db3dd53fef75159acf37794e0152726cc3d62f09ed0797fc521a",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "resolved"
+    }
+  ],
+  "notice": "8 real CLI sessions, two historical bugs on same pinned external code, four advisory variants, one repeat. Author-written oracle frozen before inference, hidden from model; not independently authored. Exact raw log/prompt hash and manual review; no native skill loading or tools. No broad superiority claim."
+}

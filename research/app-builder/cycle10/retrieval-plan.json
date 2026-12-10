@@ -1,0 +1,74 @@
+{
+  "revision": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+  "budget": 12000,
+  "cases": [
+    {
+      "id": "requirement-url",
+      "query": "обработка ссылки на пакет и условий окружения",
+      "hints": "requirement URL marker parse details",
+      "anchors": [
+        [
+          "_parser.py",
+          "_parse_requirement_details"
+        ],
+        [
+          "requirements.py",
+          "__init__"
+        ],
+        [
+          "test_requirements.py",
+          "test_error_no_space_after_url"
+        ]
+      ]
+    },
+    {
+      "id": "marker-extra",
+      "query": "сравнение условий окружения и нормализация дополнительных зависимостей",
+      "hints": "marker evaluate extra normalize",
+      "anchors": [
+        [
+          "markers.py",
+          "_normalize"
+        ],
+        [
+          "markers.py",
+          "_evaluate_markers"
+        ],
+        [
+          "test_markers.py",
+          "test_extra_str_normalization"
+        ]
+      ]
+    },
+    {
+      "id": "version-compatible",
+      "query": "проверка совместимых версий и предварительных выпусков",
+      "hints": "compatible specifier contains prereleases",
+      "anchors": [
+        [
+          "specifiers.py",
+          "_compare_compatible"
+        ],
+        [
+          "specifiers.py",
+          "contains"
+        ]
+      ]
+    },
+    {
+      "id": "version-order",
+      "query": "порядок сравнения версий с локальными и предварительными сегментами",
+      "hints": "version comparison key local pre release",
+      "anchors": [
+        [
+          "version.py",
+          "_cmpkey"
+        ],
+        [
+          "version.py",
+          "__init__"
+        ]
+      ]
+    }
+  ]
+}

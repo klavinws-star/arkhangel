@@ -1,0 +1,70 @@
+{
+  "badResolved": false,
+  "goodResolved": true,
+  "broken": {
+    "exitCode": 1,
+    "statuses": {
+      "target behavior": "failed",
+      "preserved behavior": "passed"
+    },
+    "errorCodes": {
+      "target behavior": null,
+      "preserved behavior": null
+    },
+    "stdoutSha256": "51b23f09b01c2244f2d3af7d1b6dd1e3949876f6f99712ae3f533d5c72c074a5",
+    "counts": {
+      "tests": 2,
+      "failed": 1,
+      "passed": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 2,
+      "suites": 0
+    }
+  },
+  "expected": {
+    "exitCode": 1,
+    "statuses": {
+      "target behavior": "failed",
+      "preserved behavior": "passed"
+    },
+    "errorCodes": {
+      "target behavior": "ERR_ASSERTION",
+      "preserved behavior": null
+    },
+    "stdoutSha256": "1422dd4d5c7e8a49028978ed56451dc44be432f4365328ff9c483247f1f06903",
+    "counts": {
+      "tests": 2,
+      "failed": 1,
+      "passed": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 2,
+      "suites": 0
+    }
+  },
+  "candidate": {
+    "exitCode": 0,
+    "statuses": {
+      "target behavior": "passed",
+      "preserved behavior": "passed"
+    },
+    "errorCodes": {
+      "target behavior": null,
+      "preserved behavior": null
+    },
+    "stdoutSha256": "b8450bd635952f11f90e8e63e1795448a9e8d13a02a2c0d58badb0af421ad316",
+    "counts": {
+      "tests": 2,
+      "failed": 0,
+      "passed": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 2,
+      "suites": 0
+    }
+  }
+}

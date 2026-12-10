@@ -1,0 +1,138 @@
+[
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "LICENSE",
+    "blob": "6f62d44e4ef733c0e713afcd2371fed7f2b3de67",
+    "size": 197,
+    "dst": "cycle10/upstream/packaging/LICENSE"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "LICENSE.APACHE",
+    "blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+    "size": 10174,
+    "dst": "cycle10/upstream/packaging/LICENSE.APACHE"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "LICENSE.BSD",
+    "blob": "42ce7b75c92fb01a3f6ed17eea363f756b7da582",
+    "size": 1344,
+    "dst": "cycle10/upstream/packaging/LICENSE.BSD"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/_parser.py",
+    "blob": "c1238c06eab95f8c90c393383a703aa3b8c366a5",
+    "size": 10236,
+    "dst": "cycle10/upstream/packaging/src/packaging/_parser.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/_tokenizer.py",
+    "blob": "89d041605c006e326a67f399a58a1fec8eb24acf",
+    "size": 5273,
+    "dst": "cycle10/upstream/packaging/src/packaging/_tokenizer.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/markers.py",
+    "blob": "fb7f49cf8cd43ffae71e3e8d15174d7536f9da02",
+    "size": 10561,
+    "dst": "cycle10/upstream/packaging/src/packaging/markers.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/requirements.py",
+    "blob": "4e068c9567def3564f238a76fe7ab46b569f33e5",
+    "size": 2947,
+    "dst": "cycle10/upstream/packaging/src/packaging/requirements.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/specifiers.py",
+    "blob": "b30926af8bf4f47efe98eea44d5ded4cb6f7e07d",
+    "size": 40074,
+    "dst": "cycle10/upstream/packaging/src/packaging/specifiers.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/tags.py",
+    "blob": "f5903402abb5a0aed37bb23914f678ef7e34a554",
+    "size": 21014,
+    "dst": "cycle10/upstream/packaging/src/packaging/tags.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/utils.py",
+    "blob": "23450953df74eccd9c13cd2a955ce09d1f968565",
+    "size": 5050,
+    "dst": "cycle10/upstream/packaging/src/packaging/utils.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "src/packaging/version.py",
+    "blob": "c9bbda20e463b8d9389ecd65f74af33810a02bdd",
+    "size": 16676,
+    "dst": "cycle10/upstream/packaging/src/packaging/version.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "tests/test_markers.py",
+    "blob": "cf08b99ea981a57668511cdfc6f57e5d29c5f953",
+    "size": 14232,
+    "dst": "cycle10/upstream/packaging/tests/test_markers.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "tests/test_requirements.py",
+    "blob": "9907b9c94ef7ea0eedbc4d11121887983449ad6f",
+    "size": 20167,
+    "dst": "cycle10/upstream/packaging/tests/test_requirements.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "tests/test_specifiers.py",
+    "blob": "3a2f63d59d7cd06ffe83f7e1e9e3472d33a9d964",
+    "size": 30731,
+    "dst": "cycle10/upstream/packaging/tests/test_specifiers.py"
+  },
+  {
+    "repo": "pypa/packaging",
+    "ref": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+    "path": "tests/test_version.py",
+    "blob": "f34db2e73646e9d39ac8ed8657cd62c3c5a1fe41",
+    "size": 26174,
+    "dst": "cycle10/upstream/packaging/tests/test_version.py"
+  },
+  {
+    "repo": "Aider-AI/aider",
+    "ref": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+    "path": "aider/queries/tree-sitter-language-pack/python-tags.scm",
+    "blob": "dab8b941deae3c3df61b8566bbe371f7157b2c72",
+    "size": 437,
+    "dst": "cycle10/upstream/aider/aider/queries/tree-sitter-language-pack/python-tags.scm"
+  },
+  {
+    "repo": "Aider-AI/aider",
+    "ref": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+    "path": "tests/basic/test_repomap.py",
+    "blob": "9453f6c05a82a66343d5066bedb66e7aa9429ee3",
+    "size": 18820,
+    "dst": "cycle10/upstream/aider/tests/basic/test_repomap.py"
+  }
+]

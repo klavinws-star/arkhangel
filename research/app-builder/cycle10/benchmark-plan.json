@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "base": "f0b91ed613a03081f7a870fc6f08c48ac6358faa",
+  "old": "a33c91c4f580123a619410d3b91b2bb9dd6de0fc",
+  "source": "d8e3b31b734926ebbcaff654279f6855a73e052f",
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "minimumFreeMiB": 1536,
+  "maxRuns": 8,
+  "order": [
+    [
+      "nested",
+      "baseline"
+    ],
+    [
+      "url",
+      "v010"
+    ],
+    [
+      "nested",
+      "v090"
+    ],
+    [
+      "url",
+      "v080"
+    ],
+    [
+      "nested",
+      "v010"
+    ],
+    [
+      "url",
+      "baseline"
+    ],
+    [
+      "nested",
+      "v080"
+    ],
+    [
+      "url",
+      "v090"
+    ]
+  ],
+  "tasks": [
+    {
+      "id": "nested",
+      "files": [
+        "markers.py",
+        "requirements.py",
+        "_parser.py",
+        "utils.py"
+      ],
+      "editable": [
+        "markers.py",
+        "requirements.py",
+        "_parser.py"
+      ],
+      "requirements": "Historical Packaging 24.2 bug. Normalize every literal compared to the environment variable extra, in either operand order, throughout all nested marker groups and boolean chains. Ensure consistent string, equality, hash and round-trip semantics through both Marker and Requirement; retain existing evaluation behavior for supported literals, parentheses and boolean operators. Do not normalize non-extra marker values or convert variable operands to literals. Preserve existing grammar, APIs and other behavior."
+    },
+    {
+      "id": "url",
+      "files": [
+        "_tokenizer.py",
+        "_parser.py",
+        "requirements.py",
+        "markers.py"
+      ],
+      "editable": [
+        "_tokenizer.py",
+        "_parser.py",
+        "requirements.py"
+      ],
+      "requirements": "Historical Packaging 24.2 bug. A direct reference URL must not consume whitespace of any kind as part of its token, including Unicode whitespace and line separators. Reject malformed direct references with unexpected whitespace in the URL or at the end other than valid existing horizontal space/tab. Preserve ordinary spaces/tabs around the URL and marker, escaped spaces, URL query/fragment, extras, ordinary non-URL requirements and public InvalidRequirement errors. Do not alter unrelated grammar."
+    }
+  ]
+}

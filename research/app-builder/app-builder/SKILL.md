@@ -3,7 +3,7 @@ name: app-builder
 description: Design, build, run, test, repair and deliver working applications from free-form requests using mature reusable components, including hybrid and native Windows applications, local file tools, interactive websites, dashboards, collaborative multi-account workspaces, database-backed tools and software with persisted state. Use for requests to create or substantially improve a usable application, not merely explain code.
 compatibility: ARKHANGEL research host; use only granted tools and an owned workspace. Node.js and approved browser facilities are optional.
 metadata:
-  version: "0.9.0"
+  version: "0.10.0"
   status: "research-candidate"
 ---
 # ARKHANGEL App Builder
