@@ -39,3 +39,6 @@ Recovered and published 0.8.0 separately. SSIM.js 5.0.1 exact core, 3 original t
 
 ## Cycle 010
 40/40 actual 0.9 browser, real axe contrast diagnosis and corrected 0.10 retest 17/17, original Color.js 34 published Lab pairs and 11 wrapper checks, HTTP 16/16, 63 members host 17/17 SHA256 a3cd3edf6b0d2ffa2c9545ee3a4bf12a3367b7fa300be30e7d6012cb2331cc96. No activation or independent A/B. See cycle10/evidence.
+
+## Cycle 011
+Corrected Light Table full 40/40; Line of Horizon original design with 3 genuine Met public-domain prints, 30/30 before and after, real visual improvement and axe states. Historic audit 14 valid states with incomplete findings; original Design Pro 11/11 and actual record needs_revision. Host 20/20 at 64 members SHA256 15d0e587b49b1f9f1a3b5c841a60e5c82cde20faf1c97b6852edcedc3bbe93aa. No independent evaluation, new generated art or activation. See cycle11 evidence.

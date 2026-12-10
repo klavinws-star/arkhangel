@@ -21,3 +21,5 @@ Cycle 006: spatial-contracts.md and canonical-registry.json; see ../../cycle06/S
 Cycle 008: visual-verification.md and original Anthropic/Pixelmatch, actual browser qualification recovered in 009. Cycle 009: structural-review.md, original SSIM runtime, exact selected Design2Code functions, explicit geometry; see external cycle09 evidence. New browser qualification pending RAM gate.
 
 Cycle 010: professional-audit.md; original Color.js, bounded region comparison, local axe-core, real 0.9 browser qualification and concrete contrast finding. See cycle10 evidence.
+
+Cycle 011: artistic-review.md, actual Met Open Access print exhibition, 40/40 corrected Light Table regression, original Design Pro checker 11 upstream tests and applied pending record; historic axe states and actual art-first before/after screens. No independent art approval.

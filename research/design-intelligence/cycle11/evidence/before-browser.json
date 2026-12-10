@@ -1,0 +1,4357 @@
+{
+  "scope": "real Chromium, automated selected axe tags not compliance",
+  "mem": 5750.87109375,
+  "checks": [
+    {
+      "name": "1280 fit",
+      "pass": true
+    },
+    {
+      "name": "1280 image ratio intact",
+      "pass": true
+    },
+    {
+      "name": "1280 no selected-rule violations",
+      "pass": true
+    },
+    {
+      "name": "768 fit",
+      "pass": true
+    },
+    {
+      "name": "768 image ratio intact",
+      "pass": true
+    },
+    {
+      "name": "768 no selected-rule violations",
+      "pass": true
+    },
+    {
+      "name": "390 fit",
+      "pass": true
+    },
+    {
+      "name": "390 image ratio intact",
+      "pass": true
+    },
+    {
+      "name": "390 no selected-rule violations",
+      "pass": true
+    },
+    {
+      "name": "390 image before interpretive text",
+      "pass": true
+    },
+    {
+      "name": "320 fit",
+      "pass": true
+    },
+    {
+      "name": "320 image ratio intact",
+      "pass": true
+    },
+    {
+      "name": "320 no selected-rule violations",
+      "pass": true
+    },
+    {
+      "name": "320 image before interpretive text",
+      "pass": true
+    },
+    {
+      "name": "keyboard selection",
+      "pass": true
+    },
+    {
+      "name": "focus preserved",
+      "pass": true
+    },
+    {
+      "name": "correct attribution",
+      "pass": true
+    },
+    {
+      "name": "comparison open",
+      "pass": true
+    },
+    {
+      "name": "distinct works",
+      "pass": true
+    },
+    {
+      "name": "compare change",
+      "pass": true
+    },
+    {
+      "name": "compare no selected-rule violations",
+      "pass": true
+    },
+    {
+      "name": "same pair automatically avoided",
+      "pass": true
+    },
+    {
+      "name": "comparison closed",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "exact asset wave",
+      "pass": true
+    },
+    {
+      "name": "exact asset wave-detail",
+      "pass": true
+    },
+    {
+      "name": "exact asset storm",
+      "pass": true
+    },
+    {
+      "name": "exact asset storm-detail",
+      "pass": true
+    },
+    {
+      "name": "exact asset fisher",
+      "pass": true
+    },
+    {
+      "name": "exact asset fisher-detail",
+      "pass": true
+    }
+  ],
+  "geometry": [
+    {
+      "width": 1280,
+      "w": 1500,
+      "h": 1036,
+      "renderW": 731.1875,
+      "renderH": 505,
+      "top": 345.125,
+      "fit": "contain"
+    },
+    {
+      "width": 768,
+      "w": 1500,
+      "h": 1036,
+      "renderW": 411.9375,
+      "renderH": 284.5,
+      "top": 292.75,
+      "fit": "contain"
+    },
+    {
+      "width": 390,
+      "w": 1500,
+      "h": 1036,
+      "renderW": 358,
+      "renderH": 247.25,
+      "top": 278.859375,
+      "fit": "contain"
+    },
+    {
+      "width": 320,
+      "w": 1500,
+      "h": 1036,
+      "renderW": 288,
+      "renderH": 198.90625,
+      "top": 341.46875,
+      "fit": "contain"
+    }
+  ],
+  "audits": [
+    {
+      "label": "exhibition before default 1280",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 7
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 4
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 5
+        },
+        {
+          "id": "target-size",
+          "nodes": 7
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "label",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "exhibition before default 768",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 7
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 4
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 5
+        },
+        {
+          "id": "target-size",
+          "nodes": 7
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "label",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "exhibition before default 390",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 7
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 4
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 5
+        },
+        {
+          "id": "target-size",
+          "nodes": 7
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "label",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "exhibition before default 320",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 7
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 4
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 5
+        },
+        {
+          "id": "target-size",
+          "nodes": 7
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "label",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "exhibition before comparison 1280",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 7
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 7
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 4
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 32
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 3
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 3
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 9
+        },
+        {
+          "id": "select-name",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "label",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Contour default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [
+        {
+          "id": "document-title",
+          "impact": "serious",
+          "tags": [
+            "cat.text-alternatives",
+            "wcag2a",
+            "wcag242",
+            "TTv5",
+            "TT12.a",
+            "EN-301-549",
+            "EN-9.2.4.2",
+            "ACT"
+          ],
+          "description": "Ensure each HTML document contains a non-empty <title> element",
+          "help": "Documents must have <title> element to aid in navigation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/document-title?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "doc-has-title",
+                  "data": null,
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Document does not have a non-empty <title> element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<html>",
+              "target": [
+                "html"
+              ],
+              "failureSummary": "Fix any of the following:\n  Document does not have a non-empty <title> element"
+            }
+          ]
+        },
+        {
+          "id": "html-has-lang",
+          "impact": "serious",
+          "tags": [
+            "cat.language",
+            "wcag2a",
+            "wcag311",
+            "TTv5",
+            "TT11.a",
+            "EN-301-549",
+            "EN-9.3.1.1",
+            "ACT"
+          ],
+          "description": "Ensure every HTML document has a lang attribute",
+          "help": "<html> element must have a lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/html-has-lang?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "has-lang",
+                  "data": {
+                    "messageKey": "noLang"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "The <html> element does not have a lang attribute"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<html>",
+              "target": [
+                "html"
+              ],
+              "failureSummary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+            }
+          ]
+        }
+      ],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-allowed-attr",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-conditional-attr",
+        "aria-deprecated-role",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-prohibited-attr",
+        "aria-required-attr",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-roles",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "aria-valid-attr-value",
+        "aria-valid-attr",
+        "autocomplete-valid",
+        "blink",
+        "button-name",
+        "bypass",
+        "definition-list",
+        "dlitem",
+        "duplicate-id-aria",
+        "form-field-multiple-labels",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "label",
+        "link-in-text-block",
+        "link-name",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "meta-viewport",
+        "nested-interactive",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "target-size",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Contour changed state",
+      "error": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#fg')\u001b[22m\n"
+    },
+    {
+      "label": "Atelier default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 16
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 16
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 6
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 16
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 16
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 16
+        },
+        {
+          "id": "button-name",
+          "nodes": 13
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 68
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 5
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 19
+        },
+        {
+          "id": "select-name",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 20
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Atelier changed state",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 4
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 4
+        },
+        {
+          "id": "button-name",
+          "nodes": 1
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 21
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 5
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 7
+        },
+        {
+          "id": "select-name",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Fond default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 18
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 18
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 10
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 18
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 18
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 18
+        },
+        {
+          "id": "button-name",
+          "nodes": 21
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 81
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 13
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 11
+        },
+        {
+          "id": "link-name",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 39
+        },
+        {
+          "id": "select-name",
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "nodes": 30
+        },
+        {
+          "id": "td-headers-attr",
+          "nodes": 1
+        },
+        {
+          "id": "th-has-data-cells",
+          "nodes": 1
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Fond changed state",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"note\" rows=\"3\" maxlength=\"300\"></textarea>",
+                      "target": [
+                        "#note"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"note\" rows=\"3\" maxlength=\"300\"></textarea>",
+              "target": [
+                "#note"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 10
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "nodes": 2
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 4
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 8
+        },
+        {
+          "id": "select-name",
+          "nodes": 2
+        },
+        {
+          "id": "target-size",
+          "nodes": 6
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "bypass",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "link-name",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Layer default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 8
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 8
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 5
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 8
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 8
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 8
+        },
+        {
+          "id": "button-name",
+          "nodes": 9
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 30
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 2
+        },
+        {
+          "id": "list",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 11
+        },
+        {
+          "id": "summary-name",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 11
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Layer changed state",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "15.8pt (21px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<h2>Осадок</h2>",
+              "target": [
+                "#plate02 > div > h2"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 10
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 10
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 5
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 10
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 10
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 10
+        },
+        {
+          "id": "button-name",
+          "nodes": 9
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 2
+        },
+        {
+          "id": "list",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 11
+        },
+        {
+          "id": "summary-name",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 12
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Workbench default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "EN-301-549",
+            "EN-9.4.1.2"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-prohibited-attr?application=axeAPI",
+          "nodes": [
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "data": {
+                    "role": null,
+                    "nodeName": "div",
+                    "messageKey": "noRoleSingular",
+                    "prohibited": [
+                      "aria-label"
+                    ]
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-label attribute is not well supported on a div with no valid role attribute."
+                }
+              ],
+              "impact": "serious",
+              "html": "<div id=\"sections\" aria-label=\"Разделы выпуска\">",
+              "target": [
+                "#sections"
+              ],
+              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute."
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"content\" rows=\"8\" maxlength=\"1600\" required=\"\"></textarea>",
+                      "target": [
+                        "#content"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"content\" rows=\"8\" maxlength=\"1600\" required=\"\"></textarea>",
+              "target": [
+                "#content"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 10
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 10
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 9
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 10
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 10
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "nodes": 17
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 43
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 25
+        },
+        {
+          "id": "select-name",
+          "nodes": 1
+        },
+        {
+          "id": "summary-name",
+          "nodes": 3
+        },
+        {
+          "id": "target-size",
+          "nodes": 21
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Workbench changed state",
+      "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#preview')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"preview\">Проверить</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "label": "Meridian default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "EN-301-549",
+            "EN-9.4.1.2"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-prohibited-attr?application=axeAPI",
+          "nodes": [
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "data": {
+                    "role": null,
+                    "nodeName": "div",
+                    "messageKey": "noRoleSingular",
+                    "prohibited": [
+                      "aria-label"
+                    ]
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-label attribute is not well supported on a div with no valid role attribute."
+                }
+              ],
+              "impact": "serious",
+              "html": "<div class=\"pan\" aria-label=\"Перемещение карты\">",
+              "target": [
+                ".pan"
+              ],
+              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute."
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#fff8e7\" font-size=\"13\" font-weight=\"700\">A</text>",
+              "target": [
+                "g[data-station=\"A\"] > text[fill=\"#fff8e7\"][y=\"5\"][font-size=\"13\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"20\" y=\"24\" text-anchor=\"start\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Пристань</text>",
+              "target": [
+                "text[x=\"20\"][y=\"24\"][text-anchor=\"start\"]:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"20\" y=\"24\" text-anchor=\"start\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Пристань</text>",
+              "target": [
+                "text[x=\"20\"][y=\"24\"][text-anchor=\"start\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#203d34\" font-size=\"13\" font-weight=\"700\">B</text>",
+              "target": [
+                "g[data-station=\"B\"] > text[y=\"5\"][font-size=\"13\"][font-weight=\"700\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Белый мыс</text>",
+              "target": [
+                "g[data-station=\"B\"] > text[y=\"-24\"][stroke=\"#f8f3e5\"][stroke-width=\"4\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Белый мыс</text>",
+              "target": [
+                "g[data-station=\"B\"] > .stationName[y=\"-24\"][fill=\"#203d34\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#fff8e7\" font-size=\"13\" font-weight=\"700\">C</text>",
+              "target": [
+                "g[data-station=\"C\"] > text[fill=\"#fff8e7\"][y=\"5\"][font-size=\"13\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Речная седловина</text>",
+              "target": [
+                "g[data-station=\"C\"] > text[y=\"-24\"][stroke=\"#f8f3e5\"][stroke-width=\"4\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Речная седловина</text>",
+              "target": [
+                "g[data-station=\"C\"] > .stationName[y=\"-24\"][fill=\"#203d34\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#203d34\" font-size=\"13\" font-weight=\"700\">D</text>",
+              "target": [
+                "g[data-station=\"D\"] > text[y=\"5\"][font-size=\"13\"][font-weight=\"700\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Каменная гряда</text>",
+              "target": [
+                "g[data-station=\"D\"] > text[y=\"-24\"][stroke=\"#f8f3e5\"][stroke-width=\"4\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Каменная гряда</text>",
+              "target": [
+                "g[data-station=\"D\"] > .stationName[y=\"-24\"][fill=\"#203d34\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#fff8e7\" font-size=\"13\" font-weight=\"700\">E</text>",
+              "target": [
+                "g[data-station=\"E\"] > text[fill=\"#fff8e7\"][y=\"5\"][font-size=\"13\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"28\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Тихая бухта</text>",
+              "target": [
+                "text[y=\"28\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"28\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Тихая бухта</text>",
+              "target": [
+                "text[y=\"28\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#203d34\" font-size=\"13\" font-weight=\"700\">F</text>",
+              "target": [
+                "g[data-station=\"F\"] > text[y=\"5\"][font-size=\"13\"][font-weight=\"700\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"-18\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Северный пост</text>",
+              "target": [
+                "text[y=\"-18\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"-18\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Северный пост</text>",
+              "target": [
+                "text[y=\"-18\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"52\" y=\"52\" class=\"waterlabel\">ПРОЛИВ</text>",
+              "target": [
+                "text[x=\"52\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"783\" y=\"475\" class=\"waterlabel\">ЮЖНЫЕ ВОДЫ</text>",
+              "target": [
+                "text[x=\"783\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text y=\"23\" text-anchor=\"middle\" font-size=\"12\" fill=\"#29483e\">С</text>",
+              "target": [
+                "text[y=\"23\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-A-1\" aria-label=\"Ниже: Пристань\">↓</button>",
+              "target": [
+                "#move-A-1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-C--1\" aria-label=\"Выше: Речная седловина\">↑</button>",
+              "target": [
+                "#move-C--1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-C-1\" aria-label=\"Ниже: Речная седловина\">↓</button>",
+              "target": [
+                "#move-C-1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-E--1\" aria-label=\"Выше: Тихая бухта\">↑</button>",
+              "target": [
+                "#move-E--1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 24
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 24
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 23
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 24
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 24
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 6
+        },
+        {
+          "id": "button-name",
+          "nodes": 26
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 52
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "nodes": 1
+        },
+        {
+          "id": "listitem",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 27
+        },
+        {
+          "id": "target-size",
+          "nodes": 18
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "bypass",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "link-name",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Meridian changed state",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "EN-301-549",
+            "EN-9.4.1.2"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-prohibited-attr?application=axeAPI",
+          "nodes": [
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "data": {
+                    "role": null,
+                    "nodeName": "div",
+                    "messageKey": "noRoleSingular",
+                    "prohibited": [
+                      "aria-label"
+                    ]
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-label attribute is not well supported on a div with no valid role attribute."
+                }
+              ],
+              "impact": "serious",
+              "html": "<div class=\"pan\" aria-label=\"Перемещение карты\">",
+              "target": [
+                ".pan"
+              ],
+              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute."
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#fff8e7\" font-size=\"13\" font-weight=\"700\">A</text>",
+              "target": [
+                "g[data-station=\"A\"] > text[fill=\"#fff8e7\"][y=\"5\"][font-size=\"13\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"20\" y=\"24\" text-anchor=\"start\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Пристань</text>",
+              "target": [
+                "text[x=\"20\"][y=\"24\"][text-anchor=\"start\"]:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"20\" y=\"24\" text-anchor=\"start\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Пристань</text>",
+              "target": [
+                "text[x=\"20\"][y=\"24\"][text-anchor=\"start\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#203d34\" font-size=\"13\" font-weight=\"700\">B</text>",
+              "target": [
+                "g[data-station=\"B\"] > text[y=\"5\"][font-size=\"13\"][font-weight=\"700\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Белый мыс</text>",
+              "target": [
+                "g[data-station=\"B\"] > text[y=\"-24\"][stroke=\"#f8f3e5\"][stroke-width=\"4\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Белый мыс</text>",
+              "target": [
+                "g[data-station=\"B\"] > .stationName[y=\"-24\"][fill=\"#203d34\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#fff8e7\" font-size=\"13\" font-weight=\"700\">C</text>",
+              "target": [
+                "g[data-station=\"C\"] > text[fill=\"#fff8e7\"][y=\"5\"][font-size=\"13\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Речная седловина</text>",
+              "target": [
+                "g[data-station=\"C\"] > text[y=\"-24\"][stroke=\"#f8f3e5\"][stroke-width=\"4\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Речная седловина</text>",
+              "target": [
+                "g[data-station=\"C\"] > .stationName[y=\"-24\"][fill=\"#203d34\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#203d34\" font-size=\"13\" font-weight=\"700\">D</text>",
+              "target": [
+                "g[data-station=\"D\"] > text[y=\"5\"][font-size=\"13\"][font-weight=\"700\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Каменная гряда</text>",
+              "target": [
+                "g[data-station=\"D\"] > text[y=\"-24\"][stroke=\"#f8f3e5\"][stroke-width=\"4\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"-24\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Каменная гряда</text>",
+              "target": [
+                "g[data-station=\"D\"] > .stationName[y=\"-24\"][fill=\"#203d34\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#fff8e7\" font-size=\"13\" font-weight=\"700\">E</text>",
+              "target": [
+                "g[data-station=\"E\"] > text[fill=\"#fff8e7\"][y=\"5\"][font-size=\"13\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"28\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Тихая бухта</text>",
+              "target": [
+                "text[y=\"28\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"28\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Тихая бухта</text>",
+              "target": [
+                "text[y=\"28\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "bold",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"0\" y=\"5\" text-anchor=\"middle\" fill=\"#203d34\" font-size=\"13\" font-weight=\"700\">F</text>",
+              "target": [
+                "g[data-station=\"F\"] > text[y=\"5\"][font-size=\"13\"][font-weight=\"700\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "bgOverlap",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it is overlapped by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"-18\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#f8f3e5\" stroke=\"#f8f3e5\" stroke-width=\"4\" stroke-linejoin=\"round\">Северный пост</text>",
+              "target": [
+                "text[y=\"-18\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(3)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "11.3pt (15px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"-20\" y=\"-18\" text-anchor=\"end\" font-size=\"15\" font-weight=\"650\" class=\"stationName\" fill=\"#203d34\">Северный пост</text>",
+              "target": [
+                "text[y=\"-18\"][x=\"-20\"][text-anchor=\"end\"]:nth-child(4)"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"52\" y=\"52\" class=\"waterlabel\">ПРОЛИВ</text>",
+              "target": [
+                "text[x=\"52\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "imgNode",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because element contains an image node"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text x=\"783\" y=\"475\" class=\"waterlabel\">ЮЖНЫЕ ВОДЫ</text>",
+              "target": [
+                "text[x=\"783\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "shortTextContent",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<svg id=\"map\" viewBox=\"0 0 1000 500\" tabindex=\"0\" role=\"group\" aria-label=\"Карта: стрелки перемещают, плюс и минус масштабируют. Для выбора станций используйте список ниже.\">",
+                      "target": [
+                        "#map"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element content is too short to determine if it is actual text content"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<text y=\"23\" text-anchor=\"middle\" font-size=\"12\" fill=\"#29483e\">С</text>",
+              "target": [
+                "text[y=\"23\"]"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-A-1\" aria-label=\"Ниже: Пристань\">↓</button>",
+              "target": [
+                "#move-A-1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-C--1\" aria-label=\"Выше: Речная седловина\">↑</button>",
+              "target": [
+                "#move-C--1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-C-1\" aria-label=\"Ниже: Речная седловина\">↓</button>",
+              "target": [
+                "#move-C-1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "messageKey": "nonBmp"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element content contains only non-text characters"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<button type=\"button\" id=\"move-E--1\" aria-label=\"Выше: Тихая бухта\">↑</button>",
+              "target": [
+                "#move-E--1"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 24
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 24
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 23
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 24
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 24
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 6
+        },
+        {
+          "id": "button-name",
+          "nodes": 26
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 53
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "list",
+          "nodes": 1
+        },
+        {
+          "id": "listitem",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 27
+        },
+        {
+          "id": "target-size",
+          "nodes": 19
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "bypass",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "link-name",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Night Air default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 3
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 3
+        },
+        {
+          "id": "button-name",
+          "nodes": 4
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 20
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Night Air changed state",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 3
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 3
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 3
+        },
+        {
+          "id": "button-name",
+          "nodes": 4
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 20
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    }
+  ]
+}

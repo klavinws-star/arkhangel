@@ -1,0 +1,14 @@
+import {records} from './data.mjs';
+const $=id=>document.getElementById(id);
+const notes={
+wave:{title:'Большая волна',alt:'Большая волна над лодками, маленькая Фудзи вдали.',reading:'Волна изгибается над лодками, а Фудзи остаётся маленьким, неподвижным треугольником вдали.',detail:'Сравните изгибы волн с очертанием горы. Повтор форм связывает передний план и даль.',physical:'24,4 × 35,7 см'},
+storm:{title:'Гроза под Фудзи',alt:'Красноватый склон Фудзи под синей полосой неба, молния на тёмном склоне.',reading:'Гора занимает почти весь лист. Тонкая линия молнии на тёмном склоне противопоставлена массиву Фудзи.',detail:'Посмотрите, как цвет и диагонали отделяют ясную вершину от грозы внизу. Силуэт важнее отдельных деталей.',physical:'25,7 × 38,4 см'},
+fisher:{title:'Кадзикадзава',alt:'Рыбак на скале над волнами, линии снастей и Фудзи на горизонте.',reading:'Движение рыбака и линии снастей собирают композицию вокруг скалы, а спокойная гора возникает на горизонте.',detail:'Проследите тонкие линии снастей и наклон скалы. Большая светлая область даёт взгляду отдых между деталями.',physical:'25,4 × 38,4 см'}};
+const buttons=[...document.querySelectorAll('[data-key]')];let current=0,expanded=false,other='storm';
+function picture(el,rec){el.width=rec.detail.width;el.height=rec.detail.height;el.src='images/'+rec.key+'-detail.jpg';el.alt=notes[rec.key].alt}
+function compare(){const a=records[current],b=records.find(r=>r.key===other);picture($('compareA'),a);picture($('compareB'),b);$('nameA').textContent=notes[a.key].title;$('nameB').textContent=notes[b.key].title}
+function update(){const rec=records[current],n=notes[rec.key];buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current)));picture($('image'),rec);$('plate').textContent='Лист '+String(current+1).padStart(2,'0')+' / 03';document.querySelector('.index').textContent=String(current+1).padStart(2,'0');$('title').textContent=n.title;$('reading').textContent=n.reading;$('detail').textContent=n.detail;$('physical').textContent='Ксилография, тушь и цвет на бумаге · '+n.physical;$('source').href=rec.sourcePage;$('credit').textContent=rec.credit;
+const available=records.filter(r=>r.key!==rec.key);if(!available.some(r=>r.key===other))other=available[0].key;$('other').replaceChildren(...available.map(r=>new Option(notes[r.key].title,r.key)));$('other').value=other;if(expanded)compare();$('status').textContent='Выбрано: '+n.title}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{current=i;update()}));
+$('compareToggle').addEventListener('click',()=>{expanded=!expanded;$('comparison').hidden=!expanded;$('compareToggle').setAttribute('aria-expanded',String(expanded));$('compareToggle').textContent=expanded?'Закрыть сравнение':'Открыть сравнение';if(expanded)compare()});
+$('other').addEventListener('change',()=>{other=$('other').value;compare()});update();

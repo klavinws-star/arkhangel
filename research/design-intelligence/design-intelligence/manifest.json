@@ -1,6 +1,6 @@
 {
   "name": "design-intelligence",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "status": "research-candidate",
   "entry": "SKILL.md",
   "scope": "advisory design competence",
@@ -21,7 +21,8 @@
     "references/visual-verification.md",
     "upstream/anthropic-frontend-design/frontend-design.md",
     "references/structural-review.md",
-    "references/professional-audit.md"
+    "references/professional-audit.md",
+    "references/artistic-review.md"
   ],
   "evidence": [
     "../RESEARCH_LOG.md",
@@ -35,7 +36,8 @@
     "../cycle07/evidence",
     "../cycle08/evidence",
     "../cycle09/evidence",
-    "../cycle10/evidence"
+    "../cycle10/evidence",
+    "../cycle11/evidence"
   ],
   "hostIntegration": "candidate; fixture verification only; not approved or activated",
   "id": "ark.design-intelligence",
@@ -44,6 +46,7 @@
   ],
   "assets": [
     "references/art-direction.md",
+    "references/artistic-review.md",
     "references/axe-audit.mjs",
     "references/canonical-registry.json",
     "references/color-regions.mjs",

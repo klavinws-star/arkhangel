@@ -27,6 +27,9 @@ for(const n of ["references/structural-similarity.mjs","references/geometry-audi
 routes["/cycle09/gallery.html"]=["cycle09/gallery.html","text/html"];
 for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.mjs":"text/javascript","header.mjs":"text/javascript"}))routes["/cycle10/review/"+f]=["cycle10/review/"+f,t];
 routes["/cycle10/gallery.html"]=["cycle10/gallery.html","text/html"];
+for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.mjs":"text/javascript","data.mjs":"text/javascript"}))routes["/cycle11/exhibition/"+f]=["cycle11/exhibition/"+f,t];
+for(const n of ["wave","storm","fisher"])for(const suffix of ["","-detail"])routes["/cycle11/exhibition/images/"+n+suffix+".jpg"]=["cycle11/exhibition/images/"+n+suffix+".jpg","image/jpeg"];
+routes["/cycle11/gallery.html"]=["cycle11/gallery.html","text/html"];
 const server=http.createServer((req,res)=>{const entry=req.method==='GET'&&Object.hasOwn(routes,req.url)&&routes[req.url];if(!entry){res.writeHead(404);res.end('Not found');return}try{const bytes=fs.readFileSync(path.join(__dirname,entry[0]));res.writeHead(200,{'Content-Type':entry[1]+'; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(bytes)}catch{res.writeHead(503);res.end('Missing local asset')}});
 server.on('error',e=>{console.error(e.message);process.exitCode=1});
 server.listen(Number(process.env.DESIGN_PORT||0),'127.0.0.1',()=>console.log('http://127.0.0.1:'+server.address().port+'/'));

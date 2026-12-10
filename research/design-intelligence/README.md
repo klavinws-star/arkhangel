@@ -24,3 +24,5 @@ Cycle 008: [Light Table](cycle08/review/index.html), [gallery](cycle08/gallery.h
 Cycle 009: [Structural proof desk](cycle09/review/index.html), [gallery](cycle09/gallery.html), original SSIM and explicit geometry. New UI browser qualification pending RAM gate; 0.8 historical qualified. node serve.cjs.
 
 Cycle 010: [professional audit](cycle10/gallery.html), [corrected Light Table](cycle10/review/index.html), color and accessibility diagnostics. Full browser baseline 0.9 qualified; corrected caption axe retested. Run node serve.cjs.
+
+Cycle 011: [Line of Horizon exhibition](cycle11/exhibition/index.html), [gallery](cycle11/gallery.html). Original design with Met Open Access images; provenance and before/after evidence retained. node serve.cjs.

@@ -1,0 +1,767 @@
+{
+  "scope": "actual route and selector checks; selected axe tags",
+  "mem": 5520.84765625,
+  "results": [
+    {
+      "label": "Contour default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 6
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 6
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 5
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 6
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 6
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 6
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "nodes": 5
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 34
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 4
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 4
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 4
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "summary-name",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 10
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Contour changed",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 6
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 6
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-focus",
+          "nodes": 5
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 6
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 6
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 6
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "nodes": 5
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 35
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 4
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 4
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 4
+        },
+        {
+          "id": "link-in-text-block",
+          "nodes": 1
+        },
+        {
+          "id": "link-name",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "summary-name",
+          "nodes": 1
+        },
+        {
+          "id": "target-size",
+          "nodes": 10
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Workbench default",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "aria-prohibited-attr",
+          "impact": "serious",
+          "tags": [
+            "cat.aria",
+            "wcag2a",
+            "wcag412",
+            "EN-301-549",
+            "EN-9.4.1.2"
+          ],
+          "description": "Ensure ARIA attributes are not prohibited for an element's role",
+          "help": "Elements must only use permitted ARIA attributes",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/aria-prohibited-attr?application=axeAPI",
+          "nodes": [
+            {
+              "any": [],
+              "all": [],
+              "none": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "data": {
+                    "role": null,
+                    "nodeName": "div",
+                    "messageKey": "noRoleSingular",
+                    "prohibited": [
+                      "aria-label"
+                    ]
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "aria-label attribute is not well supported on a div with no valid role attribute."
+                }
+              ],
+              "impact": "serious",
+              "html": "<div id=\"sections\" aria-label=\"Разделы выпуска\">",
+              "target": [
+                "#sections"
+              ],
+              "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on a div with no valid role attribute."
+            }
+          ]
+        },
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"content\" rows=\"8\" maxlength=\"1600\" required=\"\"></textarea>",
+                      "target": [
+                        "#content"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"content\" rows=\"8\" maxlength=\"1600\" required=\"\"></textarea>",
+              "target": [
+                "#content"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 10
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 10
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 9
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 10
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 10
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "nodes": 17
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 43
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 3
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 25
+        },
+        {
+          "id": "select-name",
+          "nodes": 1
+        },
+        {
+          "id": "summary-name",
+          "nodes": 3
+        },
+        {
+          "id": "target-size",
+          "nodes": 21
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "definition-list",
+        "dlitem",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "server-side-image-map",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "Workbench changed",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "10.5pt (14px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscuring",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it partially overlaps other elements"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<p id=\"modalText\">Вставьте JSON версии 1. После проверки подтвердите замену. Её можно отменить.</p>",
+              "target": [
+                "#modalText"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+            },
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.0pt (12px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"json\" rows=\"9\" spellcheck=\"false\"></textarea>",
+                      "target": [
+                        "#json"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"json\" rows=\"9\" spellcheck=\"false\"></textarea>",
+              "target": [
+                "#json"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 1
+        },
+        {
+          "id": "button-name",
+          "nodes": 3
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 1
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 3
+        },
+        {
+          "id": "target-size",
+          "nodes": 3
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "avoid-inline-spacing",
+        "blink",
+        "bypass",
+        "definition-list",
+        "dlitem",
+        "document-title",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-has-lang",
+        "html-lang-valid",
+        "html-xml-lang-mismatch",
+        "image-alt",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "link-name",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    }
+  ]
+}

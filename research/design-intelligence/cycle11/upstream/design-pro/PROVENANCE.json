@@ -1,0 +1,42 @@
+{
+    "license":  "MIT",
+    "files":  [
+                  {
+                      "path":  "LICENSE",
+                      "blob":  "1c888347bb8b1d920144aa2f36abc764704f2e7f",
+                      "sha256":  "86f63382a435652f44adcf9cc123852c3d6c7168d3ef8b999668ba912c31104c"
+                  },
+                  {
+                      "path":  "skills/design-pro/SKILL.md",
+                      "blob":  "b698d34a038550e23d912cad5f1305d71c2c3c72",
+                      "sha256":  "2798dd908ba8a9f791b4aa5e04ef7e49f1f2817edef3dd966c0c4df25d82b018"
+                  },
+                  {
+                      "path":  "skills/design-pro/references/visual-direction.md",
+                      "blob":  "559a1a5d3749d8f0a6fd541fc476f25ef1d4b42b",
+                      "sha256":  "f895b56e88e336cdfee9a7be6ed91556c86c5da13cb8410c3d68deafca4c1aed"
+                  },
+                  {
+                      "path":  "skills/design-pro/references/acceptance.md",
+                      "blob":  "27b9d894af725c5e11effd202e92b4b71d6e64f8",
+                      "sha256":  "694510b894234a5c85a4506f5fb811c7d0078be54de7b90fd6156b77d8bd87aa"
+                  },
+                  {
+                      "path":  "skills/design-pro/scripts/check_acceptance.py",
+                      "blob":  "3bc0b47601851963ad3c5ce2c2b5c32e42a4f232",
+                      "sha256":  "f7d33ea79a42538dbd34248efbc2911e6345c4a06a947767f009378abce52505"
+                  },
+                  {
+                      "path":  "tests/test_acceptance.py",
+                      "blob":  "2dadb4ec14a083095eeb48285d6fd4a2c0f9f7a9",
+                      "sha256":  "7a66ff26803530b334f8fb820da3bbcce5d38ed2e8c73ea4ea236455a81309e4"
+                  },
+                  {
+                      "path":  "tests/fixtures/expressive_brief_regression.json",
+                      "blob":  "9b089c3a8e8f6d9c50a65c4d3f90852712f2ca2c",
+                      "sha256":  "95f8b68628d5fb6cb9401f73ca377e9f5659547f1c510c8f109ae33193596322"
+                  }
+              ],
+    "commit":  "3f4546b82e7c77da5b77c6f8b8565a526bc1094b",
+    "repository":  "0xlukem/design-pro"
+}

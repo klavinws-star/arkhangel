@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "scope": "Line of Horizon exhibition — final self-review only; no independent approval",
+  "motion_required": false,
+  "checks": [
+    {
+      "id": "tasks",
+      "gate": "functional",
+      "request": "Select a print and compare distinct works without changing original images",
+      "expected": "Keyboard select, focus, attribution and compare work, source hashes match",
+      "observed": "30/30 final browser checks, verified exact image hashes",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "test_run",
+          "ref": "evidence/after-browser.json",
+          "note": "Actual Chromium checks and axe results"
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "gate": "brief",
+      "request": "Artwork-first composition, no cropping or type overlays, deliberate hierarchy",
+      "expected": "Full image on all viewports and authored commentary apart",
+      "observed": "Self-review of 1280,768,320 screens; tablet image widened 412 to 707; professional quality not independently rated",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "screenshot",
+          "ref": "evidence/after-1280.png",
+          "note": "Actual desktop composition"
+        },
+        {
+          "kind": "screenshot",
+          "ref": "evidence/after-768.png",
+          "note": "Actual tablet composition"
+        },
+        {
+          "kind": "screenshot",
+          "ref": "evidence/after-320.png",
+          "note": "Actual narrow composition"
+        }
+      ]
+    },
+    {
+      "id": "independent-craft",
+      "gate": "brief",
+      "request": "Prove professional artistic quality independently",
+      "expected": "Independent blinded assessment of product and actual artwork",
+      "observed": "No independent evaluator available. Existing public-domain artwork, not newly generated original art.",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "motion",
+      "gate": "motion",
+      "request": "Static print reading and direct interaction",
+      "expected": "No gratuitous motion",
+      "observed": "Motion not requested",
+      "status": "not_applicable",
+      "evidence": []
+    }
+  ],
+  "hygiene": {
+    "selectedAxeStates": 5,
+    "violations": 0
+  }
+}

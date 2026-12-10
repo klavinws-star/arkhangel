@@ -6,3 +6,5 @@ Canonical requirement checks use a versioned field-scoped alias registry; unknow
 Structural review extension: references/structural-review.md specifies Pixelmatch + SSIM + explicit named selector geometry and separate task/art critique. No automatic release; actual capture context and source hashes required.
 
 Cycle010: independent audit dimensions and local axe adapter, report actual state, violations/incomplete separately, fix and remeasure. See professional-audit.md.
+
+Cycle011: deliver evidence-backed subject-first visual thesis, actual asset provenance and dimensions, observable composition and task outcomes, separate functional/brief/motion evidence; independent artistic approval remains pending. See artistic-review.md.
