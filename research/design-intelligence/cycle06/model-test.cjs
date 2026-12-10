@@ -1,0 +1,21 @@
+'use strict';
+const M=require('./map/model.js'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const checks=[];function check(name,fn){try{fn();checks.push({name,pass:true});console.log('PASS '+name)}catch(e){checks.push({name,pass:false,error:String(e)});console.log('FAIL '+name,e.message)}}
+check('valid seed',()=>a.deepEqual(M.validate(M.seed),M.seed));
+check('default route 8.6',()=>{a.deepEqual(M.route(M.seed.stops).path,['A','C','E']);a.ok(Math.abs(M.route(M.seed.stops).distance-8.6)<1e-8)});
+check('indirect path A-F',()=>{a.deepEqual(M.shortest('A','F').path,['A','C','D','F']);a.ok(Math.abs(M.shortest('A','F').distance-11)<1e-8)});
+check('unreachable',()=>a.equal(M.route(['A','F'],[['A','B',1]]),null));
+check('empty path',()=>a.deepEqual(M.route([]),{distance:0,path:[]}));
+check('single stop',()=>a.deepEqual(M.route(['A']),{distance:0,path:['A']}));
+check('unknown endpoints',()=>a.equal(M.shortest('X','A'),null));
+check('duplicate',()=>a.throws(()=>M.validate({...M.seed,stops:['A','A']})));
+check('unknown station',()=>a.throws(()=>M.validate({...M.seed,stops:['X']})));
+check('version',()=>a.throws(()=>M.validate({...M.seed,version:2})));
+check('extra field',()=>a.throws(()=>M.validate({...M.seed,extra:true})));
+check('bad contours type',()=>a.throws(()=>M.validate({...M.seed,contours:'true'})));
+check('malformed JSON',()=>a.throws(()=>M.parse('{bad')));
+check('oversize JSON',()=>a.throws(()=>M.parse(' '.repeat(4097))));
+check('roundtrip and copy independence',()=>{const v=M.parse(JSON.stringify(M.seed));a.deepEqual(v,M.seed);v.stops.push('D');a.equal(M.seed.stops.length,3)});
+check('all pairs against independent Floyd-Warshall',()=>{const ids=M.stations.map(s=>s.id),n=ids.length,d=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>i===j?0:Infinity));for(const [x,y,w] of M.edges){const i=ids.indexOf(x),j=ids.indexOf(y);d[i][j]=d[j][i]=w}for(let k=0;k<n;k++)for(let i=0;i<n;i++)for(let j=0;j<n;j++)d[i][j]=Math.min(d[i][j],d[i][k]+d[k][j]);for(let i=0;i<n;i++)for(let j=0;j<n;j++){const v=M.shortest(ids[i],ids[j]);a.ok(Math.abs(v.distance-d[i][j])<1e-8);a.equal(v.path[0],ids[i]);a.equal(v.path.at(-1),ids[j]);for(let k=1;k<v.path.length;k++)a.ok(M.edges.some(([a,b])=>[a,b].includes(v.path[k-1])&&[a,b].includes(v.path[k]))) }});
+check('order changes cost',()=>a.notEqual(M.route(['A','C','E']).distance,M.route(['A','E','C']).distance));
+fs.writeFileSync(path.join(__dirname,'evidence/model-checks.json'),JSON.stringify({checks},null,2));console.log('RESULT '+checks.filter(x=>x.pass).length+'/'+checks.length);if(checks.some(x=>!x.pass))process.exitCode=1;

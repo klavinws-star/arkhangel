@@ -1,6 +1,6 @@
 {
     "name":  "design-intelligence",
-    "version":  "0.5.0",
+    "version":  "0.6.0",
     "status":  "research-candidate",
     "entry":  "SKILL.md",
     "scope":  "advisory design competence",
@@ -14,7 +14,9 @@
                        "references/workspace-contracts.md",
                        "references/art-direction.md",
                        "references/document-contracts.md",
-                       "references/transfer-contract.md"
+                       "references/transfer-contract.md",
+                       "references/spatial-contracts.md",
+                       "references/canonical-registry.json"
                    ],
     "evidence":  [
                      "../RESEARCH_LOG.md",
@@ -23,7 +25,8 @@
                      "../cycle02/SOURCE_AUDIT.md",
                      "../cycle03/evidence",
                      "../cycle04/evidence",
-                     "../cycle05/evidence"
+                     "../cycle05/evidence",
+                     "../cycle06/evidence"
                  ],
     "hostIntegration":  "candidate; fixture verification only; not approved or activated",
     "id":  "ark.design-intelligence",
@@ -32,12 +35,14 @@
                      ],
     "assets":  [
                    "references/art-direction.md",
+                   "references/canonical-registry.json",
                    "references/component-contracts.md",
                    "references/decision-guide.md",
                    "references/document-contracts.md",
                    "references/knowledge-index.md",
                    "references/quality-gates.md",
                    "references/retrieval.md",
+                   "references/spatial-contracts.md",
                    "references/transfer-contract.md",
                    "references/workspace-contracts.md",
                    "upstream/uupm/data/colors.csv",

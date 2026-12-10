@@ -1,0 +1,202 @@
+{
+  "sources": {
+    "styles.csv": {
+      "blob": "7ed18d6ef06557b9a6f2285b87b458fd71e4722f",
+      "rows": 89,
+      "path": "src/ui-ux-pro-max/data/styles.csv"
+    },
+    "products.csv": {
+      "blob": "3027460b7fed97c978bd5157cafe945de37a296a",
+      "rows": 194,
+      "path": "src/ui-ux-pro-max/data/products.csv"
+    },
+    "ui-reasoning.csv": {
+      "blob": "d29b5be1be8cbbd57e0f379b8f29febf3850c03b",
+      "rows": 194,
+      "path": "src/ui-ux-pro-max/data/ui-reasoning.csv"
+    },
+    "landing.csv": {
+      "blob": "34858160aa2789c49dca274d48bb116d51dd3f0a",
+      "rows": 34,
+      "path": "src/ui-ux-pro-max/data/landing.csv"
+    }
+  },
+  "fields": {
+    "mode": {
+      "identities": 2,
+      "active": 2,
+      "status_counts": {
+        "active": 2
+      },
+      "unique_labels": 7,
+      "ambiguous": {}
+    },
+    "style": {
+      "identities": 89,
+      "active": 51,
+      "status_counts": {
+        "active": 51,
+        "deprecated": 9,
+        "supplemental": 29
+      },
+      "unique_labels": 309,
+      "ambiguous": {}
+    },
+    "category": {
+      "identities": 194,
+      "active": 194,
+      "status_counts": {
+        "active": 194
+      },
+      "unique_labels": 400,
+      "ambiguous": {}
+    },
+    "pattern": {
+      "identities": 34,
+      "active": 34,
+      "status_counts": {
+        "active": 34
+      },
+      "unique_labels": 180,
+      "ambiguous": {}
+    }
+  },
+  "legacy": {
+    "mode.light": {
+      "status": "mapped",
+      "targets": [
+        "mode.light"
+      ]
+    },
+    "mode.dark": {
+      "status": "mapped",
+      "targets": [
+        "mode.dark"
+      ]
+    },
+    "style.glass": {
+      "status": "mapped",
+      "targets": [
+        "style.upstream.glassmorphism"
+      ]
+    },
+    "style.minimal": {
+      "status": "mapped",
+      "targets": [
+        "style.upstream.minimalism-and-swiss-style"
+      ]
+    },
+    "style.swiss2": {
+      "status": "mapped",
+      "targets": [
+        "style.upstream.swiss-modernism-2-0"
+      ]
+    },
+    "style.oled": {
+      "status": "mapped",
+      "targets": [
+        "style.upstream.dark-mode-oled"
+      ]
+    },
+    "style.vibrant": {
+      "status": "mapped",
+      "targets": [
+        "style.upstream.vibrant-and-block-based"
+      ]
+    },
+    "category.medical": {
+      "status": "mapped",
+      "targets": [
+        "category.local.8bfa6519a0b02f0aff07"
+      ]
+    },
+    "category.rpa": {
+      "status": "mapped",
+      "targets": [
+        "category.local.0b852580f4b5257cbfe8"
+      ]
+    },
+    "category.files": {
+      "status": "mapped",
+      "targets": [
+        "category.local.96d9228d11c4c8835fda"
+      ]
+    },
+    "category.downloads": {
+      "status": "mapped",
+      "targets": [
+        "category.local.1879bda7f04fed84347a"
+      ]
+    },
+    "category.museum": {
+      "status": "mapped",
+      "targets": [
+        "category.local.0cd2755e2bffe7fe2ea9"
+      ]
+    },
+    "category.general": {
+      "status": "unmapped_or_ambiguous",
+      "targets": []
+    },
+    "category.finance": {
+      "status": "mapped",
+      "targets": [
+        "category.local.7f1dc8a54e70babf7940"
+      ]
+    },
+    "category.book": {
+      "status": "mapped",
+      "targets": [
+        "category.local.6c4221dea4e2be0a136d"
+      ]
+    },
+    "category.shop": {
+      "status": "mapped",
+      "targets": [
+        "category.local.b5f3227337446f504cd8"
+      ]
+    },
+    "pattern.hero": {
+      "status": "mapped",
+      "targets": [
+        "pattern.upstream.hero-features-cta"
+      ]
+    },
+    "pattern.scroll": {
+      "status": "mapped",
+      "targets": [
+        "pattern.upstream.scroll-triggered-storytelling"
+      ]
+    },
+    "pattern.enterprise": {
+      "status": "mapped",
+      "targets": [
+        "pattern.upstream.enterprise-gateway"
+      ]
+    },
+    "pattern.realtime": {
+      "status": "mapped",
+      "targets": [
+        "pattern.upstream.real-time-operations-landing"
+      ]
+    },
+    "pattern.funnel": {
+      "status": "mapped",
+      "targets": [
+        "pattern.upstream.funnel-3-step-conversion"
+      ]
+    },
+    "pattern.feature": {
+      "status": "mapped",
+      "targets": [
+        "pattern.upstream.feature-rich-showcase"
+      ]
+    },
+    "pattern.testimonials": {
+      "status": "mapped",
+      "targets": [
+        "pattern.upstream.hero-testimonials-cta"
+      ]
+    }
+  }
+}

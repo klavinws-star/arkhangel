@@ -1,0 +1,21 @@
+﻿test_ambiguous (__main__.RegistryTests.test_ambiguous) ... ok
+test_category_local (__main__.RegistryTests.test_category_local) ... ok
+test_conflict (__main__.RegistryTests.test_conflict) ... ok
+test_deterministic (__main__.RegistryTests.test_deterministic) ... ok
+test_forbidden (__main__.RegistryTests.test_forbidden) ... ok
+test_inactive (__main__.RegistryTests.test_inactive) ... ok
+test_legacy_mode (__main__.RegistryTests.test_legacy_mode) ... ok
+test_mismatch (__main__.RegistryTests.test_mismatch) ... ok
+test_missing (__main__.RegistryTests.test_missing) ... ok
+test_no_auto (__main__.RegistryTests.test_no_auto) ... ok
+test_official_style (__main__.RegistryTests.test_official_style) ... ok
+test_pattern_official (__main__.RegistryTests.test_pattern_official) ... ok
+test_source_rows (__main__.RegistryTests.test_source_rows) ... ok
+test_unknown (__main__.RegistryTests.test_unknown) ... ok
+test_unknown_requirement (__main__.RegistryTests.test_unknown_requirement) ... ok
+test_version (__main__.RegistryTests.test_version) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 16 tests in 0.721s
+System.Management.Automation.RemoteException
+OK

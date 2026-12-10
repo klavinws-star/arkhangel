@@ -1,0 +1,89 @@
+{
+  "scope": "HTTP status and exact bytes; not browser interaction",
+  "checks": [
+    {
+      "name": "historical route and bytes demo/index.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes atlas/catalog.json",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle02/atelier/index.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle02/atelier/agenda.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle02/gallery.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle03/workspace/index.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle03/gallery.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle04/exhibit/index.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle04/gallery.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle05/editor/index.html",
+      "pass": true
+    },
+    {
+      "name": "historical route and bytes cycle05/gallery.html",
+      "pass": true
+    },
+    {
+      "name": "new route exact bytes cycle06/map/index.html",
+      "pass": true
+    },
+    {
+      "name": "new route exact bytes cycle06/map/model.js",
+      "pass": true
+    },
+    {
+      "name": "new route exact bytes cycle06/map/app.js",
+      "pass": true
+    },
+    {
+      "name": "new route exact bytes cycle06/map/style.css",
+      "pass": true
+    },
+    {
+      "name": "new route exact bytes cycle06/gallery.html",
+      "pass": true
+    },
+    {
+      "name": "new route exact bytes cycle06/evidence/before-map.svg",
+      "pass": true
+    },
+    {
+      "name": "new route exact bytes cycle06/evidence/after-map.svg",
+      "pass": true
+    },
+    {
+      "name": "atlas new and previous link",
+      "pass": true
+    },
+    {
+      "name": "unknown route denied",
+      "pass": true
+    },
+    {
+      "name": "POST denied",
+      "pass": true
+    }
+  ]
+}

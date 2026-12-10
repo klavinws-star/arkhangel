@@ -15,3 +15,5 @@ Cycle 003: see ../../cycle03/SOURCE_AUDIT.md and LESSONS.md; workspace-contracts
 Cycle 004: see ../../cycle04/SOURCE_AUDIT.md, LESSONS.md, HANDOFF.md and art-direction.md.
 
 Cycle 005: see ../../cycle05/SOURCE_AUDIT.md, LESSONS.md, HANDOFF.md; document-contracts.md and transfer-contract.md. Host package candidate verified separately, no activation.
+
+Cycle 006: spatial-contracts.md and canonical-registry.json; see ../../cycle06/SOURCE_AUDIT.md and LESSONS.md. Original SVG reviewed statically, browser blocked; no independent transfer.

@@ -1,0 +1,68 @@
+{
+  "method": "Actual source SVG serialized from write-only DOM capture, rendered via CairoSVG on Linux; not browser UI.",
+  "dimensions": [
+    1000,
+    500
+  ],
+  "source_before": {
+    "app.js": "da77cc0c742929b5e3c16128e3b4bf9866fb0d88a559c2066112597e1b0aff51",
+    "index.html": "a62f71ab73fe87f95e049b9766e9f37bdb00d19e19ed2af2815af89b8cbfbdff",
+    "model.js": "12f46cc879f57b499480087bb9d5bd8d2b84cd64f4a301648214573345b778f4",
+    "style.css": "23f112f699780743fc73b7fe2a6c5bd1272a04b89900a5c8a73306469cb7612e"
+  },
+  "source_after": {
+    "app.js": "bcbb4456e7e8813156cb74f9fb36f3befdbeba36ceb81499b38b3687a964a6aa",
+    "index.html": "d063261366f0a6e3c50a30e6c5c0b9490d786f63c7c4a98df802bdd168fb027b",
+    "model.js": "12f46cc879f57b499480087bb9d5bd8d2b84cd64f4a301648214573345b778f4",
+    "style.css": "5a614227a5bf31d56eda21bda554384b32b3696c320f0d8f81025269c5556250"
+  },
+  "svg_sha256": {
+    "before-map.svg": "5500b4112733bf7e077779734244dda4f5c9b54180f29a9edc2908d0a93e0740",
+    "after-map.svg": "9fa820aaa6008ac737b3d6a5d85c52bc5dd6be76c0cda0c2ba0942b39bb581b2"
+  },
+  "png_sha256": {
+    "before-map.png": "c961d36444a93bfded4cbee84923be10141f67ea113fab17d208adb05364f553",
+    "after-map.png": "baaadb5eab3f634b569ed2cfee6f624a4f8720514773d55bd26a6bd28c78e5ea"
+  },
+  "png_location": "Chat attachment; repository includes exact SVG source and hashes, not PNG bytes.",
+  "observations": [
+    "halo obscured foreground in CairoSVG",
+    "F station label clipped by land mask",
+    "corrected via two text layers and moved label layer; all six names visible",
+    "three tonal bands improve relief separation"
+  ],
+  "review": "self-reviewed; no independent quality score",
+  "contrast": [
+    [
+      "#203d34",
+      "#f8f3e5",
+      10.65
+    ],
+    [
+      "#456359",
+      "#f8f3e5",
+      5.95
+    ],
+    [
+      "#fff8e7",
+      "#203d34",
+      11.15
+    ],
+    [
+      "#fff8e7",
+      "#a43d22",
+      6.07
+    ],
+    [
+      "#456359",
+      "#e4e9d9",
+      5.33
+    ],
+    [
+      "#203d34",
+      "#f3edcf",
+      10.02
+    ]
+  ],
+  "contrast_scope": "calculated color pairs, not rendered WCAG certification"
+}

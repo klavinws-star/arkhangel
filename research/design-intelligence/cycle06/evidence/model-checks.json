@@ -1,0 +1,72 @@
+{
+  "checks": [
+    {
+      "name": "valid seed",
+      "pass": true
+    },
+    {
+      "name": "default route 8.6",
+      "pass": true
+    },
+    {
+      "name": "indirect path A-F",
+      "pass": true
+    },
+    {
+      "name": "unreachable",
+      "pass": true
+    },
+    {
+      "name": "empty path",
+      "pass": true
+    },
+    {
+      "name": "single stop",
+      "pass": true
+    },
+    {
+      "name": "unknown endpoints",
+      "pass": true
+    },
+    {
+      "name": "duplicate",
+      "pass": true
+    },
+    {
+      "name": "unknown station",
+      "pass": true
+    },
+    {
+      "name": "version",
+      "pass": true
+    },
+    {
+      "name": "extra field",
+      "pass": true
+    },
+    {
+      "name": "bad contours type",
+      "pass": true
+    },
+    {
+      "name": "malformed JSON",
+      "pass": true
+    },
+    {
+      "name": "oversize JSON",
+      "pass": true
+    },
+    {
+      "name": "roundtrip and copy independence",
+      "pass": true
+    },
+    {
+      "name": "all pairs against independent Floyd-Warshall",
+      "pass": true
+    },
+    {
+      "name": "order changes cost",
+      "pass": true
+    }
+  ]
+}

@@ -24,3 +24,6 @@ Sloy: 37+15 final browser checks, 3 original SVG artworks, two structures. Expli
 Verstack: 37+22 final checks. 12 canonical gate tests, 8 real probes; 193 prior product checks in isolated archive. Candidate host verification, not approval. See cycle05 docs/evidence.
 
 Integration overlay regressions 193/193; host fixture 9/9 with 19 members; prior manifest incompatible, schema corrected. No independent execution or promotion.
+
+## Cycle 006
+Meridian: 17/17 model tests, 36 ordered pairs versus Floyd-Warshall; static SVG review and revisions with exact hashes. 16/16 canonical registry tests, 8 real repeated probes, 21/21 HTTP/byte regression, 10/10 host fixture. Browser qualification blocked (Windows 1753.61 MiB, Linux administrator policy); no independent model or Paint trial. See cycle06 docs/evidence.

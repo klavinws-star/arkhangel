@@ -1,0 +1,246 @@
+[
+  {
+    "query": "no glassmorphism minimal dashboard",
+    "requirements": {
+      "style": {
+        "deny": [
+          "glassmorphism"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Glassmorphism",
+      "style_id": "glassmorphism",
+      "category": "Smart Home/IoT Dashboard",
+      "pattern": "Real-Time / Operations Landing"
+    },
+    "result": {
+      "status": "blocked",
+      "violations": [
+        "style"
+      ],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "style": "style.upstream.glassmorphism"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "financial analytics dashboard no dark mode",
+    "requirements": {
+      "mode": {
+        "deny": [
+          "dark"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "dark",
+      "style": "Dark Mode (OLED)",
+      "style_id": "dark-mode-oled",
+      "category": "Financial Dashboard",
+      "pattern": "Enterprise Gateway"
+    },
+    "result": {
+      "status": "blocked",
+      "violations": [
+        "mode"
+      ],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "mode": "mode.dark"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "museum exhibition catalog light mode",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Museum/Gallery"
+        ]
+      },
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "style_id": "minimalism-and-swiss-style",
+      "category": "Museum/Gallery",
+      "pattern": "Scroll-Triggered Storytelling"
+    },
+    "result": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "category": "category.local.0cd2755e2bffe7fe2ea9",
+        "mode": "mode.light"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "digital file manager dashboard",
+    "requirements": {
+      "category": {
+        "allow": [
+          "File Manager & Transfer"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Flat Design",
+      "style_id": "flat-design",
+      "category": "File Manager & Transfer",
+      "pattern": "Product Demo + Features"
+    },
+    "result": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "category": "category.local.96d9228d11c4c8835fda"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "medical appointment calendar no dark mode",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Medical Clinic"
+        ]
+      },
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Soft UI Evolution",
+      "style_id": "soft-ui-evolution",
+      "category": "Booking & Appointment App",
+      "pattern": "Funnel (3-Step Conversion)"
+    },
+    "result": {
+      "status": "blocked",
+      "violations": [
+        "category"
+      ],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "category": "category.local.489342222a5bcbb5aa7c",
+        "mode": "mode.light"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "book reading tracker",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Book & Reading Tracker"
+        ]
+      },
+      "pattern": {
+        "deny": [
+          "Hero + Testimonials + CTA"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Swiss Modernism 2.0",
+      "style_id": "swiss-modernism-2-0",
+      "category": "Book & Reading Tracker",
+      "pattern": "Hero + Testimonials + CTA"
+    },
+    "result": {
+      "status": "blocked",
+      "violations": [
+        "pattern"
+      ],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "category": "category.local.6c4221dea4e2be0a136d",
+        "pattern": "pattern.upstream.hero-testimonials-cta"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "unknown crystalline whisper logistics",
+    "requirements": {
+      "category": {
+        "allow": [
+          "File Manager & Transfer"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "style_id": "minimalism-and-swiss-style",
+      "category": "Logistics/Delivery",
+      "pattern": "Real-Time / Operations Landing"
+    },
+    "result": {
+      "status": "blocked",
+      "violations": [
+        "category"
+      ],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "category": "category.local.83b007911a57e93a2df8"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "furniture ecommerce light mode",
+    "requirements": {
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Vibrant & Block-based",
+      "style_id": "vibrant-and-block-based",
+      "category": "E-commerce",
+      "pattern": "Feature-Rich Showcase"
+    },
+    "result": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "unresolved": {},
+      "resolved": {
+        "mode": "mode.light"
+      },
+      "automatic_approval": false
+    }
+  }
+]

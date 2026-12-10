@@ -1,0 +1,25 @@
+{
+  "platform": "linux",
+  "browser": "144.0.7559.96",
+  "attempt": "Chromium via existing Playwright, loopback HTTP",
+  "outcome": "blocked_before_render",
+  "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:35307/map/index.html",
+  "source_sha256": {
+    "model.js": "12f46cc879f57b499480087bb9d5bd8d2b84cd64f4a301648214573345b778f4",
+    "index.html": "a62f71ab73fe87f95e049b9766e9f37bdb00d19e19ed2af2815af89b8cbfbdff",
+    "style.css": "23f112f699780743fc73b7fe2a6c5bd1272a04b89900a5c8a73306469cb7612e",
+    "app.js": "da77cc0c742929b5e3c16128e3b4bf9866fb0d88a559c2066112597e1b0aff51"
+  },
+  "browser_checks_completed": 0,
+  "windows_preflight_mib": [
+    1104.96,
+    2208.78,
+    2067.22,
+    1132.7,
+    1540.36,
+    1697.41,
+    1678.98
+  ],
+  "windows_launch": false,
+  "reason": "Engineering lab browser threshold 3072 MiB respected as conservative local decision; no policy bypass, no process termination."
+}
