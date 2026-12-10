@@ -1,0 +1,43 @@
+{
+  "cycle": "003",
+  "source": {
+    "id": "A1",
+    "sha256": "2f00e73cf2fc7f626a5295d02a4de6627bb208a80b64a2ecb30aaa01ba2f6970",
+    "generation_id": "f2908aaf-6db4-4b93-981c-4a5ee4e656fe"
+  },
+  "output": {
+    "id": "E1",
+    "sha256": "e2bfa2302b7e46c561fb12c832e318dccdb710661561a69228e11593913af585",
+    "generation_id": "b786f6f5-f2ca-4f5e-af18-30628c953b8f",
+    "size": [
+      1672,
+      941
+    ],
+    "parent_gen_id": null,
+    "edit_op": null,
+    "enginePrompt": null,
+    "seed": null
+  },
+  "roi": [
+    190,
+    555,
+    510,
+    875
+  ],
+  "outside": {
+    "pixels": 1470952,
+    "changed": 1470905,
+    "fraction": 0.9999680479036706,
+    "mae": 44.567612448718016
+  },
+  "inside": {
+    "pixels": 102400,
+    "changed": 102400,
+    "mae": 32.722112630208336
+  },
+  "localPreservation": false,
+  "sourceRoutingVerified": false,
+  "pythonTests": "6/6 session only",
+  "windowsTests": "blocked by execution policy",
+  "binaryLocation": "session only"
+}

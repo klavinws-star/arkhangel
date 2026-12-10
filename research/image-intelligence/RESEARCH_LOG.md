@@ -21,3 +21,7 @@ Pre-register A (plain brief), B (same brief + spatially limited detail instructi
 
 ## Cycle 002
 See cycle002/RESULTS.md: 6 subject matches, 5 ratio matches, 18 native crops; no causal claim. Selected upstream code and license audit; candidate 0.1.0-pre.2.
+
+
+## Cycle 003
+E1 local preservation failed; RGB diagnostic 6/6 session tests, real output verified. Windows policy blocked PS test; six upstream license pins verified. See cycle003/RESULTS.md. Candidate 0.1.0-pre.3.

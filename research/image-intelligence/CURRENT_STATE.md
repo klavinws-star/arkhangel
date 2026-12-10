@@ -1,5 +1,4 @@
-# Cycle 002 checkpoint
-Version 0.1.0-pre.2 research candidate; not approved or activated. Prior commit d219651ab2f19235e875363fd5174273df8b5c03.
-Cycle 001 original archive verified CRC + all three SHA-256 in session. Windows import not achieved.
-Cycle 002 preregistered A/B, six actual images, 6/6 river subject matches, 5/6 requested aspect ratio, 18 native crops. Strict gate incomplete; scene composition differs, engine prompt and seed unknown, no blind review, no causal quality claim. Read cycle002/PROTOCOL.md, RESULTS.md, registry.json, UPSTREAM_AUDIT.md, REFERENCE_INDEX.md.
-Six upstream code samples reviewed (not full audit); no third-party execution or model install. GPU 4 GiB, RAM 15.93 GiB. Continue with controlled preservation test and explicit fixed invariants before cross-domain transfer. Binary evidence in session archive, not on Windows.
+# Cycle 003 checkpoint
+0.1.0-pre.3 research candidate, not approved/activated. Previous HEAD aa4005d761082f54632b5d18581e87bb657281cb.
+Both historical evidence archives CRC and nine originals verified in session; Windows binary import not established. Cycle003 E1 local edit attempt failed: same dimensions, parent null, scene geometry/objects changed, 1470905/1470952 outside RGB pixels changed. See cycle003/PROTOCOL.md, RESULTS.md, registry.json, UPSTREAM_PINS.md.
+Original RGB analyzer 6/6 tests in session and real A1/E1 check; Windows PS execution blocked, Python aliases only; no policy bypass, install or weights. Six repo HEAD and license file blobs verified; no full dependency/weights audit. No successful local preservation or cross-domain trial; no quality improvement claim. Continue with verified source binding or a clearly separate deterministic preservation fixture. Keep exact RGB and semantic gates distinct.

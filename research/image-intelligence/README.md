@@ -1,4 +1,3 @@
 # ARKHANGEL Image Intelligence
-Cycle 001 — research candidate 0.1.0-pre.1, 2026-12-10. No production activation.
-Цель: создавать визуальный результат, соответствующий задаче, а не навязывать всем изображениям один стиль. Первичная специализация — естественность генераций ChatGPT.
-Три реальных генерации, только одна соответствует заданному сюжету. Контролируемых сравнений нет; улучшение не доказано. См. CURRENT_STATE.md, RESEARCH_LOG.md, SOURCES.md, CONTINUE.md, image-intelligence/SKILL.md. Оригиналы и 9 точных кропов сохранены в отдельном архиве сеанса; локально в Windows пока только текстовый реестр. Не переносить чужие работы или приватные данные в публичный GitHub.
+Cycle 003 — research candidate 0.1.0-pre.3, not activated.
+See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md, cycle003/RESULTS.md and image-intelligence/SKILL.md. Three cumulative cycles, ten generated images, local edit E1 failed preservation. Original RGB diagnostic tested in session; Windows execution and binary import unqualified. No proven artistic improvement. Research only.
