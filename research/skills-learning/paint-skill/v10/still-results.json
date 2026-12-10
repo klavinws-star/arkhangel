@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 34,
+  "checks": [],
+  "memory": [
+    4610,
+    4033,
+    3492
+  ],
+  "review": "Viewed real still-before.png: vase volume reads, but vertical tonal strips are hard and too regular; pear has a flat yellow interior, fabric is angular; contact shadows are dark and cast-shadow tips too sharp. Add closely spaced continuous airbrush paths at selected interior transitions, small specular accents on ceramic, warm lower pear bounce, a few restrained fabric threads. Keep outer silhouette intact.",
+  "saved": {
+    "filename": "still-export.png",
+    "bytes": 10450,
+    "sha256": "64a7ca163ac2e766f83af3b30b836c62131a040902638d83f83d07da69126350",
+    "width": 640,
+    "height": 440,
+    "exactCanvasEncoding": false
+  },
+  "ms": 90857
+}

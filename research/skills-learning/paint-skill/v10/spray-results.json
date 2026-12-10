@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "samples": [
+    {
+      "size": 0,
+      "rep": 0,
+      "mode": "hold",
+      "n": 56,
+      "outside": 0,
+      "bounds": [
+        9,
+        9
+      ]
+    },
+    {
+      "size": 0,
+      "rep": 1,
+      "mode": "hold",
+      "n": 60,
+      "outside": 0,
+      "bounds": [
+        9,
+        9
+      ]
+    },
+    {
+      "size": 0,
+      "rep": 0,
+      "mode": "line",
+      "n": 351,
+      "outside": 0,
+      "bounds": [
+        58,
+        9
+      ]
+    },
+    {
+      "size": 0,
+      "rep": 1,
+      "mode": "line",
+      "n": 350,
+      "outside": 0,
+      "bounds": [
+        58,
+        9
+      ]
+    },
+    {
+      "size": 1,
+      "rep": 0,
+      "mode": "hold",
+      "n": 168,
+      "outside": 0,
+      "bounds": [
+        15,
+        15
+      ]
+    },
+    {
+      "size": 1,
+      "rep": 1,
+      "mode": "hold",
+      "n": 166,
+      "outside": 0,
+      "bounds": [
+        15,
+        15
+      ]
+    },
+    {
+      "size": 1,
+      "rep": 0,
+      "mode": "line",
+      "n": 561,
+      "outside": 0,
+      "bounds": [
+        65,
+        15
+      ]
+    },
+    {
+      "size": 1,
+      "rep": 1,
+      "mode": "line",
+      "n": 538,
+      "outside": 0,
+      "bounds": [
+        64,
+        15
+      ]
+    },
+    {
+      "size": 2,
+      "rep": 0,
+      "mode": "hold",
+      "n": 301,
+      "outside": 98,
+      "bounds": [
+        23,
+        23
+      ]
+    },
+    {
+      "size": 2,
+      "rep": 1,
+      "mode": "hold",
+      "n": 306,
+      "outside": 94,
+      "bounds": [
+        23,
+        23
+      ]
+    },
+    {
+      "size": 2,
+      "rep": 0,
+      "mode": "line",
+      "n": 669,
+      "outside": 105,
+      "bounds": [
+        72,
+        23
+      ]
+    },
+    {
+      "size": 2,
+      "rep": 1,
+      "mode": "line",
+      "n": 655,
+      "outside": 109,
+      "bounds": [
+        70,
+        23
+      ]
+    }
+  ],
+  "memory": [],
+  "saved": {
+    "filename": "spray-grid-export.png",
+    "bytes": 1469,
+    "sha256": "80a25a26717372e2d5ebb5012406e089b4fe54a5b8390626f8ea2905214a4489",
+    "width": 600,
+    "height": 360,
+    "exactCanvasEncoding": false
+  }
+}

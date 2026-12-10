@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "groups": 43,
+  "memory": [
+    4722,
+    3987,
+    4188
+  ],
+  "review": "Actual baseline shows readable profile but uniform cream zigzags, geometric eye and flat forehead. Add selective short directional breaks in the fur, close-value forehead shape, eye/nose highlights and local lower neck texture. Preserve broad masses.",
+  "saved": {
+    "filename": "fox-export.png",
+    "bytes": 5744,
+    "sha256": "155d9c10437b833f713002eee51a4eef70c7f268c5a3911857ce901737437ff7",
+    "width": 480,
+    "height": 400,
+    "exactCanvasEncoding": false
+  },
+  "ms": 64738
+}

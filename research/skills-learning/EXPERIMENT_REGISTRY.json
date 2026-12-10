@@ -1,5 +1,5 @@
 {
-    "cycle":  9,
+    "cycle":  11,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -292,6 +292,47 @@
                             "pixels":  268800,
                             "different":  0,
                             "artifact":  "paint-skill/v09/house-export.png"
+                        },
+                        {
+                            "id":  "E34",
+                            "status":  "pass",
+                            "samples":  12,
+                            "diameters":  [
+                                              9,
+                                              15,
+                                              23
+                                          ],
+                            "artifact":  "paint-skill/v10/spray-results.json"
+                        },
+                        {
+                            "id":  "E35a",
+                            "status":  "invalid-path",
+                            "groups":  6,
+                            "artifact":  "paint-skill/v10/still-first-fail.json"
+                        },
+                        {
+                            "id":  "E35b",
+                            "status":  "pass",
+                            "groups":  34,
+                            "corrections":  11,
+                            "pixels":  281600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v10/still-export.png"
+                        },
+                        {
+                            "id":  "E36",
+                            "status":  "export-intrinsic-pass-screen-fail",
+                            "groups":  43,
+                            "corrections":  22,
+                            "pixels":  192000,
+                            "intrinsicDifferent":  0,
+                            "screenDifferent":  71,
+                            "artifact":  "paint-skill/v11/fox-export.png"
+                        },
+                        {
+                            "id":  "E37",
+                            "status":  "candidate-not-independently-tested",
+                            "artifact":  "paint-skill/v11/ART_PRACTICE_PROFILE.md"
                         }
                     ],
     "release":  "experimental",

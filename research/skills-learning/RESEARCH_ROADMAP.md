@@ -25,3 +25,6 @@ Bird with visual correction and finished control house. Next focus soft/hard edg
 
 ## Cycle 09
 Native brush and airbrush studied, two original works finished after visual review. Next focus believable volume and controlled stippling without overspray.
+
+## Cycles 10–11
+Controlled spray measurement, finished ceramic still life, fox portrait and candidate compact art practice profile. Next: first human head construction, stronger tonal unity and controlled texture, independent evaluation if possible.
