@@ -1,0 +1,23 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),{spawnSync}=require('node:child_process'),{pathToFileURL}=require('node:url'),{createHash}=require('node:crypto'),assert=require('node:assert/strict'),{gradeTransition,parseRun}=require('../app-builder/scripts/repair-gate.cjs');
+const reporter=path.resolve(__dirname,'../app-builder/scripts/test-events-reporter.cjs'),fixture=path.join(__dirname,'../cycle08/test-transition-fixture.cjs');
+const contract={failToPass:['duplicate items removed'],passToPass:['preserve first occurrence order']},names=[...contract.failToPass,...contract.passToPass],passed=[];
+const check=(n,v)=>{assert.ok(v,n);passed.push(n);console.log('PASS '+n)};
+function actual(variant){const env={...process.env,ARK_FIXTURE_VARIANT:variant};delete env.NODE_OPTIONS;const r=spawnSync(process.execPath,['--test','--test-concurrency=1','--test-reporter',pathToFileURL(reporter).href,fixture],{env,encoding:'utf8',timeout:15000,maxBuffer:1048576,windowsHide:true});return {stdout:r.stdout||'',exitCode:r.status,signal:r.signal,error:r.error?.message??null}}
+const baseline=actual('baseline'),candidate=actual('candidate'),regression=actual('regression'),skipped=actual('skipped');
+const good=gradeTransition(baseline,candidate,contract);
+check('actual baseline fails target and preserves prior behavior',good.before.exitCode===1&&good.before.statuses[names[0]]==='failed'&&good.before.statuses[names[1]]==='passed');
+check('actual candidate resolves F2P and P2P',good.resolved&&good.after.exitCode===0);
+const bad=gradeTransition(baseline,regression,contract);check('real regression blocks resolution',!bad.resolved&&bad.passToPass.failure.includes(names[1]));
+const skip=gradeTransition(baseline,skipped,contract);check('actual skipped target not a repair',!skip.resolved&&skip.after.statuses[names[0]]==='skipped');
+check('passing baseline is not red-green evidence',!gradeTransition(candidate,candidate,contract).resolved);
+assert.throws(()=>parseRun({...candidate,stdout:''},names),/Invalid|Missing/);check('empty output is not success',true);
+assert.throws(()=>parseRun({...candidate,exitCode:1},names),/inconsistent/);check('nonzero exit contradicting pass rejected',true);
+assert.throws(()=>parseRun({...candidate,signal:'SIGTERM'},names),/Unverified/);check('signal blocks result',true);
+assert.throws(()=>parseRun({...candidate,error:'timeout'},names),/Unverified/);check('timeout blocks result',true);
+const rows=candidate.stdout.trim().split(/\r?\n/);const forged=[rows[0],rows[0],...rows.slice(2)].join('\n');
+assert.throws(()=>parseRun({...candidate,stdout:forged},names),/duplicate/);check('duplicate test identity rejected',true);
+assert.throws(()=>parseRun({...candidate,stdout:rows.slice(0,-1).join('\n')},names),/Missing/);check('missing final summary rejected',true);
+assert.throws(()=>gradeTransition(baseline,candidate,{failToPass:[],passToPass:names}),/Both/);check('empty repair category cannot mean full repair',true);
+const hash=f=>createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+fs.writeFileSync(path.join(__dirname,'evidence','repair-gate-regression.json'),JSON.stringify({passed,fixtureSha256:hash(fixture),reporterSha256:hash(reporter),runs:{baseline,candidate,regression,skipped},good,bad,skip,note:'Actual Node runner stdout/exit, same reviewed fixture assertions except explicit skip negative control; not model benchmark.'},null,2)+'\n');console.log('REPAIR GATE '+passed.length);

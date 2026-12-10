@@ -5,7 +5,7 @@
 const fs=require('node:fs'),path=require('node:path'),{spawnSync}=require('node:child_process'),{createHash}=require('node:crypto'),{DatabaseSync}=require('node:sqlite'),{sortPaths}=require('./repomix-adapter.cjs');
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
-const validPath=p=>typeof p==='string'&&p.length<=240&&p.split('/').every(x=>/^[A-Za-z0-9._-]+$/.test(x)&&x!=='.'&&x!=='..'&&!x.endsWith('.')&&!/^(?:\.git|\.env(?:\..*)?|credentials.*|secrets.*|id_rsa.*|id_ed25519.*|node_modules|\.ssh|\.aws|CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/i.test(x))&&/\.(?:[cm]?js|tsx?|py|go|rs|cs|xaml|html|css|md|sql|toml)$/i.test(p);
+const validPath=p=>typeof p==='string'&&p.length<=240&&p.split('/').every(x=>/^[A-Za-z0-9._-]+$/.test(x)&&x!=='.'&&x!=='..'&&!x.endsWith('.')&&!/^(?:\.git|\.env(?:\..*)?|credentials.*|secrets.*|id_rsa.*|id_ed25519.*|node_modules|\.ssh|\.aws|CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/i.test(x)&&!/^(?:CON|PRN|AUX|NUL|COM[0-9]|LPT[0-9])(?:\.|$)/i.test(x))&&/\.(?:[cm]?js|tsx?|py|go|rs|cs|xaml|html|css|md|sql|toml)$/i.test(p);
 function readGit(repo,args,maxBuffer=2*1024*1024){
  const env={...process.env,GIT_NO_REPLACE_OBJECTS:'1',GIT_OPTIONAL_LOCKS:'0',GIT_NO_LAZY_FETCH:'1',GIT_TERMINAL_PROMPT:'0'};
  // Ignore inherited repository redirection. The caller must own/approve repo and Git executable.

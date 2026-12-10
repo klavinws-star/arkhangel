@@ -1,0 +1,225 @@
+{
+  "passed": [
+    "actual baseline fails target and preserves prior behavior",
+    "actual candidate resolves F2P and P2P",
+    "real regression blocks resolution",
+    "actual skipped target not a repair",
+    "passing baseline is not red-green evidence",
+    "empty output is not success",
+    "nonzero exit contradicting pass rejected",
+    "signal blocks result",
+    "timeout blocks result",
+    "duplicate test identity rejected",
+    "missing final summary rejected",
+    "empty repair category cannot mean full repair"
+  ],
+  "fixtureSha256": "4e5c0b0f09fcbb2161b5afac1e305a5ea05d3c536d15583dd35ed80dee8f9dc6",
+  "reporterSha256": "287caf039baf9a7f8ba5e290a10c7766f09a071554d8e83d8cfda52eb18fe689",
+  "runs": {
+    "baseline": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"failed\",\"failureType\":\"testCodeFailure\",\"errorCode\":\"ERR_ASSERTION\"}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null,\"errorCode\":null}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":\"<lab>\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":null}\n",
+      "exitCode": 1,
+      "signal": null,
+      "error": null
+    },
+    "candidate": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null,\"errorCode\":null}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null,\"errorCode\":null}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":2,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":\"<lab>\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":2,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":null}\n",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    "regression": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null,\"errorCode\":null}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"failed\",\"failureType\":\"testCodeFailure\",\"errorCode\":\"ERR_ASSERTION\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":\"<lab>\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":null}\n",
+      "exitCode": 1,
+      "signal": null,
+      "error": null
+    },
+    "skipped": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"skipped\",\"failureType\":null,\"errorCode\":null}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null,\"errorCode\":null}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":1,\"cancelled\":0,\"skipped\":1,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":\"<lab>\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":1,\"cancelled\":0,\"skipped\":1,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":null}\n",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    }
+  },
+  "good": {
+    "resolved": true,
+    "failToPass": {
+      "success": [
+        "duplicate items removed"
+      ],
+      "failure": []
+    },
+    "passToPass": {
+      "success": [
+        "preserve first occurrence order"
+      ],
+      "failure": []
+    },
+    "before": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "failed",
+        "preserve first occurrence order": "passed"
+      },
+      "errorCodes": {
+        "duplicate items removed": "ERR_ASSERTION",
+        "preserve first occurrence order": null
+      },
+      "stdoutSha256": "ededda3aa2cd3fe90be7c77e1d0e7c77ef56a8187aab957b552b85001a2f1611",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "after": {
+      "exitCode": 0,
+      "statuses": {
+        "duplicate items removed": "passed",
+        "preserve first occurrence order": "passed"
+      },
+      "errorCodes": {
+        "duplicate items removed": null,
+        "preserve first occurrence order": null
+      },
+      "stdoutSha256": "15dc3ad910170b02e760156a749a88e1b203dfaa0119fee783a9dba6c4027813",
+      "counts": {
+        "tests": 2,
+        "failed": 0,
+        "passed": 2,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "notice": "Trusted reviewed test fixture only; not a sandbox or approval. No proof against malicious runner/test tampering."
+  },
+  "bad": {
+    "resolved": false,
+    "failToPass": {
+      "success": [
+        "duplicate items removed"
+      ],
+      "failure": []
+    },
+    "passToPass": {
+      "success": [],
+      "failure": [
+        "preserve first occurrence order"
+      ]
+    },
+    "before": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "failed",
+        "preserve first occurrence order": "passed"
+      },
+      "errorCodes": {
+        "duplicate items removed": "ERR_ASSERTION",
+        "preserve first occurrence order": null
+      },
+      "stdoutSha256": "ededda3aa2cd3fe90be7c77e1d0e7c77ef56a8187aab957b552b85001a2f1611",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "after": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "passed",
+        "preserve first occurrence order": "failed"
+      },
+      "errorCodes": {
+        "duplicate items removed": null,
+        "preserve first occurrence order": "ERR_ASSERTION"
+      },
+      "stdoutSha256": "7e37b58ed332b6b617697345c8fb15e465a7ae6c6048bda86e5a9f77e0769def",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "notice": "Trusted reviewed test fixture only; not a sandbox or approval. No proof against malicious runner/test tampering."
+  },
+  "skip": {
+    "resolved": false,
+    "failToPass": {
+      "success": [],
+      "failure": [
+        "duplicate items removed"
+      ]
+    },
+    "passToPass": {
+      "success": [
+        "preserve first occurrence order"
+      ],
+      "failure": []
+    },
+    "before": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "failed",
+        "preserve first occurrence order": "passed"
+      },
+      "errorCodes": {
+        "duplicate items removed": "ERR_ASSERTION",
+        "preserve first occurrence order": null
+      },
+      "stdoutSha256": "ededda3aa2cd3fe90be7c77e1d0e7c77ef56a8187aab957b552b85001a2f1611",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "after": {
+      "exitCode": 0,
+      "statuses": {
+        "duplicate items removed": "skipped",
+        "preserve first occurrence order": "passed"
+      },
+      "errorCodes": {
+        "duplicate items removed": null,
+        "preserve first occurrence order": null
+      },
+      "stdoutSha256": "f373f45a5eb2d58ca8f8e174564d8c87e01c75ac9324ee07dbaa2b04038d5988",
+      "counts": {
+        "tests": 2,
+        "failed": 0,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 1,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "notice": "Trusted reviewed test fixture only; not a sandbox or approval. No proof against malicious runner/test tampering."
+  },
+  "note": "Actual Node runner stdout/exit, same reviewed fixture assertions except explicit skip negative control; not model benchmark."
+}

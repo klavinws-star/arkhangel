@@ -1,0 +1,48 @@
+{
+  "repo": "klavinws-star/arkhangel",
+  "ref": "936b0dc423ca297c7bd6042fc8509497fe5443fc",
+  "files": [
+    {
+      "name": "skill-bundle.cjs",
+      "path": "research/task-coordinator/skill-bundle.cjs",
+      "blob": "e8e4ee8c7a39913bdc3ab74bfff99d9d02bc521c",
+      "size": 3438
+    },
+    {
+      "name": "skill-review.cjs",
+      "path": "research/task-coordinator/skill-review.cjs",
+      "blob": "af1686d8518976d6f7422e6acff2627448f403da",
+      "size": 1614
+    },
+    {
+      "name": "learning-registry.cjs",
+      "path": "research/task-coordinator/learning-registry.cjs",
+      "blob": "a7ea777daad073fee80638f8d5872bbb97a42587",
+      "size": 3932
+    },
+    {
+      "name": "owner-lease.cjs",
+      "path": "research/task-coordinator/owner-lease.cjs",
+      "blob": "3972adafeff8c0965e9a44a4c7e1ae2a07f6b1af",
+      "size": 1459
+    },
+    {
+      "name": "dispatch-contract.cjs",
+      "path": "research/task-coordinator/dispatch-contract.cjs",
+      "blob": "c7380cfedaa91db2d4fda3e5f38d30dfc43789a4",
+      "size": 6542
+    },
+    {
+      "name": "resource-keys.cjs",
+      "path": "research/task-coordinator/resource-keys.cjs",
+      "blob": "0d9b3824fcf081390ed27bea5c4c12da7d32c70c",
+      "size": 816
+    },
+    {
+      "name": "app-review-runner.cjs",
+      "path": "research/task-coordinator/app-review-runner.cjs",
+      "blob": "4ccafe682511fc73529f8b09e296ec90907c57c6",
+      "size": 5816
+    }
+  ]
+}

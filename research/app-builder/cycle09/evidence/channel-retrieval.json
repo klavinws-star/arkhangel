@@ -1,0 +1,151 @@
+{
+  "results": [
+    {
+      "id": "sortdesk-prior",
+      "lexical": 1,
+      "found": 2,
+      "total": 2,
+      "bytes": 11894,
+      "candidates": [
+        {
+          "path": "research/app-builder/apps/sortdesk/engine.cjs",
+          "first": 1,
+          "last": 36,
+          "sha256": "7c9757a59beede2bdb9e17edfb8f9a7743f4dd492ded2cd630a94c1c012f8090"
+        },
+        {
+          "path": "research/app-builder/apps/sortdesk/crash-test.cjs",
+          "first": 1,
+          "last": 19,
+          "sha256": "e6acc3f39078c0a3b0fc1e47468723e2bf0a201bff19ef17632088f5b173f53a"
+        }
+      ],
+      "reason": "two channels",
+      "hits": [
+        {
+          "file": "sortdesk/engine.cjs",
+          "line": 32,
+          "found": true
+        },
+        {
+          "file": "sortdesk/crash-test.cjs",
+          "line": 10,
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "orderline-import",
+      "lexical": 2,
+      "found": 2,
+      "total": 4,
+      "bytes": 9945,
+      "candidates": [
+        {
+          "path": "research/app-builder/apps/orderline/db.cjs",
+          "first": 1,
+          "last": 34,
+          "sha256": "9632bd84c36cad3b1ca85e5a4a83ff5330357ba2db636c290cf267ae23e6eedb"
+        },
+        {
+          "path": "research/app-builder/apps/orderline/test.cjs",
+          "first": 1,
+          "last": 36,
+          "sha256": "ded5df3cd0edfd7f4b3f73a3a7649607d05c270b6c7df3cb0b4a89a7ae7170ff"
+        }
+      ],
+      "reason": "required ranges did not fit; ordinary lexical fallback",
+      "hits": [
+        {
+          "file": "orderline/db.cjs",
+          "line": 30,
+          "found": false
+        },
+        {
+          "file": "orderline/db.cjs",
+          "line": 26,
+          "found": false
+        },
+        {
+          "file": "orderline/test.cjs",
+          "line": 24,
+          "found": true
+        },
+        {
+          "file": "orderline/test.cjs",
+          "line": 26,
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "orderline-concurrency",
+      "lexical": 1,
+      "found": 1,
+      "total": 2,
+      "bytes": 9895,
+      "candidates": [
+        {
+          "path": "research/app-builder/apps/workbench/model.cjs",
+          "first": 29,
+          "last": 44,
+          "sha256": "ad58bfe27056bd5208b1ce0c07e94483f84f614ee238ea148889259883cc71db"
+        },
+        {
+          "path": "research/app-builder/apps/orderline/test.cjs",
+          "first": 1,
+          "last": 36,
+          "sha256": "ded5df3cd0edfd7f4b3f73a3a7649607d05c270b6c7df3cb0b4a89a7ae7170ff"
+        }
+      ],
+      "reason": "required ranges did not fit; ordinary lexical fallback",
+      "hits": [
+        {
+          "file": "orderline/db.cjs",
+          "line": 28,
+          "found": false
+        },
+        {
+          "file": "orderline/test.cjs",
+          "line": 21,
+          "found": true
+        }
+      ]
+    },
+    {
+      "id": "delta-cancel",
+      "lexical": 1,
+      "found": 1,
+      "total": 2,
+      "bytes": 8950,
+      "candidates": [
+        {
+          "path": "research/app-builder/apps/delta/main.go",
+          "first": 141,
+          "last": 176,
+          "sha256": "b8aa890a5c106891fe3ec6035e6d786456bce3c7031caa953e45643e0b9a942a"
+        },
+        {
+          "path": "research/app-builder/apps/delta/worker_test.go",
+          "first": 29,
+          "last": 53,
+          "sha256": "81d547659fe934623f47086ed31a6c15a05a4f0fada19b8cc52ffa1cf75bb2c0"
+        }
+      ],
+      "reason": "two channels",
+      "hits": [
+        {
+          "file": "delta/main.go",
+          "line": 157,
+          "found": true
+        },
+        {
+          "file": "delta/worker_test.go",
+          "line": 12,
+          "found": false
+        }
+      ]
+    }
+  ],
+  "notice": "Exploratory separate implementation/test channels, author-translated query, exact pinned chunks, same final byte budget; no hidden anchors used for selection. Failed budget attempts revert to ordinary lexical retrieval; do not promote without independent coverage evidence."
+}

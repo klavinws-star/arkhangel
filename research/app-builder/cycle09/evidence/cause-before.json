@@ -1,0 +1,58 @@
+{
+  "badResolved": true,
+  "goodResolved": true,
+  "broken": {
+    "exitCode": 1,
+    "statuses": {
+      "target behavior": "failed",
+      "preserved behavior": "passed"
+    },
+    "stdoutSha256": "06546c51fd240e663e83a0eed1f8d986b97ca9b31e73d184479eaf854a33e6e2",
+    "counts": {
+      "tests": 2,
+      "failed": 1,
+      "passed": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 2,
+      "suites": 0
+    }
+  },
+  "expected": {
+    "exitCode": 1,
+    "statuses": {
+      "target behavior": "failed",
+      "preserved behavior": "passed"
+    },
+    "stdoutSha256": "06546c51fd240e663e83a0eed1f8d986b97ca9b31e73d184479eaf854a33e6e2",
+    "counts": {
+      "tests": 2,
+      "failed": 1,
+      "passed": 1,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 2,
+      "suites": 0
+    }
+  },
+  "candidate": {
+    "exitCode": 0,
+    "statuses": {
+      "target behavior": "passed",
+      "preserved behavior": "passed"
+    },
+    "stdoutSha256": "982f21879014e593fcdee503272fe035b6836b8a9f75fa373ae58c2dedffab36",
+    "counts": {
+      "tests": 2,
+      "failed": 0,
+      "passed": 2,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "topLevel": 2,
+      "suites": 0
+    }
+  }
+}

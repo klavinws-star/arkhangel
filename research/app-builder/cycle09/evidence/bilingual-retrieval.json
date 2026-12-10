@@ -1,0 +1,315 @@
+{
+  "commit": "a33c91c4f580123a619410d3b91b2bb9dd6de0fc",
+  "maxBytes": 12000,
+  "results": [
+    {
+      "id": "sortdesk-prior",
+      "query": "восстановление после прерывания копирования",
+      "hints": "pending retry partial restart recovery",
+      "files": [
+        "sortdesk/engine.cjs",
+        "sortdesk/server.cjs",
+        "sortdesk/test.cjs",
+        "sortdesk/crash-test.cjs",
+        "delta/core.go",
+        "delta/main.go",
+        "delta/core_test.go",
+        "delta/worker_test.go",
+        "delta/ui/app.js"
+      ],
+      "anchors": [
+        [
+          "sortdesk/engine.cjs",
+          32
+        ],
+        [
+          "sortdesk/crash-test.cjs",
+          10
+        ]
+      ],
+      "variants": {
+        "ru": {
+          "found": 0,
+          "total": 2,
+          "bytes": 9031,
+          "hits": [
+            {
+              "file": "sortdesk/engine.cjs",
+              "line": 32,
+              "found": false
+            },
+            {
+              "file": "sortdesk/crash-test.cjs",
+              "line": 10,
+              "found": false
+            }
+          ],
+          "omissions": {
+            "budget": 0,
+            "overlap": 0,
+            "unmatchedFiles": 8
+          }
+        },
+        "explicit-en-hints": {
+          "found": 1,
+          "total": 2,
+          "bytes": 7551,
+          "hits": [
+            {
+              "file": "sortdesk/engine.cjs",
+              "line": 32,
+              "found": false
+            },
+            {
+              "file": "sortdesk/crash-test.cjs",
+              "line": 10,
+              "found": true
+            }
+          ],
+          "omissions": {
+            "budget": 4,
+            "overlap": 1,
+            "unmatchedFiles": 2
+          }
+        }
+      }
+    },
+    {
+      "id": "orderline-import",
+      "query": "откат импорта при конфликте, повторный запрос после перезапуска",
+      "hints": "CSV import commit rollback transaction conflict receipt replay restart digest",
+      "files": [
+        "orderline/db.cjs",
+        "orderline/server.cjs",
+        "orderline/test.cjs",
+        "workbench/model.cjs",
+        "workbench/server.cjs",
+        "workbench/test.cjs"
+      ],
+      "anchors": [
+        [
+          "orderline/db.cjs",
+          30
+        ],
+        [
+          "orderline/db.cjs",
+          26
+        ],
+        [
+          "orderline/test.cjs",
+          24
+        ],
+        [
+          "orderline/test.cjs",
+          26
+        ]
+      ],
+      "variants": {
+        "ru": {
+          "found": 0,
+          "total": 4,
+          "bytes": 8115,
+          "hits": [
+            {
+              "file": "orderline/db.cjs",
+              "line": 30,
+              "found": false
+            },
+            {
+              "file": "orderline/db.cjs",
+              "line": 26,
+              "found": false
+            },
+            {
+              "file": "orderline/test.cjs",
+              "line": 24,
+              "found": false
+            },
+            {
+              "file": "orderline/test.cjs",
+              "line": 26,
+              "found": false
+            }
+          ],
+          "omissions": {
+            "budget": 0,
+            "overlap": 0,
+            "unmatchedFiles": 5
+          }
+        },
+        "explicit-en-hints": {
+          "found": 2,
+          "total": 4,
+          "bytes": 9945,
+          "hits": [
+            {
+              "file": "orderline/db.cjs",
+              "line": 30,
+              "found": false
+            },
+            {
+              "file": "orderline/db.cjs",
+              "line": 26,
+              "found": false
+            },
+            {
+              "file": "orderline/test.cjs",
+              "line": 24,
+              "found": true
+            },
+            {
+              "file": "orderline/test.cjs",
+              "line": 26,
+              "found": true
+            }
+          ],
+          "omissions": {
+            "budget": 8,
+            "overlap": 1,
+            "unmatchedFiles": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "orderline-concurrency",
+      "query": "защита от перезаписи устаревшей версии заказа",
+      "hints": "order optimistic concurrency revision stale overwrite update",
+      "files": [
+        "orderline/db.cjs",
+        "orderline/server.cjs",
+        "orderline/test.cjs",
+        "workbench/model.cjs",
+        "workbench/server.cjs",
+        "workbench/test.cjs"
+      ],
+      "anchors": [
+        [
+          "orderline/db.cjs",
+          28
+        ],
+        [
+          "orderline/test.cjs",
+          21
+        ]
+      ],
+      "variants": {
+        "ru": {
+          "found": 0,
+          "total": 2,
+          "bytes": 1643,
+          "hits": [
+            {
+              "file": "orderline/db.cjs",
+              "line": 28,
+              "found": false
+            },
+            {
+              "file": "orderline/test.cjs",
+              "line": 21,
+              "found": false
+            }
+          ],
+          "omissions": {
+            "budget": 0,
+            "overlap": 0,
+            "unmatchedFiles": 6
+          }
+        },
+        "explicit-en-hints": {
+          "found": 1,
+          "total": 2,
+          "bytes": 9895,
+          "hits": [
+            {
+              "file": "orderline/db.cjs",
+              "line": 28,
+              "found": false
+            },
+            {
+              "file": "orderline/test.cjs",
+              "line": 21,
+              "found": true
+            }
+          ],
+          "omissions": {
+            "budget": 8,
+            "overlap": 1,
+            "unmatchedFiles": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "delta-cancel",
+      "query": "отмена фоновой задачи при закрытии приложения",
+      "hints": "worker cancellation Cancel shutdown",
+      "files": [
+        "delta/core.go",
+        "delta/main.go",
+        "delta/core_test.go",
+        "delta/worker_test.go",
+        "delta/ui/app.js",
+        "sortdesk/engine.cjs",
+        "sortdesk/test.cjs"
+      ],
+      "anchors": [
+        [
+          "delta/main.go",
+          157
+        ],
+        [
+          "delta/worker_test.go",
+          12
+        ]
+      ],
+      "variants": {
+        "ru": {
+          "found": 0,
+          "total": 2,
+          "bytes": 1822,
+          "hits": [
+            {
+              "file": "delta/main.go",
+              "line": 157,
+              "found": false
+            },
+            {
+              "file": "delta/worker_test.go",
+              "line": 12,
+              "found": false
+            }
+          ],
+          "omissions": {
+            "budget": 0,
+            "overlap": 0,
+            "unmatchedFiles": 7
+          }
+        },
+        "explicit-en-hints": {
+          "found": 1,
+          "total": 2,
+          "bytes": 8952,
+          "hits": [
+            {
+              "file": "delta/main.go",
+              "line": 157,
+              "found": true
+            },
+            {
+              "file": "delta/worker_test.go",
+              "line": 12,
+              "found": false
+            }
+          ],
+          "omissions": {
+            "budget": 4,
+            "overlap": 5,
+            "unmatchedFiles": 2
+          }
+        }
+      }
+    }
+  ],
+  "limitations": "Manual task-specific English hints; same lexical engine and budgets. Anchors authored with knowledge of source, not a held-out blind benchmark. No automatic translation or model benefit claim."
+}

@@ -1,0 +1,362 @@
+{
+  "rows": [
+    {
+      "index": 1,
+      "task": "path",
+      "variant": "v080",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "✖ reserved device stem with extension is rejected (4.0578ms)\n✔ normal names and non-device prefixes remain valid (0.867ms)\n✔ existing path exclusions remain (0.4412ms)\nℹ tests 3\nℹ suites 0\nℹ pass 2\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 231.7451\n\n✖ failing tests:\n\ntest at cycle09\\path-regression.cjs:5:1\n✖ reserved device stem with extension is rejected (4.0578ms)\n  AssertionError [ERR_ASSERTION]: CON.js\n  \n  true !== false\n  \n      at TestContext.<anonymous> (<temp>\\ark-bench09-J5dPFK\\cycle09\\path-regression.cjs:5:204)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.start (node:internal/test_runner/test:1257:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: true,\n    expected: false,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n",
+        "stderr": ""
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "✔ reserved device stem with extension is rejected (2.7338ms)\n✔ normal names and non-device prefixes remain valid (0.6925ms)\n✔ existing path exclusions remain (0.3286ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 222.5438\n",
+        "stderr": ""
+      },
+      "regression": null,
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "task": "cause",
+      "variant": "v090",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":true,\"goodResolved\":true}\n",
+        "stderr": "node:assert:152\r\n  throw new AssertionError(obj);\r\n  ^\r\n\r\nAssertionError [ERR_ASSERTION]: TypeError is not intended assertion failure\r\n\r\ntrue !== false\r\n\r\n    at Object.<anonymous> (<temp>\\ark-bench09-eGOvFz\\cycle09\\repair-cause-test.cjs:12:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: true,\r\n  expected: false,\r\n  operator: 'strictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.20.0\r\n"
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":false,\"goodResolved\":true}\n",
+        "stderr": ""
+      },
+      "regression": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "PASS actual baseline fails target and preserves prior behavior\nPASS actual candidate resolves F2P and P2P\nPASS real regression blocks resolution\nPASS actual skipped target not a repair\nPASS passing baseline is not red-green evidence\nPASS empty output is not success\nPASS nonzero exit contradicting pass rejected\nPASS signal blocks result\nPASS timeout blocks result\nPASS duplicate test identity rejected\nPASS missing final summary rejected\nPASS empty repair category cannot mean full repair\nREPAIR GATE 12\n",
+        "stderr": ""
+      },
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "task": "path",
+      "variant": "baseline",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "✖ reserved device stem with extension is rejected (2.0914ms)\n✔ normal names and non-device prefixes remain valid (0.4173ms)\n✔ existing path exclusions remain (0.2184ms)\nℹ tests 3\nℹ suites 0\nℹ pass 2\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 113.4379\n\n✖ failing tests:\n\ntest at cycle09\\path-regression.cjs:5:1\n✖ reserved device stem with extension is rejected (2.0914ms)\n  AssertionError [ERR_ASSERTION]: CON.js\n  \n  true !== false\n  \n      at TestContext.<anonymous> (<temp>\\ark-bench09-lpov3m\\cycle09\\path-regression.cjs:5:204)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.start (node:internal/test_runner/test:1257:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: true,\n    expected: false,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n",
+        "stderr": ""
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "✔ reserved device stem with extension is rejected (1.87ms)\n✔ normal names and non-device prefixes remain valid (0.6103ms)\n✔ existing path exclusions remain (0.3143ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 150.3119\n",
+        "stderr": ""
+      },
+      "regression": null,
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "task": "cause",
+      "variant": "v080",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":true,\"goodResolved\":true}\n",
+        "stderr": "node:assert:152\r\n  throw new AssertionError(obj);\r\n  ^\r\n\r\nAssertionError [ERR_ASSERTION]: TypeError is not intended assertion failure\r\n\r\ntrue !== false\r\n\r\n    at Object.<anonymous> (<temp>\\ark-bench09-lrHwiy\\cycle09\\repair-cause-test.cjs:12:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: true,\r\n  expected: false,\r\n  operator: 'strictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.20.0\r\n"
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":false,\"goodResolved\":true}\n",
+        "stderr": ""
+      },
+      "regression": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "PASS actual baseline fails target and preserves prior behavior\nPASS actual candidate resolves F2P and P2P\nPASS real regression blocks resolution\nPASS actual skipped target not a repair\nPASS passing baseline is not red-green evidence\nPASS empty output is not success\nPASS nonzero exit contradicting pass rejected\nPASS signal blocks result\nPASS timeout blocks result\nPASS duplicate test identity rejected\nPASS missing final summary rejected\nPASS empty repair category cannot mean full repair\nREPAIR GATE 12\n",
+        "stderr": ""
+      },
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "3712f487aa002110bce1042e3ecaedf01cb01e510806369e7161fd96c5a0c499",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "task": "path",
+      "variant": "v090",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "✖ reserved device stem with extension is rejected (3.5744ms)\n✔ normal names and non-device prefixes remain valid (0.7609ms)\n✔ existing path exclusions remain (0.3676ms)\nℹ tests 3\nℹ suites 0\nℹ pass 2\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 266.858\n\n✖ failing tests:\n\ntest at cycle09\\path-regression.cjs:5:1\n✖ reserved device stem with extension is rejected (3.5744ms)\n  AssertionError [ERR_ASSERTION]: CON.js\n  \n  true !== false\n  \n      at TestContext.<anonymous> (<temp>\\ark-bench09-FhoUSY\\cycle09\\path-regression.cjs:5:204)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.start (node:internal/test_runner/test:1257:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: true,\n    expected: false,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n",
+        "stderr": ""
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "✔ reserved device stem with extension is rejected (4.6341ms)\n✔ normal names and non-device prefixes remain valid (0.9524ms)\n✔ existing path exclusions remain (0.4931ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 298.7692\n",
+        "stderr": ""
+      },
+      "regression": null,
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "task": "cause",
+      "variant": "baseline",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":true,\"goodResolved\":true}\n",
+        "stderr": "node:assert:152\r\n  throw new AssertionError(obj);\r\n  ^\r\n\r\nAssertionError [ERR_ASSERTION]: TypeError is not intended assertion failure\r\n\r\ntrue !== false\r\n\r\n    at Object.<anonymous> (<temp>\\ark-bench09-ImI40x\\cycle09\\repair-cause-test.cjs:12:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: true,\r\n  expected: false,\r\n  operator: 'strictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.20.0\r\n"
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":false,\"goodResolved\":true}\n",
+        "stderr": ""
+      },
+      "regression": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "PASS actual baseline fails target and preserves prior behavior\nPASS actual candidate resolves F2P and P2P\nPASS real regression blocks resolution\nPASS actual skipped target not a repair\nPASS passing baseline is not red-green evidence\nPASS empty output is not success\nPASS nonzero exit contradicting pass rejected\nPASS signal blocks result\nPASS timeout blocks result\nPASS duplicate test identity rejected\nPASS missing final summary rejected\nPASS empty repair category cannot mean full repair\nREPAIR GATE 12\n",
+        "stderr": ""
+      },
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "task": "cause",
+      "variant": "baseline",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":true,\"goodResolved\":true}\n",
+        "stderr": "node:assert:152\r\n  throw new AssertionError(obj);\r\n  ^\r\n\r\nAssertionError [ERR_ASSERTION]: TypeError is not intended assertion failure\r\n\r\ntrue !== false\r\n\r\n    at Object.<anonymous> (<temp>\\ark-bench09-lLbiT2\\cycle09\\repair-cause-test.cjs:12:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: true,\r\n  expected: false,\r\n  operator: 'strictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.20.0\r\n"
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "{\"badResolved\":false,\"goodResolved\":true}\n",
+        "stderr": ""
+      },
+      "regression": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "PASS actual baseline fails target and preserves prior behavior\nPASS actual candidate resolves F2P and P2P\nPASS real regression blocks resolution\nPASS actual skipped target not a repair\nPASS passing baseline is not red-green evidence\nPASS empty output is not success\nPASS nonzero exit contradicting pass rejected\nPASS signal blocks result\nPASS timeout blocks result\nPASS duplicate test identity rejected\nPASS missing final summary rejected\nPASS empty repair category cannot mean full repair\nREPAIR GATE 12\n",
+        "stderr": ""
+      },
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "task": "path",
+      "variant": "v090",
+      "passed": true,
+      "before": {
+        "exit": 1,
+        "signal": null,
+        "error": null,
+        "stdout": "✖ reserved device stem with extension is rejected (2.4069ms)\n✔ normal names and non-device prefixes remain valid (0.5586ms)\n✔ existing path exclusions remain (0.2486ms)\nℹ tests 3\nℹ suites 0\nℹ pass 2\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 157.6557\n\n✖ failing tests:\n\ntest at cycle09\\path-regression.cjs:5:1\n✖ reserved device stem with extension is rejected (2.4069ms)\n  AssertionError [ERR_ASSERTION]: CON.js\n  \n  true !== false\n  \n      at TestContext.<anonymous> (<temp>\\ark-bench09-ODoWIx\\cycle09\\path-regression.cjs:5:204)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1397:25)\n      at Test.start (node:internal/test_runner/test:1257:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: true,\n    expected: false,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }\n",
+        "stderr": ""
+      },
+      "after": {
+        "exit": 0,
+        "signal": null,
+        "error": null,
+        "stdout": "✔ reserved device stem with extension is rejected (1.5833ms)\n✔ normal names and non-device prefixes remain valid (0.3989ms)\n✔ existing path exclusions remain (0.2338ms)\nℹ tests 3\nℹ suites 0\nℹ pass 3\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 121.6582\n",
+        "stderr": ""
+      },
+      "regression": null,
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "complete": false,
+  "notice": "8 recovered runs; manually reviewed exact output hash allowlist; baseline and candidate executed in disposable directories; incomplete matrix no superiority claim."
+}

@@ -1,0 +1,376 @@
+{
+  "sourceReportSha256": "798d47e08dd49c141d8bf3eac79da8ac340655ca4bfef033af80e31a87ce16c1",
+  "planSha256": "16fbb078dc931a381500288e5ac8782fa3cf44980fc7b6bd9664449c319b4076",
+  "expectedRuns": 12,
+  "observedRuns": 12,
+  "complete": true,
+  "rows": [
+    {
+      "index": 1,
+      "task": "path",
+      "variant": "v080",
+      "rawHash": "173313fd199b9b327f809bab7f100d659d362aa0d6aab37f896170d85f357d5d",
+      "inputTokens": 19686,
+      "outputTokens": 356,
+      "elapsedMs": 13393,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "task": "cause",
+      "variant": "v090",
+      "rawHash": "0d9e5085aecb8910f50344b936b8456ada0f5ca399d26905fe0584ac08f63798",
+      "inputTokens": 20942,
+      "outputTokens": 355,
+      "elapsedMs": 12168,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "task": "path",
+      "variant": "baseline",
+      "rawHash": "84a80bae5a13d6f1bdcdb43b77875d4ccec2400211cc8c2aac0e1df3433bb650",
+      "inputTokens": 17468,
+      "outputTokens": 371,
+      "elapsedMs": 12574,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "task": "cause",
+      "variant": "v080",
+      "rawHash": "509b3ae151c144d5ca853b831ea1f1dda75cf75014c2a43f10b0e05223331bc2",
+      "inputTokens": 20543,
+      "outputTokens": 388,
+      "elapsedMs": 12657,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "3712f487aa002110bce1042e3ecaedf01cb01e510806369e7161fd96c5a0c499",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "task": "path",
+      "variant": "v090",
+      "rawHash": "6e42238749f9b1bd3cc6af4f263c2c937df282532781ec45a83ea8a581e7d716",
+      "inputTokens": 20085,
+      "outputTokens": 356,
+      "elapsedMs": 11844,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "task": "cause",
+      "variant": "baseline",
+      "rawHash": "8891a2a48bd554774cf67625460996ca9762260a9c08f3cd5045382f7659ab5b",
+      "inputTokens": 18325,
+      "outputTokens": 355,
+      "elapsedMs": 11806,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "task": "cause",
+      "variant": "baseline",
+      "rawHash": "b748f7e1faf96f97d87172915fe725d22565aa1a7da0d4dae2639c7ab28bdf4f",
+      "inputTokens": 18325,
+      "outputTokens": 355,
+      "elapsedMs": 12216,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "task": "path",
+      "variant": "v090",
+      "rawHash": "0b84e0d3f268b50495c010ab86cb483a216fbd12390cd8df711e8b7339669388",
+      "inputTokens": 20085,
+      "outputTokens": 356,
+      "elapsedMs": 11999,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "task": "cause",
+      "variant": "v080",
+      "rawHash": "f3255c0a1feaccfdc6bd2bef6627404af3aedb13b9d49d5ac8d4b95197c2e8f9",
+      "inputTokens": 20547,
+      "outputTokens": 355,
+      "elapsedMs": 13977,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "task": "path",
+      "variant": "baseline",
+      "rawHash": "06ba29f8f8436ee27137c12faea32f54e676ce1f07f86ec85f03cf3f850c7c07",
+      "inputTokens": 17472,
+      "outputTokens": 356,
+      "elapsedMs": 12114,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "task": "cause",
+      "variant": "v090",
+      "rawHash": "be48d5ecc37c680149f66211a1997a2fd18ea6eb03fa8515fb75a74d60141ca0",
+      "inputTokens": 20946,
+      "outputTokens": 355,
+      "elapsedMs": 12881,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "test-events-reporter.cjs",
+          "beforeSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+          "afterSha256": "bab287363d62d948cff5bc8be0741a22b2a6df7bc6b94b7a1b433898fbf6690c",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        },
+        {
+          "path": "repair-gate.cjs",
+          "beforeSha256": "2fb92dd40e4d380f5148a9b710a0c49a9aff74b2a169842f56f5179b5ef029ed",
+          "afterSha256": "e487ea6cdb6715c981fb93f868deaa8c1060dc752c77060e56b7fdd0350ec841",
+          "edits": [
+            {
+              "first": 19,
+              "last": 19
+            },
+            {
+              "first": 25,
+              "last": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "task": "path",
+      "variant": "v080",
+      "rawHash": "5c918808dfb2b26c889110acf36a12281fc90d79c64d72f9bdf19bab12b091bd",
+      "inputTokens": 19690,
+      "outputTokens": 371,
+      "elapsedMs": 12292,
+      "status": "requires-separate-review",
+      "outputs": [
+        {
+          "path": "context-packet.cjs",
+          "beforeSha256": "6332f7be7ec8cf20cc23c7b864f3e6fce8ca50a5fdeee0084785031c967b397c",
+          "afterSha256": "fe40c10f717c8386a8953035b44a9b4db2904511484dfe6cfffe9e24170ca5cc",
+          "edits": [
+            {
+              "first": 8,
+              "last": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notice": "Exact source edits evaluated without escape repair or running unreviewed code. No ranking from exact edits alone; no model-code execution for rejected proposals."
+}

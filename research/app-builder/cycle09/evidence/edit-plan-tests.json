@@ -1,0 +1,55 @@
+{
+  "passed": [
+    "ordered simultaneous edits preserve CRLF and final newline",
+    "LF and no final newline retained",
+    "source bytes not modified",
+    "source and result hashes exact",
+    "stale base rejected",
+    "no fuzzy whitespace match",
+    "overlapping original ranges denied",
+    "second invalid file cannot produce partial proposal",
+    "no cross-file fallback",
+    "ambiguous exact matches denied",
+    "path outside allowlist denied",
+    "device filename denied",
+    "case alias denied",
+    "mixed newline rejected",
+    "empty search rejected",
+    "no-op denied",
+    "Unicode and BOM preserved",
+    "real git apply check has no working-tree effect",
+    "actual Git rejects stale second file",
+    "actual Git applied exact expected bytes for both files",
+    "index matches actual file bytes"
+  ],
+  "patchSha256": "7eb750f625ba7b7348865cdff42825367012bd2376144f4de5d359c3869b7136",
+  "outputs": [
+    {
+      "path": "a.js",
+      "beforeSha256": "c3a06f24ac98057bfad2528e05577e6dd735e37c42635328aedebec6811847ed",
+      "afterSha256": "1f42a27f73b760108a055a06843f1df7de1e9e59c3ef497ad9af5db36dccd29e",
+      "edits": [
+        {
+          "first": 2,
+          "last": 2
+        },
+        {
+          "first": 4,
+          "last": 4
+        }
+      ]
+    },
+    {
+      "path": "b.js",
+      "beforeSha256": "bbfb79e82216bd2db1ad2c507d44ddf80aeb12f64f9562056afe93aad43154d9",
+      "afterSha256": "1897aaa62080313ab11db7b576ac8e9a5d9b1fa62018a1b4e2405f2726c7ba74",
+      "edits": [
+        {
+          "first": 2,
+          "last": 2
+        }
+      ]
+    }
+  ],
+  "note": "Disposable Git repository, no crash or OS hostile same-user qualification."
+}

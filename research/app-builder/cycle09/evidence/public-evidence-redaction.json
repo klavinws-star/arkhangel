@@ -1,0 +1,35 @@
+{
+  "rows": [
+    {
+      "file": "benchmark-executed.json",
+      "rawSha256": "ac83fa9b4b321b90482adabb34686bd83fbe14e104d7e6e87bdebd5a97e32414",
+      "publicSha256": "d0b88c5719bcc5a4d1214afbbc597f22d130c1c404daedccdb21b0fa788e17ad",
+      "changed": true
+    },
+    {
+      "file": "benchmark-executed-recovered8.json",
+      "rawSha256": "3d9d3cefb1c2b63146ded4fdc588822a8a7581c92f9bcb6fc5a1a8abc094e4d8",
+      "publicSha256": "2c6b28db5d3ea37571ee32b51dfdcf9af5519e68c6703b97e1cb93e27cf700d8",
+      "changed": true
+    },
+    {
+      "file": "repair-gate-recovered.json",
+      "rawSha256": "c8f14987baa78faad772ff5f49010ca33a6e8d5a7ced1d90d63b93c0b732ca7a",
+      "publicSha256": "c09230e02e7bf0a38a869ec11ccb38757e04fc90b22f3e7cc2a21879dcd97303",
+      "changed": true
+    },
+    {
+      "file": "repair-gate-regression.json",
+      "rawSha256": "c8f14987baa78faad772ff5f49010ca33a6e8d5a7ced1d90d63b93c0b732ca7a",
+      "publicSha256": "c09230e02e7bf0a38a869ec11ccb38757e04fc90b22f3e7cc2a21879dcd97303",
+      "changed": true
+    },
+    {
+      "file": "path-baseline.txt",
+      "rawSha256": "03b21f07ce892d07ab0c78d1ca15974de69bd799219a71389b38529edee34b90",
+      "publicSha256": "65fbca212097e43cff995b31099bc193a5061ada64c3f8602c909268d71a16fe",
+      "changed": true
+    }
+  ],
+  "notice": "Raw files retained locally in dedicated staging; public copies redact machine-specific absolute paths. Raw hashes remain separately recorded; no outcome or source hash modified."
+}

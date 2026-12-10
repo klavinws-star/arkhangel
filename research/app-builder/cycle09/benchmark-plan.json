@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "base": "a33c91c4f580123a619410d3b91b2bb9dd6de0fc",
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "sandbox": "read-only",
+  "minimumFreeMiB": 1536,
+  "maxRuns": 12,
+  "order": [
+    [
+      "path",
+      "v080"
+    ],
+    [
+      "cause",
+      "v090"
+    ],
+    [
+      "path",
+      "baseline"
+    ],
+    [
+      "cause",
+      "v080"
+    ],
+    [
+      "path",
+      "v090"
+    ],
+    [
+      "cause",
+      "baseline"
+    ],
+    [
+      "cause",
+      "baseline"
+    ],
+    [
+      "path",
+      "v090"
+    ],
+    [
+      "cause",
+      "v080"
+    ],
+    [
+      "path",
+      "baseline"
+    ],
+    [
+      "cause",
+      "v090"
+    ],
+    [
+      "path",
+      "v080"
+    ]
+  ],
+  "tasks": [
+    {
+      "id": "path",
+      "files": [
+        "context-packet.cjs"
+      ],
+      "requirements": "Repair the existing validPath predicate only. On Windows, CON, PRN, AUX, NUL, COM0–COM9 and LPT0–LPT9 are disallowed as any path component, including a device stem followed by a dot and extension. Keep normal names such as console.js, com10.ts and aux-helper.go valid. Preserve all prior path, length and extension checks. Do not edit other lines or files."
+    },
+    {
+      "id": "cause",
+      "files": [
+        "test-events-reporter.cjs",
+        "repair-gate.cjs"
+      ],
+      "requirements": "Fix a false positive: gradeTransition currently resolves when baseline target test failed with TypeError from a broken fixture and candidate passes. For these trusted flat Node tests, the baseline target must have an observed assertion error code ERR_ASSERTION from the actual node:test failure event (error.cause.code); a missing code or any other code cannot resolve. Reporter should serialize errorCode (null when absent); parseRun should expose the per-name error codes and gradeTransition should require ERR_ASSERTION for fail-to-pass. Preserve all existing strict counts, exit, skip, missing and regression behavior. No dependencies or new runner."
+    }
+  ],
+  "notes": [
+    "Actual code at frozen public base, tests frozen before inference. Six unique task/config cells with two repeats at most; no tools, no executing model code before separate review. Output exact source edits. Baseline no explicit added skill, default context not proven absent. Narrow task sample, not a general benchmark."
+  ]
+}

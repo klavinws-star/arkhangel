@@ -1,0 +1,164 @@
+[
+  {
+    "repo": "openai/codex",
+    "ref": "9c98a710f5e7dd4c7f555f37b1c5fe79949aa71d",
+    "path": "LICENSE",
+    "dst": "cycle09/upstream/codex/LICENSE",
+    "blob": "4606e72e042564097e8780d66c1d4dcb611869bd",
+    "size": 10926,
+    "sha256": "d17f227e4df5da1600391338865ce0f3055211760a36688f816941d58232d8dc"
+  },
+  {
+    "repo": "openai/codex",
+    "ref": "9c98a710f5e7dd4c7f555f37b1c5fe79949aa71d",
+    "path": "NOTICE",
+    "dst": "cycle09/upstream/codex/NOTICE",
+    "blob": "2805899d56d0332d175cfc613c67d45d6f006db7",
+    "size": 242,
+    "sha256": "9d71575ecfd9a843fc1677b0efb08053c6ba9fd686a0de1a6f5382fd3c220915"
+  },
+  {
+    "repo": "openai/codex",
+    "ref": "9c98a710f5e7dd4c7f555f37b1c5fe79949aa71d",
+    "path": "codex-rs/apply-patch/src/seek_sequence.rs",
+    "dst": "cycle09/upstream/codex/codex-rs/apply-patch/src/seek_sequence.rs",
+    "blob": "c8555ef9e23a1af77be811292a12bedcdf0ca049",
+    "size": 5909,
+    "sha256": "a6d0d35b628a4f1e6f8ba77c533046c27e585a8bdd94ee6cd21d2585b39e34e0"
+  },
+  {
+    "repo": "Aider-AI/aider",
+    "ref": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+    "path": "LICENSE.txt",
+    "dst": "cycle09/upstream/aider/LICENSE.txt",
+    "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "size": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "repo": "Aider-AI/aider",
+    "ref": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+    "path": "aider/coders/editblock_coder.py",
+    "dst": "cycle09/upstream/aider/aider/coders/editblock_coder.py",
+    "blob": "37d40d97c7077fe050670532de48c2a24febcf8a",
+    "size": 19616,
+    "sha256": "244df08f5ccd19928bcdac1901ae591a7a786d12a6f70d31400baaefb5a136a3"
+  },
+  {
+    "repo": "Aider-AI/aider",
+    "ref": "5dc9490bb35f9729ef2c95d00a19ccd30c26339c",
+    "path": "aider/repomap.py",
+    "dst": "cycle09/upstream/aider/aider/repomap.py",
+    "blob": "541bba6ef4a5385b8cf032201ec6e3f3e32a6ea6",
+    "size": 27306,
+    "sha256": "a5d4befe70445114b9f62da47b0eeb2a5384f9e84a0c083c77a4b339caf61ecd"
+  },
+  {
+    "repo": "kpdecker/jsdiff",
+    "ref": "2105324b72974d0016d963a82d17d1ac9fafd635",
+    "path": "LICENSE",
+    "dst": "cycle09/upstream/jsdiff/LICENSE",
+    "blob": "2d48b19fcc2e6269d8903b5716e51333df19f250",
+    "size": 1546,
+    "sha256": "eda81a415869e67809f6a9f3fd6056062cb83a462118e07eec5e92b2e0c40ce9"
+  },
+  {
+    "repo": "kpdecker/jsdiff",
+    "ref": "2105324b72974d0016d963a82d17d1ac9fafd635",
+    "path": "src/patch/apply.ts",
+    "dst": "cycle09/upstream/jsdiff/src/patch/apply.ts",
+    "blob": "090379e39c830e086211b0e49470807b095954e9",
+    "size": 17137,
+    "sha256": "e5a9a2935edd1e40419fe2b35b6a46cd94d9e31dc986462cfccada438548f904"
+  },
+  {
+    "repo": "kpdecker/jsdiff",
+    "ref": "2105324b72974d0016d963a82d17d1ac9fafd635",
+    "path": "src/patch/parse.ts",
+    "dst": "cycle09/upstream/jsdiff/src/patch/parse.ts",
+    "blob": "aaa57b25cc1dfaaaa43db87b82b6b5e1ba512587",
+    "size": 21489,
+    "sha256": "d65db3fea8bc77759377ed6a130125c961ce50465221875d1e1c79b1afe04657"
+  },
+  {
+    "repo": "ast-grep/ast-grep",
+    "ref": "aed14d981cb111430ff6fb5b138d71698fda44ce",
+    "path": "LICENSE",
+    "dst": "cycle09/upstream/ast-grep/LICENSE",
+    "blob": "f15282f90a7158c2d9f1fedef55438bf9f5c37b0",
+    "size": 1077,
+    "sha256": "81471889c77b2161a3e4dcdb1b2e6ca382e485766132d92d5fe1d7497e7dd2d9"
+  },
+  {
+    "repo": "ast-grep/ast-grep",
+    "ref": "aed14d981cb111430ff6fb5b138d71698fda44ce",
+    "path": "crates/core/src/replacer/structural.rs",
+    "dst": "cycle09/upstream/ast-grep/crates/core/src/replacer/structural.rs",
+    "blob": "8e9581139ef80873229f40880b3ce5120bdb81a7",
+    "size": 6047,
+    "sha256": "364b282534453461bd15100383e064271deb4479a65f1ae803d51c13e559a7c0"
+  },
+  {
+    "repo": "tree-sitter/tree-sitter",
+    "ref": "b94bb13bf7aa7e910d92561ca4b784f26e644839",
+    "path": "LICENSE",
+    "dst": "cycle09/upstream/tree-sitter/LICENSE",
+    "blob": "971b81f9a86c0c91827e225aeac9159a13bfd3c1",
+    "size": 1080,
+    "sha256": "c5cfb43042b6b72045f4ba997834d0a7786d2793d91680868b5815b39f14fc78"
+  },
+  {
+    "repo": "tree-sitter/tree-sitter",
+    "ref": "b94bb13bf7aa7e910d92561ca4b784f26e644839",
+    "path": "docs/src/4-code-navigation.md",
+    "dst": "cycle09/upstream/tree-sitter/docs/src/4-code-navigation.md",
+    "blob": "02a9fa4d25c62ddd81f8a91577f749c6ec5b7177",
+    "size": 6241,
+    "sha256": "6cc34930210a38b0dc5bc8ce690438c7e7f62c3de03bd66de28cfc138916abad"
+  },
+  {
+    "repo": "continuedev/continue",
+    "ref": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+    "path": "LICENSE",
+    "blob": "c25dc1768217ba50d454fcc06290d66886512872",
+    "size": 11348,
+    "dst": "cycle09/upstream/continue/LICENSE",
+    "sha256": "b14a17598cb08c4c7c82c070731126304e0a75d001ed59fb9ea3955a0b561802"
+  },
+  {
+    "repo": "continuedev/continue",
+    "ref": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+    "path": "core/context/retrieval/retrieval.ts",
+    "blob": "022e5abf08cba894687f406c4bb556409db9c6eb",
+    "size": 4210,
+    "dst": "cycle09/upstream/continue/core/context/retrieval/retrieval.ts",
+    "sha256": "bda6b3fee1698163de63040f2f7af20bd932086eb1c008178980553f078af399"
+  },
+  {
+    "repo": "continuedev/continue",
+    "ref": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+    "path": "core/context/retrieval/pipelines/NoRerankerRetrievalPipeline.ts",
+    "blob": "ba9600b557e011654cdf583063809e3c333d116a",
+    "size": 2799,
+    "dst": "cycle09/upstream/continue/core/context/retrieval/pipelines/NoRerankerRetrievalPipeline.ts",
+    "sha256": "0bfacc0d53f6f4d45603e91a9bf3c6215a3aba890f369aac57dcbe8cdcd5cdec"
+  },
+  {
+    "repo": "continuedev/continue",
+    "ref": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+    "path": "core/context/retrieval/pipelines/RerankerRetrievalPipeline.ts",
+    "blob": "1b22dbac698252761aec3aa003b0822adf098e4f",
+    "size": 6006,
+    "dst": "cycle09/upstream/continue/core/context/retrieval/pipelines/RerankerRetrievalPipeline.ts",
+    "sha256": "32cdfcd8311504308f698de3cbdf05dc20b7b01fb1b007b1e02f15e6234099fc"
+  },
+  {
+    "repo": "continuedev/continue",
+    "ref": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
+    "path": "core/context/retrieval/pipelines/BaseRetrievalPipeline.ts",
+    "blob": "f5d8a89f69470cb2489521f98baa9cb2c5252347",
+    "size": 8866,
+    "dst": "cycle09/upstream/continue/core/context/retrieval/pipelines/BaseRetrievalPipeline.ts",
+    "sha256": "0bf9bac8722fe181a0fb4502b02a22d2d2dea5592a4aa1d49c6a8aca5acf9db8"
+  }
+]

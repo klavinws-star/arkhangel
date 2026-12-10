@@ -1,0 +1,111 @@
+{
+  "planSha256": "16fbb078dc931a381500288e5ac8782fa3cf44980fc7b6bd9664449c319b4076",
+  "base": "a33c91c4f580123a619410d3b91b2bb9dd6de0fc",
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "guidanceHashes": {
+    "baseline": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v080": "6295849362ef8bd2c8fe17c968c0ce8492c98968cfb83ae9a745a715ca54ebfd",
+    "v090": "25300a3ab7873d1cfa11c8e796381ba6bff93bd452142fc82e2df78732e414b3"
+  },
+  "runs": [
+    {
+      "taskId": "cause",
+      "variant": "v080",
+      "index": 9,
+      "freeMiB": 3793,
+      "elapsedMs": 13977,
+      "exitCode": 0,
+      "timedOut": false,
+      "rawHash": "f3255c0a1feaccfdc6bd2bef6627404af3aedb13b9d49d5ac8d4b95197c2e8f9",
+      "taskHash": "2701e0999c4e56b7834d6747770a95d395c3460e39dc8855bf03954092170c42",
+      "guidanceHash": "6295849362ef8bd2c8fe17c968c0ce8492c98968cfb83ae9a745a715ca54ebfd",
+      "promptHash": "ade716daea5270b08a9bb5b385e8cbe231f719a837a0157f0cf5f728fb040733",
+      "status": "observed",
+      "sessionHash": "8ab6837f061a0e5347c5a192c3161b9480b822af8860fcd2ef50f91621a9ceba",
+      "usage": {
+        "input_tokens": 20547,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 355,
+        "reasoning_output_tokens": 0
+      },
+      "answerText": "{\n  \"edits\": [\n    {\n      \"path\": \"test-events-reporter.cjs\",\n      \"search\": [\"   yield JSON.stringify({kind:'test',name:d.name,nesting:d.nesting,status:d.skip?'skipped':d.todo?'todo':event.type==='test:pass'?'passed':'failed',failureType:d.details?.error?.failureType??null})+'\\\\n';\"],\n      \"replace\": [\"   yield JSON.stringify({kind:'test',name:d.name,nesting:d.nesting,status:d.skip?'skipped':d.todo?'todo':event.type==='test:pass'?'passed':'failed',failureType:d.details?.error?.failureType??null,errorCode:event.type==='test:fail'?(d.details?.error?.cause?.code??null):null})+'\\\\n';\"]\n    },\n    {\n      \"path\": \"repair-gate.cjs\",\n      \"search\": [\" return {exitCode,statuses:Object.fromEntries(statuses),stdoutSha256:sha(stdout),counts:c};\"],\n      \"replace\": [\" return {exitCode,statuses:Object.fromEntries(statuses),errorCodes:Object.fromEntries(tests.map(t=>[t.name,t.errorCode??null])),stdoutSha256:sha(stdout),counts:c};\"]\n    },\n    {\n      \"path\": \"repair-gate.cjs\",\n      \"search\": [\" const fail=failToPass.filter(x=>before.statuses[x]!=='failed'||after.statuses[x]!=='passed');\"],\n      \"replace\": [\" const fail=failToPass.filter(x=>before.statuses[x]!=='failed'||before.errorCodes[x]!=='ERR_ASSERTION'||after.statuses[x]!=='passed');\"]\n    }\n  ]\n}",
+      "toolEvents": 0
+    },
+    {
+      "taskId": "path",
+      "variant": "baseline",
+      "index": 10,
+      "freeMiB": 3378,
+      "elapsedMs": 12114,
+      "exitCode": 0,
+      "timedOut": false,
+      "rawHash": "06ba29f8f8436ee27137c12faea32f54e676ce1f07f86ec85f03cf3f850c7c07",
+      "taskHash": "b1e32268797fe61e8ac0ec1dc80580bf1f4ff17f36df4eade78ea2367ca6abb0",
+      "guidanceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "promptHash": "b1e32268797fe61e8ac0ec1dc80580bf1f4ff17f36df4eade78ea2367ca6abb0",
+      "status": "observed",
+      "sessionHash": "a7f362e6e63c737737f7c34e6dd435543690b5b02243bf8b54e92f02f5373a9b",
+      "usage": {
+        "input_tokens": 17472,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 356,
+        "reasoning_output_tokens": 0
+      },
+      "answerText": "{\"edits\":[{\"path\":\"context-packet.cjs\",\"search\":[\"const validPath=p=>typeof p==='string'&&p.length<=240&&p.split('/').every(x=>/^[A-Za-z0-9._-]+$/.test(x)&&x!=='.'&&x!=='..'&&!x.endsWith('.')&&!/^(?:\\\\.git|\\\\.env(?:\\\\..*)?|credentials.*|secrets.*|id_rsa.*|id_ed25519.*|node_modules|\\\\.ssh|\\\\.aws|CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/i.test(x))&&/\\\\.(?:[cm]?js|tsx?|py|go|rs|cs|xaml|html|css|md|sql|toml)$/i.test(p);\"],\"replace\":[\"const validPath=p=>typeof p==='string'&&p.length<=240&&p.split('/').every(x=>/^[A-Za-z0-9._-]+$/.test(x)&&x!=='.'&&x!=='..'&&!x.endsWith('.')&&!/^(?:\\\\.git|\\\\.env(?:\\\\..*)?|credentials.*|secrets.*|id_rsa.*|id_ed25519.*|node_modules|\\\\.ssh|\\\\.aws|(?:CON|PRN|AUX|NUL|COM[0-9]|LPT[0-9])(?:\\\\..*)?)$/i.test(x))&&/\\\\.(?:[cm]?js|tsx?|py|go|rs|cs|xaml|html|css|md|sql|toml)$/i.test(p);\"]}]}",
+      "toolEvents": 0
+    },
+    {
+      "taskId": "cause",
+      "variant": "v090",
+      "index": 11,
+      "freeMiB": 3446,
+      "elapsedMs": 12881,
+      "exitCode": 0,
+      "timedOut": false,
+      "rawHash": "be48d5ecc37c680149f66211a1997a2fd18ea6eb03fa8515fb75a74d60141ca0",
+      "taskHash": "2701e0999c4e56b7834d6747770a95d395c3460e39dc8855bf03954092170c42",
+      "guidanceHash": "25300a3ab7873d1cfa11c8e796381ba6bff93bd452142fc82e2df78732e414b3",
+      "promptHash": "8e317afb37ae8c5894b949fc7e5a44f07ab8c3bf1c46618d547c00260963cbc2",
+      "status": "observed",
+      "sessionHash": "f2cef71f98a1b603aaebd99787a83cdcb242da9a47ae6caaae36054598db4476",
+      "usage": {
+        "input_tokens": 20946,
+        "cached_input_tokens": 8576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 355,
+        "reasoning_output_tokens": 0
+      },
+      "answerText": "{\n  \"edits\": [\n    {\n      \"path\": \"test-events-reporter.cjs\",\n      \"search\": [\"   yield JSON.stringify({kind:'test',name:d.name,nesting:d.nesting,status:d.skip?'skipped':d.todo?'todo':event.type==='test:pass'?'passed':'failed',failureType:d.details?.error?.failureType??null})+'\\\\n';\"],\n      \"replace\": [\"   yield JSON.stringify({kind:'test',name:d.name,nesting:d.nesting,status:d.skip?'skipped':d.todo?'todo':event.type==='test:pass'?'passed':'failed',failureType:d.details?.error?.failureType??null,errorCode:event.type==='test:fail'?(d.details?.error?.cause?.code??null):null})+'\\\\n';\"]\n    },\n    {\n      \"path\": \"repair-gate.cjs\",\n      \"search\": [\" return {exitCode,statuses:Object.fromEntries(statuses),stdoutSha256:sha(stdout),counts:c};\"],\n      \"replace\": [\" return {exitCode,statuses:Object.fromEntries(statuses),errorCodes:Object.fromEntries(tests.map(t=>[t.name,t.errorCode??null])),stdoutSha256:sha(stdout),counts:c};\"]\n    },\n    {\n      \"path\": \"repair-gate.cjs\",\n      \"search\": [\" const fail=failToPass.filter(x=>before.statuses[x]!=='failed'||after.statuses[x]!=='passed');\"],\n      \"replace\": [\" const fail=failToPass.filter(x=>before.statuses[x]!=='failed'||before.errorCodes[x]!=='ERR_ASSERTION'||after.statuses[x]!=='passed');\"]\n    }\n  ]\n}",
+      "toolEvents": 0
+    },
+    {
+      "taskId": "path",
+      "variant": "v080",
+      "index": 12,
+      "freeMiB": 3165,
+      "elapsedMs": 12292,
+      "exitCode": 0,
+      "timedOut": false,
+      "rawHash": "5c918808dfb2b26c889110acf36a12281fc90d79c64d72f9bdf19bab12b091bd",
+      "taskHash": "b1e32268797fe61e8ac0ec1dc80580bf1f4ff17f36df4eade78ea2367ca6abb0",
+      "guidanceHash": "6295849362ef8bd2c8fe17c968c0ce8492c98968cfb83ae9a745a715ca54ebfd",
+      "promptHash": "a4d623a4d99456590401cfa68c0e0b001deb3c94867ac4dd47bcbeb21ffdc79b",
+      "status": "observed",
+      "sessionHash": "71c774f33805953040a626e4db3131c928fc0401019f7bfacf9765f016d19600",
+      "usage": {
+        "input_tokens": 19690,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 371,
+        "reasoning_output_tokens": 0
+      },
+      "answerText": "{\n  \"edits\": [\n    {\n      \"path\": \"context-packet.cjs\",\n      \"search\": [\"const validPath=p=>typeof p==='string'&&p.length<=240&&p.split('/').every(x=>/^[A-Za-z0-9._-]+$/.test(x)&&x!=='.'&&x!=='..'&&!x.endsWith('.')&&!/^(?:\\\\.git|\\\\.env(?:\\\\..*)?|credentials.*|secrets.*|id_rsa.*|id_ed25519.*|node_modules|\\\\.ssh|\\\\.aws|CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/i.test(x))&&/\\\\.(?:[cm]?js|tsx?|py|go|rs|cs|xaml|html|css|md|sql|toml)$/i.test(p);\"],\n      \"replace\": [\"const validPath=p=>typeof p==='string'&&p.length<=240&&p.split('/').every(x=>/^[A-Za-z0-9._-]+$/.test(x)&&x!=='.'&&x!=='..'&&!x.endsWith('.')&&!/^(?:\\\\.git|\\\\.env(?:\\\\..*)?|credentials.*|secrets.*|id_rsa.*|id_ed25519.*|node_modules|\\\\.ssh|\\\\.aws|(?:CON|PRN|AUX|NUL|COM[0-9]|LPT[0-9])(?:\\\\..*)?)$/i.test(x))&&/\\\\.(?:[cm]?js|tsx?|py|go|rs|cs|xaml|html|css|md|sql|toml)$/i.test(p);\"]\n    }\n  ]\n}",
+      "toolEvents": 0
+    }
+  ],
+  "stopReason": "complete matrix",
+  "complete": true
+}

@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "baseline": {
+      "runs": 4,
+      "resolved": 4,
+      "inputTokens": 71590,
+      "outputTokens": 1437,
+      "elapsedMs": 48710
+    },
+    "v080": {
+      "runs": 4,
+      "resolved": 4,
+      "inputTokens": 80466,
+      "outputTokens": 1470,
+      "elapsedMs": 52319
+    },
+    "v090": {
+      "runs": 4,
+      "resolved": 4,
+      "inputTokens": 82058,
+      "outputTokens": 1422,
+      "elapsedMs": 48892
+    }
+  },
+  "observedSessions": 12,
+  "model": "gpt-6.2-sol",
+  "taskCount": 2,
+  "repeats": 2,
+  "sourceReportSha256": "798d47e08dd49c141d8bf3eac79da8ac340655ca4bfef033af80e31a87ce16c1",
+  "limitations": "Same model, additional advisory guidance only; baseline global context not proved absent. Two narrow real lab defects, no external blind repository or independent skill activation, ceiling effect. No demonstrated advantage.",
+  "rawExecutionSha256": "ac83fa9b4b321b90482adabb34686bd83fbe14e104d7e6e87bdebd5a97e32414",
+  "publicExecutionSha256": "d0b88c5719bcc5a4d1214afbbc597f22d130c1c404daedccdb21b0fa788e17ad"
+}
