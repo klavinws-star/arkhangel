@@ -34,6 +34,23 @@ test('actual owner-ledger MCP plan proposal and receipt transport',async t=>{
  for(const k of ['SystemRoot','WINDIR','SystemDrive','PATH','PATHEXT','COMSPEC','OS','PROCESSOR_ARCHITECTURE','NUMBER_OF_PROCESSORS'])if(process.env[k])env[k]=process.env[k];
  const relayFile=process.env.ARK_CLOUD_RELAY,agentExe=process.env.ARK_CLOUD_AGENT;
  A.equal(sha(fs.readFileSync(relayFile)),process.env.ARK_CLOUD_RELAY_SHA);A.equal(sha(fs.readFileSync(agentExe)),process.env.ARK_CLOUD_AGENT_SHA);
+ // Optional partial-cutover regression: old Relay and a rotated fixture grant.
+ // Only disposable credentials and localhost are used; never read live variables.
+ if(process.env.ARK_CUTOVER_OLD_RELAY){
+  const oldRelay=process.env.ARK_CUTOVER_OLD_RELAY;
+  A.equal(sha(fs.readFileSync(oldRelay)),process.env.ARK_CUTOVER_OLD_RELAY_SHA);
+  const staleGrant=secret();A.notEqual(staleGrant,grantId);
+  const prior=child(process.env.ARK_BUN,[oldRelay],{...env,ARKHANGEL_SITE_TOKEN:site,ARKHANGEL_AGENT_TOKEN:agentKey,ARKHANGEL_FULL_CONTROL:'disabled',ARKHANGEL_WRITE_PROPOSALS:'disabled',ARKHANGEL_PARALLEL_LANES:'enabled',ARKHANGEL_MAINTENANCE:'enabled',ARKHANGEL_TASK_LEDGER:'owner',ARKHANGEL_TASK_LINK_QA_GRANT:staleGrant});
+  const priorPort=await until(()=>{if(prior.p.exitCode!==null)throw Error('old fixture Relay exited');return /QA_PORT=(\d+)/.exec(prior.output)?.[1]});
+  const priorOrigin='http://127.0.0.1:'+priorPort;
+  const params=new URLSearchParams({lane:'control',slot:'3',session:randomBytes(16).toString('hex'),taskRead:'1',taskCancel:'2',taskOwnerLedger:'1',taskOnly:'1',taskPlan:'1'});
+  const poll=id=>{params.set('taskLink',id);return fetch(priorOrigin+'/api/agent/next?'+params,{headers:{Authorization:'Bearer '+agentKey},signal:AbortSignal.timeout(6000)})};
+  const denied=await poll(grantId);A.equal(denied.status,403);A.match(JSON.stringify(await denied.json()),/Scoped task agent authorization required/);
+  const matching=poll(staleGrant).catch(()=>null);
+  await until(async()=>{const r=await fetch(priorOrigin+'/api/diagnostics/queue',{headers:{Authorization:'Bearer '+site}});A(r.ok);return (await r.json()).maintenance.taskLinkReady});
+  prior.p.kill();await prior.ended;await matching;
+  console.log('PASS old Relay: identical task-only poll denied after grant rotation, accepted with its configured fixture grant');
+ }
  const relay=child(process.env.ARK_BUN,[relayFile],{...env,ARKHANGEL_SITE_TOKEN:site,ARKHANGEL_AGENT_TOKEN:agentKey,ARKHANGEL_FULL_CONTROL:'disabled',ARKHANGEL_WRITE_PROPOSALS:'disabled',ARKHANGEL_PARALLEL_LANES:'enabled',ARKHANGEL_MAINTENANCE:'enabled',ARKHANGEL_TASK_LEDGER:'owner',ARKHANGEL_TASK_LINK_QA_GRANT:grantId,...(disabledRelay?{}:{ARKHANGEL_TASK_PLANS:'enabled'})});
  const port=await until(()=>{if(relay.p.exitCode!==null)throw Error('isolated Relay exited');return /QA_PORT=(\d+)/.exec(relay.output)?.[1]});
  const origin='http://127.0.0.1:'+port;
