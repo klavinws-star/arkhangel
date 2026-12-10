@@ -33,7 +33,7 @@ function settleReceipt(c,job,dispatch,receipt){
  if(receipt.backend==='native-fixture'){evidence.interrupted=receipt.interrupted;evidence.rootCode=receipt.rootCode}
  if(receipt.effect==='verified-fixture-pixels'){evidence.skillHash=receipt.skillHash;evidence.inside=receipt.inside;evidence.outside=receipt.outside}
  if(receipt.backend==='file-inventory'){if(receipt.rootPin!==undefined){if(!/^[a-f0-9]{64}$/.test(receipt.rootPin))throw Error('invalid root evidence');evidence.rootPin=receipt.rootPin}evidence.configHash=receipt.configHash;evidence.files=receipt.files.map(f=>({name:f.name,bytes:f.bytes,sha256:f.sha256}));evidence.timing={spawnMs:receipt.timing.spawnMs,spawnToExitMs:receipt.timing.spawnToExitMs}}
- if(receipt.backend==='file-report'){evidence.configHash=receipt.configHash;evidence.files=receipt.files.map(f=>({name:f.name,bytes:f.bytes,sha256:f.sha256}));evidence.report=receipt.report}
+ if(receipt.backend==='file-report'){evidence.configHash=receipt.configHash;evidence.files=receipt.files.map(f=>({name:f.name,bytes:f.bytes,sha256:f.sha256}));evidence.report=receipt.report;if(receipt.recovered===true){evidence.recovered=true;note+='; explicit local recovery after durable stop proof'}}
  return c.finish(job.id,job.token,state,note+'; dispatch '+expect.dispatchId,evidence);
 }
 module.exports={dispatchFor,settleReceipt};

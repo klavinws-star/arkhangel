@@ -1,0 +1,22 @@
+'use strict';
+const test=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os');
+const {spawnSync}=require('node:child_process'),{createHash}=require('node:crypto');
+const {Coordinator}=require('./coordinator.cjs'),{validateWorkspace,resourceKeys,runReport,invoke}=require('./workspace-report.cjs');
+const sha=b=>createHash('sha256').update(b).digest('hex');
+test('real guarded report, private stdio, bad helper pin and hardlink denied',async t=>{
+ const dir=fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'ark-guard-'))),root=path.join(dir,'root'),bin=path.join(dir,'bin');
+ fs.mkdirSync(root);fs.mkdirSync(bin);fs.writeFileSync(path.join(root,'input.txt'),'approved bytes\n');
+ const helper=path.join(bin,'workspace.exe');fs.copyFileSync(process.env.ARK_WORKSPACE_HELPER,helper);
+ const sha256=process.env.ARK_WORKSPACE_SHA,guard=fs.realpathSync.native(process.env.ARK_WORKSPACE_GUARD),guardSha256=process.env.ARK_WORKSPACE_GUARD_SHA;
+ A.equal(sha(fs.readFileSync(helper)),sha256);A.equal(sha(fs.readFileSync(guard)),guardSha256);
+ const p=spawnSync(helper,['--inspect-root'],{input:JSON.stringify({root}),encoding:'utf8',windowsHide:true,timeout:5000});A.equal(p.status,0,p.stderr);
+ const cfg=validateWorkspace({root,rootPin:JSON.parse(p.stdout).rootPin,helper,sha256,guard,guardSha256,names:['input.txt']});
+ const c=new Coordinator(path.join(dir,'state.db'));t.after(()=>{c.close();fs.rmSync(dir,{recursive:true,force:true})});
+ const task=c.enqueue({kind:'file-report',resources:resourceKeys(cfg)}),job=c.claim();await runReport({coordinator:c,job,config:cfg});
+ const r=c.receipt(task.id);A.equal(c.get(task.id).state,'succeeded');A.equal(sha(fs.readFileSync(path.join(root,r.report.name))),r.report.sha256);
+ A.equal(c.history(task.id).filter(e=>e.state==='report_stopped').length,1);
+ const denied=spawnSync(guard,[helper,'0'.repeat(64)],{input:'{}',encoding:'utf8',windowsHide:true,timeout:5000});A.equal(denied.status,2);A.match(denied.stderr,/hash mismatch/);A.equal(denied.stdout,'');
+ fs.linkSync(helper,path.join(bin,'alias.exe'));await A.rejects(invoke(cfg,'a'.repeat(64),'inventory'),/unconfirmed/);
+ A.equal(fs.readdirSync(root).length,2);
+ console.log('PASS guarded actual report, job-owned pipe execution, incorrect pin and hardlink denied');
+});

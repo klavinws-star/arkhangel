@@ -99,6 +99,35 @@ func environmentBlock(env []string) ([]uint16, error) {
 }
 
 func (j *OwnedJob) Start(executable string, args, env []string, cwd string) error {
+	return j.start(executable, args, env, cwd, nil)
+}
+
+// StartWithStdio inherits only three explicit handles through the kernel
+// handle-list attribute. The private job is assigned at process creation.
+func (j *OwnedJob) StartWithStdio(executable string, args, env []string, cwd string, stdio [3]*os.File) error {
+	proc, e := syscall.GetCurrentProcess()
+	if e != nil {
+		return e
+	}
+	handles := make([]syscall.Handle, 3)
+	defer func() {
+		for _, h := range handles {
+			if h != 0 {
+				syscall.CloseHandle(h)
+			}
+		}
+	}()
+	for i, f := range stdio {
+		if f == nil {
+			return errors.New("explicit stdio required")
+		}
+		if e = syscall.DuplicateHandle(proc, syscall.Handle(f.Fd()), proc, &handles[i], 0, true, syscall.DUPLICATE_SAME_ACCESS); e != nil {
+			return e
+		}
+	}
+	return j.start(executable, args, env, cwd, handles)
+}
+func (j *OwnedJob) start(executable string, args, env []string, cwd string, inherited []syscall.Handle) error {
 	if j == nil || j.handle == 0 || j.root != 0 {
 		return errors.New("job unavailable or already started")
 	}
@@ -137,7 +166,11 @@ func (j *OwnedJob) Start(executable string, args, env []string, cwd string) erro
 	// Assign the private job at creation using STARTUPINFOEX. Do not retry
 	// unsupported or denied job assignment by starting a detached process.
 	var size uintptr
-	initializeAttrs.Call(0, 1, 0, uintptr(unsafe.Pointer(&size)))
+	count := uintptr(1)
+	if len(inherited) == 3 {
+		count = 2
+	}
+	initializeAttrs.Call(0, count, 0, uintptr(unsafe.Pointer(&size)))
 	if size == 0 || size > 65536 {
 		return errors.New("invalid process attribute list size")
 	}
@@ -150,7 +183,7 @@ func (j *OwnedJob) Start(executable string, args, env []string, cwd string) erro
 	pins.Pin(&handle)
 	defer pins.Unpin()
 	ptr := uintptr(unsafe.Pointer(&attrs[0]))
-	ok, _, callErr := initializeAttrs.Call(ptr, 1, 0, uintptr(unsafe.Pointer(&size)))
+	ok, _, callErr := initializeAttrs.Call(ptr, count, 0, uintptr(unsafe.Pointer(&size)))
 	if ok == 0 {
 		return fmt.Errorf("initialize process attributes: %w", callErr)
 	}
@@ -160,20 +193,34 @@ func (j *OwnedJob) Start(executable string, args, env []string, cwd string) erro
 	if ok == 0 {
 		return fmt.Errorf("set private job attribute: %w", callErr)
 	}
+	if len(inherited) == 3 {
+		pins.Pin(&inherited[0])
+		ok, _, callErr = updateAttr.Call(ptr, 0, 0x00020002, uintptr(unsafe.Pointer(&inherited[0])), uintptr(len(inherited))*unsafe.Sizeof(inherited[0]), 0, 0)
+		if ok == 0 {
+			return fmt.Errorf("set explicit handle list: %w", callErr)
+		}
+	}
 	type startupEx struct {
 		Info  syscall.StartupInfo
 		Attrs uintptr
 	}
 	startup := startupEx{Attrs: ptr}
 	startup.Info.Cb = uint32(unsafe.Sizeof(startup))
+	if len(inherited) == 3 {
+		startup.Info.Flags = 0x100
+		startup.Info.StdInput = inherited[0]
+		startup.Info.StdOutput = inherited[1]
+		startup.Info.StdErr = inherited[2]
+	}
 	var pi syscall.ProcessInformation
 	// CREATE_SUSPENDED | CREATE_UNICODE_ENVIRONMENT | CREATE_NO_WINDOW |
 	// EXTENDED_STARTUPINFO_PRESENT. No inherited handles.
-	e = syscall.CreateProcess(app, &cmd[0], nil, nil, false, 0x4|0x400|0x08000000|0x80000, &block[0], dir, &startup.Info, &pi)
+	e = syscall.CreateProcess(app, &cmd[0], nil, nil, len(inherited) == 3, 0x4|0x400|0x08000000|0x80000, &block[0], dir, &startup.Info, &pi)
 	runtime.KeepAlive(block)
 	runtime.KeepAlive(cmd)
 	runtime.KeepAlive(handle)
 	runtime.KeepAlive(attrs)
+	runtime.KeepAlive(inherited)
 	if e != nil {
 		return e
 	}
