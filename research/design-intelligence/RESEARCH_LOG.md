@@ -42,3 +42,6 @@ Recovered and published 0.8.0 separately. SSIM.js 5.0.1 exact core, 3 original t
 
 ## Cycle 011
 Corrected Light Table full 40/40; Line of Horizon original design with 3 genuine Met public-domain prints, 30/30 before and after, real visual improvement and axe states. Historic audit 14 valid states with incomplete findings; original Design Pro 11/11 and actual record needs_revision. Host 20/20 at 64 members SHA256 15d0e587b49b1f9f1a3b5c841a60e5c82cde20faf1c97b6852edcedc3bbe93aa. No independent evaluation, new generated art or activation. See cycle11 evidence.
+
+## Cycle 012
+Original Three.js r160 raster scene, 4 final 1000px captures, original Quiet Form configurator 28/28 before and after, 5 selected axe final states. Historic 9/9+3/3 and separate semantic repairs, actual color-region metrics, Design Pro record needs_revision, host 21/21 at 64 members SHA256 2a5aebe36b2735b6396034a3ad791e688ff8bc14c21eec6b45fb697ea4dc7f82. No independent evaluation, pretrained art or activation. See cycle12 evidence.

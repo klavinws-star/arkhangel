@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "scope": "Quiet Form concept configurator; self review, independent craft pending",
+  "motion_required": false,
+  "checks": [
+    {
+      "id": "tasks",
+      "gate": "functional",
+      "request": "Select two finishes, two angles, export matching specification",
+      "expected": "Actual keyboard selection, image change, correct download",
+      "observed": "28/28 actual final browser checks, all four asset hashes verified",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "test_run",
+          "ref": "evidence/ui-after.json",
+          "note": "Actual browser test"
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "gate": "brief",
+      "request": "Original authored vessel and material-first design",
+      "expected": "Actual raster with consistent perspective for finish selection, revised mobile hierarchy",
+      "observed": "Four actual authored WebGL renders, visual review of initial and final assets and screens; no photo realism claim",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "screenshot",
+          "ref": "evidence/ui-after-detail.png",
+          "note": "Actual final product UI"
+        },
+        {
+          "kind": "screenshot",
+          "ref": "evidence/ui-after-390.png",
+          "note": "Actual final mobile UI"
+        }
+      ]
+    },
+    {
+      "id": "independent-craft",
+      "gate": "brief",
+      "request": "Independent review of artistic and user quality",
+      "expected": "Blinded independent reviewer",
+      "observed": "No authorized independent reviewer verified",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "motion",
+      "gate": "motion",
+      "request": "Direct still image selection",
+      "expected": "No required motion",
+      "observed": "Static rendering",
+      "status": "not_applicable",
+      "evidence": []
+    }
+  ],
+  "hygiene": {
+    "selectedAxeStates": 5,
+    "violations": 0
+  }
+}

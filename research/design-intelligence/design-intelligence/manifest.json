@@ -1,6 +1,6 @@
 {
   "name": "design-intelligence",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "status": "research-candidate",
   "entry": "SKILL.md",
   "scope": "advisory design competence",
@@ -37,7 +37,8 @@
     "../cycle08/evidence",
     "../cycle09/evidence",
     "../cycle10/evidence",
-    "../cycle11/evidence"
+    "../cycle11/evidence",
+    "../cycle12/evidence"
   ],
   "hostIntegration": "candidate; fixture verification only; not approved or activated",
   "id": "ark.design-intelligence",

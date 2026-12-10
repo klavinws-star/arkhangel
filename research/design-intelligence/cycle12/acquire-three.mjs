@@ -1,0 +1,10 @@
+import fs from 'node:fs';import path from 'node:path';import {createHash} from 'node:crypto';import {execFileSync} from 'node:child_process';import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url)),privateDir='D:/ArkhangelDevelopment/DesignLab/private-three-012',dest=path.join(root,'upstream/three');fs.mkdirSync(privateDir,{recursive:true});fs.mkdirSync(dest,{recursive:true});
+const res=await fetch('https://registry.npmjs.org/three/0.160.0');if(!res.ok)throw Error('registry');const meta=await res.json();if(meta.version!=='0.160.0'||meta.license!=='MIT'||meta.dist.tarball!=='https://registry.npmjs.org/three/-/three-0.160.0.tgz')throw Error('metadata');
+const response=await fetch(meta.dist.tarball);if(!response.ok)throw Error('tarball');const b=Buffer.from(await response.arrayBuffer());if(b.length>15*1024*1024||'sha512-'+createHash('sha512').update(b).digest('base64')!==meta.dist.integrity)throw Error('integrity');
+const tar=path.join(privateDir,'three.tgz');fs.writeFileSync(tar,b);
+const paths=['package/LICENSE','package/build/three.module.js','package/examples/jsm/environments/RoomEnvironment.js'];
+execFileSync('tar.exe',['-xf',tar,'-C',privateDir,...paths]);
+const sha=b=>createHash('sha256').update(b).digest('hex'),blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),files=[];
+for(const [src,local,expected] of [[paths[0],'LICENSE','d07e209686512b9ac93d7df5481a4a6f622093e7'],[paths[1],'three.module.js',null],[paths[2],'RoomEnvironment.js','f51f72b2294bcd7f2627aab7acb5fafaacfd9ec4']]){const data=fs.readFileSync(path.join(privateDir,src));if(expected&&blob(data)!==expected)throw Error('git blob mismatch '+src);fs.writeFileSync(path.join(dest,local),data);files.push({src,local,sha256:sha(data),gitBlob:expected,bytes:data.length})}
+fs.writeFileSync(path.join(dest,'PROVENANCE.json'),JSON.stringify({name:'three',version:meta.version,license:meta.license,sourceCommit:'d04539a76736ff500cae883d6a38b3dd8643c548',tarball:meta.dist.tarball,integrity:meta.dist.integrity,sha256:sha(b),files},null,2));console.log('Verified exact original three.js release',files);

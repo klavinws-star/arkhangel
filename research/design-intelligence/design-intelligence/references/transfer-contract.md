@@ -8,3 +8,5 @@ Structural review extension: references/structural-review.md specifies Pixelmatc
 Cycle010: independent audit dimensions and local axe adapter, report actual state, violations/incomplete separately, fix and remeasure. See professional-audit.md.
 
 Cycle011: deliver evidence-backed subject-first visual thesis, actual asset provenance and dimensions, observable composition and task outcomes, separate functional/brief/motion evidence; independent artistic approval remains pending. See artistic-review.md.
+
+Cycle012: transfer exact scene source, pinned renderer, named material/camera/lighting settings and derived image hashes; use static captures for stable product options, no manufacturing or photo claims. See artistic-review.md.

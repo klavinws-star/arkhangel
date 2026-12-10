@@ -1,0 +1,64 @@
+{
+  "scope": "same final camera, intentionally different finish, fixed central crop; not quality or fidelity approval",
+  "identity": {
+    "region": {
+      "x": 436,
+      "y": 436,
+      "width": 128,
+      "height": 128
+    },
+    "context": {
+      "status": "exploratory_only",
+      "mismatches": [],
+      "automaticApproval": false
+    },
+    "background": "#ffffff",
+    "pixel": {
+      "count": 0,
+      "total": 16384,
+      "ratio": 0,
+      "threshold": 0.1,
+      "includeAA": false
+    },
+    "ssim": 1,
+    "color": {
+      "method": "CIEDE2000",
+      "mean": 0,
+      "max": 0,
+      "above2": 0,
+      "threshold": 2
+    },
+    "automaticApproval": false
+  },
+  "finish": {
+    "region": {
+      "x": 436,
+      "y": 436,
+      "width": 128,
+      "height": 128
+    },
+    "context": {
+      "status": "exploratory_only",
+      "mismatches": [],
+      "automaticApproval": false
+    },
+    "background": "#ffffff",
+    "pixel": {
+      "count": 15654,
+      "total": 16384,
+      "ratio": 0.9554443359375,
+      "threshold": 0.1,
+      "includeAA": false
+    },
+    "ssim": 0.8558287864468876,
+    "color": {
+      "method": "CIEDE2000",
+      "mean": 33.68007717672946,
+      "max": 38.378319539095564,
+      "above2": 16384,
+      "threshold": 2
+    },
+    "automaticApproval": false
+  },
+  "automaticApproval": false
+}

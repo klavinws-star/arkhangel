@@ -1,0 +1,926 @@
+{
+  "mem": 4296.859375,
+  "checks": [
+    {
+      "name": "1280 route",
+      "pass": true
+    },
+    {
+      "name": "1280 fit",
+      "pass": true
+    },
+    {
+      "name": "1280 image dimensions and ratio",
+      "pass": true
+    },
+    {
+      "name": "1280 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "768 route",
+      "pass": true
+    },
+    {
+      "name": "768 fit",
+      "pass": true
+    },
+    {
+      "name": "768 image dimensions and ratio",
+      "pass": true
+    },
+    {
+      "name": "768 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "390 route",
+      "pass": true
+    },
+    {
+      "name": "390 fit",
+      "pass": true
+    },
+    {
+      "name": "390 image dimensions and ratio",
+      "pass": true
+    },
+    {
+      "name": "390 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "320 route",
+      "pass": true
+    },
+    {
+      "name": "320 fit",
+      "pass": true
+    },
+    {
+      "name": "320 image dimensions and ratio",
+      "pass": true
+    },
+    {
+      "name": "320 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "native keyboard finish",
+      "pass": true
+    },
+    {
+      "name": "keyboard detail",
+      "pass": true
+    },
+    {
+      "name": "focus preserved",
+      "pass": true
+    },
+    {
+      "name": "alt corresponds",
+      "pass": true
+    },
+    {
+      "name": "changed no axe violations",
+      "pass": true
+    },
+    {
+      "name": "actual download correct",
+      "pass": true
+    },
+    {
+      "name": "finish preserves angle",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "render hash ash front",
+      "pass": true
+    },
+    {
+      "name": "render hash ash detail",
+      "pass": true
+    },
+    {
+      "name": "render hash ember front",
+      "pass": true
+    },
+    {
+      "name": "render hash ember detail",
+      "pass": true
+    }
+  ],
+  "geometry": [
+    {
+      "width": 1280,
+      "w": 1000,
+      "h": 1000,
+      "renderW": 639.734375,
+      "renderH": 639.734375,
+      "top": 100,
+      "src": "images/ash-front.png",
+      "alt": "Сосуд, отделка «Пепел», общий вид.",
+      "primaryTop": 590.6875
+    },
+    {
+      "width": 768,
+      "w": 1000,
+      "h": 1000,
+      "renderW": 392.109375,
+      "renderH": 392.109375,
+      "top": 94,
+      "src": "images/ash-front.png",
+      "alt": "Сосуд, отделка «Пепел», общий вид.",
+      "primaryTop": 548.359375
+    },
+    {
+      "width": 390,
+      "w": 1000,
+      "h": 1000,
+      "renderW": 358,
+      "renderH": 358,
+      "top": 57,
+      "src": "images/ash-front.png",
+      "alt": "Сосуд, отделка «Пепел», общий вид.",
+      "primaryTop": 788.21875
+    },
+    {
+      "width": 320,
+      "w": 1000,
+      "h": 1000,
+      "renderW": 288,
+      "renderH": 288,
+      "top": 66,
+      "src": "images/ash-front.png",
+      "alt": "Сосуд, отделка «Пепел», общий вид.",
+      "primaryTop": 759.28125
+    }
+  ],
+  "audits": [
+    {
+      "label": "after default 1280",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 4
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 4
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "nodes": 3
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 6
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 2
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 3
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after default 768",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 4
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 4
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "nodes": 3
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 6
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 2
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 3
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after default 390",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 4
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 4
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "nodes": 3
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 25
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 6
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 2
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 3
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after default 320",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 4
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 4
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "nodes": 3
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 25
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 6
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 2
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 3
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after changed",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 2
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 4
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 4
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 4
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 2
+        },
+        {
+          "id": "button-name",
+          "nodes": 3
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 6
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 2
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 3
+        },
+        {
+          "id": "label",
+          "nodes": 2
+        },
+        {
+          "id": "link-name",
+          "nodes": 3
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 6
+        },
+        {
+          "id": "target-size",
+          "nodes": 8
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "duplicate-id-aria",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    }
+  ]
+}

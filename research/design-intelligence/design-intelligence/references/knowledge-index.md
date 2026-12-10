@@ -23,3 +23,5 @@ Cycle 008: visual-verification.md and original Anthropic/Pixelmatch, actual brow
 Cycle 010: professional-audit.md; original Color.js, bounded region comparison, local axe-core, real 0.9 browser qualification and concrete contrast finding. See cycle10 evidence.
 
 Cycle 011: artistic-review.md, actual Met Open Access print exhibition, 40/40 corrected Light Table regression, original Design Pro checker 11 upstream tests and applied pending record; historic axe states and actual art-first before/after screens. No independent art approval.
+
+Cycle 012: original Three.js product render pipeline, four actual 1000px assets, responsive configurator 28/28 after revision, historic semantic group fixes with contrast/hit diagnostics. Source, exact hashes and evidence external to 64-member bundle. No model art or blind approval.

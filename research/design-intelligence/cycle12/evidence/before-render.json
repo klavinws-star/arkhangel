@@ -1,0 +1,35 @@
+{
+  "mem": 5305.6796875,
+  "records": [
+    {
+      "engine": "160",
+      "triangles": 101186,
+      "width": 1000,
+      "height": 1000,
+      "finish": "ash",
+      "angle": "front",
+      "revision": false,
+      "camera": [
+        4.4,
+        3.1,
+        6
+      ],
+      "material": {
+        "roughness": 0.39,
+        "clearcoat": 0.22,
+        "bumpScale": 0.025
+      },
+      "light": {
+        "key": 3.3,
+        "fill": 0.6
+      },
+      "mode": "before",
+      "file": "evidence\\before-render.png",
+      "bytes": 106691,
+      "sha256": "14df748618749d7556711a81a1aef6a380ff8eb424e84f8fadd746916a7ac052"
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

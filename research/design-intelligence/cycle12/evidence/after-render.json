@@ -1,0 +1,116 @@
+{
+  "mem": 5291.7109375,
+  "records": [
+    {
+      "engine": "160",
+      "triangles": 101196,
+      "width": 1000,
+      "height": 1000,
+      "finish": "ash",
+      "angle": "front",
+      "revision": true,
+      "camera": [
+        3.5,
+        2.85,
+        5.25
+      ],
+      "material": {
+        "roughness": 0.69,
+        "clearcoat": 0.035,
+        "bumpScale": 0.018
+      },
+      "light": {
+        "key": 1.8,
+        "fill": 0.95
+      },
+      "mode": "after",
+      "file": "studio\\images\\ash-front.png",
+      "bytes": 220212,
+      "sha256": "80cdc9129f09c9e37166f97fd1128987c80a0677f18e97ec2fecc099209cfe19"
+    },
+    {
+      "engine": "160",
+      "triangles": 101196,
+      "width": 1000,
+      "height": 1000,
+      "finish": "ash",
+      "angle": "detail",
+      "revision": true,
+      "camera": [
+        2.5,
+        4.5,
+        3
+      ],
+      "material": {
+        "roughness": 0.69,
+        "clearcoat": 0.035,
+        "bumpScale": 0.018
+      },
+      "light": {
+        "key": 1.8,
+        "fill": 0.95
+      },
+      "mode": "after",
+      "file": "studio\\images\\ash-detail.png",
+      "bytes": 325107,
+      "sha256": "766a8ca23d1e25fa756223a5d8ec3276777a600b70a2e4e9d4ba9bb27afe018e"
+    },
+    {
+      "engine": "160",
+      "triangles": 101196,
+      "width": 1000,
+      "height": 1000,
+      "finish": "ember",
+      "angle": "front",
+      "revision": true,
+      "camera": [
+        3.5,
+        2.85,
+        5.25
+      ],
+      "material": {
+        "roughness": 0.72,
+        "clearcoat": 0.035,
+        "bumpScale": 0.018
+      },
+      "light": {
+        "key": 1.8,
+        "fill": 0.95
+      },
+      "mode": "after",
+      "file": "studio\\images\\ember-front.png",
+      "bytes": 212531,
+      "sha256": "a94a0e8c5812201b187366a5e847addec87418a1c412bba474ffd2c5315b622a"
+    },
+    {
+      "engine": "160",
+      "triangles": 101196,
+      "width": 1000,
+      "height": 1000,
+      "finish": "ember",
+      "angle": "detail",
+      "revision": true,
+      "camera": [
+        2.5,
+        4.5,
+        3
+      ],
+      "material": {
+        "roughness": 0.72,
+        "clearcoat": 0.035,
+        "bumpScale": 0.018
+      },
+      "light": {
+        "key": 1.8,
+        "fill": 0.95
+      },
+      "mode": "after",
+      "file": "studio\\images\\ember-detail.png",
+      "bytes": 313251,
+      "sha256": "4999185ab0b308f7594bf69992c58e91bfad9a0c9d6d7e872fffe061411f2c30"
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}
