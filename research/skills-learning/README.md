@@ -6,3 +6,5 @@ Current version: see paint-skill/v02/README.md, SKILL.md, KNOWLEDGE.md and skill
 Cycle 03: see paint-skill/v03/README.md, integration-results.json, NEW_PROCEDURES.md (candidate knowledge), BENCHMARK_KIT.md (not run), and gallery.png (actual editor drawings).
 
 Cycle 04: artistic training candidate in paint-skill/v04. See ART_TRAINING_RU.md, house-progress.png and pear-study-export.png. Frozen 0.3.0 remains the active laboratory bundle; no promotion.
+
+Cycle 05: see paint-skill/v05/LESSONS_RU.md, stage1/2 and still-life-export.png. Export verified, run interrupted, artistic defect retained; no new house.

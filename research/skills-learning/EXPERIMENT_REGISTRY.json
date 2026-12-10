@@ -1,5 +1,5 @@
 {
-    "cycle":  4,
+    "cycle":  5,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -188,6 +188,20 @@
                             "id":  "E21",
                             "status":  "source-research-and-practice",
                             "artifact":  "paint-skill/v04/ART_TRAINING_RU.md"
+                        },
+                        {
+                            "id":  "E22",
+                            "status":  "pass-observational",
+                            "samples":  10,
+                            "largeFirst":  9,
+                            "artifact":  "paint-skill/v05/quickdraw-observations.json"
+                        },
+                        {
+                            "id":  "E23",
+                            "status":  "export-verified-run-interrupted",
+                            "pixels":  268800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v05/still-life-export.png"
                         }
                     ],
     "release":  "experimental",

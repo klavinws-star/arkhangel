@@ -10,3 +10,6 @@ Local cross-branch integration of verified skill inventory + existing coordinato
 
 ## Cycle 04 priority correction
 Owner prioritizes practical artistic training and relevant existing Paint learning methods. Keep a house-at-lake control series and varied original drawing exercises. See v04/ART_TRAINING_RU.md. Engineering only when it materially supports this objective; independent transfer remains untested.
+
+## Cycle 05
+Human stroke demonstrations and staged still life completed with documented defects. Prioritize actual correction of negative space and resource-bounded art exercises before next house.
