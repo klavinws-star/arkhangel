@@ -1,0 +1,150 @@
+[
+  {
+    "id": "de-bike",
+    "kind": "raw",
+    "result": {
+      "status": "blocked",
+      "findings": [
+        {
+          "field": "category",
+          "status": "source_unresolved",
+          "source": {
+            "status": "missing"
+          }
+        }
+      ],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "de-bike",
+    "kind": "keywords",
+    "result": {
+      "status": "manual_review_required",
+      "findings": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "ru-recipe",
+    "kind": "raw",
+    "result": {
+      "status": "blocked",
+      "findings": [
+        {
+          "field": "category",
+          "status": "source_unresolved",
+          "source": {
+            "status": "missing"
+          }
+        }
+      ],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "ru-recipe",
+    "kind": "keywords",
+    "result": {
+      "status": "manual_review_required",
+      "findings": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "es-language",
+    "kind": "raw",
+    "result": {
+      "status": "blocked",
+      "findings": [
+        {
+          "field": "category",
+          "status": "source_unresolved",
+          "source": {
+            "status": "missing"
+          }
+        }
+      ],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "es-language",
+    "kind": "keywords",
+    "result": {
+      "status": "manual_review_required",
+      "findings": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "fleet",
+    "kind": "raw",
+    "result": {
+      "status": "manual_review_required",
+      "findings": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "fleet",
+    "kind": "keywords",
+    "result": {
+      "status": "manual_review_required",
+      "findings": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "donation",
+    "kind": "raw",
+    "result": {
+      "status": "manual_review_required",
+      "findings": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "donation",
+    "kind": "keywords",
+    "result": {
+      "status": "manual_review_required",
+      "findings": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "noise",
+    "kind": "raw",
+    "result": {
+      "status": "blocked",
+      "findings": [
+        {
+          "field": "category",
+          "status": "source_unresolved",
+          "source": {
+            "status": "missing"
+          }
+        }
+      ],
+      "automatic_approval": false
+    }
+  },
+  {
+    "id": "noise",
+    "kind": "keywords",
+    "result": {
+      "status": "blocked",
+      "findings": [
+        {
+          "field": "category",
+          "status": "source_unresolved",
+          "source": {
+            "status": "missing"
+          }
+        }
+      ],
+      "automatic_approval": false
+    }
+  }
+]

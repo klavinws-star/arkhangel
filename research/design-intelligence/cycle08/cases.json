@@ -1,0 +1,102 @@
+[
+  {
+    "id": "de-bike",
+    "brief": "Fahrradverleih Reservierung, nur helle Oberfläche",
+    "keywords": "bicycle rental booking reservation",
+    "category": null,
+    "requirements": {
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "note": "no exact bicycle rental catalog category; do not infer correct classification"
+  },
+  {
+    "id": "ru-recipe",
+    "brief": "Кулинарная книга, рецепты и готовка, только светлая тема",
+    "keywords": "recipe cooking app",
+    "category": "Recipe & Cooking App",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Recipe & Cooking App"
+        ]
+      },
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    }
+  },
+  {
+    "id": "es-language",
+    "brief": "Aplicación para aprender idiomas y practicar vocabulario, sin glassmorphism",
+    "keywords": "language learning app vocabulary practice",
+    "category": "Language Learning App",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Language Learning App"
+        ]
+      },
+      "style": {
+        "deny": [
+          "glassmorphism"
+        ]
+      }
+    }
+  },
+  {
+    "id": "fleet",
+    "brief": "logistics delivery fleet tracking dashboard no dark mode",
+    "keywords": "logistics delivery dashboard",
+    "category": "Logistics/Delivery",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Logistics/Delivery"
+        ]
+      },
+      "mode": {
+        "deny": [
+          "dark"
+        ]
+      }
+    }
+  },
+  {
+    "id": "donation",
+    "brief": "non-profit charity donation platform no glassmorphism",
+    "keywords": "non-profit charity donation platform",
+    "category": "Non-profit/Charity",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Non-profit/Charity"
+        ]
+      },
+      "style": {
+        "deny": [
+          "glassmorphism"
+        ]
+      }
+    }
+  },
+  {
+    "id": "noise",
+    "brief": "zzk pqlx xvb",
+    "keywords": "zzk pqlx xvb",
+    "category": null,
+    "requirements": {
+      "category": {
+        "allow": [
+          "Weather App"
+        ]
+      }
+    },
+    "note": "unknown request should not be classified; gate intentionally tests denial of generic fallback"
+  }
+]

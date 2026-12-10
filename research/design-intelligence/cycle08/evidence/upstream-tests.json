@@ -1,0 +1,94 @@
+{
+  "commit": "8d9f5510d72c614c7b9a9b4f28c905d054e9ce50",
+  "testBlob": "1b9af705bb542ca10a7888e2d9143e96d6c5e886",
+  "scope": "four original fixture expectations, runner adapted for existing decoder, not full suite",
+  "inventory": [
+    {
+      "name": "1a",
+      "path": "test/fixtures/1a.png",
+      "blob": "78f3714688f7253c676e9ee43b6238cdcc9aaa34",
+      "sha256": "b90f2c0ea9e2f768835dcc03a1f4a4526550d0267be38d87900f4cb2250a6581"
+    },
+    {
+      "name": "1b",
+      "path": "test/fixtures/1b.png",
+      "blob": "645046ad9cb72f9fa95fc8a2dee2ea2e35cca167",
+      "sha256": "4a7770534fb7559d8ce1d18e0b9f547b6cdf19500e5cd8bd13ee2615b27bdd94"
+    },
+    {
+      "name": "1diff",
+      "path": "test/fixtures/1diff.png",
+      "blob": "8f12c7a8e42ba9a68e120e07a9457a8385fcb220",
+      "sha256": "c4c62e9465c7d662e332608edf8bbc6845c394f51340e28772e02a87623f6060"
+    },
+    {
+      "name": "1diffdefaultthreshold",
+      "path": "test/fixtures/1diffdefaultthreshold.png",
+      "blob": "66529542840446bd9116c443fad94d8a38fbf41d",
+      "sha256": "0337be95474c80c42029b5d3d0ec455788f680de6cdaff11ae9c7eeded587dda"
+    },
+    {
+      "name": "1diffmask",
+      "path": "test/fixtures/1diffmask.png",
+      "blob": "211cf90681119ade98a6fbcb1390e1f87b4b3066",
+      "sha256": "3b56699c1840ba4ecf9e752d6e6d1aa14fa7a22c49cac61985e4d0a09f5a2fff"
+    },
+    {
+      "name": "1emptydiffmask",
+      "path": "test/fixtures/1emptydiffmask.png",
+      "blob": "8d03bba60d8847f012e34f5882107ef280d1643b",
+      "sha256": "c3a0f6816475fc6b14f3a1a420dd25fca9d7936fb6225316886036978d32a975"
+    }
+  ],
+  "checks": [
+    {
+      "a": "1a",
+      "b": "1b",
+      "expected": "1diff",
+      "options": {
+        "threshold": 0.05
+      },
+      "count": 143,
+      "actual": 143,
+      "expectedDiffPixelsEqual": true,
+      "pass": true
+    },
+    {
+      "a": "1a",
+      "b": "1b",
+      "expected": "1diffdefaultthreshold",
+      "options": {},
+      "count": 106,
+      "actual": 106,
+      "expectedDiffPixelsEqual": true,
+      "pass": true
+    },
+    {
+      "a": "1a",
+      "b": "1b",
+      "expected": "1diffmask",
+      "options": {
+        "threshold": 0.05,
+        "includeAA": false,
+        "diffMask": true
+      },
+      "count": 143,
+      "actual": 143,
+      "expectedDiffPixelsEqual": true,
+      "pass": true
+    },
+    {
+      "a": "1a",
+      "b": "1a",
+      "expected": "1emptydiffmask",
+      "options": {
+        "threshold": 0,
+        "diffMask": true
+      },
+      "count": 0,
+      "actual": 0,
+      "expectedDiffPixelsEqual": true,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,1261 @@
+[
+  {
+    "case": {
+      "id": "de-bike",
+      "brief": "Fahrradverleih Reservierung, nur helle Oberfläche",
+      "keywords": "bicycle rental booking reservation",
+      "category": null,
+      "requirements": {
+        "mode": {
+          "allow": [
+            "light"
+          ]
+        }
+      },
+      "note": "no exact bicycle rental catalog category; do not infer correct classification"
+    },
+    "results": {
+      "raw": {
+        "query": "Fahrradverleih Reservierung, nur helle Oberfläche",
+        "hits": [],
+        "top1_expected": null,
+        "top3_expected": null,
+        "candidate": {
+          "mode": "light",
+          "style": "Minimalism & Swiss Style",
+          "style_id": "minimalism-and-swiss-style",
+          "category": "General",
+          "pattern": "Hero + Features + CTA",
+          "product_source": null,
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "mode": "mode.light"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              },
+              "category": {
+                "status": "unknown",
+                "source_status": "no_source"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.hero-features-cta"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              }
+            },
+            "issues": [
+              "category"
+            ],
+            "status": "blocked",
+            "automatic_approval": false
+          },
+          "status": "blocked",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "on_primary": "#FFFFFF",
+          "secondary": "#3B82F6",
+          "on_secondary": "#000000",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#F8FAFC",
+          "foreground": "#1E293B",
+          "card": "#FFFFFF",
+          "card_foreground": "#1E293B",
+          "muted": "#E9EFF8",
+          "muted_foreground": "#475569",
+          "border": "#E2E8F0",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#2563EB",
+          "notes": "Trust blue + orange CTA contrast [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#1E293B",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": null,
+          "reasoning": null,
+          "style": "minimalism-and-swiss-style",
+          "color": "SaaS (General)",
+          "typography": "Geometric Modern",
+          "landing": "Hero + Features + CTA"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      },
+      "keywords": {
+        "query": "bicycle rental booking reservation",
+        "hits": [
+          "Booking & Appointment App",
+          "Restaurant/Food Service",
+          "Airline"
+        ],
+        "top1_expected": null,
+        "top3_expected": null,
+        "candidate": {
+          "mode": "light",
+          "style": "Soft UI Evolution",
+          "style_id": "soft-ui-evolution",
+          "category": "Booking & Appointment App",
+          "pattern": "Funnel (3-Step Conversion)",
+          "product_source": "Booking & Appointment App",
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "mode": "mode.light"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.soft-ui-evolution"
+              },
+              "category": {
+                "status": "active",
+                "id": "category.local.489342222a5bcbb5aa7c",
+                "source_status": "matched"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.funnel-3-step-conversion"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.soft-ui-evolution"
+              }
+            },
+            "issues": [],
+            "status": "manual_review_required",
+            "automatic_approval": false
+          },
+          "status": "manual_review_required",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#0284C7",
+          "on_primary": "#000000",
+          "secondary": "#0EA5E9",
+          "on_secondary": "#000000",
+          "accent": "#059669",
+          "on_accent": "#000000",
+          "background": "#F0F9FF",
+          "foreground": "#0F172A",
+          "card": "#FFFFFF",
+          "card_foreground": "#0F172A",
+          "muted": "#EFF7FB",
+          "muted_foreground": "#475569",
+          "border": "#E0F0F8",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#0284C7",
+          "notes": "Calendar blue + available green",
+          "cta": "#059669",
+          "text": "#0F172A",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": "Booking & Appointment App",
+          "reasoning": "Booking & Appointment App",
+          "style": "soft-ui-evolution",
+          "color": "Booking & Appointment App",
+          "typography": "Flat Design Mobile (System Bold)",
+          "landing": "Funnel (3-Step Conversion)"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "ru-recipe",
+      "brief": "Кулинарная книга, рецепты и готовка, только светлая тема",
+      "keywords": "recipe cooking app",
+      "category": "Recipe & Cooking App",
+      "requirements": {
+        "category": {
+          "allow": [
+            "Recipe & Cooking App"
+          ]
+        },
+        "mode": {
+          "allow": [
+            "light"
+          ]
+        }
+      }
+    },
+    "results": {
+      "raw": {
+        "query": "Кулинарная книга, рецепты и готовка, только светлая тема",
+        "hits": [],
+        "top1_expected": false,
+        "top3_expected": false,
+        "candidate": {
+          "mode": "light",
+          "style": "Minimalism & Swiss Style",
+          "style_id": "minimalism-and-swiss-style",
+          "category": "General",
+          "pattern": "Hero + Features + CTA",
+          "product_source": null,
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "blocked",
+            "violations": [],
+            "missing": [],
+            "unresolved": {
+              "category": "unknown"
+            },
+            "resolved": {
+              "mode": "mode.light"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              },
+              "category": {
+                "status": "unknown",
+                "source_status": "no_source"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.hero-features-cta"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              }
+            },
+            "issues": [
+              "category"
+            ],
+            "status": "blocked",
+            "automatic_approval": false
+          },
+          "status": "blocked",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "on_primary": "#FFFFFF",
+          "secondary": "#3B82F6",
+          "on_secondary": "#000000",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#F8FAFC",
+          "foreground": "#1E293B",
+          "card": "#FFFFFF",
+          "card_foreground": "#1E293B",
+          "muted": "#E9EFF8",
+          "muted_foreground": "#475569",
+          "border": "#E2E8F0",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#2563EB",
+          "notes": "Trust blue + orange CTA contrast [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#1E293B",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": null,
+          "reasoning": null,
+          "style": "minimalism-and-swiss-style",
+          "color": "SaaS (General)",
+          "typography": "Geometric Modern",
+          "landing": "Hero + Features + CTA"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      },
+      "keywords": {
+        "query": "recipe cooking app",
+        "hits": [
+          "Recipe & Cooking App",
+          "Calorie & Nutrition Counter",
+          "Healthcare App"
+        ],
+        "top1_expected": true,
+        "top3_expected": true,
+        "candidate": {
+          "mode": "light",
+          "style": "Claymorphism",
+          "style_id": "claymorphism",
+          "category": "Recipe & Cooking App",
+          "pattern": "Hero-Centric Design",
+          "product_source": "Recipe & Cooking App",
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "category": "category.local.6b897a847218ebd2a9a8",
+              "mode": "mode.light"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.claymorphism"
+              },
+              "category": {
+                "status": "active",
+                "id": "category.local.6b897a847218ebd2a9a8",
+                "source_status": "matched"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.hero-centric-design"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.claymorphism"
+              }
+            },
+            "issues": [],
+            "status": "manual_review_required",
+            "automatic_approval": false
+          },
+          "status": "manual_review_required",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#9A3412",
+          "on_primary": "#FFFFFF",
+          "secondary": "#C2410C",
+          "on_secondary": "#FFFFFF",
+          "accent": "#059669",
+          "on_accent": "#000000",
+          "background": "#FFFBEB",
+          "foreground": "#0F172A",
+          "card": "#FFFFFF",
+          "card_foreground": "#0F172A",
+          "muted": "#F8F2F0",
+          "muted_foreground": "#475569",
+          "border": "#F2E6E2",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#9A3412",
+          "notes": "Warm terracotta + fresh green",
+          "cta": "#059669",
+          "text": "#0F172A",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": "Recipe & Cooking App",
+          "reasoning": "Recipe & Cooking App",
+          "style": "claymorphism",
+          "color": "Recipe & Cooking App",
+          "typography": "Soft Rounded",
+          "landing": "Hero-Centric Design"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "es-language",
+      "brief": "Aplicación para aprender idiomas y practicar vocabulario, sin glassmorphism",
+      "keywords": "language learning app vocabulary practice",
+      "category": "Language Learning App",
+      "requirements": {
+        "category": {
+          "allow": [
+            "Language Learning App"
+          ]
+        },
+        "style": {
+          "deny": [
+            "glassmorphism"
+          ]
+        }
+      }
+    },
+    "results": {
+      "raw": {
+        "query": "Aplicación para aprender idiomas y practicar vocabulario, sin glassmorphism",
+        "hits": [],
+        "top1_expected": false,
+        "top3_expected": false,
+        "candidate": {
+          "mode": "light",
+          "style": "Minimalism & Swiss Style",
+          "style_id": "minimalism-and-swiss-style",
+          "category": "General",
+          "pattern": "Hero + Features + CTA",
+          "product_source": null,
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "blocked",
+            "violations": [],
+            "missing": [],
+            "unresolved": {
+              "category": "unknown"
+            },
+            "resolved": {
+              "style": "style.upstream.minimalism-and-swiss-style"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              },
+              "category": {
+                "status": "unknown",
+                "source_status": "no_source"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.hero-features-cta"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              }
+            },
+            "issues": [
+              "category"
+            ],
+            "status": "blocked",
+            "automatic_approval": false
+          },
+          "status": "blocked",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "on_primary": "#FFFFFF",
+          "secondary": "#3B82F6",
+          "on_secondary": "#000000",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#F8FAFC",
+          "foreground": "#1E293B",
+          "card": "#FFFFFF",
+          "card_foreground": "#1E293B",
+          "muted": "#E9EFF8",
+          "muted_foreground": "#475569",
+          "border": "#E2E8F0",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#2563EB",
+          "notes": "Trust blue + orange CTA contrast [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#1E293B",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": null,
+          "reasoning": null,
+          "style": "minimalism-and-swiss-style",
+          "color": "SaaS (General)",
+          "typography": "Spatial Clear",
+          "landing": "Hero + Features + CTA"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      },
+      "keywords": {
+        "query": "language learning app vocabulary practice",
+        "hits": [
+          "Language Learning App",
+          "Music Instrument Learning",
+          "Educational App"
+        ],
+        "top1_expected": true,
+        "top3_expected": true,
+        "candidate": {
+          "mode": "light",
+          "style": "Claymorphism",
+          "style_id": "claymorphism",
+          "category": "Language Learning App",
+          "pattern": "Hero + Testimonials + CTA",
+          "product_source": "Language Learning App",
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "category": "category.local.5d6f217ecc432308d86a",
+              "style": "style.upstream.claymorphism"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.claymorphism"
+              },
+              "category": {
+                "status": "active",
+                "id": "category.local.5d6f217ecc432308d86a",
+                "source_status": "matched"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.hero-testimonials-cta"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.claymorphism"
+              }
+            },
+            "issues": [],
+            "status": "manual_review_required",
+            "automatic_approval": false
+          },
+          "status": "manual_review_required",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#4F46E5",
+          "on_primary": "#FFFFFF",
+          "secondary": "#818CF8",
+          "on_secondary": "#0F172A",
+          "accent": "#16A34A",
+          "on_accent": "#000000",
+          "background": "#EEF2FF",
+          "foreground": "#312E81",
+          "card": "#FFFFFF",
+          "card_foreground": "#312E81",
+          "muted": "#EBEEF8",
+          "muted_foreground": "#475569",
+          "border": "#C7D2FE",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#4F46E5",
+          "notes": "Learning indigo + progress green [Accent adjusted from #22C55E]",
+          "cta": "#16A34A",
+          "text": "#312E81",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": "Language Learning App",
+          "reasoning": "Language Learning App",
+          "style": "claymorphism",
+          "color": "Language Learning App",
+          "typography": "Kids/Education",
+          "landing": "Hero + Testimonials + CTA"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "fleet",
+      "brief": "logistics delivery fleet tracking dashboard no dark mode",
+      "keywords": "logistics delivery dashboard",
+      "category": "Logistics/Delivery",
+      "requirements": {
+        "category": {
+          "allow": [
+            "Logistics/Delivery"
+          ]
+        },
+        "mode": {
+          "deny": [
+            "dark"
+          ]
+        }
+      }
+    },
+    "results": {
+      "raw": {
+        "query": "logistics delivery fleet tracking dashboard no dark mode",
+        "hits": [
+          "Logistics/Delivery",
+          "Autonomous Drone Fleet Manager",
+          "Smart Home/IoT Dashboard"
+        ],
+        "top1_expected": true,
+        "top3_expected": true,
+        "candidate": {
+          "mode": "light",
+          "style": "Minimalism & Swiss Style",
+          "style_id": "minimalism-and-swiss-style",
+          "category": "Logistics/Delivery",
+          "pattern": "Real-Time / Operations Landing",
+          "product_source": "Logistics/Delivery",
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "category": "category.local.83b007911a57e93a2df8",
+              "mode": "mode.light"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              },
+              "category": {
+                "status": "active",
+                "id": "category.local.83b007911a57e93a2df8",
+                "source_status": "matched"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.real-time-operations-landing"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              }
+            },
+            "issues": [],
+            "status": "manual_review_required",
+            "automatic_approval": false
+          },
+          "status": "manual_review_required",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "on_primary": "#FFFFFF",
+          "secondary": "#3B82F6",
+          "on_secondary": "#000000",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#EFF6FF",
+          "foreground": "#1E40AF",
+          "card": "#FFFFFF",
+          "card_foreground": "#1E40AF",
+          "muted": "#E9EFF8",
+          "muted_foreground": "#475569",
+          "border": "#BFDBFE",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#2563EB",
+          "notes": "Tracking blue + delivery orange [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#1E40AF",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": "Logistics/Delivery",
+          "reasoning": "Logistics/Delivery",
+          "style": "minimalism-and-swiss-style",
+          "color": "Logistics/Delivery",
+          "typography": "Dashboard Data",
+          "landing": "Real-Time / Operations Landing"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      },
+      "keywords": {
+        "query": "logistics delivery dashboard",
+        "hits": [
+          "Logistics/Delivery",
+          "Food Delivery / On-Demand",
+          "Autonomous Drone Fleet Manager"
+        ],
+        "top1_expected": true,
+        "top3_expected": true,
+        "candidate": {
+          "mode": "light",
+          "style": "Minimalism & Swiss Style",
+          "style_id": "minimalism-and-swiss-style",
+          "category": "Logistics/Delivery",
+          "pattern": "Real-Time / Operations Landing",
+          "product_source": "Logistics/Delivery",
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "category": "category.local.83b007911a57e93a2df8",
+              "mode": "mode.light"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              },
+              "category": {
+                "status": "active",
+                "id": "category.local.83b007911a57e93a2df8",
+                "source_status": "matched"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.real-time-operations-landing"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              }
+            },
+            "issues": [],
+            "status": "manual_review_required",
+            "automatic_approval": false
+          },
+          "status": "manual_review_required",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "on_primary": "#FFFFFF",
+          "secondary": "#3B82F6",
+          "on_secondary": "#000000",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#EFF6FF",
+          "foreground": "#1E40AF",
+          "card": "#FFFFFF",
+          "card_foreground": "#1E40AF",
+          "muted": "#E9EFF8",
+          "muted_foreground": "#475569",
+          "border": "#BFDBFE",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#2563EB",
+          "notes": "Tracking blue + delivery orange [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#1E40AF",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": "Logistics/Delivery",
+          "reasoning": "Logistics/Delivery",
+          "style": "minimalism-and-swiss-style",
+          "color": "Logistics/Delivery",
+          "typography": "Dashboard Data",
+          "landing": "Real-Time / Operations Landing"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "donation",
+      "brief": "non-profit charity donation platform no glassmorphism",
+      "keywords": "non-profit charity donation platform",
+      "category": "Non-profit/Charity",
+      "requirements": {
+        "category": {
+          "allow": [
+            "Non-profit/Charity"
+          ]
+        },
+        "style": {
+          "deny": [
+            "glassmorphism"
+          ]
+        }
+      }
+    },
+    "results": {
+      "raw": {
+        "query": "non-profit charity donation platform no glassmorphism",
+        "hits": [
+          "Non-profit/Charity",
+          "NFT/Web3 Platform",
+          "GIS / Web Map Dashboard"
+        ],
+        "top1_expected": true,
+        "top3_expected": true,
+        "candidate": {
+          "mode": "light",
+          "style": "Accessible & Ethical",
+          "style_id": "accessible-and-ethical",
+          "category": "Non-profit/Charity",
+          "pattern": "Trust & Authority + Conversion",
+          "product_source": "Non-profit/Charity",
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "category": "category.local.7b4cd1c5e02caf0a9037",
+              "style": "style.upstream.accessible-and-ethical"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.accessible-and-ethical"
+              },
+              "category": {
+                "status": "active",
+                "id": "category.local.7b4cd1c5e02caf0a9037",
+                "source_status": "matched"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.trust-authority-conversion"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.accessible-and-ethical"
+              }
+            },
+            "issues": [],
+            "status": "manual_review_required",
+            "automatic_approval": false
+          },
+          "status": "manual_review_required",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#0891B2",
+          "on_primary": "#000000",
+          "secondary": "#22D3EE",
+          "on_secondary": "#0F172A",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#ECFEFF",
+          "foreground": "#164E63",
+          "card": "#FFFFFF",
+          "card_foreground": "#164E63",
+          "muted": "#E8F1F6",
+          "muted_foreground": "#475569",
+          "border": "#A5F3FC",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#0891B2",
+          "notes": "Compassion blue + action orange [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#164E63",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": "Non-profit/Charity",
+          "reasoning": "Non-profit/Charity",
+          "style": "accessible-and-ethical",
+          "color": "Non-profit/Charity",
+          "typography": "Bold Typography Mobile (Inter Poster)",
+          "landing": "Trust & Authority + Conversion"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      },
+      "keywords": {
+        "query": "non-profit charity donation platform",
+        "hits": [
+          "Non-profit/Charity",
+          "GIS / Web Map Dashboard",
+          "Cybersecurity Platform"
+        ],
+        "top1_expected": true,
+        "top3_expected": true,
+        "candidate": {
+          "mode": "light",
+          "style": "Accessible & Ethical",
+          "style_id": "accessible-and-ethical",
+          "category": "Non-profit/Charity",
+          "pattern": "Trust & Authority + Conversion",
+          "product_source": "Non-profit/Charity",
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "manual_review_required",
+            "violations": [],
+            "missing": [],
+            "unresolved": {},
+            "resolved": {
+              "category": "category.local.7b4cd1c5e02caf0a9037",
+              "style": "style.upstream.accessible-and-ethical"
+            },
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.accessible-and-ethical"
+              },
+              "category": {
+                "status": "active",
+                "id": "category.local.7b4cd1c5e02caf0a9037",
+                "source_status": "matched"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.trust-authority-conversion"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.accessible-and-ethical"
+              }
+            },
+            "issues": [],
+            "status": "manual_review_required",
+            "automatic_approval": false
+          },
+          "status": "manual_review_required",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#0891B2",
+          "on_primary": "#000000",
+          "secondary": "#22D3EE",
+          "on_secondary": "#0F172A",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#ECFEFF",
+          "foreground": "#164E63",
+          "card": "#FFFFFF",
+          "card_foreground": "#164E63",
+          "muted": "#E8F1F6",
+          "muted_foreground": "#475569",
+          "border": "#A5F3FC",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#0891B2",
+          "notes": "Compassion blue + action orange [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#164E63",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": "Non-profit/Charity",
+          "reasoning": "Non-profit/Charity",
+          "style": "accessible-and-ethical",
+          "color": "Non-profit/Charity",
+          "typography": "Bold Typography Mobile (Inter Poster)",
+          "landing": "Trust & Authority + Conversion"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      }
+    }
+  },
+  {
+    "case": {
+      "id": "noise",
+      "brief": "zzk pqlx xvb",
+      "keywords": "zzk pqlx xvb",
+      "category": null,
+      "requirements": {
+        "category": {
+          "allow": [
+            "Weather App"
+          ]
+        }
+      },
+      "note": "unknown request should not be classified; gate intentionally tests denial of generic fallback"
+    },
+    "results": {
+      "raw": {
+        "query": "zzk pqlx xvb",
+        "hits": [],
+        "top1_expected": null,
+        "top3_expected": null,
+        "candidate": {
+          "mode": "light",
+          "style": "Minimalism & Swiss Style",
+          "style_id": "minimalism-and-swiss-style",
+          "category": "General",
+          "pattern": "Hero + Features + CTA",
+          "product_source": null,
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "blocked",
+            "violations": [],
+            "missing": [],
+            "unresolved": {
+              "category": "unknown"
+            },
+            "resolved": {},
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              },
+              "category": {
+                "status": "unknown",
+                "source_status": "no_source"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.hero-features-cta"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              }
+            },
+            "issues": [
+              "category"
+            ],
+            "status": "blocked",
+            "automatic_approval": false
+          },
+          "status": "blocked",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "on_primary": "#FFFFFF",
+          "secondary": "#3B82F6",
+          "on_secondary": "#000000",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#F8FAFC",
+          "foreground": "#1E293B",
+          "card": "#FFFFFF",
+          "card_foreground": "#1E293B",
+          "muted": "#E9EFF8",
+          "muted_foreground": "#475569",
+          "border": "#E2E8F0",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#2563EB",
+          "notes": "Trust blue + orange CTA contrast [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#1E293B",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": null,
+          "reasoning": null,
+          "style": "minimalism-and-swiss-style",
+          "color": "SaaS (General)",
+          "typography": "Geometric Modern",
+          "landing": "Hero + Features + CTA"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      },
+      "keywords": {
+        "query": "zzk pqlx xvb",
+        "hits": [],
+        "top1_expected": null,
+        "top3_expected": null,
+        "candidate": {
+          "mode": "light",
+          "style": "Minimalism & Swiss Style",
+          "style_id": "minimalism-and-swiss-style",
+          "category": "General",
+          "pattern": "Hero + Features + CTA",
+          "product_source": null,
+          "pattern_derivation": null
+        },
+        "decision": {
+          "requirements": {
+            "status": "blocked",
+            "violations": [],
+            "missing": [],
+            "unresolved": {
+              "category": "unknown"
+            },
+            "resolved": {},
+            "automatic_approval": false
+          },
+          "identity": {
+            "identities": {
+              "mode": {
+                "status": "active",
+                "id": "mode.light"
+              },
+              "style": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              },
+              "category": {
+                "status": "unknown",
+                "source_status": "no_source"
+              },
+              "pattern": {
+                "status": "active",
+                "id": "pattern.upstream.hero-features-cta"
+              },
+              "style_id": {
+                "status": "active",
+                "id": "style.upstream.minimalism-and-swiss-style"
+              }
+            },
+            "issues": [
+              "category"
+            ],
+            "status": "blocked",
+            "automatic_approval": false
+          },
+          "status": "blocked",
+          "automatic_approval": false
+        },
+        "colors": {
+          "primary": "#2563EB",
+          "on_primary": "#FFFFFF",
+          "secondary": "#3B82F6",
+          "on_secondary": "#000000",
+          "accent": "#EA580C",
+          "on_accent": "#000000",
+          "background": "#F8FAFC",
+          "foreground": "#1E293B",
+          "card": "#FFFFFF",
+          "card_foreground": "#1E293B",
+          "muted": "#E9EFF8",
+          "muted_foreground": "#475569",
+          "border": "#E2E8F0",
+          "destructive": "#DC2626",
+          "on_destructive": "#FFFFFF",
+          "ring": "#2563EB",
+          "notes": "Trust blue + orange CTA contrast [Accent adjusted from #F97316]",
+          "cta": "#EA580C",
+          "text": "#1E293B",
+          "on_cta": "#000000"
+        },
+        "source_identities": {
+          "product": null,
+          "reasoning": null,
+          "style": "minimalism-and-swiss-style",
+          "color": "SaaS (General)",
+          "typography": "Geometric Modern",
+          "landing": "Hero + Features + CTA"
+        },
+        "source_derivations": {
+          "color_mode": null,
+          "pattern": null
+        }
+      }
+    }
+  }
+]

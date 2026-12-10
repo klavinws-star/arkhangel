@@ -1,0 +1,95 @@
+{
+  "platform": "windows",
+  "freeMiB": 3176.7734375,
+  "checks": [
+    {
+      "name": "1280 page fit",
+      "pass": true
+    },
+    {
+      "name": "1280 artwork decoded",
+      "pass": true
+    },
+    {
+      "name": "768 page fit",
+      "pass": true
+    },
+    {
+      "name": "768 artwork decoded",
+      "pass": true
+    },
+    {
+      "name": "390 page fit",
+      "pass": true
+    },
+    {
+      "name": "390 artwork decoded",
+      "pass": true
+    },
+    {
+      "name": "390 artwork before story",
+      "pass": true
+    },
+    {
+      "name": "320 page fit",
+      "pass": true
+    },
+    {
+      "name": "320 artwork decoded",
+      "pass": true
+    },
+    {
+      "name": "320 artwork before story",
+      "pass": true
+    },
+    {
+      "name": "no autoplay",
+      "pass": true
+    },
+    {
+      "name": "actual WebAudio play",
+      "pass": true
+    },
+    {
+      "name": "chapter change stops audio",
+      "pass": true
+    },
+    {
+      "name": "focus on heading",
+      "pass": true
+    },
+    {
+      "name": "bookmark restored without autoplay",
+      "pass": true
+    },
+    {
+      "name": "1280 dawn page fit",
+      "pass": true
+    },
+    {
+      "name": "768 dawn page fit",
+      "pass": true
+    },
+    {
+      "name": "390 dawn page fit",
+      "pass": true
+    },
+    {
+      "name": "320 dawn page fit",
+      "pass": true
+    },
+    {
+      "name": "previous chapter",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "unsupported audio text fallback",
+      "pass": true
+    }
+  ]
+}

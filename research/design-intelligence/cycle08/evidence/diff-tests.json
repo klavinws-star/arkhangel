@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "name": "identical zero",
+      "pass": true
+    },
+    {
+      "name": "exact four changed pixels",
+      "pass": true
+    },
+    {
+      "name": "transparent RGB differences invisible",
+      "pass": true
+    },
+    {
+      "name": "threshold monotonic",
+      "pass": true
+    },
+    {
+      "name": "mismatched dimensions rejected",
+      "pass": true
+    },
+    {
+      "name": "oversize rejected",
+      "pass": true
+    },
+    {
+      "name": "bad length rejected",
+      "pass": true
+    },
+    {
+      "name": "bad thresholds rejected",
+      "pass": true
+    },
+    {
+      "name": "bad AA flag rejected",
+      "pass": true
+    },
+    {
+      "name": "mask alpha count equals reported pixels",
+      "pass": true
+    },
+    {
+      "name": "fresh mask identical clears",
+      "pass": true
+    },
+    {
+      "name": "nonaligned RGBA byte offset",
+      "pass": true
+    },
+    {
+      "name": "missing context exploratory",
+      "pass": true
+    },
+    {
+      "name": "mismatched context blocked",
+      "pass": true
+    },
+    {
+      "name": "matched context manual only",
+      "pass": true
+    },
+    {
+      "name": "context actual dimensions inconsistent blocked",
+      "pass": true
+    }
+  ]
+}

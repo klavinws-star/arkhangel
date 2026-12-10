@@ -1,0 +1,2 @@
+# Transfer
+App Builder receives visual capture contract, compare RGBA only after explicit context alignment, separate fidelity from quality. Pixelmatch diff is diagnostic. Token gate explicitly lists semantic pairs, no automatic approval. Paint requires actual original asset, editable source or model provenance, dimensions, SHA256, reviewed result; no independent handoff performed. Host candidate verified offline separately; no grants, activation or promotion.

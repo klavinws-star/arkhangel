@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "black white 21",
+      "pass": true
+    },
+    {
+      "name": "alias chain exact",
+      "pass": true
+    },
+    {
+      "name": "valid manual only",
+      "pass": true
+    },
+    {
+      "name": "text fails 4.5",
+      "pass": true
+    },
+    {
+      "name": "large same pair passes 3",
+      "pass": true
+    },
+    {
+      "name": "cycle rejected",
+      "pass": true
+    },
+    {
+      "name": "missing alias rejected",
+      "pass": true
+    },
+    {
+      "name": "unused invalid token blocked",
+      "pass": true
+    },
+    {
+      "name": "alpha rejected",
+      "pass": true
+    },
+    {
+      "name": "P3 unsupported",
+      "pass": true
+    },
+    {
+      "name": "channels bounded",
+      "pass": true
+    },
+    {
+      "name": "invalid role rejected",
+      "pass": true
+    },
+    {
+      "name": "missing generated role blocked",
+      "pass": true
+    },
+    {
+      "name": "no automatic approval",
+      "pass": true
+    }
+  ]
+}

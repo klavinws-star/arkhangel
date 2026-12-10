@@ -1,0 +1,151 @@
+{
+  "platform": "windows",
+  "freeMiB": 8207.6875,
+  "checks": [
+    {
+      "name": "1280 page fit",
+      "pass": true
+    },
+    {
+      "name": "1280 route result visible",
+      "pass": true
+    },
+    {
+      "name": "768 page fit",
+      "pass": true
+    },
+    {
+      "name": "768 route result visible",
+      "pass": true
+    },
+    {
+      "name": "390 page fit",
+      "pass": true
+    },
+    {
+      "name": "390 route result visible",
+      "pass": true
+    },
+    {
+      "name": "320 page fit",
+      "pass": true
+    },
+    {
+      "name": "320 route result visible",
+      "pass": true
+    },
+    {
+      "name": "initial distance",
+      "pass": true
+    },
+    {
+      "name": "keyboard station selected",
+      "pass": true
+    },
+    {
+      "name": "reorder",
+      "pass": true
+    },
+    {
+      "name": "undo",
+      "pass": true
+    },
+    {
+      "name": "redo",
+      "pass": true
+    },
+    {
+      "name": "pointer target belongs to station D",
+      "pass": true
+    },
+    {
+      "name": "marker selected",
+      "pass": true
+    },
+    {
+      "name": "reload persisted",
+      "pass": true
+    },
+    {
+      "name": "keyboard zoom",
+      "pass": true
+    },
+    {
+      "name": "keyboard pan",
+      "pass": true
+    },
+    {
+      "name": "single-pointer pan button",
+      "pass": true
+    },
+    {
+      "name": "actual pointer pan",
+      "pass": true
+    },
+    {
+      "name": "reset view",
+      "pass": true
+    },
+    {
+      "name": "actual export",
+      "pass": true
+    },
+    {
+      "name": "invalid import blocked",
+      "pass": true
+    },
+    {
+      "name": "valid preview",
+      "pass": true
+    },
+    {
+      "name": "preview invalidation",
+      "pass": true
+    },
+    {
+      "name": "roundtrip",
+      "pass": true
+    },
+    {
+      "name": "dialog focus",
+      "pass": true
+    },
+    {
+      "name": "stale tab blocked",
+      "pass": true
+    },
+    {
+      "name": "damaged untouched",
+      "pass": true
+    },
+    {
+      "name": "separate recovery",
+      "pass": true
+    },
+    {
+      "name": "recovery reload",
+      "pass": true
+    },
+    {
+      "name": "CSS zoom 200% proxy",
+      "pass": true
+    },
+    {
+      "name": "no JS errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "gallery renders original SVGs",
+      "pass": true
+    },
+    {
+      "name": "gallery route example",
+      "pass": true
+    },
+    {
+      "name": "emulated touch marker selection",
+      "pass": true
+    }
+  ]
+}

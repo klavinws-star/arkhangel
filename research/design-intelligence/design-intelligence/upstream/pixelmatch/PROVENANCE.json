@@ -1,0 +1,25 @@
+{
+    "license":  "ISC",
+    "files":  [
+                  {
+                      "local":  "index.mjs",
+                      "blob":  "7855307db7ada2b2cb7da7d15c9d23a047a3ab1c",
+                      "upstream":  "index.js",
+                      "sha256":  "972e5a5387dde3b6d85ab77337d59ebafca988bf220145caa4b27dc742134dc5"
+                  },
+                  {
+                      "local":  "LICENSE",
+                      "blob":  "3194b3cb888599efb819d814c89e4642f70b70c1",
+                      "upstream":  "LICENSE",
+                      "sha256":  "cfec0482fb785fe27e3b368a2d9e84bf7a61b275e83ec582bf288e98cd530bb0"
+                  },
+                  {
+                      "local":  "package.json",
+                      "blob":  "f780a5052eb0797a3a2fd75aa5c4de7ecdb0fb5e",
+                      "upstream":  "package.json",
+                      "sha256":  "eb58a4bbd6c95ec77dfe039710f08b152e80878fae2c9f2b2f3a242aa59b1ae3"
+                  }
+              ],
+    "commit":  "8d9f5510d72c614c7b9a9b4f28c905d054e9ce50",
+    "repository":  "mapbox/pixelmatch"
+}

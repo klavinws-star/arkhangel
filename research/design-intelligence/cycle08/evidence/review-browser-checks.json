@@ -1,0 +1,83 @@
+{
+  "platform": "windows",
+  "freeMiB": 8436.5,
+  "checks": [
+    {
+      "name": "1280 page fits",
+      "pass": true
+    },
+    {
+      "name": "1280 diff drawn",
+      "pass": true
+    },
+    {
+      "name": "768 page fits",
+      "pass": true
+    },
+    {
+      "name": "768 diff drawn",
+      "pass": true
+    },
+    {
+      "name": "390 page fits",
+      "pass": true
+    },
+    {
+      "name": "390 diff drawn",
+      "pass": true
+    },
+    {
+      "name": "320 page fits",
+      "pass": true
+    },
+    {
+      "name": "320 diff drawn",
+      "pass": true
+    },
+    {
+      "name": "actual historical count",
+      "pass": true
+    },
+    {
+      "name": "identical control zero",
+      "pass": true
+    },
+    {
+      "name": "actual Fond count",
+      "pass": true
+    },
+    {
+      "name": "changed threshold invalidates old report",
+      "pass": true
+    },
+    {
+      "name": "threshold 0.2 result",
+      "pass": true
+    },
+    {
+      "name": "AA included",
+      "pass": true
+    },
+    {
+      "name": "actual JSON export",
+      "pass": true
+    },
+    {
+      "name": "unequal images blocked",
+      "pass": true
+    },
+    {
+      "name": "actual local pair recovers",
+      "pass": true
+    },
+    {
+      "name": "invalid image blocks stale export",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "details": []
+    }
+  ]
+}

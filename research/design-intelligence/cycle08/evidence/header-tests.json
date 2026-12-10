@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "name": "real historical PNG header",
+      "pass": true
+    },
+    {
+      "name": "actual encoded JPEG header",
+      "pass": true
+    },
+    {
+      "name": "oversize PNG preflight",
+      "pass": true
+    },
+    {
+      "name": "type mismatch",
+      "pass": true
+    },
+    {
+      "name": "truncated JPEG",
+      "pass": true
+    },
+    {
+      "name": "truncated PNG",
+      "pass": true
+    },
+    {
+      "name": "invalid file length",
+      "pass": true
+    },
+    {
+      "name": "unsupported type",
+      "pass": true
+    }
+  ]
+}

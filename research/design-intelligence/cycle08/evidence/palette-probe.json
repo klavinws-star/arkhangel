@@ -1,0 +1,818 @@
+[
+  {
+    "id": "de-bike",
+    "kind": "raw",
+    "category": "General",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 13.981703505432392,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.168555560022562,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.709778246324693,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 14.628718079350334,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.555325441304517,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "de-bike",
+    "kind": "keywords",
+    "category": "Booking & Appointment App",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 16.746804793742825,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.127791101307666,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 7.577364269085043,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.572975716532453,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 17.85253496299567,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.988575322809714,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "ru-recipe",
+    "kind": "raw",
+    "category": "General",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 13.981703505432392,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.168555560022562,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.709778246324693,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 14.628718079350334,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.555325441304517,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "ru-recipe",
+    "kind": "keywords",
+    "category": "Recipe & Cooking App",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 17.21537271257024,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 7.3070519776298735,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.178415705888697,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.572975716532453,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 17.85253496299567,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.838083271738985,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "es-language",
+    "kind": "raw",
+    "category": "General",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 13.981703505432392,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.168555560022562,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.709778246324693,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 14.628718079350334,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.555325441304517,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "es-language",
+    "kind": "keywords",
+    "category": "Language Learning App",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 10.215627320970466,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 6.287528596095884,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.98495267945199,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 6.371874221274971,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 11.423054611243986,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.537615133081137,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "fleet",
+    "kind": "raw",
+    "category": "Logistics/Delivery",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 8.014836919642205,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.168555560022562,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.709778246324693,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 8.722410784954462,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.555325441304517,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "fleet",
+    "kind": "keywords",
+    "category": "Logistics/Delivery",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 8.014836919642205,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.168555560022562,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.709778246324693,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 8.722410784954462,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.555325441304517,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "donation",
+    "kind": "raw",
+    "category": "Non-profit/Charity",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 8.761692778498059,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.7033548818644375,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 9.878684752275568,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 9.114421861537426,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.619285748419296,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "donation",
+    "kind": "keywords",
+    "category": "Non-profit/Charity",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 8.761692778498059,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.7033548818644375,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 9.878684752275568,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 9.114421861537426,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.619285748419296,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "noise",
+    "kind": "raw",
+    "category": "General",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 13.981703505432392,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.168555560022562,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.709778246324693,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 14.628718079350334,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.555325441304517,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  },
+  {
+    "id": "noise",
+    "kind": "keywords",
+    "category": "General",
+    "result": {
+      "status": "manual_review_required",
+      "errors": [],
+      "results": [
+        {
+          "foreground": "foreground",
+          "background": "background",
+          "role": "text",
+          "ratio": 13.981703505432392,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_primary",
+          "background": "primary",
+          "role": "text",
+          "ratio": 5.168555560022562,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_secondary",
+          "background": "secondary",
+          "role": "text",
+          "ratio": 5.709778246324693,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_accent",
+          "background": "accent",
+          "role": "text",
+          "ratio": 5.899683317786122,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "card_foreground",
+          "background": "card",
+          "role": "text",
+          "ratio": 14.628718079350334,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "muted_foreground",
+          "background": "muted",
+          "role": "text",
+          "ratio": 6.555325441304517,
+          "required": 4.5,
+          "pass": true
+        },
+        {
+          "foreground": "on_destructive",
+          "background": "destructive",
+          "role": "text",
+          "ratio": 4.829404522659002,
+          "required": 4.5,
+          "pass": true
+        }
+      ],
+      "automaticApproval": false
+    }
+  }
+]

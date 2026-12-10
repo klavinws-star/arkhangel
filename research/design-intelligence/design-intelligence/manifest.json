@@ -1,6 +1,6 @@
 {
   "name": "design-intelligence",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "status": "research-candidate",
   "entry": "SKILL.md",
   "scope": "advisory design competence",
@@ -17,7 +17,9 @@
     "references/transfer-contract.md",
     "references/spatial-contracts.md",
     "references/canonical-registry.json",
-    "references/narrative-contracts.md"
+    "references/narrative-contracts.md",
+    "references/visual-verification.md",
+    "upstream/anthropic-frontend-design/frontend-design.md"
   ],
   "evidence": [
     "../RESEARCH_LOG.md",
@@ -28,7 +30,8 @@
     "../cycle04/evidence",
     "../cycle05/evidence",
     "../cycle06/evidence",
-    "../cycle07/evidence"
+    "../cycle07/evidence",
+    "../cycle08/evidence"
   ],
   "hostIntegration": "candidate; fixture verification only; not approved or activated",
   "id": "ark.design-intelligence",
@@ -46,9 +49,20 @@
     "references/narrative-contracts.md",
     "references/quality-gates.md",
     "references/retrieval.md",
+    "references/source-audit.py",
     "references/spatial-contracts.md",
+    "references/token-gate.mjs",
     "references/transfer-contract.md",
+    "references/visual-diff.mjs",
+    "references/visual-verification.md",
     "references/workspace-contracts.md",
+    "upstream/anthropic-frontend-design/LICENSE.txt",
+    "upstream/anthropic-frontend-design/PROVENANCE.json",
+    "upstream/anthropic-frontend-design/frontend-design.md",
+    "upstream/pixelmatch/LICENSE",
+    "upstream/pixelmatch/PROVENANCE.json",
+    "upstream/pixelmatch/index.mjs",
+    "upstream/pixelmatch/package.json",
     "upstream/uupm/LICENSE",
     "upstream/uupm/PROVENANCE.json",
     "upstream/uupm/data/colors.csv",

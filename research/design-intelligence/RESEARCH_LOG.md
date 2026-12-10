@@ -30,3 +30,6 @@ Meridian: 17/17 model tests, 36 ordered pairs versus Floyd-Warshall; static SVG 
 
 ## Cycle 007
 Night Air: two original hand-authored scenes, exact static SVG review before/after, art-first mobile source order, optional synthesized sound. 11 model + 9 mocked lifecycle checks, 13 portable identity tests, nine held-out generator probes (2 blocked/7 manual), 30 HTTP/byte and 11 host fixture checks. Windows browser guard both blocked; no independent model/paint or actual audio proof. See cycle07 docs/evidence.
+
+## Cycle 008 (recovered in 009)
+See cycle08/LESSONS.md and evidence/recovery.md. Exact original Pixelmatch and Anthropic skill, portable comparison/token/source checks, Light Table and actual Chromium qualification. 34 members, SHA256 3ce5585a67be4ed3bec974a0594e05337b1da4b9498a608077a282ff2ae95f69. No activation.

@@ -1,0 +1,210 @@
+{
+  "scope": "Historical screenshots, no new browser capture; context incomplete, exploratory only",
+  "decoder": {
+    "package": "existing Playwright 1.65.1 utilsBundle PNG export",
+    "sha256": "897440163be29ea4c73c6203ce2fc244aebb2916839d37b8591a94b72d929a0a",
+    "redistributed": false
+  },
+  "results": [
+    {
+      "label": "atelier-revision",
+      "a": {
+        "path": "cycle02/evidence/before-index-390.png",
+        "sha256": "214a43110e3c2052dfcface7c8ea0e0e36dd5507ec8b0382ee90e0cce53a5969"
+      },
+      "b": {
+        "path": "cycle02/evidence/after-index-390.png",
+        "sha256": "7a4ad28285c8d3d2731c798471f0be65b9a84461d179ed862fc4f76454caa5a5"
+      },
+      "dimensions": [
+        390,
+        844
+      ],
+      "measurements": [
+        {
+          "threshold": 0,
+          "includeAA": false,
+          "count": 144112,
+          "total": 329160,
+          "ratio": 0.43781747478429944,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.1,
+          "includeAA": false,
+          "count": 94693,
+          "total": 329160,
+          "ratio": 0.2876807631546968,
+          "context": "exploratory_only",
+          "diffSHA256": "2d631d1227e20a06587de5e8e05ed957aa780daafdb25fc8ad58d0c382096ead"
+        },
+        {
+          "threshold": 0.2,
+          "includeAA": false,
+          "count": 58717,
+          "total": 329160,
+          "ratio": 0.1783843723417183,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0,
+          "includeAA": true,
+          "count": 165911,
+          "total": 329160,
+          "ratio": 0.5040436262000243,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.1,
+          "includeAA": true,
+          "count": 112599,
+          "total": 329160,
+          "ratio": 0.3420798395916879,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.2,
+          "includeAA": true,
+          "count": 72876,
+          "total": 329160,
+          "ratio": 0.22139992708713088,
+          "context": "exploratory_only"
+        }
+      ]
+    },
+    {
+      "label": "atelier-final-control",
+      "a": {
+        "path": "cycle02/evidence/after-index-390.png",
+        "sha256": "7a4ad28285c8d3d2731c798471f0be65b9a84461d179ed862fc4f76454caa5a5"
+      },
+      "b": {
+        "path": "cycle02/evidence/final-index-390.png",
+        "sha256": "7a4ad28285c8d3d2731c798471f0be65b9a84461d179ed862fc4f76454caa5a5"
+      },
+      "dimensions": [
+        390,
+        844
+      ],
+      "measurements": [
+        {
+          "threshold": 0,
+          "includeAA": false,
+          "count": 0,
+          "total": 329160,
+          "ratio": 0,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.1,
+          "includeAA": false,
+          "count": 0,
+          "total": 329160,
+          "ratio": 0,
+          "context": "exploratory_only",
+          "diffSHA256": "6e6df3ef8ec328f03c5051106057f65e01cdd8de68dadebae32f6ed8bf63f1fb"
+        },
+        {
+          "threshold": 0.2,
+          "includeAA": false,
+          "count": 0,
+          "total": 329160,
+          "ratio": 0,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0,
+          "includeAA": true,
+          "count": 0,
+          "total": 329160,
+          "ratio": 0,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.1,
+          "includeAA": true,
+          "count": 0,
+          "total": 329160,
+          "ratio": 0,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.2,
+          "includeAA": true,
+          "count": 0,
+          "total": 329160,
+          "ratio": 0,
+          "context": "exploratory_only"
+        }
+      ]
+    },
+    {
+      "label": "fond-revision",
+      "a": {
+        "path": "cycle03/evidence/before-390.png",
+        "sha256": "c2b31eef79e65939eb19f3130649ed3c76ab5f405673c7a8884cb24e9439a5e5"
+      },
+      "b": {
+        "path": "cycle03/evidence/after-390.png",
+        "sha256": "70c56a1107b1435e5a0fc74a5519d52f74fc9b82be4859724b4d7aacce71381b"
+      },
+      "dimensions": [
+        390,
+        844
+      ],
+      "measurements": [
+        {
+          "threshold": 0,
+          "includeAA": false,
+          "count": 119732,
+          "total": 329160,
+          "ratio": 0.36375015190181065,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.1,
+          "includeAA": false,
+          "count": 40193,
+          "total": 329160,
+          "ratio": 0.12210778952485114,
+          "context": "exploratory_only",
+          "diffSHA256": "b6517ef4ccac18b417a3247a753075d73539dca85f6fe091d4a5e00c1cc079ac"
+        },
+        {
+          "threshold": 0.2,
+          "includeAA": false,
+          "count": 27958,
+          "total": 329160,
+          "ratio": 0.08493741645400413,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0,
+          "includeAA": true,
+          "count": 134531,
+          "total": 329160,
+          "ratio": 0.4087100498237939,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.1,
+          "includeAA": true,
+          "count": 52423,
+          "total": 329160,
+          "ratio": 0.1592629724146312,
+          "context": "exploratory_only"
+        },
+        {
+          "threshold": 0.2,
+          "includeAA": true,
+          "count": 37342,
+          "total": 329160,
+          "ratio": 0.11344634828047151,
+          "context": "exploratory_only"
+        }
+      ]
+    }
+  ],
+  "unequalDimensionsRejected": true,
+  "identicalControl": true
+}

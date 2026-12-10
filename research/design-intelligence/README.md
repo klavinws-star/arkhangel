@@ -18,3 +18,5 @@ Cycle 005: [Verstack](cycle05/editor/index.html), [visual gallery](cycle05/galle
 Cycle 006: [Meridian](cycle06/map/index.html), [visual gallery](cycle06/gallery.html), [source registry](cycle06/registry.json). Run node cycle06/model-test.cjs, node cycle06/render-map.cjs after, and Python registry_test.py in cycle06. Browser qualification pending.
 
 Cycle 007: [Night Air](cycle07/edition/index.html), [visual gallery](cycle07/gallery.html), [portable identity checker](design-intelligence/references/identity-audit.py). Run node cycle07/model-test.cjs, node cycle07/audio-fixture.cjs, and Python cycle07/identity_test.py; browser pending resource gate.
+
+Cycle 008: [Light Table](cycle08/review/index.html), [gallery](cycle08/gallery.html). Recovered in 009, browser tests 19/19; Meridian 36/36 and Night Air 22/22. Run node serve.cjs and use printed loopback address.

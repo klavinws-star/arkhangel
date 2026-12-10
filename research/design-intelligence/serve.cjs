@@ -17,6 +17,11 @@ for(const t of ["before","after"])routes["/cycle06/evidence/"+t+"-map.svg"]=["cy
 for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.js":"text/javascript","model.js":"text/javascript","rain.svg":"image/svg+xml","dawn.svg":"image/svg+xml"}))routes["/cycle07/edition/"+f]=["cycle07/edition/"+f,t];
 routes["/cycle07/gallery.html"]=["cycle07/gallery.html","text/html"];
 for(const n of ["rain","dawn"])routes["/cycle07/evidence/"+n+"-before.svg"]=["cycle07/evidence/"+n+"-before.svg","image/svg+xml"];
+for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.mjs":"text/javascript","header.mjs":"text/javascript"}))routes["/cycle08/review/"+f]=["cycle08/review/"+f,t];
+routes["/cycle08/gallery.html"]=["cycle08/gallery.html","text/html"];
+for(const n of ["atelier-revision","atelier-final-control","fond-revision"])routes["/cycle08/evidence/"+n+"-diff.png"]=["cycle08/evidence/"+n+"-diff.png","image/png"];
+for(const n of ["before-index-390","final-index-390"])routes["/cycle02/evidence/"+n+".png"]=["cycle02/evidence/"+n+".png","image/png"];
+for(const n of ["references/visual-diff.mjs","upstream/pixelmatch/index.mjs"])routes["/design-intelligence/"+n]=["design-intelligence/"+n,"text/javascript"];
 const server=http.createServer((req,res)=>{const entry=req.method==='GET'&&Object.hasOwn(routes,req.url)&&routes[req.url];if(!entry){res.writeHead(404);res.end('Not found');return}try{const bytes=fs.readFileSync(path.join(__dirname,entry[0]));res.writeHead(200,{'Content-Type':entry[1]+'; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(bytes)}catch{res.writeHead(503);res.end('Missing local asset')}});
 server.on('error',e=>{console.error(e.message);process.exitCode=1});
 server.listen(Number(process.env.DESIGN_PORT||0),'127.0.0.1',()=>console.log('http://127.0.0.1:'+server.address().port+'/'));
