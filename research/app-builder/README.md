@@ -1,2 +1,2 @@
 # ARKHANGEL App Builder Intelligence
-Cycle 019, inactive candidate 0.19.0. Publication-first native editor and observed state matching. Read CURRENT_STATE, SOURCES, SKILL, CONTINUE and cycle19/README.md. Independent artistic assessment pending.
+Cycle 020, inactive candidate 0.20.0. Cross-lab 3D creative workflow, actual rendered export and matched task-state evidence. Read CURRENT_STATE, SOURCES, SKILL, CONTINUE and cycle20/README.md. Independent artistic assessment pending.

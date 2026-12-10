@@ -1,0 +1,11 @@
+{
+  "inputs": [
+    "../upstream/three/three.module.js",
+    "room.mjs",
+    "scene.mjs",
+    "app.mjs"
+  ],
+  "sourceSha256": "69704d55f4886bd04cb1dd11dc59909e20d5caefd98aa45b44140b644dc8827c",
+  "bundleSha256": "ca3d41971a2172655e3876b1cbc1b0ea5457751ce2c08d96e9dbe99fe05053c2",
+  "esbuild": "0.25.12"
+}

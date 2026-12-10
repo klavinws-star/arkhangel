@@ -1,0 +1,15 @@
+{
+  "pins": {
+    "../upstream/design-render.mjs": "7c102b4687d6b0888a8f8ceab2d0aa1e343ddd33ed97a066f6e6246729161c16",
+    "../upstream/three/RoomEnvironment.js": "e21f41b7ef2016f2984a5d27850b42dffa797a6a194a138e288b06576d765a7b",
+    "../upstream/three/three.module.js": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495",
+    "../upstream/three/LICENSE": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+  },
+  "designBlob": "8f7e386a9cea9c1d2fb87fffd00e6bf270f9cd83",
+  "designRevision": "790fb4d15c95b9007550de8afdc17a02a0d84a78",
+  "threeRevision": "d04539a76736ff500cae883d6a38b3dd8643c548",
+  "roomBlob": "f51f72b2294bcd7f2627aab7acb5fafaacfd9ec4",
+  "licenseBlob": "d07e209686512b9ac93d7df5481a4a6f622093e7",
+  "adaptedSha256": "d4ffa4fa3a16441ee1c3ed6ef1c9d0f49f7e9ddcdc80e28d758171790f15261c",
+  "roomAdaptedSha256": "3e822358e40cd4be55c30ee54851a64a949c38e06b4b30ddbd639061e3aafc4a"
+}

@@ -1,0 +1,8 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{createRequire}=require('node:module'),{createHash}=require('node:crypto'),sha=b=>createHash('sha256').update(b).digest('hex');
+require('./adapt.cjs');const stage=fs.realpathSync(process.argv[2]),load=createRequire(path.join(stage,'package.json')),pin=require('../../cycle14/evidence/npm-inventory.json');assert.equal(sha(fs.readFileSync(path.join(stage,'package-lock.json'))),pin.lockSha256);
+fs.writeFileSync('data.js','globalThis.STUDIO_SEED='+JSON.stringify(require('./seed.json'))+';\n');
+const r=load('esbuild').buildSync({entryPoints:['app.mjs'],bundle:true,format:'iife',platform:'browser',outfile:'bundle.js',legalComments:'eof',minify:true,metafile:true});const inputs=Object.keys(r.metafile.inputs);assert.ok(inputs.every(x=>['../upstream/three/three.module.js','scene.mjs','room.mjs','app.mjs'].includes(x.replaceAll('\\','/'))));
+let h=fs.readFileSync('index.html','utf8');const sub=(a,b)=>{assert.equal(h.split(a).length,2);h=h.replace(a,()=>b)};sub('<link rel="stylesheet" href="style.css">','<style>'+fs.readFileSync('style.css','utf8')+'</style>');
+for(const n of ['data.js','model.js','bundle.js']){const c=fs.readFileSync(n,'utf8');assert.ok(!/<\/script/i.test(c),n);sub('<script src="'+n+'"></script>','<script>'+c+'</script>')}
+sub('</head>','<!-- Three.js MIT notice:\n'+fs.readFileSync('../upstream/three/LICENSE','utf8').replaceAll('--','- -')+'\n--></head>');fs.writeFileSync('obzhig.html',h);fs.writeFileSync('../evidence/build.json',JSON.stringify({inputs,sourceSha256:sha(Buffer.from(h)),bundleSha256:sha(fs.readFileSync('bundle.js')),esbuild:load('esbuild').version},null,2)+'\n');console.log('BUILD '+sha(Buffer.from(h)));

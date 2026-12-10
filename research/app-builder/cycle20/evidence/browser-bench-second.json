@@ -1,0 +1,60 @@
+{
+  "passed": [
+    "bench T6 actual reload and restored frame",
+    "bench T7 actual PNG and JSON downloads",
+    "bench T8 reject malformed import and restore actual exported project",
+    "bench outer reflow 320",
+    "bench outer reflow 390",
+    "bench outer reflow 768",
+    "bench second no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "bench-mobile.png",
+      "sha256": "a9b72c065b85d86a606f55f15ca9cc19c4076ab724a200d7bbe6f74cc2012378",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [
+    {
+      "mode": "bench",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "bench",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "mode": "bench",
+      "task": "T7",
+      "projectSha256": "04d545083e3f1a59f505317ae7328126682cc844733b9dedb1404429d81f9f51",
+      "domainSha256": "bed8a2d41549ca22963ec59249ac082c3af97339fd5f61e99dcc9d40101c2a83",
+      "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    }
+  ],
+  "exports": [
+    {
+      "file": "bench-export.png",
+      "sha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    },
+    {
+      "file": "bench-project.json",
+      "sha256": "6645c34fd63f407f223e8214ca60ab5104a46d9b86a841f2b7777234e6bda6a2"
+    }
+  ],
+  "sourceSha256": "69704d55f4886bd04cb1dd11dc59909e20d5caefd98aa45b44140b644dc8827c",
+  "scope": "Actual isolated loopback Chrome software WebGL; no performance or visual acceptance claim"
+}

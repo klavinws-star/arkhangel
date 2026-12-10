@@ -1,0 +1,84 @@
+{
+  "passed": [
+    "stage T6 actual reload and restored frame",
+    "stage T7 actual PNG and JSON downloads",
+    "stage T8 reject malformed import and restore actual exported project",
+    "stage outer reflow 320",
+    "stage outer reflow 390",
+    "stage outer reflow 768",
+    "stage second no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "stage-mobile.png",
+      "sha256": "43ac6123712a854f67fc64ee75f3eb8e13eff1be2d1abbd3355e42c1b8b549b9",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [
+    {
+      "mode": "stage",
+      "width": 1440,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "footer > span:nth-child(1)"
+            ],
+            [
+              "footer > span:nth-child(2)"
+            ]
+          ]
+        }
+      ],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "stage",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "footer > span:nth-child(1)"
+            ],
+            [
+              "footer > span:nth-child(2)"
+            ]
+          ]
+        }
+      ],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "mode": "stage",
+      "task": "T7",
+      "projectSha256": "04d545083e3f1a59f505317ae7328126682cc844733b9dedb1404429d81f9f51",
+      "domainSha256": "bed8a2d41549ca22963ec59249ac082c3af97339fd5f61e99dcc9d40101c2a83",
+      "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    }
+  ],
+  "exports": [
+    {
+      "file": "stage-export.png",
+      "sha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    },
+    {
+      "file": "stage-project.json",
+      "sha256": "8b7fdd417c5d0f444f1e1ac08fa28ee29a2f2c161166c7a06a165084d1e9a194"
+    }
+  ],
+  "sourceSha256": "ad81eb4cb7cea6d75d3ae63954be31697ac7d9e3bde0cb635811e35684115f44",
+  "scope": "Actual isolated loopback Chrome software WebGL; no performance or visual acceptance claim"
+}

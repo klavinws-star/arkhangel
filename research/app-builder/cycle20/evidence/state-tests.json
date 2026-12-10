@@ -1,0 +1,26 @@
+{
+  "passed": [
+    "frozen inputs exact",
+    "valid initial project",
+    "finish and angle changes",
+    "actual bounded roughness values",
+    "immutable saved variant",
+    "undo redo exact current project",
+    "restore saved variant exact settings",
+    "remove and restore saved shot",
+    "mode switch does not touch domain project",
+    "same parameter no extra history",
+    "new edit invalidates redo",
+    "exact export import state",
+    "malformed, wrong origin, wrong schema rejected",
+    "duplicate or extra fields rejected",
+    "history and shot limits enforced",
+    "source state unchanged"
+  ],
+  "frozen": {
+    "brief.json": "79e3ddf7628bec28f38c8cd84d44389e52cc1ee10d4a5f99515077cae3481d57",
+    "seed.json": "76b5f3065b0640920fbe60be2203c16c8e5378041a8a843bc794319943c18868",
+    "protocol.json": "758de3709d576dc7b8b73ad02aa88ae08bf06e9b758740c48e2af6e7c21a70dd"
+  },
+  "sourceSha256": "69704d55f4886bd04cb1dd11dc59909e20d5caefd98aa45b44140b644dc8827c"
+}

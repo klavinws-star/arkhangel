@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "project": "ОБЖИГ / студия 01",
+  "settings": {
+    "finish": "ash",
+    "angle": "front",
+    "roughness": 70,
+    "light": 100,
+    "scale": 100
+  },
+  "finishes": [
+    {
+      "id": "ash",
+      "name": "Зола",
+      "color": "#a7a48a",
+      "background": "#b8a993"
+    },
+    {
+      "id": "ember",
+      "name": "Глина",
+      "color": "#8a4930",
+      "background": "#bd9e82"
+    },
+    {
+      "id": "ink",
+      "name": "Глубина",
+      "color": "#415b60",
+      "background": "#a7b3b0"
+    }
+  ],
+  "angles": [
+    {
+      "id": "front",
+      "name": "Общий"
+    },
+    {
+      "id": "detail",
+      "name": "Горловина"
+    },
+    {
+      "id": "profile",
+      "name": "Профиль"
+    }
+  ],
+  "bounds": {
+    "roughness": [
+      35,
+      95,
+      5
+    ],
+    "light": [
+      70,
+      130,
+      10
+    ],
+    "scale": [
+      85,
+      115,
+      5
+    ]
+  },
+  "source": {
+    "lab": "Design Intelligence cycle12",
+    "revision": "790fb4d15c95b9007550de8afdc17a02a0d84a78",
+    "renderSha256": "7c102b4687d6b0888a8f8ceab2d0aa1e343ddd33ed97a066f6e6246729161c16",
+    "three": "r160",
+    "threeSha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
+  }
+}

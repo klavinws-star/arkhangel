@@ -1,0 +1,60 @@
+{
+  "passed": [
+    "stage T6 actual reload and restored frame",
+    "stage T7 actual PNG and JSON downloads",
+    "stage T8 reject malformed import and restore actual exported project",
+    "stage outer reflow 320",
+    "stage outer reflow 390",
+    "stage outer reflow 768",
+    "stage second no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "stage-mobile.png",
+      "sha256": "f2d3484d1c80a649fba0cf4d839646c85ead9459c20f881dbb3cb04cc380c23f",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [
+    {
+      "mode": "stage",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "stage",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "mode": "stage",
+      "task": "T7",
+      "projectSha256": "04d545083e3f1a59f505317ae7328126682cc844733b9dedb1404429d81f9f51",
+      "domainSha256": "bed8a2d41549ca22963ec59249ac082c3af97339fd5f61e99dcc9d40101c2a83",
+      "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    }
+  ],
+  "exports": [
+    {
+      "file": "stage-export.png",
+      "sha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    },
+    {
+      "file": "stage-project.json",
+      "sha256": "8b7fdd417c5d0f444f1e1ac08fa28ee29a2f2c161166c7a06a165084d1e9a194"
+    }
+  ],
+  "sourceSha256": "69704d55f4886bd04cb1dd11dc59909e20d5caefd98aa45b44140b644dc8827c",
+  "scope": "Actual isolated loopback Chrome software WebGL; no performance or visual acceptance claim"
+}

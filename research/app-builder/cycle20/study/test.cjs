@@ -1,0 +1,22 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict'),{createHash}=require('node:crypto'),M=require('./model'),seed=require('./seed.json'),s=M.initial(seed),p=[],sha=b=>createHash('sha256').update(b).digest('hex');
+const pins={'brief.json':'79e3ddf7628bec28f38c8cd84d44389e52cc1ee10d4a5f99515077cae3481d57','seed.json':'76b5f3065b0640920fbe60be2203c16c8e5378041a8a843bc794319943c18868','protocol.json':'758de3709d576dc7b8b73ad02aa88ae08bf06e9b758740c48e2af6e7c21a70dd'};
+function check(n,f){f();p.push(n);console.log('PASS '+n)}
+check('frozen inputs exact',()=>{for(const [n,h] of Object.entries(pins))assert.equal(sha(fs.readFileSync(n)),h)});
+check('valid initial project',()=>assert.ok(M.valid(seed,s)));
+const edited=M.change(seed,M.change(seed,s,'finish','ember'),'angle','detail'),r=M.change(seed,edited,'roughness',85),saved=M.save(seed,r),changed=M.change(seed,saved,'light',130);
+check('finish and angle changes',()=>assert.deepEqual(edited.project.settings,{...seed.settings,finish:'ember',angle:'detail'}));
+check('actual bounded roughness values',()=>{assert.equal(r.project.settings.roughness,85);for(const n of [34,96,81,NaN])assert.throws(()=>M.change(seed,s,'roughness',n))});
+check('immutable saved variant',()=>assert.deepEqual(changed.project.shots[0].settings,r.project.settings));
+check('undo redo exact current project',()=>{assert.deepEqual(M.undo(r).project,edited.project);assert.deepEqual(M.redo(M.undo(r)).project,r.project)});
+check('restore saved variant exact settings',()=>assert.deepEqual(M.select(seed,changed,1).project.settings,r.project.settings));
+check('remove and restore saved shot',()=>assert.deepEqual(M.undo(M.remove(seed,changed,1)).project,changed.project));
+check('mode switch does not touch domain project',()=>assert.ok(M.valid(seed,{...changed,mode:'bench'})));
+check('same parameter no extra history',()=>assert.equal(M.change(seed,s,'finish','ash'),s));
+check('new edit invalidates redo',()=>assert.equal(M.change(seed,M.undo(r),'scale',110).future.length,0));
+check('exact export import state',()=>assert.deepEqual(M.read(seed,JSON.stringify(M.envelope(seed,changed))),changed));
+check('malformed, wrong origin, wrong schema rejected',()=>{for(const x of ['bad',JSON.stringify({...M.envelope(seed,s),schema:2}),JSON.stringify({...M.envelope(seed,s),source:{}})])assert.throws(()=>M.read(seed,x))});
+check('duplicate or extra fields rejected',()=>{const t=structuredClone(changed);t.project.shots.push(t.project.shots[0]);assert.equal(M.valid(seed,t),false);assert.equal(M.settings(seed,{...seed.settings,unexpected:1}),false)});
+check('history and shot limits enforced',()=>{let t=s;for(let i=0;i<40;i++)t=M.change(seed,t,'finish',i%2?'ash':'ember');assert.equal(t.history.length,30);for(let i=0;i<12;i++)t=M.save(seed,t);assert.throws(()=>M.save(seed,t));assert.ok(M.valid(seed,t))});
+check('source state unchanged',()=>assert.deepEqual(s,M.initial(seed)));
+fs.writeFileSync('../evidence/state-tests.json',JSON.stringify({passed:p,frozen:pins,sourceSha256:sha(fs.readFileSync('obzhig.html'))},null,2)+'\n');console.log('CHECKS '+p.length);

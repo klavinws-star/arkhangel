@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "seed": "seed.json",
+  "frozenBeforeCode": true,
+  "scope": "Authored matched comparison; no human or independent aesthetic result",
+  "tasks": [
+    {
+      "id": "t1",
+      "action": "Open exact initial scene and state",
+      "expected": "ash front 70/100/100, real nonuniform canvas"
+    },
+    {
+      "id": "t2",
+      "action": "Change finish and camera",
+      "expected": "ember detail, different actual pixel digest"
+    },
+    {
+      "id": "t3",
+      "action": "Change roughness and undo redo",
+      "expected": "exact numeric states, native render changes"
+    },
+    {
+      "id": "t4",
+      "action": "Save variant then change current settings",
+      "expected": "immutable saved variant"
+    },
+    {
+      "id": "t5",
+      "action": "Restore saved variant and switch layout",
+      "expected": "same settings and project; same rendered pixels"
+    },
+    {
+      "id": "t6",
+      "action": "Reload project",
+      "expected": "exact state incl history and saved shots"
+    },
+    {
+      "id": "t7",
+      "action": "Download current PNG and JSON",
+      "expected": "PNG actual canvas and JSON current project"
+    },
+    {
+      "id": "t8",
+      "action": "Reject malformed import then import exported project",
+      "expected": "no change on failure; exact valid restoration"
+    }
+  ]
+}

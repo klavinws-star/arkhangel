@@ -1,0 +1,130 @@
+{
+  "envelope": {
+    "schema": 1,
+    "source": {
+      "lab": "Design Intelligence cycle12",
+      "revision": "790fb4d15c95b9007550de8afdc17a02a0d84a78",
+      "renderSha256": "7c102b4687d6b0888a8f8ceab2d0aa1e343ddd33ed97a066f6e6246729161c16",
+      "three": "r160",
+      "threeSha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
+    },
+    "state": {
+      "project": {
+        "settings": {
+          "finish": "ember",
+          "angle": "detail",
+          "roughness": 85,
+          "light": 100,
+          "scale": 100
+        },
+        "shots": [
+          {
+            "id": 1,
+            "settings": {
+              "finish": "ember",
+              "angle": "detail",
+              "roughness": 85,
+              "light": 100,
+              "scale": 100
+            }
+          }
+        ],
+        "next": 2
+      },
+      "history": [
+        {
+          "settings": {
+            "finish": "ash",
+            "angle": "front",
+            "roughness": 70,
+            "light": 100,
+            "scale": 100
+          },
+          "shots": [],
+          "next": 1
+        },
+        {
+          "settings": {
+            "finish": "ember",
+            "angle": "front",
+            "roughness": 70,
+            "light": 100,
+            "scale": 100
+          },
+          "shots": [],
+          "next": 1
+        },
+        {
+          "settings": {
+            "finish": "ember",
+            "angle": "detail",
+            "roughness": 70,
+            "light": 100,
+            "scale": 100
+          },
+          "shots": [],
+          "next": 1
+        },
+        {
+          "settings": {
+            "finish": "ember",
+            "angle": "detail",
+            "roughness": 85,
+            "light": 100,
+            "scale": 100
+          },
+          "shots": [],
+          "next": 1
+        },
+        {
+          "settings": {
+            "finish": "ember",
+            "angle": "detail",
+            "roughness": 85,
+            "light": 100,
+            "scale": 100
+          },
+          "shots": [
+            {
+              "id": 1,
+              "settings": {
+                "finish": "ember",
+                "angle": "detail",
+                "roughness": 85,
+                "light": 100,
+                "scale": 100
+              }
+            }
+          ],
+          "next": 2
+        },
+        {
+          "settings": {
+            "finish": "ink",
+            "angle": "detail",
+            "roughness": 85,
+            "light": 100,
+            "scale": 100
+          },
+          "shots": [
+            {
+              "id": 1,
+              "settings": {
+                "finish": "ember",
+                "angle": "detail",
+                "roughness": 85,
+                "light": 100,
+                "scale": 100
+              }
+            }
+          ],
+          "next": 2
+        }
+      ],
+      "future": [],
+      "mode": "stage"
+    }
+  },
+  "sourceSha256": "ad81eb4cb7cea6d75d3ae63954be31697ac7d9e3bde0cb635811e35684115f44",
+  "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+}

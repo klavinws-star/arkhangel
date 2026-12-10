@@ -1,0 +1,134 @@
+{
+  "passed": [
+    "same exact final build, all frozen tasks, six capture bytes",
+    "observed actual state, history and pixel digest at five task boundaries",
+    "exact bridge and downloaded project state and PNG bytes",
+    "initial stage evidence preserved and contrast correction",
+    "exact transferred original Design scene and Three sources"
+  ],
+  "match": {
+    "brief": "obzhig-studio",
+    "sourceSha256": "69704d55f4886bd04cb1dd11dc59909e20d5caefd98aa45b44140b644dc8827c",
+    "pins": {
+      "brief.json": "79e3ddf7628bec28f38c8cd84d44389e52cc1ee10d4a5f99515077cae3481d57",
+      "seed.json": "76b5f3065b0640920fbe60be2203c16c8e5378041a8a843bc794319943c18868",
+      "protocol.json": "758de3709d576dc7b8b73ad02aa88ae08bf06e9b758740c48e2af6e7c21a70dd"
+    },
+    "perLayout": [
+      {
+        "mode": "stage",
+        "tasks": 8,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      },
+      {
+        "mode": "bench",
+        "tasks": 8,
+        "viewport": {
+          "width": 1440,
+          "height": 1000
+        }
+      }
+    ],
+    "screens": 6,
+    "manualReview": true,
+    "independentReview": false,
+    "note": "Checks byte identity and recorded task coverage only. Declared pre-code freeze requires external chronology; receipts and filenames do not prove execution, matched state, usability or aesthetic quality."
+  },
+  "observed": [
+    {
+      "taskId": "T1",
+      "layouts": [
+        "stage",
+        "bench"
+      ],
+      "digests": {
+        "projectSha256": "2bc28eb6c07d47c6194b0e54bf76317f7a7af78ae7337e425e498762ad5f9f0a",
+        "domainSha256": "ad10c02925d95eeee227b66680c0045e6569dcdb9000c13b41b258592107af5a",
+        "frameSha256": "cf4311d40ec071a5237d4be4b8e8e3dd01e4e64191d553916036915c16d2f5cd"
+      },
+      "expectedFields": [
+        "projectSha256",
+        "domainSha256"
+      ],
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+    },
+    {
+      "taskId": "T2",
+      "layouts": [
+        "stage",
+        "bench"
+      ],
+      "digests": {
+        "projectSha256": "065f0f610bbe586e5e4a026ee9d71bbf85918a4245441f13e8c00ca642dfef92",
+        "domainSha256": "a6fa9d7cbedc3d2b23bd5a253cc9b44bb10e8c49984b5e4efce2d619351c4cf1",
+        "frameSha256": "81b205c013a0450f535ebea68fcbee328eb63977a54a52149ac8548c735bcd77"
+      },
+      "expectedFields": [],
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+    },
+    {
+      "taskId": "T3",
+      "layouts": [
+        "stage",
+        "bench"
+      ],
+      "digests": {
+        "projectSha256": "a00bb7e7f874bca6128dced2ebf6da811c55db1a42dd5c68d1f9922dc1950725",
+        "domainSha256": "6e2df8e4c7a81ba91a84b91a67ffb40e02c046aa5f5c32f75fd5c0612c992c54",
+        "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+      },
+      "expectedFields": [],
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+    },
+    {
+      "taskId": "T5",
+      "layouts": [
+        "stage",
+        "bench"
+      ],
+      "digests": {
+        "projectSha256": "04d545083e3f1a59f505317ae7328126682cc844733b9dedb1404429d81f9f51",
+        "domainSha256": "bed8a2d41549ca22963ec59249ac082c3af97339fd5f61e99dcc9d40101c2a83",
+        "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+      },
+      "expectedFields": [],
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+    },
+    {
+      "taskId": "T7",
+      "layouts": [
+        "stage",
+        "bench"
+      ],
+      "digests": {
+        "projectSha256": "04d545083e3f1a59f505317ae7328126682cc844733b9dedb1404429d81f9f51",
+        "domainSha256": "bed8a2d41549ca22963ec59249ac082c3af97339fd5f61e99dcc9d40101c2a83",
+        "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+      },
+      "expectedFields": [],
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+    }
+  ],
+  "stateChecks": 16,
+  "browserChecks": 26,
+  "initialStageChecks": 13,
+  "finalScreens": 6,
+  "initialScreens": 3,
+  "downloads": 4,
+  "independentReview": false,
+  "contractSha256": "f51128b1b4681eb97281404d658735db0df4a396e38fd3191c887b1dc0c13ae6",
+  "sourceSha256": "69704d55f4886bd04cb1dd11dc59909e20d5caefd98aa45b44140b644dc8827c"
+}

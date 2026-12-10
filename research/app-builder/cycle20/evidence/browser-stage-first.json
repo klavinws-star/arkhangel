@@ -1,0 +1,62 @@
+{
+  "passed": [
+    "stage T1 exact initial project and real nonuniform canvas",
+    "stage T2 finish and angle change actual frame",
+    "stage T3 roughness and undo redo actual frame",
+    "stage T4 saved variant immutable",
+    "stage T5 restore and mode switch identical state and pixels",
+    "stage first no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "stage-desktop.png",
+      "sha256": "5370c88f365271b1b4462651e46fc65f38bf7197cc7df85a0730e030251f88fa",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "stage-edited.png",
+      "sha256": "45cf32b399ce8528aa8e7232eb493bcb7a8341c4e66768fb48871f5d52efcffe",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    }
+  ],
+  "audits": [],
+  "observations": [
+    {
+      "mode": "stage",
+      "task": "T1",
+      "projectSha256": "2bc28eb6c07d47c6194b0e54bf76317f7a7af78ae7337e425e498762ad5f9f0a",
+      "domainSha256": "ad10c02925d95eeee227b66680c0045e6569dcdb9000c13b41b258592107af5a",
+      "frameSha256": "cf4311d40ec071a5237d4be4b8e8e3dd01e4e64191d553916036915c16d2f5cd"
+    },
+    {
+      "mode": "stage",
+      "task": "T2",
+      "projectSha256": "065f0f610bbe586e5e4a026ee9d71bbf85918a4245441f13e8c00ca642dfef92",
+      "domainSha256": "a6fa9d7cbedc3d2b23bd5a253cc9b44bb10e8c49984b5e4efce2d619351c4cf1",
+      "frameSha256": "81b205c013a0450f535ebea68fcbee328eb63977a54a52149ac8548c735bcd77"
+    },
+    {
+      "mode": "stage",
+      "task": "T3",
+      "projectSha256": "a00bb7e7f874bca6128dced2ebf6da811c55db1a42dd5c68d1f9922dc1950725",
+      "domainSha256": "6e2df8e4c7a81ba91a84b91a67ffb40e02c046aa5f5c32f75fd5c0612c992c54",
+      "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    },
+    {
+      "mode": "stage",
+      "task": "T5",
+      "projectSha256": "04d545083e3f1a59f505317ae7328126682cc844733b9dedb1404429d81f9f51",
+      "domainSha256": "bed8a2d41549ca22963ec59249ac082c3af97339fd5f61e99dcc9d40101c2a83",
+      "frameSha256": "9a545ca0b1e844db9936d7bd81e53a66ec5ba1ba306909bab35f6aa9500bbcb5"
+    }
+  ],
+  "exports": [],
+  "sourceSha256": "69704d55f4886bd04cb1dd11dc59909e20d5caefd98aa45b44140b644dc8827c",
+  "scope": "Actual isolated loopback Chrome software WebGL; no performance or visual acceptance claim"
+}
