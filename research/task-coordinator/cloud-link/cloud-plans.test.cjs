@@ -141,6 +141,12 @@ test('actual owner-ledger MCP plan proposal and receipt transport',async t=>{
  A(!(await listPlans()).some(x=>x.id===foreign.id));
  A.equal(parse(await call('tasks',{grantId})).tasks.length,1);
  await owner('/api/client/revoke',{});
+ // Relay still knows the old grant/session, but the local manager has revoked it.
+ // A real scoped read reproduces the generic error seen during a partial cutover.
+ const staleRead=await call('tasks',{grantId});
+ A.equal(staleRead.body.result.isError,true);
+ A.match(JSON.stringify(staleRead.body.result),/Local bridge request failed/);
+ console.log('PASS stale manager binding reproduces live generic scoped-read error');
  A.equal((await call('plan_list',{grantId})).body.result.isError,true);
  const ownerProposals=(await owner('/api/plan-proposals')).proposals;
  A(ownerProposals.find(x=>x.id===queued.id).result.steps.every(x=>x.state==='cancelled'));
