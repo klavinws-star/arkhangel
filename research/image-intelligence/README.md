@@ -1,3 +1,3 @@
 # ARKHANGEL Image Intelligence
-Cycle 004 — research candidate 0.1.0-pre.4, not activated.
-See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md, cycle004/RESULTS.md and image-intelligence/SKILL.md. Ten historical generated images; no new generation in cycle004. Six exact exterior deterministic composites, 19 unit + 3 CLI mask checks in session; river edits rejected visually. Code and text evidence transferred to Windows with verified hashes, binary archives not imported. No proven artistic improvement. Research only.
+Cycle 005 — research candidate 0.1.0-pre.5, not activated.
+See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle005. Twelve cumulative generator outputs, two newly rejected report infographics, zero new valid artistic pairs. Two acquired museum reference images on Windows. Prior mask results retained. No proven artistic improvement. Research only.

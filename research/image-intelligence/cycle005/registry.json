@@ -1,0 +1,81 @@
+{
+  "cycle": "005",
+  "attempts": 2,
+  "validPairs": 0,
+  "plannedPairs": 2,
+  "independentReview": null,
+  "reason": "two unrelated generated report infographics; no valid P-A; stopped after bounded retry",
+  "outputs": [
+    {
+      "id": "F01",
+      "generation_id": "a0cf6377-4b81-429f-b33c-e2abe38a59ab",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "30510427287483440cbfb69930764833e2461aaf0f1d2f4ad27d6825be71ecd7",
+      "subjectPass": false,
+      "mediumPass": false,
+      "ratioPass": false,
+      "enginePrompt": null,
+      "seed": null,
+      "modelVersion": null,
+      "parent": null,
+      "edit": null
+    },
+    {
+      "id": "F02",
+      "generation_id": "a79366c0-a535-4a32-af46-94d661750600",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "f1deb18e9b2a453372339275426efeb7d17dac89a101f17cf05be11368882fb0",
+      "subjectPass": false,
+      "mediumPass": false,
+      "ratioPass": true,
+      "enginePrompt": null,
+      "seed": null,
+      "modelVersion": null,
+      "parent": null,
+      "edit": null
+    }
+  ],
+  "nativeCropCount": 6,
+  "historicalArchiveChecks": {
+    "crcPassed": 4,
+    "hashChecks": 65,
+    "mismatches": 0
+  },
+  "evidenceArchive": {
+    "file": "ARKHANGEL_ImageIntelligence_005_Evidence.zip",
+    "sha256": "f2b0b29b308837610297e22ad13cad92489e4b788f01aa78325365b394b49c81",
+    "bytes": 6533456,
+    "files": 16,
+    "location": "session only; not Windows or GitHub"
+  },
+  "referenceAssets": [
+    {
+      "file": "met-671538.jpg",
+      "objectId": 671538,
+      "sha256": "87c614499406332c922961261f3abf81d1b6710da2171e991b8be3e8ad341978",
+      "size": [
+        931,
+        1200
+      ],
+      "rights": "Public Domain"
+    },
+    {
+      "file": "met-339156.jpg",
+      "objectId": 339156,
+      "sha256": "fbcf15793a0880d395e9646d813d9a7731d55db41ac920378afa7eb2132cef43",
+      "size": [
+        1200,
+        787
+      ],
+      "rights": "Public Domain"
+    }
+  ],
+  "referenceLocation": "local Windows reference-library/cycle005; outside Git",
+  "modelQualification": "not attempted; prior constraints retained"
+}

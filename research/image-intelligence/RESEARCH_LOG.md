@@ -29,3 +29,7 @@ E1 local preservation failed; RGB diagnostic 6/6 session tests, real output veri
 
 ## Cycle 004
 Six deterministic composites pass outside RGB gate; river corrections rejected visually. New mask gate 19/19 unit and 3/3 CLI in session, exact code/text transferred to Windows. Native source/mask control not qualified; no new generation. See cycle004/RESULTS.md. Candidate 0.1.0-pre.4.
+
+
+## Cycle 005
+Two intended P-A attempts failed scene gate, both report infographics; zero valid A/B. Two attributed Met assets acquired and professional techniques studied. See cycle005/RESULTS.md and REFERENCES.md. Candidate 0.1.0-pre.5.

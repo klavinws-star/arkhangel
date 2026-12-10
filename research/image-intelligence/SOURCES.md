@@ -27,3 +27,5 @@ The previews are visual references, not verified licensed training corpus. No in
 
 
 Cycle 004: see cycle004/SOURCES.md and REFERENCE.md for official mask limits, model pin/license and Pascal constraint, attributed preview with blocked acquisition.
+
+Cycle 005: see cycle005/REFERENCES.md for two acquired public-domain Met assets and professional art-direction sources.
