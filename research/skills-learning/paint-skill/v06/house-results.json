@@ -1,0 +1,14 @@
+{
+  "status": "FAIL",
+  "checks": [
+    "moon",
+    "water",
+    "window"
+  ],
+  "groups": 41,
+  "memory": [
+    1368,
+    547
+  ],
+  "error": "low RAM during draw"
+}

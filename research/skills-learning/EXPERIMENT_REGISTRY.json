@@ -1,5 +1,5 @@
 {
-    "cycle":  5,
+    "cycle":  6,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -202,6 +202,29 @@
                             "pixels":  268800,
                             "different":  0,
                             "artifact":  "paint-skill/v05/still-life-export.png"
+                        },
+                        {
+                            "id":  "E24",
+                            "status":  "correction-pass-screen-compare-fail",
+                            "checks":  4,
+                            "different":  71,
+                            "artifact":  "paint-skill/v06/cup-export.png"
+                        },
+                        {
+                            "id":  "E25",
+                            "status":  "pass",
+                            "samples":  15,
+                            "checks":  6,
+                            "pixels":  134400,
+                            "different":  0,
+                            "artifact":  "paint-skill/v06/cat-export.png"
+                        },
+                        {
+                            "id":  "E26",
+                            "status":  "partial-low-ram",
+                            "groups":  41,
+                            "checks":  3,
+                            "artifact":  "paint-skill/v06/house-partial.png"
                         }
                     ],
     "release":  "experimental",

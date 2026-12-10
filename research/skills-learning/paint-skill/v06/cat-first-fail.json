@@ -1,0 +1,11 @@
+{
+  "status": "FAIL",
+  "checks": [
+    "paper"
+  ],
+  "memory": [
+    1201
+  ],
+  "groups": 5,
+  "error": "ink\n+ actual - expected\n\n  [\n+   247,\n+   235,\n+   209\n-   53,\n-   63,\n-   66\n  ]\n"
+}

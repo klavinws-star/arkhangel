@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checks": [
+    "negative space",
+    "handle right edge",
+    "body retained",
+    "highlight"
+  ],
+  "memory": [
+    1406,
+    892,
+    995
+  ],
+  "before": [
+    49,
+    85,
+    96,
+    255
+  ],
+  "saved": {
+    "filename": "cup-export.png",
+    "bytes": 1431,
+    "sha256": "9cabb47c5fca8836e7583bb6e9c8390ec1048ac852441bd2c34fc3028d3ca66b",
+    "width": 360,
+    "height": 260,
+    "exactCanvasEncoding": false
+  }
+}

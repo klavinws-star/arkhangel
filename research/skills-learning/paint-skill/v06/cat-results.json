@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": [
+    "paper",
+    "ink",
+    "ink",
+    "moon",
+    "eye",
+    "pink"
+  ],
+  "memory": [
+    1314,
+    819,
+    751
+  ],
+  "groups": 24,
+  "saved": {
+    "filename": "cat-export.png",
+    "bytes": 2710,
+    "sha256": "f167bb60bad8b1107d82999857cb117690489f4004883c5d90adcf7d5d0a5f0d",
+    "width": 420,
+    "height": 320,
+    "exactCanvasEncoding": false
+  }
+}

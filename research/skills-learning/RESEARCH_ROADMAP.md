@@ -13,3 +13,6 @@ Owner prioritizes practical artistic training and relevant existing Paint learni
 
 ## Cycle 05
 Human stroke demonstrations and staged still life completed with documented defects. Prioritize actual correction of negative space and resource-bounded art exercises before next house.
+
+## Cycle 06
+Actual in-canvas correction and first animal illustration complete; low-RAM interrupted house. Study existing art methods, shorter high-value exercises, finish control subject only within resource budget.
