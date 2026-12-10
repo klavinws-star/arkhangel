@@ -1,0 +1,12 @@
+{
+  "passed": [
+    "actual child exits after accepting running worker",
+    "reopen marks running job interrupted",
+    "interrupted job has no published result",
+    "original project remains intact",
+    "same key never restarts interrupted worker",
+    "durable receipt identifies interrupted operation",
+    "database integrity after process exit"
+  ],
+  "method": "real process.exit at controlled checkpoint after HTTP accepted running worker; no power-loss claim"
+}

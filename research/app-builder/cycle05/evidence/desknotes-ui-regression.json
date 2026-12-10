@@ -1,0 +1,19 @@
+{
+  "passed": [
+    "store selftest process exit",
+    "native HWND and WPF automation",
+    "UI save persisted actual file",
+    "second UI note persisted",
+    "search filters actual list",
+    "native export actual txt",
+    "unsaved edit not discarded",
+    "invalid save retains previous disk state",
+    "explicit discard restores saved title",
+    "native resize",
+    "compact editor usable height",
+    "graceful close releases process",
+    "reopen saved content"
+  ],
+  "dpi": 96,
+  "method": "external Windows UI Automation; PrintWindow owned HWND; no global clipboard or physical keyboard injection"
+}

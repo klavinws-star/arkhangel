@@ -1,0 +1,15 @@
+{
+  "passed": [
+    "actual child exits during second copy",
+    "restart sees unpublished partial batch",
+    "first copy retained and second absent",
+    "retry after actual process exit",
+    "junction entry blocked",
+    "junction cannot be planned",
+    "hard link blocked",
+    "hard link cannot be planned",
+    "external fixture unchanged"
+  ],
+  "method": "child process exited at injected checkpoint after first actual disk copy; not simulated OS crash or power failure",
+  "node": "v24.20.0"
+}
