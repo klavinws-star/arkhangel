@@ -1,0 +1,26 @@
+'use strict';
+const fs=require('fs'),os=require('os'),A=require('node:assert/strict'),{Paint}=require('../v02/adapter.cjs'),{launch,fresh,resize,savePNG}=require('../v02/session.cjs');
+const W=600,H=280,mem=()=>Math.round(os.freemem()/1048576),pt=([x,y])=>[x/W,y/H],cubic=(a,b,c,d,n=22)=>Array.from({length:n+1},(_,i)=>{let t=i/n,s=1-t;return a.map((v,k)=>s**3*v+3*s*s*t*b[k]+3*s*t*t*c[k]+t**3*d[k])});
+(async()=>{let b,c,r={status:'FAIL',groups:0,corrections:0,memory:[mem()]};try{A(mem()>=1250);let plans=JSON.parse(fs.readFileSync('../v17/hand-trajectories.json','utf8')),p=plans[0].paths[0];A.equal(p.length,78);
+let merged=[...p.slice(0,25),...cubic(p[24],[-6,-22],[11,-24],p[68]).slice(1),...p.slice(69)];let map=(x,y,k)=>[x*9.1+100+200*k,y*9.1+227];
+r.source={seed:plans[0].seed,temperature:plans[0].temperature,originalPoints:p.length,retainedPoints:35,replacedIndices:[25,67],mergedPoints:merged.length,controlPoints:[[-6,-22],[11,-24]]};
+b=await launch();const q=await fresh(b,{viewport:{width:850,height:540}});c=q.c;const a=new Paint(q.p);await resize(a,W,H);const t=Date.now();let deadline=t+90000;
+const gate=()=>{A(mem()>=500);A(Date.now()<deadline)};
+const L=async(col,ps,opt=0)=>{gate();await a.tool('brush');let o=q.p.locator('.chooser-option:visible');A.equal(await o.count(),12);await o.nth(opt).click();await a.color(col);await a.stroke(ps.map(pt));r.groups++};
+const P=async(col,ps)=>{gate();await a.shape('polygon',ps.map(pt),col);r.groups++};
+const F=async(col,x,y)=>{gate();await a.tool('fill');await a.color(col);await q.p.mouse.click(...a.point(await a.box(),pt([x,y])));r.groups++};
+const snap=async n=>{await q.p.mouse.move(8,8);await a.c.screenshot({path:n})};
+await F([228,231,228],8,8);
+const dark=[54,61,72],red=[156,76,67],light=[187,108,87],shade=[111,54,55];
+await a.paintStroke(p.map(([x,y])=>pt(map(x,y,0))),dark,'pen');r.groups++;
+let m=merged.map(([x,y])=>map(x,y,1));let close=[...m,m[0]];
+await L(dark,close,2);await F(red,300,155);A.deepEqual((await a.pixel(pt([300,155]))).slice(0,3),red);A.deepEqual((await a.pixel(pt([205,20]))).slice(0,3),[228,231,228]);
+await P(shade,[[296,204],[350,206],[350,236],[295,235]]);await L([191,118,92],[[300,209],[345,210]],0);
+await L(light,[[283,141],[273,160],[278,180]],0);await L(light,[[288,116],[300,104],[317,109]],0);
+let hand=[[477,214],[468,199],[447,179],[433,164],[434,152],[440,144],[452,146],[467,160],[474,122],[480,96],[494,84],[510,85],[527,100],[539,123],[542,151],[534,180],[525,206],[525,215]];
+await P(red,hand);await P(shade,[[476,208],[526,209],[526,237],[476,236]]);
+await L(light,[[483,126],[490,108],[505,101],[519,109]],0);await L(light,[[443,151],[453,157],[463,171]],0);await L([191,118,92],[[481,214],[521,215]],0);
+await snap('mitten-before.png');r.baseMs=Date.now()-t;console.log('READY '+JSON.stringify(r));let wait=Date.now();while(!fs.existsSync('mitten-review.json')&&Date.now()-wait<75000){A(mem()>=500);await q.p.waitForTimeout(300)}r.waitMs=Date.now()-wait;deadline=Date.now()+45000;
+if(fs.existsSync('mitten-review.json')){let v=JSON.parse(fs.readFileSync('mitten-review.json'));r.review=v.note;for(const o of v.operations){if(o.type==='polygon')await P(o.color,o.points);else await L(o.color,o.points,o.opt??0);r.corrections++}}
+await snap('mitten-after.png');fs.writeFileSync('mitten-intrinsic.png',Buffer.from((await a.c.evaluate(e=>e.toDataURL('image/png'))).split(',')[1],'base64'));r.saved=await savePNG(a,'mitten-export.png');r.status='PASS';r.memory.push(mem());r.ms=Date.now()-t;
+}catch(e){r.error=e.message;process.exitCode=1;if(c)try{await c.pages()[0].locator('canvas.main-canvas').screenshot({path:'mitten-partial.png',timeout:2000})}catch{}}finally{fs.writeFileSync('mitten-results.json',JSON.stringify(r,null,2));console.log(JSON.stringify(r));if(c)await c.close().catch(()=>{});if(b)await b.close().catch(()=>{})}})();

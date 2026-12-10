@@ -1,0 +1,14 @@
+[
+    {
+        "A":  "mitten-export.png",
+        "B":  "mitten-intrinsic.png",
+        "Pixels":  168000,
+        "Different":  0
+    },
+    {
+        "A":  "mitten-before.png",
+        "B":  "mitten-after.png",
+        "Pixels":  168000,
+        "Different":  4918
+    }
+]

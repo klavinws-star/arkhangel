@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('fs'),os=require('os'),A=require('node:assert/strict'),{Paint}=require('../v02/adapter.cjs'),{launch,fresh,resize,savePNG}=require('../v02/session.cjs');
+const W=440,H=250,mem=()=>Math.round(os.freemem()/1048576),pt=([x,y])=>[x/W,y/H],mid=(a,b)=>a.map((v,i)=>(v+b[i])/2),dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
+function ds(p,a,b){let d=b.map((v,i)=>v-a[i]),l=d[0]**2+d[1]**2,t=l?Math.max(0,Math.min(1,((p[0]-a[0])*d[0]+(p[1]-a[1])*d[1])/l)):0;return dist(p,a.map((v,i)=>v+d[i]*t))}
+function adaptive(a,b,c,d,eps=.9,max=24){let out=[a];function f(a,b,c,d,n){if(n>=10||(Math.max(ds(b,a,d),ds(c,a,d))<=eps&&dist(a,d)<=max)){out.push(d);return}let ab=mid(a,b),bc=mid(b,c),cd=mid(c,d),abc=mid(ab,bc),bcd=mid(bc,cd),m=mid(abc,bcd);f(a,ab,abc,m,n+1);f(m,bcd,cd,d,n+1)}f(a,b,c,d,0);return out}
+function evalC([a,b,c,d],t){let s=1-t;return a.map((v,i)=>s**3*v+3*s*s*t*b[i]+3*s*t*t*c[i]+t**3*d[i])}
+function err(curve,points){let max=0,avg=0;for(let i=0;i<=1000;i++){let p=evalC(curve,i/1000),e=Math.min(...points.slice(1).map((b,j)=>ds(p,points[j],b)));max=Math.max(max,e);avg+=e}return {max,mean:avg/1001}}
+(async()=>{let b,c,r={status:'FAIL',groups:0,memory:[mem()],comparisons:[]};try{A(mem()>=1250);b=await launch();const q=await fresh(b,{viewport:{width:720,height:540}});c=q.c;const a=new Paint(q.p);await resize(a,W,H);const t=Date.now();await a.tool('fill');await a.color([234,238,238]);await q.p.mouse.click(...a.point(await a.box(),pt([10,10])));
+const curves=[[[24,80],[28,15],[120,81],[198,66]],[[58,225],[14,185],[42,134],[74,169]],[[74,169],[74,91],[155,119],[153,164]],[[153,164],[157,188],[130,214],[125,225]]];
+const plans=curves.map((v,i)=>{let ad=adaptive(...v),un=Array.from({length:ad.length},(_,j)=>evalC(v,j/(ad.length-1)));r.comparisons.push({curve:i,points:ad.length,adaptive:err(v,ad),uniform:err(v,un)});return [un,ad]});
+for(let k=0;k<2;k++){let start=Date.now();for(let i=0;i<plans.length;i++){A(mem()>=500);await a.paintStroke(plans[i][k].map(([x,y])=>pt([x+220*k,y])),[42,67,85],'pen');r.groups++}await a.paintStroke([[58+220*k,225],[125+220*k,225]].map(pt),[42,67,85],'pen');r.groups++;r[k?'adaptiveMs':'uniformMs']=Date.now()-start}
+await q.p.mouse.move(8,8);await a.c.screenshot({path:'curve-comparison.png'});fs.writeFileSync('curve-intrinsic.png',Buffer.from((await a.c.evaluate(e=>e.toDataURL('image/png'))).split(',')[1],'base64'));r.saved=await savePNG(a,'curve-comparison-export.png');r.status='PASS';r.memory.push(mem());r.ms=Date.now()-t;
+}catch(e){r.error=e.message;process.exitCode=1}finally{fs.writeFileSync('curve-results.json',JSON.stringify(r,null,2));console.log(JSON.stringify(r));if(c)await c.close().catch(()=>{});if(b)await b.close().catch(()=>{})}})();

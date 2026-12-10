@@ -1,5 +1,5 @@
 {
-    "cycle":  17,
+    "cycle":  18,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -470,6 +470,48 @@
                             "pixels":  216000,
                             "different":  0,
                             "artifact":  "paint-skill/v17/winter-cabin-export.png"
+                        },
+                        {
+                            "id":  "E54",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  81,
+                            "corrections":  16,
+                            "pixels":  180000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v18/material-studies-export.png"
+                        },
+                        {
+                            "id":  "E55",
+                            "status":  "pass-independent-equation-check-not-upstream-runtime",
+                            "steps":  12,
+                            "maxLogits":  1.5987211554602254E-14,
+                            "artifact":  "paint-skill/v18/decoder-check.json"
+                        },
+                        {
+                            "id":  "E56",
+                            "status":  "pass-editor-comparison-mixed-results",
+                            "groups":  10,
+                            "pixels":  110000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v18/curve-comparison-export.png"
+                        },
+                        {
+                            "id":  "E57",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  97,
+                            "corrections":  18,
+                            "pixels":  176800,
+                            "different":  0,
+                            "artifact":  "paint-skill/v18/landscape-export.png"
+                        },
+                        {
+                            "id":  "E58",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  25,
+                            "corrections":  12,
+                            "pixels":  168000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v18/mitten-export.png"
                         }
                     ],
     "release":  "experimental",

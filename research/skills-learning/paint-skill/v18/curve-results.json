@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "groups": 10,
+  "memory": [
+    3084,
+    2815
+  ],
+  "comparisons": [
+    {
+      "curve": 0,
+      "points": 16,
+      "adaptive": {
+        "max": 0.3732827719519145,
+        "mean": 0.1349415059930049
+      },
+      "uniform": {
+        "max": 0.3958119566991216,
+        "mean": 0.1274287291985886
+      }
+    },
+    {
+      "curve": 1,
+      "points": 12,
+      "adaptive": {
+        "max": 0.6386174842933702,
+        "mean": 0.290115194979882
+      },
+      "uniform": {
+        "max": 0.39171867641947794,
+        "mean": 0.22370307179153065
+      }
+    },
+    {
+      "curve": 2,
+      "points": 15,
+      "adaptive": {
+        "max": 0.6636525540408326,
+        "mean": 0.22108532370343847
+      },
+      "uniform": {
+        "max": 0.3394900732127524,
+        "mean": 0.18236863918758314
+      }
+    },
+    {
+      "curve": 3,
+      "points": 6,
+      "adaptive": {
+        "max": 0.5607983236227945,
+        "mean": 0.21064150014730867
+      },
+      "uniform": {
+        "max": 0.7698401427544355,
+        "mean": 0.22340657645914566
+      }
+    }
+  ],
+  "uniformMs": 1108,
+  "adaptiveMs": 618,
+  "saved": {
+    "filename": "curve-comparison-export.png",
+    "bytes": 968,
+    "sha256": "f74dcaa6bd95ce2620d2bfbaa581f0f345ddfa801264c33cf8c6527e6c5cf636",
+    "width": 440,
+    "height": 250,
+    "exactCanvasEncoding": false
+  },
+  "ms": 2825
+}

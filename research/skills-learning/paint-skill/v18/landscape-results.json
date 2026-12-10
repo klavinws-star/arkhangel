@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "groups": 97,
+  "corrections": 18,
+  "memory": [
+    3669,
+    2788,
+    2685
+  ],
+  "baseMs": 66241,
+  "waitMs": 37638,
+  "review": "Viewed complete baseline. Main roof remains broad blue polygon with a long bright strip; add a connected midtone mass and soften selected edge segments. Reflection is concentric and detached: replace it with broader cooler tone and broken warm marks. Add small directional log grain and discontinuous foliage snow accents. Snow overlaps foundations but still needs less regular foreground edge.",
+  "saved": {
+    "filename": "landscape-export.png",
+    "bytes": 8042,
+    "sha256": "1a6767ada5137759d40d329dee57976b9bfd7903894c0f23d9546921895f47cd",
+    "width": 520,
+    "height": 340,
+    "exactCanvasEncoding": false
+  },
+  "ms": 135459
+}

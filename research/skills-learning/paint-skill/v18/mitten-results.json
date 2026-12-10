@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "groups": 25,
+  "corrections": 12,
+  "memory": [
+    3562,
+    2921
+  ],
+  "source": {
+    "seed": 1701,
+    "temperature": 0.35,
+    "originalPoints": 78,
+    "retainedPoints": 35,
+    "replacedIndices": [
+      25,
+      67
+    ],
+    "mergedPoints": 56,
+    "controlPoints": [
+      [
+        -6,
+        -22
+      ],
+      [
+        11,
+        -24
+      ]
+    ]
+  },
+  "baseMs": 7547,
+  "waitMs": 31676,
+  "review": "Viewed hand/mitten comparison. Model-derived silhouette is smoother but too elongated and thumb orientation generic; manually built mitten has stronger cuff proportions but angular crown. Keep silhouettes unchanged to preserve comparison, add comparable local side shadow, thumb crease, muted highlight and cuff ribs on both. Not a blinded comparison or anatomy test.",
+  "saved": {
+    "filename": "mitten-export.png",
+    "bytes": 3196,
+    "sha256": "96c5d5466740be4171b03101a782b1deba460ff4b861bad805f1a617b7c3ad8c",
+    "width": 600,
+    "height": 280,
+    "exactCanvasEncoding": false
+  },
+  "ms": 46625
+}

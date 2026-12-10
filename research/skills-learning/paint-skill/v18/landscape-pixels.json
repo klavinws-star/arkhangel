@@ -1,0 +1,14 @@
+[
+    {
+        "A":  "landscape-export.png",
+        "B":  "landscape-intrinsic.png",
+        "Pixels":  176800,
+        "Different":  0
+    },
+    {
+        "A":  "landscape-before.png",
+        "B":  "landscape-after.png",
+        "Pixels":  176800,
+        "Different":  9818
+    }
+]

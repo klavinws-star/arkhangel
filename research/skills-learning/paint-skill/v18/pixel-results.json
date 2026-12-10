@@ -1,0 +1,20 @@
+[
+    {
+        "A":  "material-studies-export.png",
+        "B":  "intrinsic.png",
+        "Pixels":  180000,
+        "Different":  0
+    },
+    {
+        "A":  "curve-comparison-export.png",
+        "B":  "curve-intrinsic.png",
+        "Pixels":  110000,
+        "Different":  0
+    },
+    {
+        "A":  "before.png",
+        "B":  "after.png",
+        "Pixels":  180000,
+        "Different":  10706
+    }
+]
