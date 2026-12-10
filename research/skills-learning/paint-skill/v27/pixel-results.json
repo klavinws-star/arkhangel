@@ -1,0 +1,37 @@
+[
+    {
+        "Stage":  "old-baseline",
+        "Pixels":  20480,
+        "Different":  0
+    },
+    {
+        "Stage":  "old-mid",
+        "Pixels":  20480,
+        "Different":  0
+    },
+    {
+        "Stage":  "old-final",
+        "Pixels":  20480,
+        "Different":  0
+    },
+    {
+        "Stage":  "new-baseline",
+        "Pixels":  20480,
+        "Different":  0
+    },
+    {
+        "Stage":  "new-mid",
+        "Pixels":  20480,
+        "Different":  0
+    },
+    {
+        "Stage":  "new-final",
+        "Pixels":  20480,
+        "Different":  0
+    },
+    {
+        "Stage":  "new-art",
+        "Pixels":  20480,
+        "Different":  0
+    }
+]

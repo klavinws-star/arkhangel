@@ -1,0 +1,2347 @@
+{
+  "status": "FAIL",
+  "arms": [
+    {
+      "arm": "old",
+      "attempts": [
+        {
+          "stroke": {
+            "id": "26:21:0",
+            "points": [
+              [
+                18.050423700256424,
+                17.25440845960579
+              ],
+              [
+                21.022607978522434,
+                17.661987428676028
+              ],
+              [
+                23.591652413124507,
+                19.211184218319005
+              ],
+              [
+                26,
+                21
+              ],
+              [
+                28.408347586875493,
+                22.788815781680995
+              ],
+              [
+                30.51493387092253,
+                24.92476854985376
+              ],
+              [
+                32.65200846253999,
+                27.03021676576007
+              ],
+              [
+                35.04595772270903,
+                28.838256295122218
+              ],
+              [
+                37.62561685003419,
+                30.36971272179847
+              ],
+              [
+                40.22325895004443,
+                31.870464373556477
+              ]
+            ],
+            "color": [
+              136,
+              136,
+              136
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 29995.514053459166,
+            "coherence": 0.5383431911468506,
+            "predictedGain": 37422,
+            "predictedEdgeDelta": 2886,
+            "neighborDistance": null
+          },
+          "before": {
+            "rgb": 38.662900641025644,
+            "excess": 0.31634055627425617,
+            "objective": 38.88433903041762,
+            "islands": {
+              "count": 349,
+              "pixels": 1209
+            }
+          },
+          "attempt": {
+            "rgb": 37.93822115384615,
+            "excess": 0.41874191461837,
+            "objective": 38.23134049407901,
+            "islands": {
+              "count": 361,
+              "pixels": 1261
+            }
+          },
+          "delta": {
+            "changed": 237,
+            "outside": 0
+          },
+          "direction": 0.9498542212966631,
+          "regionBefore": {
+            "mean": -23.274278846153845,
+            "abs": 38.662900641025644
+          },
+          "regionAfter": {
+            "mean": -22.25761217948718,
+            "abs": 37.93822115384615
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": true,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 37.93822115384615,
+            "excess": 0.41874191461837,
+            "objective": 38.23134049407901,
+            "islands": {
+              "count": 361,
+              "pixels": 1261
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "56:46:0",
+            "points": [
+              [
+                54.02636930220315,
+                43.740623566398476
+              ],
+              [
+                56,
+                46
+              ],
+              [
+                57.97363069779685,
+                48.259376433601524
+              ],
+              [
+                60.25646674107275,
+                50.20582437781181
+              ],
+              [
+                62.853640846410585,
+                51.70738578733278
+              ],
+              [
+                65.57625662688864,
+                52.96729185997943
+              ],
+              [
+                68.37746103018038,
+                54.041188452291244
+              ]
+            ],
+            "color": [
+              152,
+              152,
+              152
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 20542.77660440612,
+            "coherence": 0.49277985095977783,
+            "predictedGain": 19200,
+            "predictedEdgeDelta": 705,
+            "neighborDistance": 21.17898333670174
+          },
+          "before": {
+            "rgb": 37.93822115384615,
+            "excess": 0.41874191461837,
+            "objective": 38.23134049407901,
+            "islands": {
+              "count": 361,
+              "pixels": 1261
+            }
+          },
+          "attempt": {
+            "rgb": 37.467708333333334,
+            "excess": 0.4416235446313066,
+            "objective": 37.77684481457525,
+            "islands": {
+              "count": 362,
+              "pixels": 1279
+            }
+          },
+          "delta": {
+            "changed": 178,
+            "outside": 0
+          },
+          "direction": 0.9883754515997331,
+          "regionBefore": {
+            "mean": -22.25761217948718,
+            "abs": 37.93822115384615
+          },
+          "regionAfter": {
+            "mean": -21.63838141025641,
+            "abs": 37.467708333333334
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 37.467708333333334,
+            "excess": 0.4416235446313066,
+            "objective": 37.77684481457525,
+            "islands": {
+              "count": 362,
+              "pixels": 1279
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "56:86:0",
+            "points": [
+              [
+                50.73985769763062,
+                83.20162897097362
+              ],
+              [
+                53.535985415282866,
+                84.28867532995598
+              ],
+              [
+                56,
+                86
+              ],
+              [
+                58.464014584717134,
+                87.71132467004402
+              ],
+              [
+                60.365410823544764,
+                90.03181865688651
+              ],
+              [
+                61.75922134006043,
+                92.68837512044048
+              ],
+              [
+                63.11845526585756,
+                95.36278779146978
+              ],
+              [
+                64.48159892531848,
+                98.03520979476033
+              ]
+            ],
+            "color": [
+              168,
+              168,
+              168
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 19792.393879766463,
+            "coherence": 0.524299144744873,
+            "predictedGain": 26634,
+            "predictedEdgeDelta": 2956,
+            "neighborDistance": 34.27195904957282
+          },
+          "before": {
+            "rgb": 37.467708333333334,
+            "excess": 0.4416235446313066,
+            "objective": 37.77684481457525,
+            "islands": {
+              "count": 362,
+              "pixels": 1279
+            }
+          },
+          "attempt": {
+            "rgb": 37.01786858974359,
+            "excess": 0.5496846701164295,
+            "objective": 37.40264785882509,
+            "islands": {
+              "count": 365,
+              "pixels": 1276
+            }
+          },
+          "delta": {
+            "changed": 202,
+            "outside": 0
+          },
+          "direction": 0.9098685852045596,
+          "regionBefore": {
+            "mean": -21.63838141025641,
+            "abs": 37.467708333333334
+          },
+          "regionAfter": {
+            "mean": -20.861458333333335,
+            "abs": 37.01786858974359
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": true,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 37.01786858974359,
+            "excess": 0.5496846701164295,
+            "objective": 37.40264785882509,
+            "islands": {
+              "count": 365,
+              "pixels": 1276
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "61:101:0",
+            "points": [
+              [
+                48.541569600014455,
+                84.32009522767889
+              ],
+              [
+                50.82180184962829,
+                86.26959282650301
+              ],
+              [
+                52.17339249587496,
+                88.9478763673139
+              ],
+              [
+                53.565942065587734,
+                91.60509402793049
+              ],
+              [
+                55.24602228824716,
+                94.09051762269833
+              ],
+              [
+                57.049314882356256,
+                96.48804464445038
+              ],
+              [
+                58.954942042566394,
+                98.80506538804968
+              ],
+              [
+                61,
+                101
+              ],
+              [
+                63.045057957433606,
+                103.19493461195032
+              ]
+            ],
+            "color": [
+              168,
+              168,
+              168
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 16333.36130182564,
+            "coherence": 0.502196729183197,
+            "predictedGain": 13902,
+            "predictedEdgeDelta": -185,
+            "neighborDistance": 4.572910674599259
+          },
+          "before": {
+            "rgb": 37.01786858974359,
+            "excess": 0.5496846701164295,
+            "objective": 37.40264785882509,
+            "islands": {
+              "count": 365,
+              "pixels": 1276
+            }
+          },
+          "attempt": {
+            "rgb": 36.63709935897436,
+            "excess": 0.5534039456662354,
+            "objective": 37.024482120940725,
+            "islands": {
+              "count": 373,
+              "pixels": 1299
+            }
+          },
+          "delta": {
+            "changed": 141,
+            "outside": 0
+          },
+          "direction": 0.8851014222543268,
+          "regionBefore": {
+            "mean": -20.861458333333335,
+            "abs": 37.01786858974359
+          },
+          "regionAfter": {
+            "mean": -20.28838141025641,
+            "abs": 36.63709935897436
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 36.63709935897436,
+            "excess": 0.5534039456662354,
+            "objective": 37.024482120940725,
+            "islands": {
+              "count": 373,
+              "pixels": 1299
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "36:16:0",
+            "points": [
+              [
+                33.280514355021225,
+                17.266648264813227
+              ],
+              [
+                36,
+                16
+              ],
+              [
+                38.719485644978775,
+                14.733351735186774
+              ],
+              [
+                41.217818318346986,
+                13.072528489570061
+              ],
+              [
+                43.33991049929681,
+                10.951980264334047
+              ],
+              [
+                45.99827740168017,
+                9.561625844658
+              ]
+            ],
+            "color": [
+              152,
+              152,
+              152
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 15230.524822998046,
+            "coherence": 0.1367645263671875,
+            "predictedGain": 21168,
+            "predictedEdgeDelta": 2040,
+            "neighborDistance": 69.46169001652004
+          },
+          "before": {
+            "rgb": 36.63709935897436,
+            "excess": 0.5534039456662354,
+            "objective": 37.024482120940725,
+            "islands": {
+              "count": 373,
+              "pixels": 1299
+            }
+          },
+          "attempt": {
+            "rgb": 36.28149038461538,
+            "excess": 0.6303363518758085,
+            "objective": 36.72272583092845,
+            "islands": {
+              "count": 382,
+              "pixels": 1352
+            }
+          },
+          "delta": {
+            "changed": 150,
+            "outside": 0
+          },
+          "direction": 0.9457928975659311,
+          "regionBefore": {
+            "mean": -20.28838141025641,
+            "abs": 36.63709935897436
+          },
+          "regionAfter": {
+            "mean": -19.707612179487178,
+            "abs": 36.28149038461538
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 36.28149038461538,
+            "excess": 0.6303363518758085,
+            "objective": 36.72272583092845,
+            "islands": {
+              "count": 382,
+              "pixels": 1352
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "116:101:0",
+            "points": [
+              [
+                119.20674986454263,
+                92.93080795258416
+              ],
+              [
+                117.2200901596489,
+                95.17873660290907
+              ],
+              [
+                116.22339183945549,
+                98.00832888069816
+              ],
+              [
+                116,
+                101
+              ]
+            ],
+            "color": [
+              136,
+              136,
+              136
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 15071.448483728169,
+            "coherence": 0.6385608911514282,
+            "predictedGain": 18324,
+            "predictedEdgeDelta": 1327,
+            "neighborDistance": 115.15735944742931
+          },
+          "before": {
+            "rgb": 36.28149038461538,
+            "excess": 0.6303363518758085,
+            "objective": 36.72272583092845,
+            "islands": {
+              "count": 382,
+              "pixels": 1352
+            }
+          },
+          "attempt": {
+            "rgb": 35.93982371794872,
+            "excess": 0.7040346054333765,
+            "objective": 36.43264794175208,
+            "islands": {
+              "count": 389,
+              "pixels": 1379
+            }
+          },
+          "delta": {
+            "changed": 111,
+            "outside": 0
+          },
+          "direction": 0.6139210419291024,
+          "regionBefore": {
+            "mean": -19.707612179487178,
+            "abs": 36.28149038461538
+          },
+          "regionAfter": {
+            "mean": -19.209535256410255,
+            "abs": 35.93982371794872
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": false,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 35.93982371794872,
+            "excess": 0.7040346054333765,
+            "objective": 36.43264794175208,
+            "islands": {
+              "count": 389,
+              "pixels": 1379
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "111:21:0",
+            "points": [
+              [
+                117.53124058815584,
+                14.808403275140652
+              ],
+              [
+                115.37162647308809,
+                16.890725746325202
+              ],
+              [
+                113.2037620906814,
+                18.96445765269411
+              ],
+              [
+                111,
+                21
+              ],
+              [
+                108.7962379093186,
+                23.03554234730589
+              ]
+            ],
+            "color": [
+              168,
+              168,
+              168
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 15003.369729856253,
+            "coherence": 0.8459757566452026,
+            "predictedGain": 21030,
+            "predictedEdgeDelta": 3151,
+            "neighborDistance": 72.39745766289529
+          },
+          "before": {
+            "rgb": 35.93982371794872,
+            "excess": 0.7040346054333765,
+            "objective": 36.43264794175208,
+            "islands": {
+              "count": 389,
+              "pixels": 1379
+            }
+          },
+          "attempt": {
+            "rgb": 35.59511217948718,
+            "excess": 0.827498382923674,
+            "objective": 36.17436104753375,
+            "islands": {
+              "count": 405,
+              "pixels": 1411
+            }
+          },
+          "delta": {
+            "changed": 133,
+            "outside": 0
+          },
+          "direction": 0.9996461540979688,
+          "regionBefore": {
+            "mean": -19.209535256410255,
+            "abs": 35.93982371794872
+          },
+          "regionAfter": {
+            "mean": -18.442227564102563,
+            "abs": 35.59511217948718
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 35.59511217948718,
+            "excess": 0.827498382923674,
+            "objective": 36.17436104753375,
+            "islands": {
+              "count": 405,
+              "pixels": 1411
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "101:51:0",
+            "points": [
+              [
+                106.08460922845816,
+                43.590411903957396
+              ],
+              [
+                104.20250043320102,
+                45.92657681312278
+              ],
+              [
+                102.57330583024554,
+                48.44564905220223
+              ],
+              [
+                101,
+                51
+              ],
+              [
+                99.42669416975446,
+                53.55435094779777
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 12096.724461647273,
+            "coherence": 0.769883930683136,
+            "predictedGain": 12540,
+            "predictedEdgeDelta": 6,
+            "neighborDistance": 29.03088385406167
+          },
+          "before": {
+            "rgb": 35.59511217948718,
+            "excess": 0.827498382923674,
+            "objective": 36.17436104753375,
+            "islands": {
+              "count": 405,
+              "pixels": 1411
+            }
+          },
+          "attempt": {
+            "rgb": 35.40953525641026,
+            "excess": 0.8240620957309185,
+            "objective": 35.9863787234219,
+            "islands": {
+              "count": 409,
+              "pixels": 1436
+            }
+          },
+          "delta": {
+            "changed": 130,
+            "outside": 0
+          },
+          "direction": 0.972435910820177,
+          "regionBefore": {
+            "mean": -18.442227564102563,
+            "abs": 35.59511217948718
+          },
+          "regionAfter": {
+            "mean": -18.242227564102564,
+            "abs": 35.40953525641026
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 35.40953525641026,
+            "excess": 0.8240620957309185,
+            "objective": 35.9863787234219,
+            "islands": {
+              "count": 409,
+              "pixels": 1436
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "41:21:0",
+            "points": [
+              [
+                43.03374817384343,
+                18.79458204292508
+              ],
+              [
+                41,
+                21
+              ],
+              [
+                38.96625182615657,
+                23.20541795707492
+              ],
+              [
+                36.621751927611214,
+                25.07713380776402
+              ]
+            ],
+            "color": [
+              152,
+              152,
+              152
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 12037.374766172468,
+            "coherence": 0.4280523359775543,
+            "predictedGain": 12528,
+            "predictedEdgeDelta": -355.00000000000006,
+            "neighborDistance": 66.88396188353678
+          },
+          "before": {
+            "rgb": 35.40953525641026,
+            "excess": 0.8240620957309185,
+            "objective": 35.9863787234219,
+            "islands": {
+              "count": 409,
+              "pixels": 1436
+            }
+          },
+          "attempt": {
+            "rgb": 35.18774038461538,
+            "excess": 0.8261238680465718,
+            "objective": 35.76602709224798,
+            "islands": {
+              "count": 412,
+              "pixels": 1449
+            }
+          },
+          "delta": {
+            "changed": 98,
+            "outside": 0
+          },
+          "direction": 0.9523079113622254,
+          "regionBefore": {
+            "mean": -18.242227564102564,
+            "abs": 35.40953525641026
+          },
+          "regionAfter": {
+            "mean": -17.926842948717947,
+            "abs": 35.18774038461538
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 35.18774038461538,
+            "excess": 0.8261238680465718,
+            "objective": 35.76602709224798,
+            "islands": {
+              "count": 412,
+              "pixels": 1449
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "51:76:0",
+            "points": [
+              [
+                60.98935789247513,
+                69.41706279611901
+              ],
+              [
+                58.61980609361707,
+                71.25696069342976
+              ],
+              [
+                56.22381727079387,
+                73.06229655163075
+              ],
+              [
+                53.68193292856268,
+                74.65566530704173
+              ],
+              [
+                51,
+                76
+              ]
+            ],
+            "color": [
+              168,
+              168,
+              168
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 11312.304327622353,
+            "coherence": 0.2029639631509781,
+            "predictedGain": 14940,
+            "predictedEdgeDelta": 1162,
+            "neighborDistance": 52.91381973420102
+          },
+          "before": {
+            "rgb": 35.18774038461538,
+            "excess": 0.8261238680465718,
+            "objective": 35.76602709224798,
+            "islands": {
+              "count": 412,
+              "pixels": 1449
+            }
+          },
+          "attempt": {
+            "rgb": 34.83036858974359,
+            "excess": 0.8840152005174644,
+            "objective": 35.44917923010582,
+            "islands": {
+              "count": 425,
+              "pixels": 1472
+            }
+          },
+          "delta": {
+            "changed": 123,
+            "outside": 0
+          },
+          "direction": 0.9662481650781362,
+          "regionBefore": {
+            "mean": -17.926842948717947,
+            "abs": 35.18774038461538
+          },
+          "regionAfter": {
+            "mean": -17.453766025641027,
+            "abs": 34.83036858974359
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 34.83036858974359,
+            "excess": 0.8840152005174644,
+            "objective": 35.44917923010582,
+            "islands": {
+              "count": 425,
+              "pixels": 1472
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "31:91:0",
+            "points": [
+              [
+                25.391614470930257,
+                88.9653267019585
+              ],
+              [
+                28.304475373758443,
+                89.68312985100076
+              ],
+              [
+                31,
+                91
+              ],
+              [
+                33.69552462624156,
+                92.31687014899924
+              ],
+              [
+                36.13469348115875,
+                94.063425415002
+              ],
+              [
+                38.752212495903215,
+                95.52923379519743
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 10332.394746522905,
+            "coherence": 0.5450196266174316,
+            "predictedGain": 11856,
+            "predictedEdgeDelta": 426,
+            "neighborDistance": 25
+          },
+          "before": {
+            "rgb": 34.83036858974359,
+            "excess": 0.8840152005174644,
+            "objective": 35.44917923010582,
+            "islands": {
+              "count": 425,
+              "pixels": 1472
+            }
+          },
+          "attempt": {
+            "rgb": 34.64302884615385,
+            "excess": 0.9022881630012937,
+            "objective": 35.27463056025475,
+            "islands": {
+              "count": 431,
+              "pixels": 1490
+            }
+          },
+          "delta": {
+            "changed": 137,
+            "outside": 0
+          },
+          "direction": 0.911146405017192,
+          "regionBefore": {
+            "mean": -17.453766025641027,
+            "abs": 34.83036858974359
+          },
+          "regionAfter": {
+            "mean": -17.172996794871796,
+            "abs": 34.64302884615385
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 34.64302884615385,
+            "excess": 0.9022881630012937,
+            "objective": 35.27463056025475,
+            "islands": {
+              "count": 431,
+              "pixels": 1490
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": "21:96:0",
+            "points": [
+              [
+                26.328464651955795,
+                93.246644413924
+              ],
+              [
+                23.62686920509996,
+                94.55101477602513
+              ],
+              [
+                21,
+                96
+              ],
+              [
+                18.37313079490004,
+                97.44898522397487
+              ],
+              [
+                15.81839128659534,
+                99.02166002974595
+              ]
+            ],
+            "color": [
+              136,
+              136,
+              136
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 11286.274041050076,
+            "coherence": 0.5282177329063416,
+            "predictedGain": 11190,
+            "predictedEdgeDelta": 775,
+            "neighborDistance": 8.292943148934645
+          },
+          "before": {
+            "rgb": 34.64302884615385,
+            "excess": 0.9022881630012937,
+            "objective": 35.27463056025475,
+            "islands": {
+              "count": 431,
+              "pixels": 1490
+            }
+          },
+          "attempt": {
+            "rgb": 34.49110576923077,
+            "excess": 0.9338211513583441,
+            "objective": 35.14478057518161,
+            "islands": {
+              "count": 436,
+              "pixels": 1501
+            }
+          },
+          "delta": {
+            "changed": 134,
+            "outside": 0
+          },
+          "direction": 0.9980330702112074,
+          "regionBefore": {
+            "mean": -17.172996794871796,
+            "abs": 34.64302884615385
+          },
+          "regionAfter": {
+            "mean": -16.774278846153845,
+            "abs": 34.49110576923077
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": true,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 34.49110576923077,
+            "excess": 0.9338211513583441,
+            "objective": 35.14478057518161,
+            "islands": {
+              "count": 436,
+              "pixels": 1501
+            }
+          }
+        }
+      ],
+      "saved": [
+        {
+          "filename": "old-baseline.png",
+          "bytes": 774,
+          "sha256": "1cafcb82f10f9ec433c8b00c7841253b445d0470b03257878944c56686335b71",
+          "width": 160,
+          "height": 128,
+          "exactCanvasEncoding": false
+        },
+        {
+          "filename": "old-mid.png",
+          "bytes": 964,
+          "sha256": "cfdc1a8bafc1467f2af4eb1b3a3f1ec49c769a902709897162089210a6f43a3c",
+          "width": 160,
+          "height": 128,
+          "exactCanvasEncoding": false
+        },
+        {
+          "filename": "old-final.png",
+          "bytes": 1128,
+          "sha256": "e666aaa0b4a48a684718a9a4a5d15fab0c5deec0daa0c3f6b89afd45dc62c625",
+          "width": 160,
+          "height": 128,
+          "exactCanvasEncoding": false
+        }
+      ],
+      "manual": 0,
+      "base": {
+        "rgb": 38.662900641025644,
+        "excess": 0.31634055627425617,
+        "objective": 38.88433903041762,
+        "islands": {
+          "count": 349,
+          "pixels": 1209
+        }
+      },
+      "end": {
+        "rgb": 34.49110576923077,
+        "excess": 0.9338211513583441,
+        "objective": 35.14478057518161,
+        "islands": {
+          "count": 436,
+          "pixels": 1501
+        }
+      },
+      "changedArea": 1774
+    },
+    {
+      "arm": "new",
+      "attempts": [
+        {
+          "stroke": {
+            "id": 206,
+            "mass": 62,
+            "points": [
+              [
+                118.8,
+                100
+              ],
+              [
+                116,
+                100
+              ],
+              [
+                112,
+                100
+              ],
+              [
+                108,
+                100
+              ],
+              [
+                105.6,
+                100
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 8288,
+            "predictedArea": 140,
+            "rawGain": 4192
+          },
+          "before": {
+            "rgb": 38.662900641025644,
+            "excess": 0.31634055627425617,
+            "objective": 38.88433903041762,
+            "islands": {
+              "count": 349,
+              "pixels": 1209
+            }
+          },
+          "attempt": {
+            "rgb": 38.362740384615385,
+            "excess": 0.35891009055627426,
+            "objective": 38.613977448004775,
+            "islands": {
+              "count": 357,
+              "pixels": 1241
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.4614879136735745,
+          "regionBefore": {
+            "mean": -23.274278846153845,
+            "abs": 38.662900641025644
+          },
+          "regionAfter": {
+            "mean": -22.864022435897436,
+            "abs": 38.362740384615385
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": true,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": false,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 38.362740384615385,
+            "excess": 0.35891009055627426,
+            "objective": 38.613977448004775,
+            "islands": {
+              "count": 357,
+              "pixels": 1241
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 131,
+            "mass": 34,
+            "points": [
+              [
+                28,
+                70.8
+              ],
+              [
+                28,
+                68
+              ],
+              [
+                28,
+                64
+              ],
+              [
+                28,
+                60
+              ],
+              [
+                28,
+                57.6
+              ]
+            ],
+            "color": [
+              136,
+              136,
+              136
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 7973.70375,
+            "predictedArea": 140,
+            "rawGain": 3412
+          },
+          "before": {
+            "rgb": 38.362740384615385,
+            "excess": 0.35891009055627426,
+            "objective": 38.613977448004775,
+            "islands": {
+              "count": 357,
+              "pixels": 1241
+            }
+          },
+          "attempt": {
+            "rgb": 38.109054487179485,
+            "excess": 0.39327296248382926,
+            "objective": 38.38434556091816,
+            "islands": {
+              "count": 371,
+              "pixels": 1302
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.35197102570015454,
+          "regionBefore": {
+            "mean": -22.864022435897436,
+            "abs": 38.362740384615385
+          },
+          "regionAfter": {
+            "mean": -22.32940705128205,
+            "abs": 38.109054487179485
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": true,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": false,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 38.109054487179485,
+            "excess": 0.39327296248382926,
+            "objective": 38.38434556091816,
+            "islands": {
+              "count": 371,
+              "pixels": 1302
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 124,
+            "mass": 6,
+            "points": [
+              [
+                102.8,
+                60
+              ],
+              [
+                100,
+                60
+              ],
+              [
+                96,
+                60
+              ],
+              [
+                92,
+                60
+              ],
+              [
+                89.6,
+                60
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 7902.09,
+            "predictedArea": 140,
+            "rawGain": 3494
+          },
+          "before": {
+            "rgb": 38.109054487179485,
+            "excess": 0.39327296248382926,
+            "objective": 38.38434556091816,
+            "islands": {
+              "count": 371,
+              "pixels": 1302
+            }
+          },
+          "attempt": {
+            "rgb": 37.86145833333333,
+            "excess": 0.42242076326002587,
+            "objective": 38.15715286761535,
+            "islands": {
+              "count": 379,
+              "pixels": 1328
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.7284823764454236,
+          "regionBefore": {
+            "mean": -22.32940705128205,
+            "abs": 38.109054487179485
+          },
+          "regionAfter": {
+            "mean": -21.91915064102564,
+            "abs": 37.86145833333333
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": true,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 37.86145833333333,
+            "excess": 0.42242076326002587,
+            "objective": 38.15715286761535,
+            "islands": {
+              "count": 379,
+              "pixels": 1328
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 36,
+            "mass": 8,
+            "points": [
+              [
+                33.2,
+                20
+              ],
+              [
+                36,
+                20
+              ],
+              [
+                40,
+                20
+              ],
+              [
+                44,
+                20
+              ],
+              [
+                46.4,
+                20
+              ]
+            ],
+            "color": [
+              152,
+              152,
+              152
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 7887.407500000001,
+            "predictedArea": 140,
+            "rawGain": 5156.000000000001
+          },
+          "before": {
+            "rgb": 37.86145833333333,
+            "excess": 0.42242076326002587,
+            "objective": 38.15715286761535,
+            "islands": {
+              "count": 379,
+              "pixels": 1328
+            }
+          },
+          "attempt": {
+            "rgb": 37.484054487179485,
+            "excess": 0.4954317593790427,
+            "objective": 37.83085671874481,
+            "islands": {
+              "count": 384,
+              "pixels": 1347
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.6656859733841638,
+          "regionBefore": {
+            "mean": -21.91915064102564,
+            "abs": 37.86145833333333
+          },
+          "regionAfter": {
+            "mean": -21.426201923076924,
+            "abs": 37.484054487179485
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 37.484054487179485,
+            "excess": 0.4954317593790427,
+            "objective": 37.83085671874481,
+            "islands": {
+              "count": 384,
+              "pixels": 1347
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 34,
+            "mass": 1,
+            "points": [
+              [
+                22.8,
+                20
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                16,
+                20
+              ],
+              [
+                12,
+                20
+              ],
+              [
+                9.6,
+                20
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 7846.72,
+            "predictedArea": 140,
+            "rawGain": 3976
+          },
+          "before": {
+            "rgb": 37.484054487179485,
+            "excess": 0.4954317593790427,
+            "objective": 37.83085671874481,
+            "islands": {
+              "count": 384,
+              "pixels": 1347
+            }
+          },
+          "attempt": {
+            "rgb": 37.20713141025641,
+            "excess": 0.546248382923674,
+            "objective": 37.58950527830298,
+            "islands": {
+              "count": 388,
+              "pixels": 1353
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.8294431549130065,
+          "regionBefore": {
+            "mean": -21.426201923076924,
+            "abs": 37.484054487179485
+          },
+          "regionAfter": {
+            "mean": -20.93389423076923,
+            "abs": 37.20713141025641
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": true,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 37.20713141025641,
+            "excess": 0.546248382923674,
+            "objective": 37.58950527830298,
+            "islands": {
+              "count": 388,
+              "pixels": 1353
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 20,
+            "mass": 2,
+            "points": [
+              [
+                38.8,
+                12
+              ],
+              [
+                36,
+                12
+              ],
+              [
+                32,
+                12
+              ],
+              [
+                28,
+                12
+              ],
+              [
+                25.6,
+                12
+              ]
+            ],
+            "color": [
+              152,
+              152,
+              152
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 7533.0337500000005,
+            "predictedArea": 140,
+            "rawGain": 5276
+          },
+          "before": {
+            "rgb": 37.20713141025641,
+            "excess": 0.546248382923674,
+            "objective": 37.58950527830298,
+            "islands": {
+              "count": 388,
+              "pixels": 1353
+            }
+          },
+          "attempt": {
+            "rgb": 36.80905448717949,
+            "excess": 0.6223722509702458,
+            "objective": 37.24471506285866,
+            "islands": {
+              "count": 395,
+              "pixels": 1387
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.5511122702649145,
+          "regionBefore": {
+            "mean": -20.93389423076923,
+            "abs": 37.20713141025641
+          },
+          "regionAfter": {
+            "mean": -20.354407051282053,
+            "abs": 36.80905448717949
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": false,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 36.80905448717949,
+            "excess": 0.6223722509702458,
+            "objective": 37.24471506285866,
+            "islands": {
+              "count": 395,
+              "pixels": 1387
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 147,
+            "mass": 28,
+            "points": [
+              [
+                30.8,
+                76
+              ],
+              [
+                28,
+                76
+              ],
+              [
+                24,
+                76
+              ],
+              [
+                20,
+                76
+              ],
+              [
+                17.6,
+                76
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 7465.7675,
+            "predictedArea": 140,
+            "rawGain": 3762
+          },
+          "before": {
+            "rgb": 36.80905448717949,
+            "excess": 0.6223722509702458,
+            "objective": 37.24471506285866,
+            "islands": {
+              "count": 395,
+              "pixels": 1387
+            }
+          },
+          "attempt": {
+            "rgb": 36.52027243589744,
+            "excess": 0.6573010996119016,
+            "objective": 36.98038320562577,
+            "islands": {
+              "count": 402,
+              "pixels": 1421
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.8798771681207599,
+          "regionBefore": {
+            "mean": -20.354407051282053,
+            "abs": 36.80905448717949
+          },
+          "regionAfter": {
+            "mean": -19.877483974358974,
+            "abs": 36.52027243589744
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 36.52027243589744,
+            "excess": 0.6573010996119016,
+            "objective": 36.98038320562577,
+            "islands": {
+              "count": 402,
+              "pixels": 1421
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 142,
+            "mass": 6,
+            "points": [
+              [
+                116,
+                70.8
+              ],
+              [
+                116,
+                68
+              ],
+              [
+                116,
+                64
+              ],
+              [
+                116,
+                60
+              ],
+              [
+                116,
+                57.6
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 6698.9425,
+            "predictedArea": 140,
+            "rawGain": 2540
+          },
+          "before": {
+            "rgb": 36.52027243589744,
+            "excess": 0.6573010996119016,
+            "objective": 36.98038320562577,
+            "islands": {
+              "count": 402,
+              "pixels": 1421
+            }
+          },
+          "attempt": {
+            "rgb": 36.36658653846154,
+            "excess": 0.6788890685640362,
+            "objective": 36.84180888645636,
+            "islands": {
+              "count": 399,
+              "pixels": 1427
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.9152735417539423,
+          "regionBefore": {
+            "mean": -19.877483974358974,
+            "abs": 36.52027243589744
+          },
+          "regionAfter": {
+            "mean": -19.490304487179486,
+            "abs": 36.36658653846154
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": true,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 36.36658653846154,
+            "excess": 0.6788890685640362,
+            "objective": 36.84180888645636,
+            "islands": {
+              "count": 399,
+              "pixels": 1427
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 109,
+            "mass": 6,
+            "points": [
+              [
+                108,
+                54.8
+              ],
+              [
+                108,
+                52
+              ],
+              [
+                108,
+                48
+              ],
+              [
+                108,
+                44
+              ],
+              [
+                108,
+                41.6
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 5853.7699999999995,
+            "predictedArea": 140,
+            "rawGain": 2382
+          },
+          "before": {
+            "rgb": 36.36658653846154,
+            "excess": 0.6788890685640362,
+            "objective": 36.84180888645636,
+            "islands": {
+              "count": 399,
+              "pixels": 1427
+            }
+          },
+          "attempt": {
+            "rgb": 36.213060897435895,
+            "excess": 0.6902086028460543,
+            "objective": 36.696206919428136,
+            "islands": {
+              "count": 407,
+              "pixels": 1448
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.6802169969587615,
+          "regionBefore": {
+            "mean": -19.490304487179486,
+            "abs": 36.36658653846154
+          },
+          "regionAfter": {
+            "mean": -19.210176282051282,
+            "abs": 36.213060897435895
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 36.213060897435895,
+            "excess": 0.6902086028460543,
+            "objective": 36.696206919428136,
+            "islands": {
+              "count": 407,
+              "pixels": 1448
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 174,
+            "mass": 62,
+            "points": [
+              [
+                118.8,
+                84
+              ],
+              [
+                116,
+                84
+              ],
+              [
+                112,
+                84
+              ],
+              [
+                108,
+                84
+              ],
+              [
+                105.6,
+                84
+              ]
+            ],
+            "color": [
+              120,
+              120,
+              120
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 5826.8525,
+            "predictedArea": 140,
+            "rawGain": 2276
+          },
+          "before": {
+            "rgb": 36.213060897435895,
+            "excess": 0.6902086028460543,
+            "objective": 36.696206919428136,
+            "islands": {
+              "count": 407,
+              "pixels": 1448
+            }
+          },
+          "attempt": {
+            "rgb": 36.04078525641026,
+            "excess": 0.7242076326002588,
+            "objective": 36.54773059923044,
+            "islands": {
+              "count": 414,
+              "pixels": 1468
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.6347253972833806,
+          "regionBefore": {
+            "mean": -19.210176282051282,
+            "abs": 36.213060897435895
+          },
+          "regionAfter": {
+            "mean": -18.79991987179487,
+            "abs": 36.04078525641026
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": false,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 36.04078525641026,
+            "excess": 0.7242076326002588,
+            "objective": 36.54773059923044,
+            "islands": {
+              "count": 414,
+              "pixels": 1468
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 103,
+            "mass": 30,
+            "points": [
+              [
+                62.8,
+                52
+              ],
+              [
+                60,
+                52
+              ],
+              [
+                56,
+                52
+              ],
+              [
+                52,
+                52
+              ],
+              [
+                49.6,
+                52
+              ]
+            ],
+            "color": [
+              136,
+              136,
+              136
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 5735.60625,
+            "predictedArea": 140,
+            "rawGain": 4442
+          },
+          "before": {
+            "rgb": 36.04078525641026,
+            "excess": 0.7242076326002588,
+            "objective": 36.54773059923044,
+            "islands": {
+              "count": 414,
+              "pixels": 1468
+            }
+          },
+          "attempt": {
+            "rgb": 35.70408653846154,
+            "excess": 0.7583279430789134,
+            "objective": 36.23491609861678,
+            "islands": {
+              "count": 419,
+              "pixels": 1482
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.8668273289998373,
+          "regionBefore": {
+            "mean": -18.79991987179487,
+            "abs": 36.04078525641026
+          },
+          "regionAfter": {
+            "mean": -18.38966346153846,
+            "abs": 35.70408653846154
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": true,
+            "edgeTotal": false,
+            "islandStep": false,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 35.70408653846154,
+            "excess": 0.7583279430789134,
+            "objective": 36.23491609861678,
+            "islands": {
+              "count": 419,
+              "pixels": 1482
+            }
+          }
+        },
+        {
+          "stroke": {
+            "id": 183,
+            "mass": 59,
+            "points": [
+              [
+                60,
+                94.8
+              ],
+              [
+                60,
+                92
+              ],
+              [
+                60,
+                88
+              ],
+              [
+                60,
+                84
+              ],
+              [
+                60,
+                81.6
+              ]
+            ],
+            "color": [
+              152,
+              152,
+              152
+            ],
+            "brush": 0,
+            "label": 1,
+            "score": 5717.25,
+            "predictedArea": 140,
+            "rawGain": 3420
+          },
+          "before": {
+            "rgb": 35.70408653846154,
+            "excess": 0.7583279430789134,
+            "objective": 36.23491609861678,
+            "islands": {
+              "count": 419,
+              "pixels": 1482
+            }
+          },
+          "attempt": {
+            "rgb": 35.46594551282051,
+            "excess": 0.7934184993531694,
+            "objective": 36.02133846236773,
+            "islands": {
+              "count": 424,
+              "pixels": 1492
+            }
+          },
+          "delta": {
+            "changed": 128,
+            "outside": 0
+          },
+          "direction": 0.8801444483839946,
+          "regionBefore": {
+            "mean": -18.38966346153846,
+            "abs": 35.70408653846154
+          },
+          "regionAfter": {
+            "mean": -18.061458333333334,
+            "abs": 35.46594551282051
+          },
+          "checks": {
+            "changed": true,
+            "mask": true,
+            "rgb": true,
+            "edgeStep": false,
+            "edgeTotal": false,
+            "islandStep": true,
+            "islandTotal": false,
+            "direction": true,
+            "lighting": true
+          },
+          "accepted": true,
+          "undone": false,
+          "actual": {
+            "rgb": 35.46594551282051,
+            "excess": 0.7934184993531694,
+            "objective": 36.02133846236773,
+            "islands": {
+              "count": 424,
+              "pixels": 1492
+            }
+          }
+        }
+      ],
+      "saved": [
+        {
+          "filename": "new-baseline.png",
+          "bytes": 774,
+          "sha256": "1cafcb82f10f9ec433c8b00c7841253b445d0470b03257878944c56686335b71",
+          "width": 160,
+          "height": 128,
+          "exactCanvasEncoding": false
+        },
+        {
+          "filename": "new-mid.png",
+          "bytes": 854,
+          "sha256": "1a3038b83e45bca4cd788cd334e3eaed4a3c6e9f75960fc0ea6f9e50c6ba97db",
+          "width": 160,
+          "height": 128,
+          "exactCanvasEncoding": false
+        }
+      ],
+      "manual": 0,
+      "base": {
+        "rgb": 38.662900641025644,
+        "excess": 0.31634055627425617,
+        "objective": 38.88433903041762,
+        "islands": {
+          "count": 349,
+          "pixels": 1209
+        }
+      }
+    }
+  ],
+  "memory": [
+    7258
+  ],
+  "budget": 12,
+  "baseReview": "Viewed real baseline and CC0 crop. Leaf masses deliberately simplified: lighter upper right and lower center, darker supporting areas, empty texture around. Preserve identical coarse baseline in both arms. Grayscale value study, not complete artwork; no changes to comparison protocol.",
+  "midReview": "Viewed both real intermediate exports. Old local marks are varied and follow some leaf contours; new grouped marks are quieter but visibly orthogonal and disconnected from the actual leaf silhouette. Keep fixed comparison protocol for remaining six attempts; do not claim artistic superiority. Assess final coverage and mass coherence."
+}

@@ -96,3 +96,6 @@ E71a numeric field tests PASS. E71b portrait, 60 manual groups +12 accepted comp
 
 # Cycle 26 — independent gates and equal-attempt masonry trial
 E72a undersized canvas rejected before drawing. E72b exact base, old 8/8 vs new 6/8, two direction vetoes exactly undone, RGB old/new 3.491/3.734, excess .025372/.009050, both higher than base .000833. Seven manual post-trial marks increased excess and left stripes. Seven native exports/143360 equal pixels. E72c numeric veto tests PASS. Candidate 1.6, no artistic breakthrough. See v26/LESSONS_RU.md.
+
+# Cycle 27 — tonal mass grouping before UI strokes
+E73 identical baseline, 12/12 accepted both arms, RGB old/new 34.491/35.466, excess .933821/.793418 (-15.0%), summed changed area 1774/1536. Both increase excess vs baseline .316341. Tile-axis paths visibly mechanical; six manual corrections do not solve art. Seven native exports/143360 equal pixels. Candidate 1.7 not activated. See v27/LESSONS_RU.md.

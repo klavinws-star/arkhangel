@@ -1,5 +1,5 @@
 {
-    "cycle":  26,
+    "cycle":  27,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -729,6 +729,46 @@
                             "id":  "E72c",
                             "status":  "pass-numeric-independent-veto",
                             "artifact":  "paint-skill/v26/gate-tests.json"
+                        },
+                        {
+                            "id":  "E73",
+                            "status":  "pass-equal-attempts-negative-art",
+                            "attemptsEach":  12,
+                            "oldAccepted":  12,
+                            "newAccepted":  12,
+                            "outside":  0,
+                            "exports":  7,
+                            "pixels":  143360,
+                            "oldArea":  1774,
+                            "newArea":  1536,
+                            "oldMetrics":  {
+                                               "rgb":  34.49110576923077,
+                                               "excess":  0.9338211513583441,
+                                               "objective":  35.14478057518161,
+                                               "islands":  {
+                                                               "count":  436,
+                                                               "pixels":  1501
+                                                           }
+                                           },
+                            "newMetrics":  {
+                                               "rgb":  35.46594551282051,
+                                               "excess":  0.7934184993531694,
+                                               "objective":  36.02133846236773,
+                                               "islands":  {
+                                                               "count":  424,
+                                                               "pixels":  1492
+                                                           }
+                                           },
+                            "artMetrics":  {
+                                               "rgb":  35.5895032051282,
+                                               "excess":  0.860001617076326,
+                                               "objective":  36.19150433708163,
+                                               "islands":  {
+                                                               "count":  430,
+                                                               "pixels":  1442
+                                                           }
+                                           },
+                            "artifact":  "paint-skill/v27/new-final.png"
                         }
                     ],
     "release":  "experimental",
