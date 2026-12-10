@@ -48,3 +48,6 @@ Original Three.js r160 raster scene, 4 final 1000px captures, original Quiet For
 
 ## Cycle 013
 Original multi-object still life and four 1100x760 PNGs, actual soft-shadow accumulation and revision, Kadr final 35/35, 5 selected axe states no violations but note incomplete. Historic initial 12/14, corrected visibility3/3 and 21/21 actual historic, new Fond copy dialog4/4, actual diagnostics. Design Pro needs_revision, host23/23 exact64 SHA256 c5e30bac0600a0c57db8cdc319641dd399c167ef5c4583543cb4ea0b0aed9e9c. No independent evaluation, pretrained art or activation. See cycle13 evidence.
+
+## Cycle 014
+Original path tracer r163/0.0.22/BVH0.7.4, six CC0 maps, actual 1/32 sample 640x440 render, initial/refined CPU12/12, r160 GPU fail retained. Refined GPU and board browser blocked RAM. Sensitivity8/8, HTTP15/15, host25/25 exact64 SHA256 49fe174c0579895eb1d49ac504a953509155f7d3bc01f208a39c7374e706785a. No independent A/B, trained inference, activation. See cycle14 evidence.

@@ -28,3 +28,6 @@ Cycle 012: original Three.js product render pipeline, four actual 1000px assets,
 
 
 Cycle 013: original multi-object still life and four 1100x760 renders with 1/24 deterministic light samples; original RoundedBoxGeometry verified source, approximate display-space shadow accumulation, actual review/iteration. Kadr final 35/35, five axe states no violations but note incomplete. Historic 21/21 after corrected scale-aware visibility; 3 controls and 4 dialog reachability checks. No full WCAG/AT or independent model art/AB. Evidence outside 64-member bundle.
+
+
+Cycle014: original three-gpu-pathtracer 0.0.22 / BVH0.7.4 / Three r163; exact original source/packages and six CC0 scanned maps. Actual 1/32-sample 640x440 render, no raster fallback; r160 CPU12/12 but WebGL failed due missing rotations. r163 initial/refined CPU12/12, 182/243 meshes. Revised 128-sample and denoise unexecuted (RAM gate), architecture dossier HTTP15/15, UI unqualified. Fixed region sensitivity8/8. No independent A/B or pretrained art. See cycle14 evidence.

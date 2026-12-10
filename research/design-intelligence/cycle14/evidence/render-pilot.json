@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "mem": 3539.80859375,
+  "records": [],
+  "errors": [
+    "Error: TypeError: Cannot read properties of undefined (reading 'x')"
+  ],
+  "logs": [
+    {
+      "type": "error",
+      "text": "TypeError: Cannot read properties of undefined (reading 'x')\n    at Matrix4.makeRotationFromEuler (http://127.0.0.1:59733/cycle12/upstream/three/three.module.js:6041:19)\n    at WebGLPathTracer.updateEnvironment (http://127.0.0.1:59733/cycle14/upstream/three-gpu-pathtracer/build/index.module.js:8410:31)\n    at WebGLPathTracer._updateFromResults (http://127.0.0.1:59733/cycle14/upstream/three-gpu-pathtracer/build/index.module.js:8501:8)\n    at WebGLPathTracer.setScene (http://127.0.0.1:59733/cycle14/upstream/three-gpu-pathtracer/build/index.module.js:8337:16)\n    at new WebGLPathTracer (http://127.0.0.1:59733/cycle14/upstream/three-gpu-pathtracer/build/index.module.js:8308:8)\n    at http://127.0.0.1:59733/cycle14/scene/render.mjs:9:11"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}

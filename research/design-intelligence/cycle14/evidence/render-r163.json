@@ -1,0 +1,105 @@
+{
+  "status": "rendered",
+  "mem": 3546.98828125,
+  "records": [
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32
+        ],
+        "sceneId": "quiet-hall-01",
+        "units": "metres",
+        "camera": [
+          2.15,
+          1.58,
+          5.25
+        ],
+        "look": [
+          -0.55,
+          1.58,
+          -2.5
+        ],
+        "fov": 48
+      },
+      "samples": 1,
+      "elapsedMs": 32282,
+      "meshes": 182,
+      "width": 640,
+      "height": 440,
+      "file": "hall-r163-1.png",
+      "min": 0,
+      "max": 253.66666666666666,
+      "sha256": "6181424c02c0a07f1c89a4786943a058b4b04f3a334216ab360509d441228d03"
+    },
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32
+        ],
+        "sceneId": "quiet-hall-01",
+        "units": "metres",
+        "camera": [
+          2.15,
+          1.58,
+          5.25
+        ],
+        "look": [
+          -0.55,
+          1.58,
+          -2.5
+        ],
+        "fov": 48
+      },
+      "samples": 32,
+      "elapsedMs": 7536,
+      "meshes": 182,
+      "width": 640,
+      "height": 440,
+      "file": "hall-r163-32.png",
+      "min": 0,
+      "max": 253.33333333333334,
+      "sha256": "854f50efc88a164140fbd81ffdf5bf34d55cbc255538850acf99414c1e07e255"
+    }
+  ],
+  "errors": [],
+  "logs": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLProgram: Program Info Log: (3988,1): warning X4000: use of potentially uninitialized variable (f_getSurfaceRecord__sMaterial_0__sSurfaceHit_0__sSurfaceRecord_0Lod0)\n(3082,1): warning X4000: use of potentially uninitialized variable (f_bsdfSample__sSurfaceRecord_0)"
+    }
+  ]
+}

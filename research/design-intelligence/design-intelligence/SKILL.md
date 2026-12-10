@@ -3,7 +3,7 @@ name: design-intelligence
 description: Design and improve original digital interfaces, choose visual styles, plan UX and layout, specify design tokens, audit and refine rendered websites, apps and professional workspaces. Use as a supporting competence for design creation, redesign, visual review and accessibility.
 compatibility: ARKHANGEL research candidate; use existing host grants and owned workspace only.
 metadata:
-  version: "0.13.0"
+  version: "0.14.0"
   status: "research-candidate"
 ---
 # Design Intelligence

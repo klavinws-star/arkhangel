@@ -1,0 +1,65 @@
+{
+  "scope": "actual local HTTP and asset bytes only, no browser/UI claims",
+  "checks": [
+    {
+      "name": "cycle14/gallery.html",
+      "pass": true
+    },
+    {
+      "name": "cycle14/scene/board.html",
+      "pass": true
+    },
+    {
+      "name": "cycle14/scene/board.css",
+      "pass": true
+    },
+    {
+      "name": "cycle14/scene/board.mjs",
+      "pass": true
+    },
+    {
+      "name": "cycle14/scene/board-data.mjs",
+      "pass": true
+    },
+    {
+      "name": "hall-1.png",
+      "pass": true
+    },
+    {
+      "name": "hall-32.png",
+      "pass": true
+    },
+    {
+      "name": "white_plaster_02-color.jpg",
+      "pass": true
+    },
+    {
+      "name": "white_plaster_02-normal.jpg",
+      "pass": true
+    },
+    {
+      "name": "white_plaster_02-roughness.jpg",
+      "pass": true
+    },
+    {
+      "name": "wood_floor-color.jpg",
+      "pass": true
+    },
+    {
+      "name": "wood_floor-normal.jpg",
+      "pass": true
+    },
+    {
+      "name": "wood_floor-roughness.jpg",
+      "pass": true
+    },
+    {
+      "name": "atlas link",
+      "pass": true
+    },
+    {
+      "name": "not arbitrary filesystem",
+      "pass": true
+    }
+  ]
+}

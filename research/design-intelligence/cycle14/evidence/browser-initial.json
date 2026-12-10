@@ -1,0 +1,6 @@
+{
+  "status": "blocked_memory",
+  "mem": 2716.62109375,
+  "threshold": 3072,
+  "checks": []
+}

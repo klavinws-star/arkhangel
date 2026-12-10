@@ -1,0 +1,567 @@
+{
+  "scope": "previous actual matched light samples, fixed region and predeclared thresholds, not a quality score",
+  "results": [
+    {
+      "mood": "day",
+      "threshold": 0.1,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.1,
+          "includeAA": false
+        },
+        "ssim": 0.9677768763334933,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0.6564192999284082,
+          "max": 5.363689622055158,
+          "above2": 2092,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.1,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "mood": "day",
+      "threshold": 0.05,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 117,
+          "total": 16384,
+          "ratio": 0.00714111328125,
+          "threshold": 0.05,
+          "includeAA": false
+        },
+        "ssim": 0.9677768763334933,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0.6564192999284082,
+          "max": 5.363689622055158,
+          "above2": 2092,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.05,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "mood": "day",
+      "threshold": 0.025,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 2229,
+          "total": 16384,
+          "ratio": 0.13604736328125,
+          "threshold": 0.025,
+          "includeAA": false
+        },
+        "ssim": 0.9677768763334933,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0.6564192999284082,
+          "max": 5.363689622055158,
+          "above2": 2092,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.025,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "mood": "day",
+      "threshold": 0.01,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 4316,
+          "total": 16384,
+          "ratio": 0.263427734375,
+          "threshold": 0.01,
+          "includeAA": false
+        },
+        "ssim": 0.9677768763334933,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0.6564192999284082,
+          "max": 5.363689622055158,
+          "above2": 2092,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.01,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.1,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.1,
+          "includeAA": false
+        },
+        "ssim": 0.9634791310887506,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 1.2612116897982577,
+          "max": 7.084601153727165,
+          "above2": 4639,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.1,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.05,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 492,
+          "total": 16384,
+          "ratio": 0.030029296875,
+          "threshold": 0.05,
+          "includeAA": false
+        },
+        "ssim": 0.9634791310887506,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 1.2612116897982577,
+          "max": 7.084601153727165,
+          "above2": 4639,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.05,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.025,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 3205,
+          "total": 16384,
+          "ratio": 0.19561767578125,
+          "threshold": 0.025,
+          "includeAA": false
+        },
+        "ssim": 0.9634791310887506,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 1.2612116897982577,
+          "max": 7.084601153727165,
+          "above2": 4639,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.025,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.01,
+      "actual": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 5481,
+          "total": 16384,
+          "ratio": 0.33453369140625,
+          "threshold": 0.01,
+          "includeAA": false
+        },
+        "ssim": 0.9634791310887506,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 1.2612116897982577,
+          "max": 7.084601153727165,
+          "above2": 4639,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      },
+      "identity": {
+        "region": {
+          "x": 730,
+          "y": 480,
+          "width": 128,
+          "height": 128
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 16384,
+          "ratio": 0,
+          "threshold": 0.01,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "mood": "day",
+      "threshold": 0.1,
+      "name": "monotonic and identity",
+      "pass": true
+    },
+    {
+      "mood": "day",
+      "threshold": 0.05,
+      "name": "monotonic and identity",
+      "pass": true
+    },
+    {
+      "mood": "day",
+      "threshold": 0.025,
+      "name": "monotonic and identity",
+      "pass": true
+    },
+    {
+      "mood": "day",
+      "threshold": 0.01,
+      "name": "monotonic and identity",
+      "pass": true
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.1,
+      "name": "monotonic and identity",
+      "pass": true
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.05,
+      "name": "monotonic and identity",
+      "pass": true
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.025,
+      "name": "monotonic and identity",
+      "pass": true
+    },
+    {
+      "mood": "dusk",
+      "threshold": 0.01,
+      "name": "monotonic and identity",
+      "pass": true
+    }
+  ]
+}

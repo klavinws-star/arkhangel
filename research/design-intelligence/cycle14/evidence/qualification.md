@@ -1,0 +1,2 @@
+# Qualification 014
+Actual initial 640x440 two PNGs, original path tracer, 5 bounces, CPU BVH12/12 r160/r163 and refined12/12; r160 GPU failure preserved. Two refined GPU runs and board browser blocked by RAM. Actual sensitivity8/8, HTTP15/15; no false UI or artistic qualification. Host25/25 exact 64 members SHA256 49fe174c0579895eb1d49ac504a953509155f7d3bc01f208a39c7374e706785a. No independent evaluator, pretrained art or activation.

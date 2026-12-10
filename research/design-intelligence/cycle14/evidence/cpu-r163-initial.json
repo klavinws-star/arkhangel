@@ -1,0 +1,87 @@
+{
+  "scope": "CPU geometry/BVH, no WebGL, no texture decode or rendering",
+  "config": {
+    "width": 640,
+    "height": 440,
+    "bounces": 5,
+    "transmissiveBounces": 2,
+    "textureSize": 512,
+    "targets": [
+      1,
+      32
+    ],
+    "sceneId": "quiet-hall-01",
+    "units": "metres",
+    "camera": [
+      2.15,
+      1.58,
+      5.25
+    ],
+    "look": [
+      -0.55,
+      1.58,
+      -2.5
+    ],
+    "fov": 48
+  },
+  "checks": [
+    {
+      "name": "exact Three r163",
+      "pass": true
+    },
+    {
+      "name": "scene geometry merged",
+      "pass": true,
+      "details": {
+        "vertices": 155896,
+        "meshes": 182
+      }
+    },
+    {
+      "name": "BVH generated",
+      "pass": true
+    },
+    {
+      "name": "material and normals attributes",
+      "pass": true
+    },
+    {
+      "name": "original area lights collected",
+      "pass": true,
+      "details": 2
+    },
+    {
+      "name": "floor",
+      "pass": true,
+      "details": 1.0000000000000002
+    },
+    {
+      "name": "back wall",
+      "pass": true,
+      "details": 4.389999866485596
+    },
+    {
+      "name": "right wall",
+      "pass": true,
+      "details": 3.5999999046325684
+    },
+    {
+      "name": "window opening",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "camera upright",
+      "pass": true,
+      "details": 0
+    },
+    {
+      "name": "all dimensions finite",
+      "pass": true
+    },
+    {
+      "name": "second generate retains BVH",
+      "pass": true
+    }
+  ]
+}

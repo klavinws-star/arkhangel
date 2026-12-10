@@ -1,0 +1,38 @@
+{
+  "name": "three",
+  "version": "0.163.0",
+  "gitHead": "2ff77e4b335e31c108aac839a07401664998c730",
+  "url": "https://registry.npmjs.org/three/-/three-0.163.0.tgz",
+  "integrity": "sha512-HlMgCb2TF/dTLRtknBnjUTsR8FsDqBY43itYop2+Zg822I+Kd0Ua2vs8CvfBVefXkBdNDrLMoRTGCIIpfCuDew==",
+  "tarSha256": "c19a9c9f0df012ea59733a3ffdf706e757ab7bb6aafb1ce41f25ecd5535d1923",
+  "files": [
+    {
+      "path": "package.json",
+      "file": "package.json",
+      "bytes": 4167,
+      "sha256": "3a905071598537b9e8f6eca0d4655a25da74e76f5d9b610446b50575a3fe6751",
+      "gitBlob": "3074515123072473fce284667a8651d3b4b7c046"
+    },
+    {
+      "path": "LICENSE",
+      "file": "LICENSE",
+      "bytes": 1081,
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+      "gitBlob": "d33709fbf00f10b928bae20baf72a5c6da92d03a"
+    },
+    {
+      "path": "build/three.module.js",
+      "file": "three.module.js",
+      "bytes": 1268830,
+      "sha256": "ca330dc6b8e6a0a88a0b707e40a5191110c3e86842c7c6431a7a7a2e972f08f5",
+      "gitBlob": "bce3cc2159c9af422353b3b36c50970cb0e79bb7"
+    },
+    {
+      "path": "examples/jsm/postprocessing/Pass.js",
+      "file": "Pass.js",
+      "bytes": 1706,
+      "sha256": "b3c6128340eaa37e40a6a2f1b738e894c855239417d50959759b34a2b5e89f92",
+      "gitBlob": "a81582d13de21a6b13216959396daf0d6f8dc294"
+    }
+  ]
+}

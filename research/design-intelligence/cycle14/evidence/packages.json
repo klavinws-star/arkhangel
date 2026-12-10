@@ -1,0 +1,88 @@
+[
+  {
+    "name": "three-gpu-pathtracer",
+    "version": "0.0.22",
+    "url": "https://registry.npmjs.org/three-gpu-pathtracer/-/three-gpu-pathtracer-0.0.22.tgz",
+    "gitHead": "f427d9dae2265cbf1763be1636caf8a1ad9057ef",
+    "integrity": "sha512-blKolyzKGmhcIYPVv+I6IRndXLBri7i6U0/ZRIApwFoyPWaRVHuEIECH0UPYOO5CYGdnKL49EUScScUOQ/XagQ==",
+    "tarSha256": "6689734996385af3e3f1bd1ff8dd0fa6ecbcfd20f85f1d142a0658d02cd53e50",
+    "unpackedSize": 1521670,
+    "license": "MIT",
+    "peers": {
+      "three": ">=0.151.0",
+      "three-mesh-bvh": ">=0.7.4",
+      "xatlas-web": "^0.1.0"
+    },
+    "files": [
+      {
+        "path": "package.json",
+        "bytes": 2213,
+        "sha256": "64b197614fe0f6d61600543235122294025592efac34b96d2fbe26b0acc28fe5",
+        "gitBlob": "54dba54a9cecce5bc65a34dcba67fa5b3485408c"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1072,
+        "sha256": "2df239f3787d174fbd6ead7bc4c748bee526564aa2e67315afcae47e15552e00",
+        "gitBlob": "950920d1ed4a3e831659b71933311725b40e1787"
+      },
+      {
+        "path": "build/index.module.js",
+        "bytes": 214033,
+        "sha256": "f7738a9ebd5ea7a74481c0601390462a154a68cd182d2197efb57235600e03ef",
+        "gitBlob": "2f997842755bb11bc3994b748a8d099e2a9a8d1e"
+      },
+      {
+        "path": "src/core/PathTracingSceneGenerator.js",
+        "bytes": 4998,
+        "sha256": "cfb871d1b1d6784c475945500c40c755c68ad0b6ee9043ab69809b3de22b8fc9",
+        "gitBlob": "5daba820a9a54e03b71ff6a2f6c79c887344ea24"
+      },
+      {
+        "path": "src/core/WebGLPathTracer.js",
+        "bytes": 10786,
+        "sha256": "58b203ea484f970bc493050452a25704cdfa87cd26ebd224d23ca22ae2acdf48",
+        "gitBlob": "2499ecc98a7650b91b336f5bf15bc49ccc4e344b"
+      },
+      {
+        "path": "src/core/PathTracingRenderer.js",
+        "bytes": 7918,
+        "sha256": "9ceaa7a5710bcbcaf5a79011a66d297d2a5e6ec2ffccfbc6a602fa988bc12d49",
+        "gitBlob": "f42ba8b7f223ad59b439608eaa2beeba8d909fa9"
+      }
+    ]
+  },
+  {
+    "name": "three-mesh-bvh",
+    "version": "0.7.4",
+    "url": "https://registry.npmjs.org/three-mesh-bvh/-/three-mesh-bvh-0.7.4.tgz",
+    "gitHead": "235a820c1b03b18a17de88bf49f64bfd3b74f88a",
+    "integrity": "sha512-flxe0A4uflTPR6elgq/Y8VrLoljDNS899i422SxQcU3EtMj6o8z4kZRyqZqGWzR0qMf1InTZzY1/0xZl/rnvVw==",
+    "tarSha256": "93870d286d02668448d85f585b83f0fe47513814f7f0fb5503fd02829b1e5244",
+    "unpackedSize": 1542744,
+    "license": "MIT",
+    "peers": {
+      "three": ">= 0.151.0"
+    },
+    "files": [
+      {
+        "path": "package.json",
+        "bytes": 2532,
+        "sha256": "14b88b700b271f135e83de215ee95a3f3ceda28683e69a1298891541e9394f43",
+        "gitBlob": "cb05a0fccd2e42a11c64ea95237c095eae73bd72"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 1072,
+        "sha256": "b106ef6198a9862ed2b5b873e944ecf3583c631a84a7462d400ecc1910ce7fee",
+        "gitBlob": "1ef1648d29324453fcd04a27bb8c6e385f6807c8"
+      },
+      {
+        "path": "build/index.module.js",
+        "bytes": 186732,
+        "sha256": "56c4511480fcd0e3c3125a473ffdbf6f5e2a8d0d6ab23a869260c124cec62814",
+        "gitBlob": "7bf4d11450b85ac31abfbb288c2c85fd4372c398"
+      }
+    ]
+  }
+]

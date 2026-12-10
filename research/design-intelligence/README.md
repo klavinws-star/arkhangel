@@ -30,3 +30,5 @@ Cycle 011: [Line of Horizon exhibition](cycle11/exhibition/index.html), [gallery
 Cycle 012: [Quiet Form configurator](cycle12/studio/index.html), [gallery](cycle12/gallery.html). Original authored 3D scene, raster PNGs, original Three.js runtime external to portable Skill, real browser proof. node serve.cjs.
 
 Cycle 013: [Kadr lighting proof](cycle13/studio/index.html), [gallery](cycle13/gallery.html), [Fond container-query repair](cycle13/repairs/fond/index.html). Original scene and actual renders. node serve.cjs.
+
+Cycle 014: [Quiet Hall prototype](cycle14/scene/board.html), [gallery](cycle14/gallery.html). Original path traced PNGs, CC0 maps, browser qualification pending. node serve.cjs.

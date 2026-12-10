@@ -13,3 +13,6 @@ Cycle012: transfer exact scene source, pinned renderer, named material/camera/li
 
 
 Cycle013: deliver matched scene conditions, sample positions, camera, tone mapping and image hashes; explicitly label approximation. Export chosen exact frame with review note and method. Include responsive container width and modal reachability evidence; CSS zoom versus browser zoom distinct.
+
+
+Cycle014: provide exact renderer tuple, original licenses, asset URLs/MD5/SHA256, color spaces and geometry/lighting/camera. CPU BVH success is not GPU compatibility; GPU image is not UI or artistic approval. Keep raw and denoised images separately, no fallback as path trace. Dossier must disclose concept, selected frame hash, material provenance and unqualified UX state. Do not dispatch independent sessions without authorization.
