@@ -59,3 +59,6 @@ Owner-authenticated work plans in the existing task database and UI, verified re
 
 ## Checkpoint 020
 Existing owner-ledger cloud candidate transports native stop receipts. New scoped local plan proposal intake with exact owner approval, durable consent and existing work-plan execution. Opt-in only; no new public MCP tools yet. See CLOUD_ACTIVE_STOP_020.md, PLAN_INTAKE_020.md and NEXT_STAGE_021.md.
+
+## Checkpoint 021
+Two narrow MCP plan proposal/result tools in matching owner-ledger candidate, triple explicit opt-in and local owner approval. Actual file/audit chain passed. Supported authenticated Railway access confirmed; coordinated owner-grant cutover next. See CLOUD_PLANS_021.md and RAILWAY_ACCESS_021.md.

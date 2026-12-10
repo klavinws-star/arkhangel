@@ -81,3 +81,6 @@ Actual active scoped read-only inventory cancelled after first real SHA-256 chec
 
 ## Checkpoint 020
 Actual two-Agent owner-ledger transport of guard v2 stop receipt PASS 8510.3257ms, source hashes and subsequent inventory verified. Scoped proposal intake and owner confirmation tested: initial2/2, real browser1/1 with actual audit10/10; final durable approval metadata and core18/18, old work plans4/4. Final browser repeat skipped at2959 MiB. No live Railway rollout or plan MCP registration. See CLOUD_ACTIVE_STOP_020.md, PLAN_INTAKE_020.md and NEXT_STAGE_021.md.
+
+## Checkpoint 021
+Actual owner-ledger cloud plans: initial enabled and two opt-out runs PASS, final hardened inventory and Chromium-audit10/10 runs PASS, exact approval/receipts and scope verified. Synthetic malformed JS and Go wire tests PASS. Final standalone UI repeat skipped2923 MiB. Official Railway CLI installed only in local staged directory, existing auth and production metadata confirmed, fresh backup integrity ok. No production deployment. See CLOUD_PLANS_021.md, RAILWAY_ACCESS_021.md, NEXT_STAGE_022.md.
