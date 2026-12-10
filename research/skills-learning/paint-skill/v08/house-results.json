@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": [
+    "water",
+    "sky",
+    "window",
+    "wall",
+    "tree"
+  ],
+  "groups": 31,
+  "memory": [
+    5258,
+    4783,
+    4414
+  ],
+  "saved": {
+    "filename": "house-export.png",
+    "bytes": 4545,
+    "sha256": "23fc2d33a21f1da7be11c6b70544023186cda6bf7df7a64150572b6803118d06",
+    "width": 520,
+    "height": 340,
+    "exactCanvasEncoding": false
+  },
+  "ms": 27368
+}

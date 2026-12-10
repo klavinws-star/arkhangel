@@ -1,0 +1,17 @@
+{
+  "status": "FAIL",
+  "checks": [
+    "bg",
+    "ink",
+    "chest",
+    "wing",
+    "branch"
+  ],
+  "groups": 11,
+  "memory": [
+    4638,
+    4045
+  ],
+  "review": "Actual bird-before inspection: silhouette is readable but wing is one flat oval, legs are hairline and barely connect to branch; eye has no catchlight, chest lacks light-facing accent. Add structured wing feather group, a warm curved chest patch, visible feet on branch, catchlight and branch highlight. Keep uncluttered silhouette.",
+  "error": "invalid operation schema"
+}

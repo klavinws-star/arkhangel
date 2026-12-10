@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": [
+    "bg",
+    "ink",
+    "chest",
+    "wing",
+    "branch",
+    "wing light",
+    "chest warm light"
+  ],
+  "groups": 11,
+  "memory": [
+    5027,
+    4587,
+    4726
+  ],
+  "review": "Actual bird-before inspection: silhouette is readable but wing is one flat oval, legs are hairline and barely connect to branch; eye has no catchlight, chest lacks light-facing accent. Add structured wing feather group, a warm curved chest patch, visible feet on branch, catchlight and branch highlight. Keep uncluttered silhouette. Second fresh baseline visually inspected; same defects. Corrected stroke kind schema.",
+  "saved": {
+    "filename": "bird-export.png",
+    "bytes": 2683,
+    "sha256": "0a7f297ddf4bd3b2827ab1643a83bd9356b8a800a736dc31b98cfd9ee15e7759",
+    "width": 420,
+    "height": 300,
+    "exactCanvasEncoding": false
+  }
+}

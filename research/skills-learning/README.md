@@ -12,3 +12,5 @@ Cycle 05: see paint-skill/v05/LESSONS_RU.md, stage1/2 and still-life-export.png.
 Cycle 06: see paint-skill/v06/LESSONS_RU.md, actual cup correction and cat PNG. New house is an interrupted partial screenshot, not a completed export.
 
 Cycle 07: see paint-skill/v07/LESSONS_RU.md and bird candidate. Source study and human stroke observations completed; drawing blocked by RAM guard, no new artwork.
+
+Cycle 08: two original completed JSPaint drawings, bird correction and new house. See paint-skill/v08/LESSONS_RU.md and house-evolution.png. Native export/intrinsic checks pass; house screenshot mismatch 71 pixels.

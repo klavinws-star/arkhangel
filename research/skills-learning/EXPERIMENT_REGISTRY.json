@@ -1,5 +1,5 @@
 {
-    "cycle":  7,
+    "cycle":  8,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -240,6 +240,30 @@
                             "freeMiB":  1168,
                             "thresholdMiB":  1250,
                             "artifact":  "paint-skill/v07/bird-results.json"
+                        },
+                        {
+                            "id":  "E29a",
+                            "status":  "batch-schema-rejected",
+                            "artifact":  "paint-skill/v08/bird-first-fail.json"
+                        },
+                        {
+                            "id":  "E29b",
+                            "status":  "pass",
+                            "checks":  7,
+                            "groups":  20,
+                            "pixels":  126000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v08/bird-export.png"
+                        },
+                        {
+                            "id":  "E30",
+                            "status":  "export-intrinsic-pass-screen-fail",
+                            "checks":  5,
+                            "groups":  31,
+                            "pixels":  176800,
+                            "intrinsicDifferent":  0,
+                            "screenDifferent":  71,
+                            "artifact":  "paint-skill/v08/house-export.png"
                         }
                     ],
     "release":  "experimental",

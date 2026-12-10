@@ -19,3 +19,6 @@ Actual in-canvas correction and first animal illustration complete; low-RAM inte
 
 ## Cycle 07
 Professional art lessons and 10 bird demonstrations studied; real practice blocked by RAM before launch. Prioritize executing the bird candidate and a completed compact control landscape when safe. No new artwork.
+
+## Cycle 08
+Bird with visual correction and finished control house. Next focus soft/hard edges, tonal transitions and texture; avoid merely increasing shape count.
