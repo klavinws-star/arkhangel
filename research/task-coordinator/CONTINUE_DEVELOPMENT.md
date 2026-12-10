@@ -13,3 +13,5 @@ Checkpoint 004 supersedes earlier next-stage instructions. Start with NEXT_STAGE
 Checkpoint 005 supersedes earlier next-stage instructions. Start with NEXT_STAGE_006.md and ADAPTIVE_EXECUTION.md.
 
 Checkpoint 006 supersedes earlier next-stage instructions. Start with NEXT_STAGE_007.md and REGISTERED_INVENTORY_QA.md.
+
+Checkpoint 007 supersedes earlier next-stage instructions. Start with NEXT_STAGE_008.md and WORKSPACE_REPORT_QA.md. Qualify pending read-only adapter before promotion.

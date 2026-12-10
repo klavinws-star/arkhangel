@@ -3,8 +3,10 @@
 const fs=require('node:fs'),path=require('node:path');
 const {spawn}=require('node:child_process'),{createHash,randomBytes}=require('node:crypto'),{performance}=require('node:perf_hooks');
 const {dispatchFor,settleReceipt}=require('./dispatch-contract.cjs');
+const workspace=require('./workspace-report.cjs');
 const sha=b=>createHash('sha256').update(b).digest('hex');
 function validateConfig(config){
+ if(config&&Object.hasOwn(config,'rootPin'))return workspace.validateWorkspace(config);
  if(!config||Object.keys(config).sort().join()!=='helper,names,root,sha256')throw Error('invalid inventory config');
  if(!path.isAbsolute(config.helper)||!path.isAbsolute(config.root)||!(/^[a-f0-9]{64}$/.test(config.sha256)))throw Error('explicit host paths and pin required');
  if(!Array.isArray(config.names)||config.names.length<1||config.names.length>4||config.names.some(n=>typeof n!=='string'||n.length>128||!n.split('/').every(p=>/^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$/.test(p)&&!p.endsWith('.')&&!/^(con|prn|aux|nul|com[0-9]|lpt[0-9])(?:\.|$)/i.test(p)))||new Set(config.names.map(n=>n.toLowerCase())).size!==config.names.length)throw Error('invalid inventory names');
@@ -14,8 +16,9 @@ function validateConfig(config){
  if(sha(fs.readFileSync(config.helper))!==config.sha256)throw Error('helper pin mismatch');
  return Object.freeze({...config,root,names:Object.freeze([...config.names])});
 }
-function configHash(c){return sha(JSON.stringify([c.root,c.names,c.sha256]))}
+function configHash(c){if(Object.hasOwn(c,'rootPin'))return workspace.grantHash(c);return sha(JSON.stringify([c.root,c.names,c.sha256]))}
 function runInventory({coordinator:c,job,config,signal}){
+ if(config&&Object.hasOwn(config,'rootPin'))return workspace.runPinnedInventory({coordinator:c,job,config,signal});
  const cfg=validateConfig(config),fingerprint=configHash(cfg);
  if(c.get(job.id)?.token!==job.token||c.get(job.id)?.state!=='running'||job.kind!=='file-inventory'||JSON.stringify(job.resources)!==JSON.stringify(['fs:qa-inventory','inventory:'+fingerprint]))throw Error('stale inventory claim or config mismatch');
  const d=dispatchFor(job,'file-inventory'),challenge=randomBytes(32).toString('hex');

@@ -18,7 +18,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
- const CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:'File inventory',workspace:'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
+ const CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:inventory.rootPin?'Pinned file inventory':'File inventory (legacy QA)',workspace:inventory.rootPin?'pinned-read-only':'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
  const resourcesFor=kind=>Object.hasOwn(CATALOG,kind)?(CATALOG[kind].resources||[CATALOG[kind].resource]):null;
  const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));

@@ -26,3 +26,6 @@ See ADAPTIVE_EXECUTION.md, PHYSICAL_IDENTITY_QA.md and QA_REPORT.md for adaptive
 
 ## Checkpoint 006 / lab 0.7
 See REGISTERED_INVENTORY_QA.md, QA_REPORT.md and NEXT_STAGE_007.md. Actual read-only inventory, Windows root registration, existing task ledger, manual CLI and optional Task Manager catalog. New panel API passed; browser UI pending, not production qualified.
+
+## Checkpoint 007 / lab 0.8 candidate
+See WORKSPACE_REPORT_QA.md, QA_REPORT.md and NEXT_STAGE_008.md. Verified local physical root approval, exclusive report with independent readback and crash/unknown retention; optional pinned Task Manager read adapter is runtime-pending. No production-ready write capability or native GUI isolation.

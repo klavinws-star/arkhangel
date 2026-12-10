@@ -1,0 +1,33 @@
+'use strict';
+const test=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os');
+const {spawnSync}=require('node:child_process'),{createHash}=require('node:crypto');
+const {openManager}=require('./task-manager.cjs');
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+async function eventually(fn){for(let i=0;i<100;i++){const v=await fn();if(v)return v;await delay(100)}throw Error('deadline')}
+test('pinned read-only inventory through actual panel API, replacement denied across restart',async t=>{
+ const d=fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(),'ark-workspace-panel-'))),root=path.join(d,'root'),db=path.join(d,'state.db');
+ fs.mkdirSync(root);const data=Buffer.from('approved file');fs.writeFileSync(path.join(root,'report.txt'),data);
+ const helper=fs.realpathSync.native(process.env.ARK_WORKSPACE_HELPER),sha256=process.env.ARK_WORKSPACE_SHA;
+ A.equal(createHash('sha256').update(fs.readFileSync(helper)).digest('hex'),sha256);
+ const p=spawnSync(helper,['--inspect-root'],{input:JSON.stringify({root}),encoding:'utf8',windowsHide:true,timeout:5000});
+ A.equal(p.status,0,p.stderr);const {rootPin}=JSON.parse(p.stdout);
+ const cfg={root,rootPin,names:['report.txt'],helper,sha256};
+ const base={db,helper:process.env.ARK_OWNED_FIXTURE,approvedHash:process.env.ARK_OWNED_FIXTURE_SHA,resourceSample:()=>({freeMiB:4096,totalMiB:16384,cpuBusy:20}),inventoryConfig:cfg};
+ let m; t.after(async()=>{if(m)await m.close();fs.rmSync(d,{recursive:true,force:true})});
+ const request=(url,body,token=m.session)=>fetch(m.url+url,{method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+token,...(body===undefined?{}:{Origin:m.url,'Content-Type':'application/json'})},body:body===undefined?undefined:JSON.stringify(body)});
+ const rows=async()=>{const r=await request('/api/tasks');A.equal(r.status,200);return r.json()};
+ const enqueue=async()=>{const r=await request('/api/tasks',{kind:'file-inventory'});A.equal(r.status,201);return (await r.json()).id};
+ m=await openManager(base);
+ A.equal((await request('/api/tasks',{kind:'file-report'})).status,400);
+ A.equal((await request('/api/tasks',{kind:'file-inventory',rootPin:'fake'})).status,400);
+ const id=await enqueue();const good=await eventually(async()=> (await rows()).tasks.find(x=>x.id===id&&x.state==='succeeded'));
+ A.equal(good.receipt.rootPin,rootPin);A.equal(good.receipt.files[0].sha256,createHash('sha256').update(data).digest('hex'));
+ await m.close();m=null;
+ fs.renameSync(root,root+'-old');fs.mkdirSync(root);fs.writeFileSync(path.join(root,'report.txt'),'replacement');
+ m=await openManager(base);await request('/api/resume',{});const bad=await enqueue();
+ const denied=await eventually(async()=> (await rows()).tasks.find(x=>x.id===bad&&x.needsReview));
+ A.equal(denied.state,'running');A.equal(denied.receipt,null);
+ A.deepEqual(fs.readdirSync(root),['report.txt']);
+ const pending=await enqueue();await delay(600);A.equal((await rows()).tasks.find(x=>x.id===pending).state,'queued');
+ console.log('PASS pinned API inventory; root replacement denied, conflicting work retained');
+});

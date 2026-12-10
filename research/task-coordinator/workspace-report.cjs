@@ -3,6 +3,7 @@
 const fs=require('node:fs'),path=require('node:path');
 const {spawn}=require('node:child_process'),{createHash,randomBytes}=require('node:crypto');
 const {dispatchFor,settleReceipt}=require('./dispatch-contract.cjs');
+const {performance}=require('node:perf_hooks');
 const hex=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s);
 const sha=b=>createHash('sha256').update(b).digest('hex');
 function validateWorkspace(c){
@@ -27,6 +28,7 @@ function invoke(c,id,operation,signal){
  const challenge=randomBytes(32).toString('hex'),names=operation==='verify-report'?[]:c.names;
  return new Promise((resolve,reject)=>{
   const env={};for(const k of ['SystemRoot','WINDIR','SystemDrive','TEMP','TMP'])if(process.env[k])env[k]=process.env[k];
+  const started=performance.now();let spawned=null;
   const child=spawn(c.helper,[],{env,windowsHide:true,stdio:['pipe','pipe','pipe']});
   let out='',bad=false,done=false;
   const stop=()=>{bad=true;child.kill()};
@@ -34,15 +36,15 @@ function invoke(c,id,operation,signal){
   const clear=()=>{clearTimeout(timer);signal?.removeEventListener('abort',stop)};
   child.stdin.on('error',()=>{});child.stderr.resume();
   child.stdout.on('data',x=>{if(Buffer.byteLength(out)+x.length>4096)stop();else out+=x});
-  child.once('spawn',()=>{if(bad)child.kill();else child.stdin.end(JSON.stringify({version:2,dispatchId:id,challenge,root:c.root,rootPin:c.rootPin,operation,names}))});
+  child.once('spawn',()=>{spawned=performance.now();if(bad)child.kill();else child.stdin.end(JSON.stringify({version:2,dispatchId:id,challenge,root:c.root,rootPin:c.rootPin,operation,names}))});
   child.once('error',e=>{done=true;clear();reject(e)});
   child.once('close',code=>{
    clear();if(done)return;done=true;
    try{
-    if(bad||code!==0)throw Error('workspace outcome unconfirmed');
+    if(bad||code!==0||spawned===null)throw Error('workspace outcome unconfirmed');
     const r=JSON.parse(out),withReport=operation!=='inventory';
     if(Object.keys(r).sort().join()!==(withReport?'challenge,dispatchId,files,report,rootPin,version':'challenge,dispatchId,files,rootPin,version')||r.version!==2||r.dispatchId!==id||r.challenge!==challenge||r.rootPin!==c.rootPin||!Array.isArray(r.files)||r.files.length!==names.length||r.files.some((f,i)=>!digest(f)||f.name!==names[i])||(withReport&&(!digest(r.report)||r.report.name!==reportName(id))))throw Error('workspace response mismatch');
-    resolve(r);
+    resolve({...r,timing:{spawnMs:Math.round(spawned-started),spawnToExitMs:Math.round(performance.now()-spawned)}});
    }catch(e){reject(e)}
   });
   signal?.addEventListener('abort',stop,{once:true});if(signal?.aborted)stop();
@@ -59,4 +61,10 @@ async function runReport({coordinator:c,job,config,signal}){
  if(JSON.stringify(expected)!==JSON.stringify(readback.report))throw Error('readback mismatch');
  return settleReceipt(c,job,d,{...d,executionStopped:true,effect:'exclusive-report-readback',outcome:'normal',configHash:grantHash(cfg),files:result.files,report:expected});
 }
-module.exports={validateWorkspace,grantHash,resourceKeys,reportName,expectedReport,invoke,runReport};
+async function runPinnedInventory({coordinator:c,job,config,signal}){
+ const cfg=validateWorkspace(config),d=dispatchFor(job,'file-inventory');
+ if(c.get(job.id)?.token!==job.token||c.get(job.id)?.state!=='running'||job.kind!=='file-inventory'||JSON.stringify(job.resources)!==JSON.stringify(resourceKeys(cfg)))throw Error('stale claim or grant mismatch');
+ const r=await invoke(cfg,d.dispatchId,'inventory',signal);
+ return settleReceipt(c,job,d,{...d,executionStopped:true,effect:'read-only-inventory',outcome:'normal',configHash:grantHash(cfg),files:r.files,timing:r.timing,rootPin:cfg.rootPin});
+}
+module.exports={validateWorkspace,grantHash,resourceKeys,reportName,expectedReport,invoke,runReport,runPinnedInventory};
