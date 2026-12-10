@@ -44,3 +44,6 @@ See PRODUCT_PANEL_QA.md, APP_REVIEW_QA.md and NEXT_STAGE_013.md. Existing PanelW
 
 ## Checkpoint 013 — request reconciliation and review scope
 See SCOPED_RETRY_QA.md, REVIEW_ACCESS_QA.md, RELEASE_BLOCKERS_013.md and NEXT_STAGE_014.md. Actual Go QA client supports scoped read-only inventory request reconciliation; audit browser candidate no longer receives the owner credential. No actual browser qualification or production deployment.
+
+## Checkpoint 014 — existing Relay/Agent integration
+See CLOUD_TASK_LINK_QA.md. Actual isolated single-owner Relay and Agent now route three explicitly scoped QA task operations to the existing manager, using their original durable journals and real native inventory. Loopback-only candidate; not a production or ChatGPT registration.
