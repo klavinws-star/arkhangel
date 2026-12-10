@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -47,6 +47,7 @@
     "scripts/ast-packet.py",
     "scripts/condition-wait.cjs",
     "scripts/context-packet.cjs",
+    "scripts/design-contract.cjs",
     "scripts/edit-plan.cjs",
     "scripts/go-symbols.go",
     "scripts/python-symbols.py",

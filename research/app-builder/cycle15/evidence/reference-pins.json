@@ -1,0 +1,62 @@
+[
+  {
+    "repo": "penpot/penpot",
+    "ref": "10f3fae719b241f4cec1a1685fabad682db34851",
+    "path": "frontend/src/app/main/ui/workspace.cljs",
+    "blob": "b9958a32307c4fea4551bad41854ff99527250a7",
+    "license": "MPL-2.0",
+    "local": "penpot/workspace.cljs",
+    "bytes": 11178,
+    "sha256": "852a76ecc59e224d586fb15b3b814a99f95bcdaa9552f20b2ed7808e0b015b93"
+  },
+  {
+    "repo": "penpot/penpot",
+    "ref": "10f3fae719b241f4cec1a1685fabad682db34851",
+    "path": "frontend/src/app/main/ui/workspace/viewport.cljs",
+    "blob": "06165247ef94f590f6f35d2a9ae1da11a1fe825d",
+    "license": "MPL-2.0",
+    "local": "penpot/viewport.cljs",
+    "bytes": 31759,
+    "sha256": "707102f5ec92fedd863f27ed0c250e1131c86ad711326bac33fd877b4dda440e"
+  },
+  {
+    "repo": "penpot/penpot",
+    "ref": "10f3fae719b241f4cec1a1685fabad682db34851",
+    "path": "LICENSE",
+    "blob": "a612ad9813b006ce81d1ee438dd784da99a54007",
+    "license": "MPL-2.0",
+    "local": "penpot/LICENSE",
+    "bytes": 16725,
+    "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+  },
+  {
+    "repo": "ankitects/anki",
+    "ref": "febb91b990ff4f818ca7f7837ace47e51de2f724",
+    "path": "qt/aqt/reviewer.py",
+    "blob": "3361b8d21afb9a59f4073acfe725a001d298f2e6",
+    "license": "AGPL-3.0-or-later / mixed project",
+    "local": "anki/reviewer.py",
+    "bytes": 44023,
+    "sha256": "64368a0a4ab3f4eea3de73b488e7d6f002f97a0c47d74a2216ea009ecfe4ddc4"
+  },
+  {
+    "repo": "ankitects/anki",
+    "ref": "febb91b990ff4f818ca7f7837ace47e51de2f724",
+    "path": "ts/reviewer/index.ts",
+    "blob": "d63a06dac21668476d9e9a6747b5c7808ae5c211",
+    "license": "AGPL-3.0-or-later / mixed project",
+    "local": "anki/reviewer.ts",
+    "bytes": 9652,
+    "sha256": "d34e32551b37b7e05cf6eb11dcf0efbd4b9247079b944807e8cac4de41ce03a2"
+  },
+  {
+    "repo": "ankitects/anki",
+    "ref": "febb91b990ff4f818ca7f7837ace47e51de2f724",
+    "path": "LICENSE",
+    "blob": "1296baf6f4a0381207f9ebf33481fa88ef3240d6",
+    "license": "AGPL-3.0-or-later / mixed project",
+    "local": "anki/LICENSE",
+    "bytes": 1937,
+    "sha256": "8c7ce84427b16871e58564a15b2b43fb3dae8afe7d9f407ab8269ef157d69c2e"
+  }
+]

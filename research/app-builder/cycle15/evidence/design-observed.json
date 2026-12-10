@@ -1,0 +1,544 @@
+{
+  "passed": [
+    "Atlas same task data and backend bytes",
+    "atlas-showcase mobile actual status and reflow",
+    "atlas-showcase actual workspace navigation",
+    "atlas-agenda-study mobile actual status and reflow",
+    "atlas-agenda-study actual workspace navigation",
+    "agenda first task opens actual editor",
+    "Interval reveals answer only on request",
+    "Interval again rotates actual queue",
+    "Interval completes four known items via keyboard",
+    "Interval mobile reflow",
+    "Match wrong pair rejected and count unchanged",
+    "Match exact pair and undo",
+    "Match all five amounts and zero remaining",
+    "Match mobile outer reflow, contained tables",
+    "no page errors or external requests",
+    "observed navigation topology vertical to horizontal"
+  ],
+  "audits": [
+    {
+      "name": "interval-desktop",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "interval-mobile",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "match-desktop",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "match-mobile",
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "screens": [
+    {
+      "file": "atlas-showcase-clean.png",
+      "sha256": "a65bd7f56ca17a97345a5194159a3d576066417e1c636c1a0dab6b64907acbc2",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "atlas-showcase-clean-mobile.png",
+      "sha256": "dc0feade63f1bbb4ae834f5d216594fb20c308e03009b579525d63e139f40a2f",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "atlas-agenda-study-clean.png",
+      "sha256": "9a04388c13d5f9c0a4c44f33be0449f3f77f42dc48448ae389c3681047a05807",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "atlas-agenda-study-clean-mobile.png",
+      "sha256": "42cdd2f02849f59d1254862f978d118ed23e17490a2c646cf6f804260ac96a7a",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "interval-desktop.png",
+      "sha256": "b7921d37c3d7b2b13af5eda8639bc7fa5f54fb02c74bce14308cd6af9b056657",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "interval-answer.png",
+      "sha256": "76cfaa1de7df3ae0bf59ea0b61763c9dc85b0b6930e28ac89d2c7e9b00e41569",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "interval-mobile.png",
+      "sha256": "48edc4e3fc144b170a74c48714b670c3bc5e9998a6945e5106be2f67546d013c",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "match-desktop.png",
+      "sha256": "744746694a790b9605008ed837fae6eb76c858140558c0b188b9860af7311e65",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "match-mobile.png",
+      "sha256": "7606abe202a4112535e2c4e91222895fcc44ff43af349cc524ad768916fb82a2",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "name": "atlas-showcase",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "elements": {
+        "navigation": {
+          "count": 1,
+          "rects": [
+            [
+              17,
+              201,
+              210,
+              249.5
+            ]
+          ]
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              286,
+              231.4,
+              1112,
+              208
+            ]
+          ]
+        },
+        "hero": {
+          "count": 1,
+          "rects": [
+            [
+              286,
+              231.4,
+              1112,
+              208
+            ]
+          ]
+        },
+        "metrics": {
+          "count": 4,
+          "rects": [
+            [
+              286,
+              455.4,
+              268.3,
+              121.4
+            ],
+            [
+              567.3,
+              455.4,
+              268.3,
+              121.4
+            ],
+            [
+              848.5,
+              455.4,
+              268.3,
+              121.4
+            ],
+            [
+              1129.8,
+              455.4,
+              268.3,
+              121.4
+            ]
+          ]
+        },
+        "taskRows": {
+          "count": 5,
+          "rects": [
+            [
+              306,
+              682.8,
+              589.6,
+              62.5
+            ],
+            [
+              306,
+              745.3,
+              589.6,
+              62.5
+            ],
+            [
+              306,
+              807.8,
+              589.6,
+              62.5
+            ],
+            [
+              306,
+              870.3,
+              589.6,
+              62.5
+            ],
+            [
+              306,
+              932.8,
+              589.6,
+              61.5
+            ]
+          ]
+        },
+        "globalRail": {
+          "count": 1,
+          "rects": [
+            [
+              0,
+              0,
+              244,
+              1000
+            ]
+          ]
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              1303.1,
+              15,
+              94.9,
+              39
+            ]
+          ]
+        }
+      },
+      "documentWidth": 1440,
+      "viewportWidth": 1440
+    },
+    {
+      "name": "atlas-agenda-study",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "elements": {
+        "navigation": {
+          "count": 1,
+          "rects": [
+            [
+              70,
+              80.5,
+              329.8,
+              43.5
+            ]
+          ]
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              70,
+              390,
+              822.2,
+              591
+            ]
+          ]
+        },
+        "hero": {
+          "count": 0,
+          "rects": []
+        },
+        "metrics": {
+          "count": 0,
+          "rects": []
+        },
+        "taskRows": {
+          "count": 6,
+          "rects": [
+            [
+              172,
+              447.4,
+              720.2,
+              58.5
+            ],
+            [
+              172,
+              534.9,
+              720.2,
+              58.5
+            ],
+            [
+              172,
+              622.4,
+              720.2,
+              58.5
+            ],
+            [
+              172,
+              709.9,
+              720.2,
+              58.5
+            ],
+            [
+              172,
+              797.4,
+              720.2,
+              58.5
+            ],
+            [
+              172,
+              884.9,
+              720.2,
+              58.5
+            ]
+          ]
+        },
+        "globalRail": {
+          "count": 0,
+          "rects": []
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              1283.5,
+              20.8,
+              86.5,
+              38
+            ]
+          ]
+        }
+      },
+      "documentWidth": 1440,
+      "viewportWidth": 1440
+    },
+    {
+      "name": "interval",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "elements": {
+        "navigation": {
+          "count": 0,
+          "rects": []
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              384,
+              322.8,
+              672,
+              345
+            ]
+          ]
+        },
+        "hero": {
+          "count": 0,
+          "rects": []
+        },
+        "metrics": {
+          "count": 0,
+          "rects": []
+        },
+        "taskRows": {
+          "count": 0,
+          "rects": []
+        },
+        "globalRail": {
+          "count": 0,
+          "rects": []
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              505,
+              691.8,
+              430,
+              54
+            ]
+          ]
+        }
+      },
+      "documentWidth": 1440,
+      "viewportWidth": 1440
+    },
+    {
+      "name": "match",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "elements": {
+        "navigation": {
+          "count": 0,
+          "rects": []
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              40,
+              222.5,
+              1360,
+              312
+            ]
+          ]
+        },
+        "hero": {
+          "count": 0,
+          "rects": []
+        },
+        "metrics": {
+          "count": 0,
+          "rects": []
+        },
+        "taskRows": {
+          "count": 10,
+          "rects": [
+            [
+              41,
+              304,
+              672,
+              45.8
+            ],
+            [
+              41,
+              349.8,
+              672,
+              45.8
+            ],
+            [
+              41,
+              395.6,
+              672,
+              45.8
+            ],
+            [
+              41,
+              441.4,
+              672,
+              45.8
+            ],
+            [
+              41,
+              487.2,
+              672,
+              45.8
+            ],
+            [
+              727,
+              304,
+              672,
+              45.8
+            ],
+            [
+              727,
+              349.8,
+              672,
+              45.8
+            ],
+            [
+              727,
+              395.6,
+              672,
+              45.8
+            ],
+            [
+              727,
+              441.4,
+              672,
+              45.8
+            ],
+            [
+              727,
+              487.2,
+              672,
+              45.8
+            ]
+          ]
+        },
+        "globalRail": {
+          "count": 0,
+          "rects": []
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              1221.9,
+              584.9,
+              161.1,
+              39
+            ]
+          ]
+        }
+      },
+      "documentWidth": 1440,
+      "viewportWidth": 1440
+    }
+  ],
+  "comparison": {
+    "navBefore": [
+      0.011805555555555555,
+      0.201,
+      0.14583333333333334,
+      0.2495
+    ],
+    "navAfter": [
+      0.04861111111111111,
+      0.0805,
+      0.22902777777777777,
+      0.0435
+    ],
+    "globalRail": [
+      1,
+      0
+    ],
+    "hero": [
+      1,
+      0
+    ],
+    "metricTiles": [
+      4,
+      0
+    ],
+    "backendSha256": "1bb6bff7b154120c5fafc17d1f33b16aae4c378bd5d334b61c70d5e0201f889d",
+    "note": "same synthetic seed, actual DOM rectangles; no aesthetic or independent model score"
+  }
+}

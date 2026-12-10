@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "penpot/penpot",
+    "ref": "10f3fae719b241f4cec1a1685fabad682db34851",
+    "path": "frontend/src/app/main/ui/workspace.cljs",
+    "blob": "b9958a32307c4fea4551bad41854ff99527250a7",
+    "license": "MPL-2.0",
+    "local": "penpot/workspace.cljs"
+  },
+  {
+    "repo": "penpot/penpot",
+    "ref": "10f3fae719b241f4cec1a1685fabad682db34851",
+    "path": "frontend/src/app/main/ui/workspace/viewport.cljs",
+    "blob": "06165247ef94f590f6f35d2a9ae1da11a1fe825d",
+    "license": "MPL-2.0",
+    "local": "penpot/viewport.cljs"
+  },
+  {
+    "repo": "penpot/penpot",
+    "ref": "10f3fae719b241f4cec1a1685fabad682db34851",
+    "path": "LICENSE",
+    "blob": "a612ad9813b006ce81d1ee438dd784da99a54007",
+    "license": "MPL-2.0",
+    "local": "penpot/LICENSE"
+  },
+  {
+    "repo": "ankitects/anki",
+    "ref": "febb91b990ff4f818ca7f7837ace47e51de2f724",
+    "path": "qt/aqt/reviewer.py",
+    "blob": "3361b8d21afb9a59f4073acfe725a001d298f2e6",
+    "license": "AGPL-3.0-or-later / mixed project",
+    "local": "anki/reviewer.py"
+  },
+  {
+    "repo": "ankitects/anki",
+    "ref": "febb91b990ff4f818ca7f7837ace47e51de2f724",
+    "path": "ts/reviewer/index.ts",
+    "blob": "d63a06dac21668476d9e9a6747b5c7808ae5c211",
+    "license": "AGPL-3.0-or-later / mixed project",
+    "local": "anki/reviewer.ts"
+  },
+  {
+    "repo": "ankitects/anki",
+    "ref": "febb91b990ff4f818ca7f7837ace47e51de2f724",
+    "path": "LICENSE",
+    "blob": "1296baf6f4a0381207f9ebf33481fa88ef3240d6",
+    "license": "AGPL-3.0-or-later / mixed project",
+    "local": "anki/LICENSE"
+  }
+]

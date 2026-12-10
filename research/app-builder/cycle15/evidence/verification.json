@@ -1,0 +1,37 @@
+{
+  "sourceBlobs": 6,
+  "documentaryProducts": 11,
+  "visualReferenceProducts": 5,
+  "designProbes": 3,
+  "sourceHashes": {
+    "baseline": {
+      "app.mjs": "da8b02e0c39e8b229f04c063caab8d983653888c4a9f8bf7d4d2234c7e9680be",
+      "index.html": "4c493d0c7be470b16f8f48dc66602154dc9785f409025b5f8d7fd4f4be657dec",
+      "seed.json": "34717de7275bb22fe478f3fb2c6d191fb6de08f15925dc67ccacca89a2208036",
+      "server.cjs": "492b57fc79c8432ef85b8a0b481023696a0aef7a3acb05c3af9b406ec0c65e38",
+      "store.cjs": "1bb6bff7b154120c5fafc17d1f33b16aae4c378bd5d334b61c70d5e0201f889d",
+      "style.css": "c2acb5f166a535bae37e8d63989726db9f580478ba2c2160d5864b0b58939040",
+      "test.cjs": "df686f538d5140a3fc94eeba377a53f2c64865365bb0f8d8cf867b782a5da528"
+    },
+    "final-agenda": {
+      "app.mjs": "92fa88d917393479c2b0dd2351203a10fb49dbe1d311d2c16a0ef10705a238b4",
+      "index.html": "9e8c2d1f7d4d989d6950a25c66744b20d3fb9d3257023f80d9e1ded1f4c69163",
+      "seed.json": "34717de7275bb22fe478f3fb2c6d191fb6de08f15925dc67ccacca89a2208036",
+      "server.cjs": "492b57fc79c8432ef85b8a0b481023696a0aef7a3acb05c3af9b406ec0c65e38",
+      "store.cjs": "1bb6bff7b154120c5fafc17d1f33b16aae4c378bd5d334b61c70d5e0201f889d",
+      "style.css": "9f6b4672a890d9e469f27c7edb39c799b41b173784fb82ddd947e3f08d6e6d03",
+      "test.cjs": "b54cbad92df923dbd0f37dcae053cfac20dbfadcafe365c1b465c875aff3ff30"
+    }
+  },
+  "screens": 9,
+  "appRegressionChecks": 33,
+  "crossStudyChecks": 16,
+  "contractChecks": 17,
+  "hostChecks": 32,
+  "packageChecks": 3,
+  "candidateHash": "a9bd8904cdbc9d1075c58ba1917625ed43a8e9ace66293c921e9d0ab013c5ae5",
+  "packageSha256": "c2d6fe5276444497ce0a702b703c98fb048217a425bac2a7381363f0931ed094",
+  "members": 64,
+  "approved": false,
+  "independentReview": false
+}

@@ -1,0 +1,77 @@
+{
+  "passed": [
+    "seeded project loaded",
+    "atomic task and receipt",
+    "exact replay idempotent",
+    "changed payload same operation refused",
+    "stale client rejected",
+    "cycle rejected with no change",
+    "invalid date rejected",
+    "document create",
+    "native editor state stored and roundtripped",
+    "document restore append only",
+    "invalid editor state rejected",
+    "global Russian search actual saved content",
+    "complete version export hash",
+    "abrupt child exit leaves transaction rolled back",
+    "reopen preserves project"
+  ],
+  "browserChecks": [
+    "HTTP missing session denied",
+    "HTTP foreign origin denied",
+    "overview rendered actual state",
+    "create task via browser form",
+    "TanStack filter and sort",
+    "Kanban drag updates SQLite",
+    "graph edges and node click",
+    "actual CodeMirror edit undo redo and save",
+    "native undo survives reload",
+    "historical preview and restore",
+    "global search finds real document",
+    "lost HTTP response reconciled after reload",
+    "download project export checksum",
+    "journal contains actual changes",
+    "export icon stays within control",
+    "desktop no overflow",
+    "mobile no overflow",
+    "no page errors or external requests"
+  ],
+  "audits": [
+    {
+      "name": "desktop",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "mobile",
+      "violations": [],
+      "incomplete": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "file": "atlas-overview.png",
+      "sha256": "e48dbd09f91c448e6f22bdfce5e1fa095d952c3ad16b8a92c10a04805f0af616"
+    },
+    {
+      "file": "atlas-board.png",
+      "sha256": "448721d993771afdabdb84482b82a6f8caa94ac716cc0d2f59ce9f13587ce66f"
+    },
+    {
+      "file": "atlas-graph.png",
+      "sha256": "7c2e2b1e977eeb44be74a81f2c2622d9aaf7e9911a3a1b4a4669f2ec59696fdf"
+    },
+    {
+      "file": "atlas-documents.png",
+      "sha256": "dfabe0a0dedf16d07bff81163a1a5f9ce34243ae5d32a524545a5217fc06850a"
+    },
+    {
+      "file": "atlas-mobile.png",
+      "sha256": "21f82b189f232235cfd23f542ed22e180cbee0c568936af44a3d538a5358a177"
+    }
+  ],
+  "checkedAt": "2026-12-10T08:01:57.988Z",
+  "appSha256": "0b82ad89a898c74e315a1ef0bb7c87ebfd0778f30370a5c975f1329c49d619ca"
+}

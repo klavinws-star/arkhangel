@@ -1,0 +1,198 @@
+[
+  {
+    "version": 1,
+    "id": "atlas",
+    "audience": "Один руководитель небольшого проекта, часто возвращается к работе после перерыва.",
+    "primaryJob": "Выбрать следующее действие по сроку и готовности зависимостей.",
+    "object": "Проектная задача, дата, зависимость и сохранённый документ.",
+    "constraints": "Существующий Atlas: оставить SQLite, CodeMirror, TanStack, все действия и синтетические исходные записи.",
+    "invariants": [
+      "Не менять данные или работу существующего Atlas.",
+      "Сохранить создание задач, граф, редактор, поиск, экспорт и восстановление."
+    ],
+    "references": [
+      {
+        "name": "Kdenlive workspace",
+        "url": "https://docs.kdenlive.org/en/user_interface/workspace_layouts.html",
+        "observation": "Временная шкала и рабочие режимы меняют приоритет поверхности.",
+        "transfer": "Время и последовательность должны организовывать обзор.",
+        "reject": "Не копировать плотность монтажной студии и её тёмную палитру."
+      },
+      {
+        "name": "Cal.com booking",
+        "url": "https://cal.com/docs/atoms/introduction",
+        "observation": "Дата и доступность являются первичными рабочими объектами.",
+        "transfer": "Группировать задачи по сроку и показывать доступные действия.",
+        "reject": "Не переносить модель бронирования или сторонние OAuth функции."
+      },
+      {
+        "name": "GnuCash transaction register",
+        "url": "https://www.gnucash.org/docs/v5/C/gnucash-guide/chapter_txns.html",
+        "observation": "Реестр показывает строки и факты для последовательной проверки.",
+        "transfer": "Использовать строки и разделители вместо декоративных плиток.",
+        "reject": "Не переносить бухгалтерскую плотность и валютные обозначения."
+      }
+    ],
+    "directions": [
+      {
+        "id": "dashboard",
+        "thesis": "Universal reporting dashboard with summary cards.",
+        "reason": "Useful when comparing KPIs across multiple projects.",
+        "tradeoff": "Overemphasizes summary before actual next task.",
+        "navigation": "persistent left rail",
+        "workSurface": "hero plus metric tiles",
+        "ordering": "summary first then short task list",
+        "interaction": "section navigation and card clicks",
+        "actionPlacement": "create in top right",
+        "density": "medium repeated tiles"
+      },
+      {
+        "id": "agenda",
+        "thesis": "Date-led working ledger: what is next and what can actually start.",
+        "reason": "The current brief is about action selection, not executive reporting.",
+        "tradeoff": "Chronological list can become long; group dates and show ready tasks separately.",
+        "navigation": "horizontal section navigation",
+        "workSurface": "dated agenda with contextual ready list",
+        "ordering": "chronology and dependency readiness",
+        "interaction": "open actual task from chronological row",
+        "actionPlacement": "global create and row-local open",
+        "density": "open rows and typographic hierarchy"
+      },
+      {
+        "id": "dependency",
+        "thesis": "Dependency graph as the first working surface.",
+        "reason": "Useful if bottlenecks matter more than fixed deadlines.",
+        "tradeoff": "Large graphs need zoom and may slow deadline scanning.",
+        "navigation": "compact command bar",
+        "workSurface": "dependency graph and selected task inspector",
+        "ordering": "topological dependency order",
+        "interaction": "select a node to inspect or edit",
+        "actionPlacement": "contextual task action in inspector",
+        "density": "spatial nodes with explicit grouping"
+      }
+    ],
+    "selected": "agenda",
+    "decision": "For this specific scenario, the agenda brings real task dates to the main surface, and separates the immediately startable tasks from blocked work. Same backend and data compared with original dashboard.",
+    "smallScreen": "Stack the agenda and ready actions, retain textual statuses; keep document and board features reachable.",
+    "errorState": "Retain operation receipts, draft and conflict handling from original application.",
+    "contentState": "If no open tasks or ready tasks, show explicit messages; no invented metrics."
+  },
+  {
+    "version": 1,
+    "id": "interval",
+    "audience": "Самостоятельный изучающий английский язык, повторяет короткую серию слов.",
+    "primaryJob": "Вспомнить перевод, раскрыть ответ и отметить результат без отвлекающих элементов.",
+    "object": "Одно слово, его транскрипция, ответ и текущая позиция очереди.",
+    "constraints": "Четыре учебных слова, сессионная очередь, не выдавать за полноценный интервальный алгоритм.",
+    "invariants": [
+      "Ответ скрыт до явного раскрытия.",
+      "Повторить переносит слово в конец, Помню увеличивает счётчик."
+    ],
+    "references": [
+      {
+        "name": "Anki study screen",
+        "url": "https://docs.ankimobile.net/study-screen.html",
+        "observation": "Вопрос сменяется ответом, после чего доступны оценки.",
+        "transfer": "Разделить фазы воспоминания и оценки; оставить клавиатуру.",
+        "reject": "Не копировать алгоритм планирования и не заявлять SM-2 или FSRS."
+      },
+      {
+        "name": "NN/g Progressive Disclosure",
+        "url": "https://www.nngroup.com/articles/progressive-disclosure/",
+        "observation": "Доступны нужные сейчас действия, дополнительные появляются по мере необходимости.",
+        "transfer": "Скрыть ответ и оценки до раскрытия.",
+        "reject": "Не скрывать обязательные инструкции или состояние прогресса."
+      }
+    ],
+    "directions": [
+      {
+        "id": "library",
+        "thesis": "Collection-first vocabulary browser.",
+        "reason": "Good for searching and managing a large dictionary.",
+        "tradeoff": "Distracts from recall and can reveal answers.",
+        "navigation": "category tabs",
+        "workSurface": "list of vocabulary records",
+        "ordering": "alphabetical groups",
+        "interaction": "select and inspect vocabulary",
+        "actionPlacement": "row-local answer controls",
+        "density": "dense record list"
+      },
+      {
+        "id": "focus",
+        "thesis": "One active word, a quiet focused session.",
+        "reason": "Recall should be the only visual priority.",
+        "tradeoff": "Less suitable for browsing hundreds of words.",
+        "navigation": "no section menu; simple session header",
+        "workSurface": "single centered word and answer",
+        "ordering": "one item at a time",
+        "interaction": "reveal then rate using button or keyboard",
+        "actionPlacement": "one bottom action changes by phase",
+        "density": "deliberate low density"
+      }
+    ],
+    "selected": "focus",
+    "decision": "The user is practicing, not managing a collection. Avoid navigation chrome; progressive disclosure preserves the actual recall task.",
+    "smallScreen": "Single responsive column; keep reveal and ratings visible without outer overflow.",
+    "errorState": "Repeat returns word to queue; reset explicitly starts the sample session again.",
+    "contentState": "Completion states report four remembered items; no fake retention analytics."
+  },
+  {
+    "version": 1,
+    "id": "match",
+    "audience": "Сотрудник, сверяющий учебную выписку с внутренним реестром.",
+    "primaryJob": "Сравнить суммы, сопоставить пару, отклонить несоответствие и отменить последнюю сверку.",
+    "object": "Две независимые строки операций, сумма и статус пары.",
+    "constraints": "Синтетические операции, без финансовой рекомендации, хранения реальных банковских данных или платёжных функций.",
+    "invariants": [
+      "Неподходящие суммы не образуют пару.",
+      "Подтверждённые записи не используются повторно; отмена возвращает пару."
+    ],
+    "references": [
+      {
+        "name": "GnuCash reconciliation",
+        "url": "https://lists.gnucash.org/docs/C/gnucash-guide/txns-reconcile1.html",
+        "observation": "Сверка опирается на конкретные транзакции и выписку.",
+        "transfer": "Держать сравниваемые значения на виду и явно подтверждать пары.",
+        "reject": "Не заявлять бухгалтерскую проводку, двойную запись или реальную банковскую сверку."
+      },
+      {
+        "name": "QGIS GUI",
+        "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/qgis_gui.html",
+        "observation": "Специализированные рабочие панели служат главному объекту.",
+        "transfer": "Уместна плотная рабочая поверхность с контекстными действиями.",
+        "reject": "Не переносить карту, панели слоёв и сложные инструменты."
+      }
+    ],
+    "directions": [
+      {
+        "id": "wizard",
+        "thesis": "One transaction pair in a sequential wizard.",
+        "reason": "Reduces screen load for novice operation review.",
+        "tradeoff": "Hides comparison context and makes scanning slower.",
+        "navigation": "step navigation",
+        "workSurface": "one operation at a time",
+        "ordering": "sequential prompts",
+        "interaction": "confirm or skip suggested match",
+        "actionPlacement": "next step button",
+        "density": "low density one item"
+      },
+      {
+        "id": "paired-register",
+        "thesis": "Two aligned ledgers with explicit selection and result strip.",
+        "reason": "Matching requires scanning both sources and exact amounts.",
+        "tradeoff": "On narrow screens the two ledgers must stack; preserve amount visibility.",
+        "navigation": "no global menu; utility header",
+        "workSurface": "paired transaction registers",
+        "ordering": "parallel comparable rows",
+        "interaction": "select one row per table and confirm exact pair",
+        "actionPlacement": "contextual confirmation strip",
+        "density": "dense tabular alignment"
+      }
+    ],
+    "selected": "paired-register",
+    "decision": "Both sources must be available for direct comparison; use table semantics and aligned tabular numbers, not a dashboard.",
+    "smallScreen": "Stack the two registers and fit all amount columns; keep text-based selected-pair summary.",
+    "errorState": "Mismatch message with unchanged count; undo only latest actual pair.",
+    "contentState": "Show matched count and absolute total of unmatched statement operations; session-only."
+  }
+]
