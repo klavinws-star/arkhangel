@@ -1,0 +1,1 @@
+{"cabin":{"pixels":216000,"different":0},"hands":{"pixels":129600,"different":0},"beforeAfterScreenshot":{"pixels":216000,"different":7146},"method":"System.Drawing Bitmap GetPixel ToArgb, independent recovery read-only comparison"}

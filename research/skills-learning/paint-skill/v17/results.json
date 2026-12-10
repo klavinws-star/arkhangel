@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "groups": 94,
+  "memory": [
+    3772,
+    1364,
+    663
+  ],
+  "curveCounts": [
+    17,
+    12,
+    9,
+    8,
+    7,
+    9,
+    10,
+    9,
+    5,
+    6,
+    7,
+    9,
+    11
+  ],
+  "spray": [
+    {
+      "status": "applied",
+      "centres": 135
+    },
+    {
+      "status": "applied",
+      "centres": 92
+    }
+  ],
+  "corrections": 14,
+  "sprayPixels": {
+    "changed": 2663,
+    "outside": 0
+  },
+  "baseMs": 96650,
+  "waitMs": 38689,
+  "review": "Viewed real baseline: windows are convincing focal accents, roof still a flat angular blue panel, left spruce has detached pale bars, front gable blank, warm ground reads as a distinct polygon. Add shallow irregular eave snow caps, subtle roof reflected tone, broken low-contrast board joints in gable and branch clusters that connect to silhouette; suppress bright foreground bands, improve local light near sill. Keep roof construction and window trim intact.",
+  "saved": {
+    "filename": "winter-cabin-export.png",
+    "bytes": 9471,
+    "sha256": "b4311241a56f04c270bf60ba396123e0def732202f9fce2ca0564e83f34fefff",
+    "width": 540,
+    "height": 400,
+    "exactCanvasEncoding": false
+  },
+  "ms": 167009
+}

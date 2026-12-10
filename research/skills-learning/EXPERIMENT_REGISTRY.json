@@ -1,5 +1,5 @@
 {
-    "cycle":  16,
+    "cycle":  17,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -448,6 +448,28 @@
                             "id":  "E50",
                             "status":  "source-availability-audit-no-inference",
                             "artifact":  "paint-skill/v16/LESSONS_RU.md"
+                        },
+                        {
+                            "id":  "E51",
+                            "status":  "pass-cpu-inference-license-unresolved",
+                            "artifact":  "paint-skill/v17/model-results.json"
+                        },
+                        {
+                            "id":  "E52",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  3,
+                            "pixels":  129600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v17/hand-export.png"
+                        },
+                        {
+                            "id":  "E53",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  94,
+                            "corrections":  14,
+                            "pixels":  216000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v17/winter-cabin-export.png"
                         }
                     ],
     "release":  "experimental",

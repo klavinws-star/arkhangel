@@ -1,0 +1,405 @@
+{
+  "note": "Viewed real baseline: windows are convincing focal accents, roof still a flat angular blue panel, left spruce has detached pale bars, front gable blank, warm ground reads as a distinct polygon. Add shallow irregular eave snow caps, subtle roof reflected tone, broken low-contrast board joints in gable and branch clusters that connect to silhouette; suppress bright foreground bands, improve local light near sill. Keep roof construction and window trim intact.",
+  "operations": [
+    {
+      "type": "curve",
+      "color": [
+        174,
+        191,
+        205
+      ],
+      "curves": [
+        [
+          [
+            279,
+            108
+          ],
+          [
+            304,
+            103
+          ],
+          [
+            333,
+            84
+          ],
+          [
+            355,
+            86
+          ]
+        ],
+        [
+          [
+            355,
+            86
+          ],
+          [
+            370,
+            94
+          ],
+          [
+            388,
+            107
+          ],
+          [
+            407,
+            122
+          ]
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "curve",
+      "color": [
+        144,
+        169,
+        190
+      ],
+      "curves": [
+        [
+          [
+            371,
+            190
+          ],
+          [
+            396,
+            184
+          ],
+          [
+            431,
+            170
+          ],
+          [
+            451,
+            166
+          ]
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "curve",
+      "color": [
+        179,
+        196,
+        209
+      ],
+      "curves": [
+        [
+          [
+            170,
+            189
+          ],
+          [
+            187,
+            177
+          ],
+          [
+            195,
+            173
+          ],
+          [
+            204,
+            162
+          ]
+        ],
+        [
+          [
+            204,
+            162
+          ],
+          [
+            213,
+            155
+          ],
+          [
+            222,
+            144
+          ],
+          [
+            230,
+            137
+          ]
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "stroke",
+      "color": [
+        77,
+        55,
+        49
+      ],
+      "points": [
+        [
+          213,
+          181
+        ],
+        [
+          319,
+          190
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "type": "stroke",
+      "color": [
+        77,
+        55,
+        49
+      ],
+      "points": [
+        [
+          236,
+          160
+        ],
+        [
+          295,
+          165
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "type": "stroke",
+      "color": [
+        108,
+        77,
+        59
+      ],
+      "points": [
+        [
+          204,
+          198
+        ],
+        [
+          260,
+          202
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "type": "stroke",
+      "color": [
+        78,
+        105,
+        124
+      ],
+      "points": [
+        [
+          54,
+          119
+        ],
+        [
+          65,
+          111
+        ],
+        [
+          74,
+          94
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "stroke",
+      "color": [
+        75,
+        102,
+        119
+      ],
+      "points": [
+        [
+          35,
+          173
+        ],
+        [
+          51,
+          166
+        ],
+        [
+          69,
+          145
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "stroke",
+      "color": [
+        75,
+        102,
+        119
+      ],
+      "points": [
+        [
+          83,
+          165
+        ],
+        [
+          104,
+          185
+        ],
+        [
+          124,
+          193
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "stroke",
+      "color": [
+        75,
+        102,
+        119
+      ],
+      "points": [
+        [
+          78,
+          218
+        ],
+        [
+          108,
+          245
+        ],
+        [
+          130,
+          248
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "curve",
+      "color": [
+        143,
+        167,
+        186
+      ],
+      "curves": [
+        [
+          [
+            14,
+            352
+          ],
+          [
+            55,
+            340
+          ],
+          [
+            83,
+            347
+          ],
+          [
+            113,
+            351
+          ]
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "curve",
+      "color": [
+        150,
+        170,
+        184
+      ],
+      "curves": [
+        [
+          [
+            351,
+            355
+          ],
+          [
+            396,
+            347
+          ],
+          [
+            440,
+            336
+          ],
+          [
+            485,
+            350
+          ]
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "curve",
+      "color": [
+        180,
+        176,
+        168
+      ],
+      "curves": [
+        [
+          [
+            193,
+            303
+          ],
+          [
+            216,
+            314
+          ],
+          [
+            259,
+            327
+          ],
+          [
+            291,
+            319
+          ]
+        ],
+        [
+          [
+            291,
+            319
+          ],
+          [
+            310,
+            314
+          ],
+          [
+            324,
+            308
+          ],
+          [
+            333,
+            305
+          ]
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "type": "stroke",
+      "color": [
+        183,
+        123,
+        73
+      ],
+      "points": [
+        [
+          202,
+          269
+        ],
+        [
+          226,
+          271
+        ],
+        [
+          245,
+          272
+        ]
+      ],
+      "opt": 2
+    }
+  ]
+}

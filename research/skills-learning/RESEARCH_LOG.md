@@ -63,3 +63,6 @@ E46 native JSPaint robot, 71 groups/11 post-review changes, 176000 decoded pixel
 
 # Cycle 16 — winter figure and primary geometry
 E48a deadline FAIL, no native export; E48b completed replay 78 groups/11 actual corrections, 246400 decoded pixels match intrinsic. E49 Creeper from official cuboid dimensions, 54 groups/168000 equal pixels, correction plan late and not executed. E50 source/weight availability audit, no model inference. Profile candidate 0.6. See v16/LESSONS_RU.md.
+
+# Cycle 17 — recovered unpublished CPU and cabin practice
+E51 actual pretrained Sketch-RNN CPU, 3 completed samples; weights local-only, exact license unconfirmed. E52 hand contours via JSPaint, 129600 equal decoded pixels. E53 winter cabin, 94 groups/14 corrections, 216000 equal decoded pixels, protected spray 2663 changes/0 outside per report. Fresh pixel comparisons passed; before/after screenshot 7146 changed pixels. No new GUI session in recovery due to RAM, no native Paint or independent A/B. Profile 0.7 candidate. See v17/LESSONS_RU.md.
