@@ -1,5 +1,5 @@
 # ARKHANGEL Design Intelligence / Research Lab
-Cycle 002 — research candidate 0.2.0, not production. Read CURRENT_STATE.md, SOURCES.md, RESEARCH_LOG.md, CONTINUE.md.
+Cycle 004 - research candidate 0.4.0, not production. Read CURRENT_STATE.md, SOURCES.md, RESEARCH_LOG.md, CONTINUE.md.
 - [Portable skill](design-intelligence/SKILL.md) with targeted references, no runtime privileges.
 - [Contour practice, cycle001](demo/index.html), contrast tool; source and evidence preserved.
 - [Atlas](atlas/index.html), five pinned upstream datasets, text search, categories/pagination. Derived JSON is not another independent knowledge source.
@@ -10,3 +10,5 @@ Cycle 002 — research candidate 0.2.0, not production. Read CURRENT_STATE.md, S
 - Research only; no full accessibility conformance, independent user study, live skill registration or production integration.
 
 Cycle 003: [Fond](cycle03/workspace/index.html), [gallery](cycle03/gallery.html), [lessons](cycle03/LESSONS.md). Run node cycle03/test.cjs and node cycle03/extra.cjs.
+
+Cycle 004: [Sloy](cycle04/exhibit/index.html), [visual gallery](cycle04/gallery.html), [handoff](cycle04/HANDOFF.md). Run node cycle04/test.cjs after and node cycle04/extra.cjs. Python gate_test.py and gate_probe.py in cycle04.

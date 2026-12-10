@@ -16,3 +16,6 @@ DI-002A: original UUPM engine exercised with installed Python; 33 selected upstr
 
 ## Cycle 003 recovered checkpoint
 See cycle03/LESSONS.md. 54 final checks and 87 regressions recorded; 12 retrieval cases. No independent review.
+
+## Cycle 004
+Sloy: 37+15 final browser checks, 3 original SVG artworks, two structures. Explicit gate 10 tests, 8 generator probes (5 blocked). See cycle04/LESSONS.md and HANDOFF.md. No independent review.

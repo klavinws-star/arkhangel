@@ -1,0 +1,201 @@
+[
+  {
+    "query": "clinical scheduling dashboard no dark mode",
+    "requirements": {
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      },
+      "category": {
+        "allow": [
+          "Medical Clinic",
+          "Patient Portal / Health Records",
+          "Calendar & Scheduling App"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "dark",
+      "style": "Dark Mode (OLED)",
+      "category": "RPA / Automation Dashboard",
+      "pattern": "Real-Time / Operations Landing"
+    },
+    "gate": {
+      "status": "blocked",
+      "violations": [
+        "mode",
+        "category"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "no glassmorphism minimal dashboard",
+    "requirements": {
+      "style": {
+        "deny": [
+          "Glassmorphism"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Glassmorphism",
+      "category": "Smart Home/IoT Dashboard",
+      "pattern": "Real-Time / Operations Landing"
+    },
+    "gate": {
+      "status": "blocked",
+      "violations": [
+        "style"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "digital asset management dense dashboard",
+    "requirements": {
+      "category": {
+        "allow": [
+          "File Manager & Transfer"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Vibrant & Block-based",
+      "category": "Digital Products/Downloads",
+      "pattern": "Funnel (3-Step Conversion)"
+    },
+    "gate": {
+      "status": "blocked",
+      "violations": [
+        "category"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "museum gallery light mode",
+    "requirements": {
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      },
+      "category": {
+        "allow": [
+          "Museum/Gallery"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "category": "Museum/Gallery",
+      "pattern": "Scroll-Triggered Storytelling"
+    },
+    "gate": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "ecommerce furniture light mode",
+    "requirements": {
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Vibrant & Block-based",
+      "category": "E-commerce",
+      "pattern": "Feature-Rich Showcase"
+    },
+    "gate": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "zzqqxx totally invented whisker trade",
+    "requirements": {
+      "category": {
+        "allow": [
+          "File Manager & Transfer"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "category": "General",
+      "pattern": "Hero + Features + CTA"
+    },
+    "gate": {
+      "status": "blocked",
+      "violations": [
+        "category"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "financial analytics dashboard no dark mode",
+    "requirements": {
+      "mode": {
+        "allow": [
+          "light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "dark",
+      "style": "Dark Mode (OLED)",
+      "category": "Financial Dashboard",
+      "pattern": "Enterprise Gateway"
+    },
+    "gate": {
+      "status": "blocked",
+      "violations": [
+        "mode"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "book reading tracker",
+    "requirements": {
+      "category": {
+        "allow": [
+          "Book & Reading Tracker"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Swiss Modernism 2.0",
+      "category": "Book & Reading Tracker",
+      "pattern": "Hero + Testimonials + CTA"
+    },
+    "gate": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "automatic_approval": false
+    }
+  }
+]

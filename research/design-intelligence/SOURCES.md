@@ -22,3 +22,6 @@ See [cycle02/SOURCE_AUDIT.md](cycle02/SOURCE_AUDIT.md) for exact pinned source p
 
 ## Cycle 003
 See cycle03/SOURCE_AUDIT.md.
+
+## Cycle 004
+See cycle04/SOURCE_AUDIT.md.

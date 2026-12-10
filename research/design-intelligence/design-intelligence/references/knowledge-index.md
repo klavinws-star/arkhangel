@@ -11,3 +11,5 @@
 Original UUPM engine now tested using existing Python 3.13.17; prior runtime blocker resolved. 33 selected upstream tests, 11 search and 5 design-system probes, 8 local gate tests. See retrieval.md and ../../cycle02/SOURCE_AUDIT.md. Russian-only and ambiguous-category retrieval limitations observed. Radix, React Aria, Carbon and GOV.UK selected component behaviors studied and applied conceptually in Atelier: native dialog, focus, validation, semantic states; see component-contracts.md. Two actual design directions implemented and tested; see ../../cycle02/LESSONS.md. Catalog row count remains 692; competence is not measured by row count.
 
 Cycle 003: see ../../cycle03/SOURCE_AUDIT.md and LESSONS.md; workspace-contracts.md.
+
+Cycle 004: see ../../cycle04/SOURCE_AUDIT.md, LESSONS.md, HANDOFF.md and art-direction.md.

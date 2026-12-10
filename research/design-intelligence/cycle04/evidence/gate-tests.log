@@ -1,0 +1,15 @@
+﻿test_case (__main__.GateTests.test_case) ... ok
+test_category (__main__.GateTests.test_category) ... ok
+test_conflict (__main__.GateTests.test_conflict) ... ok
+test_denial (__main__.GateTests.test_denial) ... ok
+test_malformed (__main__.GateTests.test_malformed) ... ok
+test_missing (__main__.GateTests.test_missing) ... ok
+test_multiple (__main__.GateTests.test_multiple) ... ok
+test_no_auto (__main__.GateTests.test_no_auto) ... ok
+test_style (__main__.GateTests.test_style) ... ok
+test_unknown (__main__.GateTests.test_unknown) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+System.Management.Automation.RemoteException
+OK

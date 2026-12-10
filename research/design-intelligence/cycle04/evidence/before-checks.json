@@ -1,0 +1,154 @@
+{
+  "tag": "before",
+  "checks": [
+    {
+      "name": "hall 1280 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "hall 1280 art visible",
+      "pass": true
+    },
+    {
+      "name": "hall 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "hall 768 art visible",
+      "pass": true
+    },
+    {
+      "name": "hall 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "hall 390 art visible",
+      "pass": true
+    },
+    {
+      "name": "hall 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "hall 320 art visible",
+      "pass": true
+    },
+    {
+      "name": "atlas 1280 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "atlas 1280 art visible",
+      "pass": true
+    },
+    {
+      "name": "atlas 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "atlas 768 art visible",
+      "pass": true
+    },
+    {
+      "name": "atlas 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "atlas 390 art visible",
+      "pass": true
+    },
+    {
+      "name": "atlas 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "atlas 320 art visible",
+      "pass": true
+    },
+    {
+      "name": "first work and prev disabled",
+      "pass": true
+    },
+    {
+      "name": "add first",
+      "pass": true
+    },
+    {
+      "name": "next work",
+      "pass": true
+    },
+    {
+      "name": "last work and next disabled",
+      "pass": true
+    },
+    {
+      "name": "three works saved",
+      "pass": true
+    },
+    {
+      "name": "route order",
+      "pass": true
+    },
+    {
+      "name": "route move focus",
+      "pass": true
+    },
+    {
+      "name": "three plates visible",
+      "pass": true
+    },
+    {
+      "name": "shared selection",
+      "pass": true
+    },
+    {
+      "name": "remove via atlas",
+      "pass": true
+    },
+    {
+      "name": "atlas nav focus",
+      "pass": true
+    },
+    {
+      "name": "disclosure collapse",
+      "pass": true
+    },
+    {
+      "name": "keyboard disclosure open",
+      "pass": true
+    },
+    {
+      "name": "keyboard resize",
+      "pass": true
+    },
+    {
+      "name": "route persisted",
+      "pass": true
+    },
+    {
+      "name": "actual download",
+      "pass": true
+    },
+    {
+      "name": "download contents",
+      "pass": true
+    },
+    {
+      "name": "stale write blocked",
+      "pass": true
+    },
+    {
+      "name": "malformed storage preserved",
+      "pass": true
+    },
+    {
+      "name": "no JS errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "unknown route denied",
+      "pass": true
+    }
+  ]
+}

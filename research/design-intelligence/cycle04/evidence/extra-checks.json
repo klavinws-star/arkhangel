@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "name": "work title now in viewport",
+      "pass": true
+    },
+    {
+      "name": "save now in viewport",
+      "pass": true
+    },
+    {
+      "name": "role contrast #f3eadb / #181e20",
+      "pass": true,
+      "details": 14.13
+    },
+    {
+      "name": "role contrast #b9c4c0 / #181e20",
+      "pass": true,
+      "details": 9.41
+    },
+    {
+      "name": "role contrast #182323 / #e8c89c",
+      "pass": true,
+      "details": 10.11
+    },
+    {
+      "name": "role contrast #253735 / #f4efe4",
+      "pass": true,
+      "details": 10.92
+    },
+    {
+      "name": "role contrast #53675f / #f4efe4",
+      "pass": true,
+      "details": 5.27
+    },
+    {
+      "name": "role contrast #ffffff / #285a51",
+      "pass": true,
+      "details": 7.86
+    },
+    {
+      "name": "last next restores enabled focus",
+      "pass": true
+    },
+    {
+      "name": "remove last focuses active nav",
+      "pass": true
+    },
+    {
+      "name": "atlas word gap present",
+      "pass": true
+    },
+    {
+      "name": "mobile atlas fit",
+      "pass": true
+    },
+    {
+      "name": "gallery mobile atlas screenshots",
+      "pass": true
+    },
+    {
+      "name": "gallery reorder",
+      "pass": true
+    },
+    {
+      "name": "gallery desktop screenshot",
+      "pass": true
+    }
+  ]
+}

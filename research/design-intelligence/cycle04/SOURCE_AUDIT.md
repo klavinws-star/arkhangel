@@ -1,0 +1,20 @@
+# Cycle 004 — source audit
+## Art direction and editorial systems
+- Pentagram / MoMA: https://www.pentagram.com/work/moma/story — one dominant artwork per application, identity as framing system, crop and juxtaposition, consistent type. Transfer: hall has one focal work and muted surrounding controls. No MoMA assets or composition reproduced.
+- Pentagram / MIT Museum: https://www.pentagram.com/work/mit-museum — mark can frame imagery and words; consistency from publication to physical wayfinding. Transfer: use a repeated folio, restrained palette and recurring outline, not another ornamental logo.
+- Pentagram / New York at Its Core: https://www.pentagram.com/work/new-york-at-its-core/story — typography and color differentiate galleries within a single system. Transfer: three works with different marks and common palette/geometry, shared labels.
+- Instrument / Eames Institute: https://www.instrument.com/work/eames-institute — existing identity adapted to a digital collection, constraints discovered early, iteration shared with partners. Transfer: hold content constant and compare two delivery structures; retain evidence.
+- Instrument / Google Design: https://www.instrument.com/work/google-design — editorial experience organized around a stream of material. Considered but not used as a model for endless feeds.
+- IDEO: https://www.ideo.com/methodology/design-thinking — iterative prototyping around a user problem. No claim of interviews or field observation in this lab.
+These are selected case descriptions, not complete visual case-study audits or independent designer interviews. No third-party artwork imported. The underlying design choices remain our hypotheses.
+## Component candidates
+- W3C APG tree https://www.w3.org/WAI/ARIA/apg/patterns/treeview/ and navigation example https://www.w3.org/WAI/ARIA/apg/patterns/treeview/examples/treeview-navigation/ — use disclosure for simple nested navigation, reserve tree role for full keyboard contract (arrow navigation, open/close, focus vs selection). Implemented native details rather than custom tree.
+- React Aria Tree drag and drop release https://react-spectrum.adobe.com/v3/releases/2025-06-05.html — candidate for complex accessible collections; no installation or runtime verification.
+- Atlassian pragmatic drag and drop https://atlassian.design/components/pragmatic-drag-and-drop/accessibility-guidelines — provide a non-drag operation with equivalent outcome and feedback. Implemented direct up/down commands and a live announcement, not drag.
+- Radix menu (cycle003 pinned source): roving focus, disabled controls and Escape. Retain direct actions for short lists rather than building a faux context menu.
+- W3C APG window splitter https://www.w3.org/WAI/ARIA/apg/patterns/windowsplitter/ — review caveat on pattern page; interactive separator needs value and keyboard operation. Implemented a native range control, not a split-pane drag widget.
+- react-resizable-panels https://github.com/bvaughn/react-resizable-panels/blob/main/README.md — accessible separators, size constraints and state/panel caveats; candidate for React projects, not imported.
+- ProseMirror https://prosemirror.net/docs/guide/ — schema and transaction-based editor state/history; candidate for document editing. No rich-text editing implemented.
+Library recommendations are documentation-based, not comparative runtime benchmarks. Versions and redistribution licenses must be reviewed before adoption. No dependency added.
+## ARKHANGEL cooperation
+Read-only local ResearchLab CURRENT_STATE.md, SKILL_SPECIFICATION.md and paint-skill/v12/ART_PRACTICE_PROFILE.md; AppBuilderLab CURRENT_STATE.md. Paint cycle12 has original portrait and pixel/export evidence but transfer remains untested. Reuse construction/tonal masses and review-before-detail as artistic principles only; no Paint API execution or change. App Builder cycle04 describes native WPF and persistence checks; do not infer integration. Proposed contract in HANDOFF.md, compatible with host authorization and evidence separation.

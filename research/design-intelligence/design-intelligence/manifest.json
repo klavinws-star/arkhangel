@@ -1,6 +1,6 @@
 {
     "name":  "design-intelligence",
-    "version":  "0.3.0",
+    "version":  "0.4.0",
     "status":  "research-candidate",
     "entry":  "SKILL.md",
     "scope":  "advisory design competence",
@@ -11,14 +11,16 @@
                        "references/knowledge-index.md",
                        "references/retrieval.md",
                        "references/component-contracts.md",
-                       "references/workspace-contracts.md"
+                       "references/workspace-contracts.md",
+                       "references/art-direction.md"
                    ],
     "evidence":  [
                      "../RESEARCH_LOG.md",
                      "../demo/evidence",
                      "../cycle02/evidence",
                      "../cycle02/SOURCE_AUDIT.md",
-                     "../cycle03/evidence"
+                     "../cycle03/evidence",
+                     "../cycle04/evidence"
                  ],
     "hostIntegration":  "proposed; live loader and review unverified"
 }
