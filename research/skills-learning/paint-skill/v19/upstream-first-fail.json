@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "sourceCommit": "1146656d0ac54951ddf89486c264582c037f11e4",
+  "memory": [
+    6055
+  ],
+  "steps": [],
+  "sourceBlobs": {
+    "sketch_rnn.js": "5136480e9628dd073a17b26019fc9f0854092974",
+    "numjs.js": "8d43bc8a0e4849b8febc2e2195f561465a4b9ec7"
+  },
+  "weightSHA256": "542a2a9a016ace6ed84ef6e4596ac1765a50b4458ddf0cbd3afd90762ed1209c",
+  "error": "Code generation from strings disallowed for this context",
+  "stack": "evalmachine.<anonymous>:3566\n  var wrapper = new Function(\"P\", [\n                ^\n"
+}

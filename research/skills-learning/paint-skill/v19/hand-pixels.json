@@ -1,0 +1,14 @@
+[
+    {
+        "A":  "hand-transfer-export.png",
+        "B":  "hand-intrinsic.png",
+        "Pixels":  190400,
+        "Different":  0
+    },
+    {
+        "A":  "hand-before.png",
+        "B":  "hand-after.png",
+        "Pixels":  190400,
+        "Different":  1108
+    }
+]

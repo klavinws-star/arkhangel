@@ -1,0 +1,18 @@
+'use strict';
+const fs=require('fs'),os=require('os'),A=require('node:assert/strict'),crypto=require('crypto'),path=require('path'),vm=require('node:vm');
+const mem=()=>Math.round(os.freemem()/1048576),dir=path.resolve(__dirname,'../../external-art-research'),source=path.join(dir,'magenta-upstream-1146656');
+let report={status:'FAIL',sourceCommit:'1146656d0ac54951ddf89486c264582c037f11e4',memory:[mem()],steps:[]};
+try{
+A(mem()>=1250,'RAM start');
+const pinned={'sketch_rnn.js':'5136480e9628dd073a17b26019fc9f0854092974','numjs.js':'8d43bc8a0e4849b8febc2e2195f561465a4b9ec7'};
+const code={};for(const [f,h] of Object.entries(pinned)){let b=fs.readFileSync(path.join(source,f));A.equal(crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex'),h);code[f]=b.toString('utf8')}
+report.sourceBlobs=pinned;
+const raw=fs.readFileSync(path.join(dir,'sketch-rnn-hand.gen.json'));report.weightSHA256=crypto.createHash('sha256').update(raw).digest('hex');A.equal(report.weightSHA256,'542a2a9a016ace6ed84ef6e4596ac1765a50b4458ddf0cbd3afd90762ed1209c');
+const [info,dims,encoded]=JSON.parse(raw);A.deepEqual(dims,[[512,123],[123],[5,2048],[512,2048],[2048]]);
+const w=encoded.map((x,i)=>{const b=Buffer.from(x,'base64'),n=dims[i].reduce((a,b)=>a*b,1);A.equal(b.length,n*2);return Float32Array.from({length:n},(_,j)=>b.readInt16LE(2*j)*10/32767)});
+const ctx=vm.createContext({modelJSON:raw.toString('utf8')},{codeGeneration:{strings:true,wasm:false}});const run=(s,ms=20000)=>vm.runInContext(s,ctx,{timeout:ms});
+run(`var window=globalThis,self=globalThis;var console={log:function(){},warn:function(){},error:function(){}};function atob(s){var chars='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/',buf=0,bits=0,out=[];for(var i=0;i<s.length;i++){if(s[i]==='=')break;var j=chars.indexOf(s[i]);if(j<0)continue;buf=(buf<<6)|j;bits+=6;if(bits>=8){bits-=8;out.push(String.fromCharCode((buf>>bits)&255))}}return out.join('')}`);
+run(code['numjs.js']);A(run('typeof nj !== "undefined"'));
+run(code['sketch_rnn.js']);run('var model=new SketchRNN(JSON.parse(modelJSON));modelJSON=null;var st=model.zero_state();model.set_scale_factor(1);');
+let samples=[];for(const seed of [1901,1902,1903]){A(mem()>=1250);let rows=JSON.parse(run('Math.random=(function(){var state='+seed+';return function(){state=(Math.imul(state,1664525)+1013904223)>>>0;return (state+0.5)/4294967296}})();JSON.stringify(model.generate(0.35))',30000));let x=0,y=0,down=false,paths=[],active=null;for(const [dx,dy,p0,p1,p2] of rows){if(p2)break;let xx=x+dx,yy=y+dy;if(down){if(!active){active=[[x,y]];paths.push(active)}active.push([xx,yy])}else active=null;x=xx;y=yy;down=!!p0}let all=paths.flat();A(all.length>5&&all.every(p=>p.every(Number.isFinite)));let xs=all.map(p=>p[0]),ys=all.map(p=>p[1]);samples.push({seed,temperature:0.35,steps:rows.length,ended:!!rows.at(-1)[4],paths,bounds:[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]})}fs.writeFileSync('upstream-trajectories.json',JSON.stringify(samples,null,2));report.samples=samples.map(({paths,...s})=>({...s,strokes:paths.length,points:paths.flat().length}));report.status='PASS';report.memory.push(mem());report.limitations='Actual upstream generation, local weights only; seeded RNG, not compared to v17 sampler.';
+}catch(e){report.error=e.message;process.exitCode=1}finally{fs.writeFileSync('upstream-sample-results.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report))}

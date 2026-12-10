@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "groups": 115,
+  "corrections": 27,
+  "memory": [
+    4693,
+    4708,
+    4521
+  ],
+  "spray": [
+    {
+      "status": "applied",
+      "centres": 128,
+      "radius": 10,
+      "changed": 1588,
+      "outside": 0
+    },
+    {
+      "status": "applied",
+      "centres": 97,
+      "radius": 10,
+      "changed": 1232,
+      "outside": 0
+    },
+    {
+      "status": "applied",
+      "centres": 114,
+      "radius": 10,
+      "changed": 1387,
+      "outside": 0
+    }
+  ],
+  "needleStrokes": 19,
+  "baseMs": 151200,
+  "waitMs": 42590,
+  "review": "Viewed complete baseline. Robot shell reads as opaque but crown reflection looks like a stripe, ear joints and base remain flat; connect shoulder highlights, reduce contrast at selected side transitions and add restrained visor rim. Spruce study reads as bare twig with sparse needles rather than a real evergreen: build overlapping irregular dense brush clusters along each twig, with varied angle, retain gaps and selected snow caps. Add restrained green highlights under snow, not repeated light bars. These corrections preserve the composition and are drawn directly in the editor.",
+  "saved": {
+    "filename": "robot-and-spruce-export.png",
+    "bytes": 9402,
+    "sha256": "4ae3169920bb654c9b805a23274899833e681afe2c74764036164d6fd0cad791",
+    "width": 600,
+    "height": 340,
+    "exactCanvasEncoding": false
+  },
+  "ms": 245567
+}

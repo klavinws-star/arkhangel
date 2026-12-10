@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "sourceCommit": "1146656d0ac54951ddf89486c264582c037f11e4",
+  "memory": [
+    4787,
+    4424
+  ],
+  "steps": [],
+  "sourceBlobs": {
+    "sketch_rnn.js": "5136480e9628dd073a17b26019fc9f0854092974",
+    "numjs.js": "8d43bc8a0e4849b8febc2e2195f561465a4b9ec7"
+  },
+  "weightSHA256": "542a2a9a016ace6ed84ef6e4596ac1765a50b4458ddf0cbd3afd90762ed1209c",
+  "samples": [
+    {
+      "seed": 1901,
+      "temperature": 0.35,
+      "steps": 70,
+      "ended": true,
+      "bounds": [
+        -2.9713897812799086,
+        -14.687885789150192,
+        11.609231123725527,
+        0.6670542549182891
+      ],
+      "strokes": 1,
+      "points": 69
+    },
+    {
+      "seed": 1902,
+      "temperature": 0.35,
+      "steps": 82,
+      "ended": true,
+      "bounds": [
+        -2.64823109133923,
+        -19.709801951414153,
+        19.157469862495276,
+        2.517994946285029
+      ],
+      "strokes": 1,
+      "points": 81
+    },
+    {
+      "seed": 1903,
+      "temperature": 0.35,
+      "steps": 85,
+      "ended": true,
+      "bounds": [
+        -4.221040968634255,
+        -16.295050730538815,
+        13.499179118660523,
+        0.5905975415859249
+      ],
+      "strokes": 1,
+      "points": 84
+    }
+  ],
+  "limitations": "Actual upstream generation, local weights only; seeded RNG, not compared to v17 sampler."
+}

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "groups": 20,
+  "corrections": 9,
+  "memory": [
+    5713,
+    6797
+  ],
+  "source": {
+    "seed": 1903,
+    "temperature": 0.35,
+    "originalPoints": 84,
+    "retainedPoints": 34,
+    "replacedIndices": [
+      22,
+      71
+    ],
+    "mergedPoints": 55,
+    "controlPoints": [
+      [
+        -0.5,
+        -18.5
+      ],
+      [
+        13.2,
+        -19.2
+      ]
+    ],
+    "scale": [
+      7,
+      5.8
+    ],
+    "rotationDegrees": -12
+  },
+  "baseMs": 8867,
+  "waitMs": 28273,
+  "review": "Viewed complete baseline. Three upstream trajectories are recognizable hand outlines, with the second unusually spread. The third-derived mitten is compact and tilted, with more plausible wrist width than the long v18 silhouette; thumb still generic, fabric is flat and highlights too sparse. Preserve outline and add muted turning-plane marks, thumb crease and cuff ribs. This is manually constrained trajectory adaptation, not model-generated fabric or realistic anatomy.",
+  "saved": {
+    "filename": "hand-transfer-export.png",
+    "bytes": 3719,
+    "sha256": "2885e37df1e64529852648143a7dda6067c701b1cbe41e2fdf13b6c5730fb70a",
+    "width": 680,
+    "height": 280,
+    "exactCanvasEncoding": false
+  },
+  "ms": 43345
+}

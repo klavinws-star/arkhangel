@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "groups": 60,
+  "corrections": 11,
+  "memory": [
+    6489,
+    5930,
+    6089
+  ],
+  "spray": [
+    {
+      "status": "applied",
+      "centres": 99,
+      "radius": 10,
+      "changed": 1163,
+      "outside": 0
+    },
+    {
+      "status": "rejected",
+      "centres": 93,
+      "radius": 10
+    },
+    {
+      "status": "rejected",
+      "centres": 79,
+      "radius": 10
+    },
+    {
+      "status": "applied",
+      "centres": 80,
+      "radius": 10,
+      "changed": 905,
+      "outside": 0
+    },
+    {
+      "status": "applied",
+      "centres": 62,
+      "radius": 10,
+      "changed": 806,
+      "outside": 0
+    },
+    {
+      "status": "applied",
+      "centres": 92,
+      "radius": 7,
+      "changed": 689,
+      "outside": 0
+    },
+    {
+      "status": "applied",
+      "centres": 77,
+      "radius": 7,
+      "changed": 582,
+      "outside": 0
+    },
+    {
+      "status": "applied",
+      "centres": 69,
+      "radius": 7,
+      "changed": 518,
+      "outside": 0
+    },
+    {
+      "status": "applied",
+      "centres": 74,
+      "radius": 7,
+      "changed": 574,
+      "outside": 0
+    }
+  ],
+  "brushDabs": 28,
+  "rejectedDabs": 2,
+  "baseMs": 68175,
+  "waitMs": 30117,
+  "review": "Viewed the complete baseline. Left is clean but abrupt. Middle has parallel raised stripe-like highlights, especially on the steep left slope, which read as ridges rather than soft snow. Break long stripes with short intermediate-value brush marks without changing the common silhouette. Right has subtle stipple but rejected passes left visible boundaries; retry using the smaller guarded spray and slower dwell, preserving the top highlight. Leave left control unchanged. This is an author's visual correction, not blind judging.",
+  "saved": {
+    "filename": "snow-methods-export.png",
+    "bytes": 4668,
+    "sha256": "a5bf6ba69a9c95558ab1e5338b03bf2483c84841df845a556e4cafe2c2d455e9",
+    "width": 630,
+    "height": 250,
+    "exactCanvasEncoding": false
+  },
+  "ms": 146446
+}

@@ -1,0 +1,35 @@
+[
+    {
+        "A":  "snow-methods-export.png",
+        "B":  "intrinsic.png",
+        "Pixels":  157500,
+        "Different":  0,
+        "Panels":  [
+                       0,
+                       0,
+                       0
+                   ]
+    },
+    {
+        "A":  "before.png",
+        "B":  "after.png",
+        "Pixels":  157500,
+        "Different":  3569,
+        "Panels":  [
+                       71,
+                       1115,
+                       2383
+                   ]
+    },
+    {
+        "A":  "common-stage.png",
+        "B":  "after.png",
+        "Pixels":  157500,
+        "Different":  9102,
+        "Panels":  [
+                       142,
+                       4849,
+                       4111
+                   ]
+    }
+]

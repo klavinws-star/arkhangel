@@ -1,0 +1,14 @@
+[
+    {
+        "A":  "robot-and-spruce-export.png",
+        "B":  "materials-intrinsic.png",
+        "Pixels":  204000,
+        "Different":  0
+    },
+    {
+        "A":  "before-materials.png",
+        "B":  "after-materials.png",
+        "Pixels":  204000,
+        "Different":  8205
+    }
+]

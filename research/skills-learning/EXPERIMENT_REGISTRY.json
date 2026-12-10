@@ -1,5 +1,5 @@
 {
-    "cycle":  18,
+    "cycle":  19,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -512,6 +512,46 @@
                             "pixels":  168000,
                             "different":  0,
                             "artifact":  "paint-skill/v18/mitten-export.png"
+                        },
+                        {
+                            "id":  "E59",
+                            "status":  "pass-editor-comparison-art-limited",
+                            "groups":  60,
+                            "corrections":  11,
+                            "pixels":  157500,
+                            "different":  0,
+                            "artifact":  "paint-skill/v19/snow-methods-export.png"
+                        },
+                        {
+                            "id":  "E60",
+                            "status":  "pass-original-runtime-fixed-input-comparison",
+                            "steps":  12,
+                            "maxPDF":  4.9697552784166987E-07,
+                            "artifact":  "paint-skill/v19/upstream-results.json"
+                        },
+                        {
+                            "id":  "E61",
+                            "status":  "pass-original-runtime-generation",
+                            "samples":  3,
+                            "artifact":  "paint-skill/v19/upstream-sample-results.json"
+                        },
+                        {
+                            "id":  "E62",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  115,
+                            "corrections":  27,
+                            "pixels":  204000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v19/robot-and-spruce-export.png"
+                        },
+                        {
+                            "id":  "E63",
+                            "status":  "pass-editor-trajectory-adaptation-art-limited",
+                            "groups":  20,
+                            "corrections":  9,
+                            "pixels":  190400,
+                            "different":  0,
+                            "artifact":  "paint-skill/v19/hand-transfer-export.png"
                         }
                     ],
     "release":  "experimental",
