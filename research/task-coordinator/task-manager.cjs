@@ -14,19 +14,19 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[]}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
- if(clientEnabled!==false&&(clientEnabled!==true||!inventory?.rootPin||!inventory?.guard))throw Error('explicit guarded client grant required');
+ if(typeof clientEnabled!=='boolean'||typeof clientProvisioning!=='boolean'||((clientEnabled||clientProvisioning)&&(!inventory?.rootPin||!inventory?.guard)))throw Error('explicit guarded client grant required');
  const CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:inventory.rootPin?'Pinned file inventory':'File inventory (legacy QA)',workspace:inventory.rootPin?'pinned-read-only':'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
  const resourcesFor=kind=>Object.hasOwn(CATALOG,kind)?(CATALOG[kind].resources||[CATALOG[kind].resource]):null;
  const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));
  const js=fs.readFileSync(path.join(__dirname,'task-manager-ui.js'));
  const release=require('./owner-lease.cjs').acquireOwner(db);
- let c,learning;
- try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c)}catch(e){c?.close();release();throw e}
+ let c,learning,professional;
+ try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig)}catch(e){learning?.close();c?.close();release();throw e}
  const admission=new Admission({sample:resourceSample});
  const activeKinds=()=>[...active.keys()].map(id=>c.get(id).kind);
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
@@ -56,7 +56,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
   else return false;
   return true;
  }
- const client=require('./client-lease.cjs').createClientLease({enabled:clientEnabled,submit:enqueue,cancel:cancelOwned,view:all=>all?list():({enabled,stopping,pausedByOwner,admission:admission.refresh()})});
+ const client=require('./client-lease.cjs').createClientLease({enabled:clientEnabled,provisioning:clientProvisioning,binding:inventory?.rootPin?Object.freeze({root:inventory.root,rootPin:inventory.rootPin,grantHash:configHash(inventory)}):null,submit:enqueue,cancel:cancelOwned,view:all=>all?list():({enabled,stopping,pausedByOwner,admission:admission.refresh()})});
  const reply=(res,code,data,type='application/json; charset=utf-8')=>{res.writeHead(code,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",'Referrer-Policy':'no-referrer'});res.end(type.startsWith('application/json')?JSON.stringify(data):data)};
  const auth=req=>{const h=Buffer.from(req.headers.authorization||'');const expected=Buffer.from('Bearer '+session);return h.length===expected.length&&timingSafeEqual(h,expected)};
  const read=async req=>{let b='';for await(const chunk of req){b+=chunk;if(Buffer.byteLength(b)>2048)throw Error('body too large')}return JSON.parse(b||'{}')};
@@ -75,11 +75,14 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    }
    if(!auth(req))return reply(res,401,{error:'owner session required'});
    if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/professional')return reply(res,200,{candidates:professional.view()});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
    const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
    if(req.url==='/api/learning/review'&&Object.keys(b).length===2&&typeof b.taskId==='string'&&['approved','rejected'].includes(b.decision))return reply(res,200,learning.review(b.taskId,b.decision));
    if(req.url==='/api/learning/activate'&&Object.keys(b).length===1&&Number.isSafeInteger(b.expectedGeneration))return reply(res,200,learning.activate(b.expectedGeneration));
+   if(req.url==='/api/professional/read'&&Object.keys(b).sort().join()==='hash,member'&&typeof b.hash==='string'&&typeof b.member==='string')return reply(res,200,professional.read(b.hash,b.member));
+   if(req.url==='/api/client/issue'&&Object.keys(b).length===0){const r=client.issue();return reply(res,r.code,r.data)}
    if(req.url==='/api/client/revoke'&&Object.keys(b).length===0)return reply(res,202,client.revoke());
    if(req.url==='/api/stop'&&Object.keys(b).length===0){
     enabled=false;pausedByOwner=true;stopping=active.size>0;

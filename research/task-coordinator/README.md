@@ -35,3 +35,6 @@ See REPORT_RECOVERY_QA.md, OWNER_SHELL_QA.md, QA_REPORT.md and NEXT_STAGE_009.md
 
 ## Checkpoint 010 — shared Desktop task link candidate
 See DESKTOP_LINK_QA.md and NEXT_STAGE_011.md. Actual native Desktop opt-in tool catalog uses the same owner Task Manager with a distinct revocable client grant. No duplicate permanent service or production deployment.
+
+## Checkpoint 011 — owner-managed link and professional candidates
+See OWNER_LINK_QA.md, PROFESSIONAL_CATALOG_QA.md and NEXT_STAGE_012.md. Existing C# owner lifecycle can issue and revoke a restricted local Go client grant, execute real inventory and stop an active native fixture. Two pinned professional App Builder versions visible in existing owner registry, instruction-only and inactive. No live plugin registration or release.

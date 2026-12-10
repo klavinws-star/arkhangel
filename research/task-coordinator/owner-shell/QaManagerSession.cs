@@ -10,10 +10,10 @@ using System.Web.Script.Serialization;
 
 namespace Arkhangel.QA {
  // Local owner-shell candidate. Owns only the process it explicitly starts.
- internal sealed class QaManagerSession : IDisposable {
+ internal sealed partial class QaManagerSession : IDisposable {
   readonly object gate=new object();
   readonly List<FileStream> held=new List<FileStream>();
-  Process child; string url,code; bool ready,started;
+  Process child; string url,code,ownerConfigPath; bool ready,started;
   static string Absolute(string s){
    if(String.IsNullOrEmpty(s)||!Path.IsPathRooted(s)||s.IndexOf('"')>=0||Path.GetFullPath(s)!=s)throw new IOException("Exact absolute path required");
    return s;
@@ -31,11 +31,14 @@ namespace Arkhangel.QA {
   internal string Url {get{lock(gate)return ready?url:null;}}
   internal string Code {get{lock(gate)return ready?code:null;}}
   internal void Start(string config){
-   if(Running)throw new IOException("Manager already owned");
+   if(Running)throw new IOException("Manager already owned");ResetClient();
    if(child!=null){child.Dispose();child=null;}started=false;Release();
    lock(gate){url=code=null;ready=false;}
    var c=new JavaScriptSerializer().Deserialize<Dictionary<string,string>>(File.ReadAllText(Absolute(config)));
-   if(c==null||c.Count!=5)throw new IOException("Invalid owner configuration");
+      if(c==null||!(c.Count==5||c.Count==8))throw new IOException("Invalid owner configuration");
+   foreach(string k in new[]{"node","nodeSha256","launcher","launcherSha256","managerConfig"})if(!c.ContainsKey(k))throw new IOException("Missing configuration");
+   if(c.Count==8)foreach(string k in new[]{"desktop","desktopSha256","desktopHome"})if(!c.ContainsKey(k))throw new IOException("Missing local link configuration");
+   ownerConfig=c;ownerConfigPath=config;
    string node=Absolute(c["node"]),launcher=Absolute(c["launcher"]),manager=Absolute(c["managerConfig"]);
    if(!Regex.IsMatch(c["nodeSha256"],"^[a-f0-9]{64}$")||!Regex.IsMatch(c["launcherSha256"],"^[a-f0-9]{64}$"))throw new IOException("Reviewed pins required");
    try{
@@ -74,6 +77,7 @@ namespace Arkhangel.QA {
    }
   }
   internal bool Stop(bool eof=false){
+   try{RevokeClient();}catch{} // Manager shutdown remains the authoritative fallback.
    if(child==null||!started){if(child!=null)child.Dispose();child=null;started=false;Release();return true;}
    if(Running){
     try{if(eof)child.StandardInput.Close();else{child.StandardInput.WriteLine("quit");child.StandardInput.Flush();}}catch(IOException){}catch(InvalidOperationException){}
@@ -81,8 +85,8 @@ namespace Arkhangel.QA {
    }
    child.WaitForExit();bool ok=child.ExitCode==0;child.Dispose();child=null;started=false;Release();
    lock(gate){url=code=null;ready=false;}
-   return ok;
+   try{RevokeClient();}catch{return false;}return ok;
   }
-  public void Dispose(){if(Running)throw new IOException("Owned manager still running; stop explicitly");if(child!=null)child.Dispose();Release();}
+  public void Dispose(){if(ClientRunning)throw new IOException("Owned client still running");if(Running)throw new IOException("Owned manager still running; stop explicitly");ResetClient();if(child!=null)child.Dispose();Release();}
  }
 }

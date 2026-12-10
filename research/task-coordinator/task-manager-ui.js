@@ -24,10 +24,27 @@ function renderLearning(data,tasks){
  if(x.evidence)root.append(node('p','Evidence SHA-256: '+x.evidence));
  for(const v of data.history)root.append(node('p','Generation '+v.generation+' · '+v.reason));
 }
+let profileStamp='';
+async function renderProfessional(){
+ const data=await api('/api/professional'),stamp=JSON.stringify(data);
+ if(stamp===profileStamp)return;profileStamp=stamp;
+ const root=$('professional');root.replaceChildren();
+ if(!data.candidates.length)return;
+ root.append(node('h3','Professional profiles / read-only candidates'));
+ for(const p of data.candidates){
+  const item=node('article','');item.className='task';
+  item.append(node('strong',p.id+' '+p.version),node('p',p.scope),node('small','Source '+p.sourceCommit+' | SHA-256 '+p.hash),node('p','Execution permissions: none | Review: '+(p.review||'pending')));
+  for(const name of p.members.filter(n=>n==='SKILL.md'||n.startsWith('references/'))){
+   const b=node('button',name);b.dataset.profile=p.version;b.dataset.member=name;
+   b.onclick=async()=>{try{const x=await api('/api/professional/read',{hash:p.hash,member:name});$('professional-text').textContent=x.id+' '+x.version+' / '+x.member+'\n\n'+x.text;$('professional-text').hidden=false}catch(e){msg(e.message)}};
+   item.append(b);
+  }root.append(item)
+ }
+}
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);await renderProfessional();document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
   const client=health.client;

@@ -19,3 +19,5 @@ Checkpoint 007 supersedes earlier next-stage instructions. Start with NEXT_STAGE
 Checkpoint 008 supersedes earlier next-stage instructions. Start with NEXT_STAGE_009.md, REPORT_RECOVERY_QA.md and OWNER_SHELL_QA.md.
 
 Checkpoint 010: start with DESKTOP_LINK_QA.md and NEXT_STAGE_011.md; shared Desktop candidate qualified locally, owner grant lifecycle and actual plugin registration remain next priorities.
+
+Checkpoint 011: read OWNER_LINK_QA.md, PROFESSIONAL_CATALOG_QA.md, NEXT_STAGE_012.md. Actual C# owner grant lifecycle and professional candidate catalog qualified; actual PanelWindow/Agent/Relay/plugin integration and professional execution remain next priorities.

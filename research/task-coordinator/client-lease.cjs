@@ -1,15 +1,20 @@
 'use strict';
-// A single optional, manager-lifetime capability. No durable second task ledger.
+// A single optional manager-lifetime capability. No durable second task ledger.
 const {randomBytes,timingSafeEqual}=require('node:crypto');
-function createClientLease({enabled,submit,cancel,view}){
- const token=enabled?randomBytes(32).toString('hex'):null;
+function createClientLease({enabled,provisioning=false,binding,submit,cancel,view}){
+ let token=enabled?randomBytes(32).toString('hex'):null;
  const owned=new Set();let revoked=false;
  function authentic(header){
   if(!token||typeof header!=='string')return false;
   const a=Buffer.from(header),b=Buffer.from('Bearer '+token);
   return a.length===b.length&&timingSafeEqual(a,b);
  }
- function status(){return {configured:!!token,revoked,owned:owned.size};}
+ function status(){return {configured:!!token,canIssue:provisioning&&!token&&!revoked,revoked,owned:owned.size};}
+ function issue(){
+  if(!provisioning||token||revoked||!binding)return {code:409,data:{error:'grant issuance unavailable'}};
+  token=randomBytes(32).toString('hex');
+  return {code:201,data:{token,binding}};
+ }
  function revoke(){
   revoked=true;
   const requested=[];for(const id of owned)if(cancel(id))requested.push(id);
@@ -21,6 +26,7 @@ function createClientLease({enabled,submit,cancel,view}){
   const action=body.action,keys=Object.keys(body).sort().join();
   if(action==='cancel'?keys!=='action,id'||typeof body.id!=='string':keys!=='action')return {code:400,data:{error:'invalid arguments'}};
   switch(action){
+   case 'binding':return binding?{code:200,data:binding}:{code:403,data:{error:'binding unavailable'}};
    case 'status':return {code:200,data:{...view(false),client:status()}};
    case 'tasks':return {code:200,data:{tasks:view(true).filter(t=>owned.has(t.id)).map(t=>({id:t.id,kind:t.kind,state:t.state,waitReason:t.waitReason,needsReview:t.needsReview,receipt:t.receipt}))}};
    case 'inventory':{
@@ -32,6 +38,6 @@ function createClientLease({enabled,submit,cancel,view}){
    default:return {code:400,data:{error:'invalid action'}};
   }
  }
- return {token,authentic,status,revoke,call};
+ return {get token(){return token},authentic,status,issue,revoke,call};
 }
 module.exports={createClientLease};

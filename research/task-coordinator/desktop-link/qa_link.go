@@ -43,8 +43,9 @@ func isQATool(name string) bool {
 }
 func initQALink() error {
 	origin, token, root := os.Getenv("ARK_QA_LINK_ORIGIN"), os.Getenv("ARK_QA_LINK_TOKEN"), os.Getenv("ARK_QA_LINK_ROOT")
+ rootPin := os.Getenv("ARK_QA_LINK_ROOT_PIN")
 	// Never propagate the capability to descendants of Desktop.
-	for _, k := range []string{"ARK_QA_LINK_ORIGIN", "ARK_QA_LINK_TOKEN", "ARK_QA_LINK_ROOT"} {
+	for _, k := range []string{"ARK_QA_LINK_ORIGIN", "ARK_QA_LINK_TOKEN", "ARK_QA_LINK_ROOT", "ARK_QA_LINK_ROOT_PIN"} {
 		_ = os.Unsetenv(k)
 	}
 	u, e := url.Parse(origin)
@@ -55,7 +56,7 @@ func initQALink() error {
 	if e != nil || port < 1 || port > 65535 || origin != "http://127.0.0.1:"+strconv.Itoa(port) {
 		return fmt.Errorf("explicit loopback port required")
 	}
-	if !regexp.MustCompile(`^[a-f0-9]{64}$`).MatchString(token) || !filepath.IsAbs(root) || filepath.Clean(root) != root {
+	if !regexp.MustCompile(`^[a-f0-9]{64}$`).MatchString(token) || !regexp.MustCompile(`^[a-f0-9]{64}$`).MatchString(rootPin) || !filepath.IsAbs(root) || filepath.Clean(root) != root {
 		return fmt.Errorf("explicit local owner lease required")
 	}
 	cfg := loadSettings()
@@ -67,7 +68,18 @@ func initQALink() error {
 	}
 	tr := &http.Transport{Proxy: nil, DialContext: (&net.Dialer{Timeout: 2 * time.Second}).DialContext, DisableKeepAlives: true, MaxResponseHeaderBytes: 8192}
 	qaLink = &qaDesktopLink{origin: origin, endpoint: origin + "/api/client", token: token, root: root, http: &http.Client{Transport: tr, Timeout: 5 * time.Second, CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse }}}
-	tools = append(tools, qaTools...)
+	 binding, e := qaLink.call("binding", nil)
+ if e != nil || binding["root"] != root || binding["rootPin"] != rootPin {
+  qaLink = nil
+  return fmt.Errorf("manager workspace binding mismatch")
+ }
+ grantHash, ok := binding["grantHash"].(string)
+ if !ok || !regexp.MustCompile(`^[a-f0-9]{64}$`).MatchString(grantHash) {
+  qaLink = nil
+  return fmt.Errorf("manager grant binding missing")
+ }
+ // The scoped connection must not inherit normal Desktop shell/input tools.
+ tools = append([]Tool(nil), qaTools...)
 	return nil
 }
 func (l *qaDesktopLink) call(action string, a map[string]any) (map[string]any, error) {

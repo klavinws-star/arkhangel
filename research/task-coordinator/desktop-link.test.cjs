@@ -29,11 +29,16 @@ test('actual Desktop MCP and owner panel share a single manager and scoped lease
  t.after(async()=>{if(browser)await browser.close();if(child){child.stdin.end();await exit}if(m)await m.close();fs.rmSync(dir,{recursive:true,force:true})});
  const opts={db,helper:base.helper,approvedHash:base.approvedHash,inventoryConfig,resourceSample:()=>({freeMiB:4096,totalMiB:16384,cpuBusy:20})};
  m=await openManager(opts);A.equal(m.clientSession,null);await m.close();m=null;
- m=await openManager({...opts,clientEnabled:true});
- A(/^[a-f0-9]{64}$/.test(m.clientSession));A.notEqual(m.clientSession,m.session);
+ m=await openManager({...opts,clientProvisioning:true});
+ A.equal(m.clientSession,null);
  const owner=async(url,body)=>{const r=await fetch(m.url+url,{method:body===undefined?'GET':'POST',headers:{Authorization:'Bearer '+m.session,...(body===undefined?{}:{Origin:m.url,'Content-Type':'application/json'})},body:body===undefined?undefined:JSON.stringify(body)});A(r.ok);return r.json()};
  const status=()=>owner('/api/tasks');
- const requestClient=async(url,body,token=m.clientSession)=>fetch(m.url+url,{method:'POST',headers:{Authorization:'Bearer '+token,Origin:m.url,'Content-Type':'application/json'},body:JSON.stringify(body)});
+ const grant=await owner('/api/client/issue',{});
+ A(/^[a-f0-9]{64}$/.test(grant.token));A.notEqual(grant.token,m.session);
+ A.equal(grant.binding.root,root);A.equal(grant.binding.rootPin,rootPin);
+ const second=await fetch(m.url+'/api/client/issue',{method:'POST',headers:{Authorization:'Bearer '+m.session,Origin:m.url,'Content-Type':'application/json'},body:'{}'});
+ A.equal(second.status,409);
+ const requestClient=async(url,body,token=grant.token)=>fetch(m.url+url,{method:'POST',headers:{Authorization:'Bearer '+token,Origin:m.url,'Content-Type':'application/json'},body:JSON.stringify(body)});
  A.equal((await requestClient('/api/resume',{})).status,401);
  A.equal((await requestClient('/api/client',{action:'status'},m.session)).status,401);
  A.equal((await requestClient('/api/client',{action:'inventory',root:'any'})).status,400);
@@ -42,23 +47,30 @@ test('actual Desktop MCP and owner panel share a single manager and scoped lease
  A(path.isAbsolute(exe));A.equal(sha(fs.readFileSync(exe)),process.env.ARK_LINK_DESKTOP_SHA);
  const env={USERPROFILE:home};for(const k of ['SystemRoot','WINDIR','SystemDrive','TEMP','TMP'])if(process.env[k])env[k]=process.env[k];
  const deny=spawnSync(exe,['mcp-qa-link'],{env,input:'',encoding:'utf8',windowsHide:true,timeout:5000});A.equal(deny.status,2);
+ const nested=path.join(root,'nested');fs.mkdirSync(nested);
+ for(const wrong of [{ARK_QA_LINK_ROOT:nested},{ARK_QA_LINK_ROOT_PIN:'0'.repeat(64)}]){
+  const rejected=spawn(exe,['mcp-qa-link'],{env:{...env,ARK_QA_LINK_ORIGIN:m.url,ARK_QA_LINK_TOKEN:grant.token,ARK_QA_LINK_ROOT:root,ARK_QA_LINK_ROOT_PIN:rootPin,...wrong},stdio:['pipe','ignore','ignore'],windowsHide:true});
+  const ended=once(rejected,'exit');rejected.stdin.end();
+  let timer;const result=await Promise.race([ended,new Promise((_,fail)=>{timer=setTimeout(()=>{rejected.kill();fail(Error('denial timeout'))},8000)})]).finally(()=>clearTimeout(timer));
+  A.equal(result[0],2);
+ }
  const std=spawnSync(exe,['mcp'],{env,input:JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/list'})+'\n',encoding:'utf8',windowsHide:true,timeout:5000});
  A.equal(std.status,0);A.equal(JSON.parse(std.stdout).result.tools.length,16);
- child=spawn(exe,['mcp-qa-link'],{env:{...env,ARK_QA_LINK_ORIGIN:m.url,ARK_QA_LINK_TOKEN:m.clientSession,ARK_QA_LINK_ROOT:root},stdio:['pipe','pipe','pipe'],windowsHide:true});
+ child=spawn(exe,['mcp-qa-link'],{env:{...env,ARK_QA_LINK_ORIGIN:m.url,ARK_QA_LINK_TOKEN:grant.token,ARK_QA_LINK_ROOT:root,ARK_QA_LINK_ROOT_PIN:rootPin},stdio:['pipe','pipe','pipe'],windowsHide:true});
  exit=once(child,'exit');child.stderr.resume();child.stdin.on('error',()=>{});
  const lines=createInterface({input:child.stdout})[Symbol.asyncIterator]();let seq=0;
  async function rpc(method,params){
   const id=++seq;child.stdin.write(JSON.stringify({jsonrpc:'2.0',id,method,params})+'\n');let timer;
   const x=await Promise.race([lines.next(),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('Desktop MCP timeout')),8000)})]).finally(()=>clearTimeout(timer));
-  A(!x.done);A(!x.value.includes(m.session)&&!x.value.includes(m.clientSession));const r=JSON.parse(x.value);A.equal(r.id,id);return r;
+  A(!x.done);A(!x.value.includes(m.session)&&!x.value.includes(grant.token));const r=JSON.parse(x.value);A.equal(r.id,id);return r;
  }
  async function call(name,args={}){
   const r=await rpc('tools/call',{name,arguments:args});A(!r.error);A.equal(r.result.isError,false,JSON.stringify(r.result));return JSON.parse(r.result.content[0].text);
  }
  async function denied(name,args={}){const r=await rpc('tools/call',{name,arguments:args});A(r.error||r.result.isError)}
  await rpc('initialize',{protocolVersion:'2025-11-25'});
- const list=(await rpc('tools/list',{})).result.tools;A.equal(list.length,21);A(list.some(x=>x.name==='qa_inventory'));
- const desktop=await call('status');A.equal(desktop.version,'0.4.4-tasklink-qa.1');A.deepEqual(desktop.allowed_roots,[root]);
+ const list=(await rpc('tools/list',{})).result.tools;A.equal(list.length,5);A(list.some(x=>x.name==='qa_inventory'));
+ await denied('run_powershell',{command:'unused'});await denied('status');
  const health=await call('qa_status');A.equal(health.client.configured,true);
  await denied('qa_inventory',{path:'any'});await denied('qa_inventory',[]);
  permissions({confirm_process:true});await denied('qa_inventory');permissions({files_read:false});await denied('qa_tasks');permissions();
