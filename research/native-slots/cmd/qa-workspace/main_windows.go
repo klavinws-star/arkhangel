@@ -49,6 +49,9 @@ func decode(v any) error {
 	return nil
 }
 func run() error {
+	if len(os.Args) == 2 && os.Args[1] == "--inventory-steps" {
+		return inventorySteps()
+	}
 	reg := &slots.QARootRegistry{}
 	defer reg.Close()
 	// Explicit inspection only. Does not grant access or update any config.
