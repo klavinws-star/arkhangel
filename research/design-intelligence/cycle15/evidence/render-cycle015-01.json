@@ -1,0 +1,165 @@
+{
+  "status": "rendered",
+  "mem": 5308.66015625,
+  "records": [
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32,
+          128
+        ],
+        "sceneId": "quiet-hall-02",
+        "units": "metres",
+        "camera": [
+          1.85,
+          1.62,
+          4.35
+        ],
+        "look": [
+          -0.55,
+          1.62,
+          -2.45
+        ],
+        "fov": 50
+      },
+      "samples": 1,
+      "elapsedMs": 32621,
+      "meshes": 243,
+      "width": 640,
+      "height": 440,
+      "file": "hall-cycle015-01-1.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "5261102f8aa331cebdb0c3ae663a8a516b069c0c0c1583e3bf8c847f0d8a9b95"
+    },
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32,
+          128
+        ],
+        "sceneId": "quiet-hall-02",
+        "units": "metres",
+        "camera": [
+          1.85,
+          1.62,
+          4.35
+        ],
+        "look": [
+          -0.55,
+          1.62,
+          -2.45
+        ],
+        "fov": 50
+      },
+      "samples": 32,
+      "elapsedMs": 7521,
+      "meshes": 243,
+      "width": 640,
+      "height": 440,
+      "file": "hall-cycle015-01-32.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "598bff9e577a62ba1bbdf245b68645a6a78ac1beda93e4fdc14083448662d709"
+    },
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32,
+          128
+        ],
+        "sceneId": "quiet-hall-02",
+        "units": "metres",
+        "camera": [
+          1.85,
+          1.62,
+          4.35
+        ],
+        "look": [
+          -0.55,
+          1.62,
+          -2.45
+        ],
+        "fov": 50
+      },
+      "samples": 128,
+      "elapsedMs": 24674,
+      "meshes": 243,
+      "width": 640,
+      "height": 440,
+      "file": "hall-cycle015-01-128.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "63babf00ba9b030bbee934727fe1a9febd9e82336e600a5024858623181cf5a4"
+    },
+    {
+      "engine": "original DenoiseMaterial (smartDeNoise)",
+      "sigma": 2.5,
+      "kSigma": 1.6,
+      "threshold": 0.1,
+      "samples": 128,
+      "width": 640,
+      "height": 440,
+      "file": "hall-cycle015-01-denoised.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "ed428b965b0d032fdc7fe74952b3f17d69bfb30bacd48a949d412c84f310b567"
+    }
+  ],
+  "errors": [],
+  "logs": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLProgram: Program Info Log: (3988,1): warning X4000: use of potentially uninitialized variable (f_getSurfaceRecord__sMaterial_0__sSurfaceHit_0__sSurfaceRecord_0Lod0)\n(3082,1): warning X4000: use of potentially uninitialized variable (f_bsdfSample__sSurfaceRecord_0)"
+    }
+  ]
+}

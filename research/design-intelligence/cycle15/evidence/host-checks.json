@@ -1,0 +1,452 @@
+{
+  "hostCommit": "b4c4083b55cc8e6c415f71a722998b8014ab2f27",
+  "base": "84d1f87efc9893433d8892688eace805937e1a38",
+  "fixtureOnly": true,
+  "approval": false,
+  "activation": false,
+  "sources": [
+    {
+      "name": "skill-bundle.cjs",
+      "blob": "e8e4ee8c7a39913bdc3ab74bfff99d9d02bc521c",
+      "sha256": "7d4e659dbbf6264e1f9cb494e30de700ac40edf9b7c8aa3f058edd2c6fff50e6"
+    },
+    {
+      "name": "skill-review.cjs",
+      "blob": "af1686d8518976d6f7422e6acff2627448f403da",
+      "sha256": "11051ff1679db6e8500da2bfcf1a22d799f8ca0b766cebbb480a20773f94afa4"
+    }
+  ],
+  "bundleHash": "12320e659c2dddb35f213b77fcecc3d7f0b82f5a0cccb4e545c23250ce55843f",
+  "inventory": [
+    {
+      "name": "SKILL.md",
+      "bytes": 4357,
+      "sha256": "873d6e1ac6adcfeee1a0ff81eaa9f706f4676b75ab167b49689567a7805c46bc"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 4014,
+      "sha256": "aa59504f94807d875dfb5840eed7c48ced125d2a0b98386a6e942d12b41a3062"
+    },
+    {
+      "name": "references/art-direction.md",
+      "bytes": 2475,
+      "sha256": "cb9d1c401a98f0a256ff6ac2365cf9c6643e71f01b581e555ac40d2e4f883949"
+    },
+    {
+      "name": "references/artistic-review.md",
+      "bytes": 9429,
+      "sha256": "7753f260e230a194e5c2166962aa47fcf83d5a1fa766dd19ad7d29788b64fcd3"
+    },
+    {
+      "name": "references/axe-audit.mjs",
+      "bytes": 1142,
+      "sha256": "1296b882abb88088f6a77f877e058378b20891eb67e8dca5c2fc167aec90ada3"
+    },
+    {
+      "name": "references/canonical-registry.json",
+      "bytes": 208920,
+      "sha256": "b4fbeed48097c7511386d4f8f9a12bd0945d0ecc36dbe03eea0628507b8b2e6f"
+    },
+    {
+      "name": "references/color-regions.mjs",
+      "bytes": 2781,
+      "sha256": "024d8148534a77aff9654fe81dcb13f9b62ba695daeadb66e8e0fdde71e30a20"
+    },
+    {
+      "name": "references/component-contracts.md",
+      "bytes": 1729,
+      "sha256": "971dd30e41086982716b63c6a1a3e5b6a51936b10d93fe92d0851eec173f8ff3"
+    },
+    {
+      "name": "references/decision-guide.md",
+      "bytes": 1941,
+      "sha256": "0b49be7f11aa5ba571f9077a592c62a2c41cde649ba3044e56cc27bf7debd0a2"
+    },
+    {
+      "name": "references/document-contracts.md",
+      "bytes": 1089,
+      "sha256": "768994f5fd1e13254dce3253c8ded304f8e3e182e6e7470948ac0c59a94ffdc1"
+    },
+    {
+      "name": "references/geometry-audit.mjs",
+      "bytes": 2752,
+      "sha256": "678589a922d555c082b22df42180feaf14728552b43b351fb73192cd8bd57df4"
+    },
+    {
+      "name": "references/identity-audit.py",
+      "bytes": 5316,
+      "sha256": "672490ec2933f3af95e7ac2f6b542cd3158cbafc772e97d688e6a3e3952f8f93"
+    },
+    {
+      "name": "references/knowledge-index.md",
+      "bytes": 5548,
+      "sha256": "70a411cc6d7f4864b888908327220091c7ca674651aa8550caf339e5a943be00"
+    },
+    {
+      "name": "references/narrative-contracts.md",
+      "bytes": 1545,
+      "sha256": "91fba0705d056152321509bfb7d50975a71bad42cc3266225807052553825134"
+    },
+    {
+      "name": "references/professional-audit.md",
+      "bytes": 4699,
+      "sha256": "65d62721d74e111ade82784be33dd0c6a56b57249ddc55f2242803cb2a05028f"
+    },
+    {
+      "name": "references/quality-gates.md",
+      "bytes": 1369,
+      "sha256": "d6a9394f31df8cb61728c6f87458824fd7dd1d8b7f47a6c89ce836c251464e43"
+    },
+    {
+      "name": "references/retrieval.md",
+      "bytes": 1436,
+      "sha256": "04afaaf305291db04ce5de30ef81013ff5c7f2e4c17059ea541ae926d1c16bb7"
+    },
+    {
+      "name": "references/source-audit.py",
+      "bytes": 1258,
+      "sha256": "c2a2a9a06e668f09203d3c3f38a9c5720b187f6a335f3f5e49b0d238f0408848"
+    },
+    {
+      "name": "references/spatial-contracts.md",
+      "bytes": 1646,
+      "sha256": "2fd3e4574983933b85e2d74194cafeed0d3c276810b7636571067059f7bedb19"
+    },
+    {
+      "name": "references/structural-review.md",
+      "bytes": 2375,
+      "sha256": "b0090fdc463e8412ebdaa87e535f8211b1e09f5e6972fdb880a6178043905c32"
+    },
+    {
+      "name": "references/structural-similarity.mjs",
+      "bytes": 1538,
+      "sha256": "6d6b88cd29fcd84d936e48d65a8c45875af74aab032834626fe8dcd33ae35147"
+    },
+    {
+      "name": "references/token-gate.mjs",
+      "bytes": 2918,
+      "sha256": "4c4114152b2740850d8205e4062db612bca9d95b668d18a01241be3cbf90be0a"
+    },
+    {
+      "name": "references/transfer-contract.md",
+      "bytes": 3600,
+      "sha256": "32282fca242cb968e1fa14720b9abc40f54ec4070d57f584334524880b87b32c"
+    },
+    {
+      "name": "references/visibility-audit.mjs",
+      "bytes": 3275,
+      "sha256": "9b1413a3c687f0fb59d0d8d4f6acd6dd457a2c5b3958672763011dfe393441d9"
+    },
+    {
+      "name": "references/visual-diff.mjs",
+      "bytes": 2401,
+      "sha256": "12341ab81fdb4b45725f4638e61987407f38cc54472ddde5a3b784b7e0aaeadb"
+    },
+    {
+      "name": "references/visual-verification.md",
+      "bytes": 2296,
+      "sha256": "f1c8024a36e5a164c5a3c2d7158639d0129d6f772559fd65fd91a332e6e21d5d"
+    },
+    {
+      "name": "references/workspace-contracts.md",
+      "bytes": 758,
+      "sha256": "cea585da33352bdd45a0cc344658f4dadc7e497d8c04dce042654dcd3675ca72"
+    },
+    {
+      "name": "upstream/anthropic-frontend-design/LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "name": "upstream/anthropic-frontend-design/PROVENANCE.json",
+      "bytes": 623,
+      "sha256": "d8dec8bfc43f2701e557452b1f28076b2bb0a9524e032f5e28aa9a7ab11e716f"
+    },
+    {
+      "name": "upstream/anthropic-frontend-design/frontend-design.md",
+      "bytes": 9390,
+      "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+    },
+    {
+      "name": "upstream/colorjs/LICENSE",
+      "bytes": 1080,
+      "sha256": "feee8a4ec1649b385f3ec9ac73174501cbfc9d5a75171a056d94cb452d3f3ec3"
+    },
+    {
+      "name": "upstream/colorjs/PROVENANCE.json",
+      "bytes": 922,
+      "sha256": "549ab97f5ff2a27bab068a4f302cf194d1741e1ddba0a4daab8afd610170c9b0"
+    },
+    {
+      "name": "upstream/colorjs/color.cjs",
+      "bytes": 145652,
+      "sha256": "b1de28903962a5bd09bf2a601871e472174acececb49690d056ad10363c97126"
+    },
+    {
+      "name": "upstream/colorjs/deltaE2000.js",
+      "bytes": 4847,
+      "sha256": "6bb979cf7d3164663516ff30bd224c42199a5326d914d35c8b05881a9b409d77"
+    },
+    {
+      "name": "upstream/pixelmatch/LICENSE",
+      "bytes": 738,
+      "sha256": "cfec0482fb785fe27e3b368a2d9e84bf7a61b275e83ec582bf288e98cd530bb0"
+    },
+    {
+      "name": "upstream/pixelmatch/PROVENANCE.json",
+      "bytes": 1084,
+      "sha256": "7e22ad3d3b8f8855adffb4b7a9a6ad109ca741069f5be89cec2e08c389154a74"
+    },
+    {
+      "name": "upstream/pixelmatch/index.mjs",
+      "bytes": 10214,
+      "sha256": "972e5a5387dde3b6d85ab77337d59ebafca988bf220145caa4b27dc742134dc5"
+    },
+    {
+      "name": "upstream/pixelmatch/package.json",
+      "bytes": 904,
+      "sha256": "eb58a4bbd6c95ec77dfe039710f08b152e80878fae2c9f2b2f3a242aa59b1ae3"
+    },
+    {
+      "name": "upstream/ssim/BUILD.json",
+      "bytes": 2008,
+      "sha256": "ffc1a3cb7659770351da64d1c0d50f53182447c2c9be49ebc2d047bb5c8b0e79"
+    },
+    {
+      "name": "upstream/ssim/LICENSE",
+      "bytes": 1103,
+      "sha256": "3f39f7495c4ee13283933dfacefe57a7bf81607c577a047f358838ca8c40fa5c"
+    },
+    {
+      "name": "upstream/ssim/PROVENANCE.json",
+      "bytes": 3942,
+      "sha256": "6e1a5f6d539c92a22061e27387f8dda305b8300160664bf0989da5de2a08a642"
+    },
+    {
+      "name": "upstream/ssim/notices/bezkrovny.txt",
+      "bytes": 2249,
+      "sha256": "74773cfa34cf18a6652f84f4f1912ceb88f35e90f15d27a2f8d0cde278c46ce9"
+    },
+    {
+      "name": "upstream/ssim/notices/obartra-ssim.txt",
+      "bytes": 1078,
+      "sha256": "3bf555563af517982d5c4cf68943301b40d3d10bbc1c4edb7f0127075b951d71"
+    },
+    {
+      "name": "upstream/ssim/notices/rhys-e.txt",
+      "bytes": 1073,
+      "sha256": "4e305ef680fea85849e5e3e3de45401b33de5ac8ea9c2e65f6a07275884e86bc"
+    },
+    {
+      "name": "upstream/ssim/notices/wang-et-al.txt",
+      "bytes": 3124,
+      "sha256": "7502635b590877d1e702fda096b7d3eed5a76950ebd08d1c47aa421d1b1bee54"
+    },
+    {
+      "name": "upstream/ssim/runtime/defaults.mjs",
+      "bytes": 444,
+      "sha256": "9d268ccd1a88ed24ad3ec52b9eb8789f110fd9c151e1b5ee674effd99a2b3d1d"
+    },
+    {
+      "name": "upstream/ssim/runtime/gaussian.mjs",
+      "bytes": 4232,
+      "sha256": "5ed863f7c6f88dd3e2accd602a75205d4a24a0586ce722c6dfc31b84d8363a2a"
+    },
+    {
+      "name": "upstream/ssim/runtime/gaussianSymmetric.mjs",
+      "bytes": 2925,
+      "sha256": "dad5320b21476bf21938cea16c33df2645ee18b43555a8542a9dec48ece71451"
+    },
+    {
+      "name": "upstream/ssim/runtime/index.mjs",
+      "bytes": 1278,
+      "sha256": "635669e27b6d45f6714479944de7ca09ab1f85f897a57d51942ff78fb03f35e1"
+    },
+    {
+      "name": "upstream/ssim/runtime/options.mjs",
+      "bytes": 2353,
+      "sha256": "7a0fdad40d831273ed115e168c3111a378bba9bb67f375d312dd21b964a0f448"
+    },
+    {
+      "name": "upstream/ssim/runtime/pixels.mjs",
+      "bytes": 5171,
+      "sha256": "c8b3478c56179c1a314b61656e3a36a4fed711358d09b86d156db8c2de840b04"
+    },
+    {
+      "name": "upstream/ssim/runtime/prepare.mjs",
+      "bytes": 2057,
+      "sha256": "77a2581357708e76ab7a9a1713575f8fdf8ccafcfa34bab1cb35bc04ee70a1bf"
+    },
+    {
+      "name": "upstream/ssim/runtime/referenceSsim.mjs",
+      "bytes": 2485,
+      "sha256": "24c2a4493f0758dcc4f9cf49de6cea0baed16e1c9927ef5761561318547582d9"
+    },
+    {
+      "name": "upstream/ssim/runtime/result.mjs",
+      "bytes": 543,
+      "sha256": "fac3ac39d1a5c5ab83e25395e7137d26abe19f001253d8e4465db5cb5e1d9e9c"
+    },
+    {
+      "name": "upstream/ssim/runtime/types.mjs",
+      "bytes": 914,
+      "sha256": "e754c4f857d6f0194445fa0caf3a9d864353fbcbc3d594d15053430a2febee64"
+    },
+    {
+      "name": "upstream/ssim/runtime/weberSsim.mjs",
+      "bytes": 4635,
+      "sha256": "43b849a6b6046d301b629b155f8bc02bac61470f0a388e47d34373ddfbe7c7c0"
+    },
+    {
+      "name": "upstream/uupm/LICENSE",
+      "bytes": 1075,
+      "sha256": "738f69dfa83db5c347c678fb9d90e560877059f0de93a327c39001bff92dc014"
+    },
+    {
+      "name": "upstream/uupm/PROVENANCE.json",
+      "bytes": 1687,
+      "sha256": "552f89af79e32685e110e3f0f412d95681a34a557fc5efcd29c920afa88d89d3"
+    },
+    {
+      "name": "upstream/uupm/data/colors.csv",
+      "bytes": 38488,
+      "sha256": "f14cc97bc4c3527e6181b2ec3231704271249ca4ad56dcaa9bf562ab795a3dd7"
+    },
+    {
+      "name": "upstream/uupm/data/products.csv",
+      "bytes": 78382,
+      "sha256": "2b78d254f0fe0cc137ee811df280215c257868df24d2041264624d01f747f511"
+    },
+    {
+      "name": "upstream/uupm/data/styles.csv",
+      "bytes": 152958,
+      "sha256": "a9b6cadbd1cb9e7cb8398a3b445e0691d01e42ed5e5efa60a5d0c08c99c8100d"
+    },
+    {
+      "name": "upstream/uupm/data/typography.csv",
+      "bytes": 49997,
+      "sha256": "321fc446e89024488ebae96dda93efc4d2307bd8bddb240857ad51364f6782c8"
+    },
+    {
+      "name": "upstream/uupm/data/ux-guidelines.csv",
+      "bytes": 41929,
+      "sha256": "03b89ae5e237ab2f23a2e9a7ecebd5d70e42776341d0d7eb7302393fbd79c26a"
+    },
+    {
+      "name": "upstream/uupm/scripts/core.py",
+      "bytes": 52301,
+      "sha256": "4da8d3c084fc03326ed9eb5e29b5e83e7ef01666527b320596f5c857f7c479df"
+    }
+  ],
+  "checks": [
+    {
+      "name": "previous exact bundle remains valid",
+      "pass": true
+    },
+    {
+      "name": "canonical registry exact staged source and bundle member",
+      "pass": true
+    },
+    {
+      "name": "standalone checker declared and readable",
+      "pass": true
+    },
+    {
+      "name": "exact vendored files match provenance",
+      "pass": true
+    },
+    {
+      "name": "new modules declared",
+      "pass": true
+    },
+    {
+      "name": "SSIM original and runtime bytes verified",
+      "pass": true
+    },
+    {
+      "name": "structural diagnostics declared",
+      "pass": true
+    },
+    {
+      "name": "Color.js exact release and source integrity",
+      "pass": true
+    },
+    {
+      "name": "professional audit modules declared",
+      "pass": true
+    },
+    {
+      "name": "64-member boundary and artistic review declared",
+      "pass": true
+    },
+    {
+      "name": "exact Design Pro external original provenance",
+      "pass": true
+    },
+    {
+      "name": "original three release bytes and four raster captures",
+      "pass": true
+    },
+    {
+      "name": "cycle013 exact upstream geometry, license and raster assets",
+      "pass": true
+    },
+    {
+      "name": "scale-aware visibility candidate included",
+      "pass": true
+    },
+    {
+      "name": "cycle014 exact packages, CC0 material bytes, two genuine render PNGs",
+      "pass": true
+    },
+    {
+      "name": "cycle014 no false qualification",
+      "pass": true
+    },
+    {
+      "name": "cycle015 exact model and loader source and ten genuine PNGs",
+      "pass": true
+    },
+    {
+      "name": "cycle015 actual browser, fixture, metrics and qualified limits",
+      "pass": true
+    },
+    {
+      "name": "exact staged inventory matches manifest",
+      "pass": true
+    },
+    {
+      "name": "candidate bundle read with no grants",
+      "pass": true
+    },
+    {
+      "name": "declared advice is not a permission",
+      "pass": true
+    },
+    {
+      "name": "all references readable and immutable",
+      "pass": true
+    },
+    {
+      "name": "wrong hash rejected",
+      "pass": true
+    },
+    {
+      "name": "tampered member rejected",
+      "pass": true
+    },
+    {
+      "name": "65th member rejected at host boundary even with matching hash",
+      "pass": true
+    },
+    {
+      "name": "undeclared replacement at 64 members rejected even with matching hash",
+      "pass": true
+    },
+    {
+      "name": "undeclared and external evidence path rejected",
+      "pass": true
+    }
+  ]
+}

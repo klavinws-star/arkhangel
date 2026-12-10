@@ -1,0 +1,41 @@
+{
+  "status": "needs_revision",
+  "gates": {
+    "functional": "pass",
+    "brief": "pending",
+    "motion": "not_applicable"
+  },
+  "checks": [
+    {
+      "id": "tasks",
+      "gate": "functional",
+      "declared_status": "pass",
+      "effective_status": "pass"
+    },
+    {
+      "id": "original-render",
+      "gate": "brief",
+      "declared_status": "pass",
+      "effective_status": "pass"
+    },
+    {
+      "id": "independent-craft",
+      "gate": "brief",
+      "declared_status": "pending",
+      "effective_status": "pending"
+    },
+    {
+      "id": "motion",
+      "gate": "motion",
+      "declared_status": "not_applicable",
+      "effective_status": "not_applicable"
+    }
+  ],
+  "issues": [],
+  "hygiene_informational_only": {
+    "selectedAxeStates": 5,
+    "violations": 0,
+    "incomplete": "SVG and textarea color-contrast; nominal pairs and note hit test checked"
+  },
+  "limitation": "Validates a declared record and evidence references; does not observe playback or certify aesthetic fidelity or impact."
+}

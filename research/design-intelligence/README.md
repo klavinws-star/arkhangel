@@ -32,3 +32,5 @@ Cycle 012: [Quiet Form configurator](cycle12/studio/index.html), [gallery](cycle
 Cycle 013: [Kadr lighting proof](cycle13/studio/index.html), [gallery](cycle13/gallery.html), [Fond container-query repair](cycle13/repairs/fond/index.html). Original scene and actual renders. node serve.cjs.
 
 Cycle 014: [Quiet Hall prototype](cycle14/scene/board.html), [gallery](cycle14/gallery.html). Original path traced PNGs, CC0 maps, browser qualification pending. node serve.cjs.
+
+Cycle 015: [Quiet Hall architectural spread](cycle15/board/board.html), [gallery](cycle15/gallery.html). Original path tracing and imported CC0 model, actual browser qualification; artistic acceptance pending. node serve.cjs.

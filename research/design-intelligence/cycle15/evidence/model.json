@@ -1,0 +1,65 @@
+{
+  "name": "painted_wooden_chair_01",
+  "license": "CC0",
+  "asset": "https://polyhaven.com/a/painted_wooden_chair_01",
+  "files": [
+    {
+      "file": "painted_wooden_chair_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf",
+      "md5": "28e739db9799cdadf820ead2b486d463",
+      "sha256": "34f55ebe1851b89c045dc62d4461c848de3b93c0668e752a2b5f6cbed2d91a5e",
+      "bytes": 2785
+    },
+    {
+      "file": "textures/painted_wooden_chair_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_diff_1k.jpg",
+      "md5": "94c34f4a211eec5bd30017564e09be4c",
+      "sha256": "de67d1f8a0318616a7ee769cbe5c513301c2b25056542d011bb4359498f9e25d",
+      "bytes": 168040
+    },
+    {
+      "file": "textures/painted_wooden_chair_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_nor_gl_1k.jpg",
+      "md5": "5150e3034d2f69b0d7f0576955e51e3e",
+      "sha256": "27301c3ac6a7daf9e0ba418ec85feaa44cc898e61d048211bca57133f22e1807",
+      "bytes": 140110
+    },
+    {
+      "file": "painted_wooden_chair_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/painted_wooden_chair_01/painted_wooden_chair_01.bin",
+      "md5": "7fd011acaef4730770108a7932191768",
+      "sha256": "eaf952048db1e770c45898049b8abe28deb83d3dbbaad81d5e7e43e22a322295",
+      "bytes": 37112
+    },
+    {
+      "file": "textures/painted_wooden_chair_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_chair_01/painted_wooden_chair_01_arm_1k.jpg",
+      "md5": "2ee02ed8f2dda4303428eaf6443f928a",
+      "sha256": "9d2de0ea0d630e8e5af05424b1f41b1ae4a80465d27a78eb471cd7f8556db84e",
+      "bytes": 144503
+    }
+  ],
+  "loader": [
+    {
+      "file": "examples/jsm/loaders/GLTFLoader.js",
+      "sha256": "e85a5018a689867ae6ee60211956fa59ec5260d70d2cb58316f1ddc4afae637c",
+      "blob": "7ba3bcadadf4c2425ba0ad16e38991d5a1219e0d"
+    },
+    {
+      "file": "examples/jsm/utils/BufferGeometryUtils.js",
+      "sha256": "b0c64fe6f3b9907262921b73fafc4ade874c07ba6b4876e164c87a830c2c2113",
+      "blob": "f620433bb5e00f10aceb8d944a04743d0f0acb28"
+    },
+    {
+      "file": "LICENSE",
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+      "blob": "d33709fbf00f10b928bae20baf72a5c6da92d03a"
+    }
+  ],
+  "glTF": {
+    "meshes": 1,
+    "materials": 1,
+    "accessors": 4,
+    "extensions": []
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "scope": "exploratory fixed image patches, same model scene. Neighbor differences conflate detail and noise; no ground truth or denoiser score.",
+  "results": [
+    {
+      "region": {
+        "name": "ceiling",
+        "x": 270,
+        "y": 20,
+        "width": 96,
+        "height": 64
+      },
+      "stats": {
+        "128": {
+          "pixels": 6144,
+          "mean": 134.41429335937477,
+          "sd": 87.03077540230596,
+          "darkPixels": 1664,
+          "neighborMeanAbs": 104.11445333113471
+        },
+        "256": {
+          "pixels": 6144,
+          "mean": 133.3397651367186,
+          "sd": 86.19114172869611,
+          "darkPixels": 1652,
+          "neighborMeanAbs": 102.59294934037024
+        },
+        "denoised-01": {
+          "pixels": 6144,
+          "mean": 133.6106778971357,
+          "sd": 86.89909175329726,
+          "darkPixels": 1654,
+          "neighborMeanAbs": 100.99653055738993
+        },
+        "denoised-03": {
+          "pixels": 6144,
+          "mean": 156.50983427734457,
+          "sd": 47.118024946258195,
+          "darkPixels": 0,
+          "neighborMeanAbs": 51.89955829485429
+        }
+      },
+      "comparisons": [
+        {
+          "against": "128",
+          "metrics": {
+            "region": {
+              "x": 270,
+              "y": 20,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 299,
+              "total": 6144,
+              "ratio": 0.048665364583333336,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.9992213980473116,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 0.7046288073964622,
+              "max": 13.418540287837883,
+              "above2": 253,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        },
+        {
+          "against": "denoised-01",
+          "metrics": {
+            "region": {
+              "x": 270,
+              "y": 20,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 878,
+              "total": 6144,
+              "ratio": 0.14290364583333334,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.9962366013405807,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 1.202940775819698,
+              "max": 21.816093266435953,
+              "above2": 785,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        },
+        {
+          "against": "denoised-03",
+          "metrics": {
+            "region": {
+              "x": 270,
+              "y": 20,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 3745,
+              "total": 6144,
+              "ratio": 0.6095377604166666,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.7655997081074318,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 9.754409687086904,
+              "max": 38.89908953029283,
+              "above2": 3585,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        }
+      ],
+      "identity": {
+        "region": {
+          "x": 270,
+          "y": 20,
+          "width": 96,
+          "height": 64
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 6144,
+          "ratio": 0,
+          "threshold": 0.1,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "region": {
+        "name": "floor",
+        "x": 470,
+        "y": 365,
+        "width": 96,
+        "height": 64
+      },
+      "stats": {
+        "128": {
+          "pixels": 6144,
+          "mean": 91.73451705729182,
+          "sd": 29.196242372061793,
+          "darkPixels": 134,
+          "neighborMeanAbs": 36.8395089050133
+        },
+        "256": {
+          "pixels": 6144,
+          "mean": 91.83377418619824,
+          "sd": 26.510745133783793,
+          "darkPixels": 134,
+          "neighborMeanAbs": 32.042327407651804
+        },
+        "denoised-01": {
+          "pixels": 6144,
+          "mean": 94.86648291015614,
+          "sd": 10.977548674402513,
+          "darkPixels": 0,
+          "neighborMeanAbs": 11.19165384234836
+        },
+        "denoised-03": {
+          "pixels": 6144,
+          "mean": 94.9396698567714,
+          "sd": 6.674627876765523,
+          "darkPixels": 0,
+          "neighborMeanAbs": 1.8407404023747322
+        }
+      },
+      "comparisons": [
+        {
+          "against": "128",
+          "metrics": {
+            "region": {
+              "x": 470,
+              "y": 365,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 1320,
+              "total": 6144,
+              "ratio": 0.21484375,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.9821609729356969,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 1.6725354333622395,
+              "max": 9.456535726429536,
+              "above2": 2130,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        },
+        {
+          "against": "denoised-01",
+          "metrics": {
+            "region": {
+              "x": 470,
+              "y": 365,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 5481,
+              "total": 6144,
+              "ratio": 0.89208984375,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.6314456485840809,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 5.631840383023365,
+              "max": 30.127038103140542,
+              "above2": 5826,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        },
+        {
+          "against": "denoised-03",
+          "metrics": {
+            "region": {
+              "x": 470,
+              "y": 365,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 5842,
+              "total": 6144,
+              "ratio": 0.9508463541666666,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.176170446111585,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 8.233126743496092,
+              "max": 39.0483132521955,
+              "above2": 6010,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        }
+      ],
+      "identity": {
+        "region": {
+          "x": 470,
+          "y": 365,
+          "width": 96,
+          "height": 64
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 6144,
+          "ratio": 0,
+          "threshold": 0.1,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "region": {
+        "name": "shelves",
+        "x": 350,
+        "y": 180,
+        "width": 96,
+        "height": 64
+      },
+      "stats": {
+        "128": {
+          "pixels": 6144,
+          "mean": 73.64914593098949,
+          "sd": 69.33454426451945,
+          "darkPixels": 1636,
+          "neighborMeanAbs": 54.76800400725557
+        },
+        "256": {
+          "pixels": 6144,
+          "mean": 73.30966699218743,
+          "sd": 68.77971769818055,
+          "darkPixels": 1601,
+          "neighborMeanAbs": 53.33488502638481
+        },
+        "denoised-01": {
+          "pixels": 6144,
+          "mean": 75.08374609374972,
+          "sd": 63.99477869442362,
+          "darkPixels": 148,
+          "neighborMeanAbs": 41.52018474604233
+        },
+        "denoised-03": {
+          "pixels": 6144,
+          "mean": 84.18367744140605,
+          "sd": 48.62266419595413,
+          "darkPixels": 0,
+          "neighborMeanAbs": 22.503271470976888
+        }
+      },
+      "comparisons": [
+        {
+          "against": "128",
+          "metrics": {
+            "region": {
+              "x": 350,
+              "y": 180,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 677,
+              "total": 6144,
+              "ratio": 0.11018880208333333,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.9950351700445218,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 1.1158867592302923,
+              "max": 18.240100003841906,
+              "above2": 1017,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        },
+        {
+          "against": "denoised-01",
+          "metrics": {
+            "region": {
+              "x": 350,
+              "y": 180,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 3438,
+              "total": 6144,
+              "ratio": 0.5595703125,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.8867193494413933,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 3.943171263529481,
+              "max": 21.135335849394572,
+              "above2": 4062,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        },
+        {
+          "against": "denoised-03",
+          "metrics": {
+            "region": {
+              "x": 350,
+              "y": 180,
+              "width": 96,
+              "height": 64
+            },
+            "context": {
+              "status": "exploratory_only",
+              "mismatches": [],
+              "automaticApproval": false
+            },
+            "background": "#ffffff",
+            "pixel": {
+              "count": 5158,
+              "total": 6144,
+              "ratio": 0.8395182291666666,
+              "threshold": 0.025,
+              "includeAA": false
+            },
+            "ssim": 0.5992519628544896,
+            "color": {
+              "method": "CIEDE2000",
+              "mean": 10.636828414765574,
+              "max": 42.515532075821106,
+              "above2": 5443,
+              "threshold": 2
+            },
+            "automaticApproval": false
+          }
+        }
+      ],
+      "identity": {
+        "region": {
+          "x": 350,
+          "y": 180,
+          "width": 96,
+          "height": 64
+        },
+        "context": {
+          "status": "exploratory_only",
+          "mismatches": [],
+          "automaticApproval": false
+        },
+        "background": "#ffffff",
+        "pixel": {
+          "count": 0,
+          "total": 6144,
+          "ratio": 0,
+          "threshold": 0.1,
+          "includeAA": false
+        },
+        "ssim": 1,
+        "color": {
+          "method": "CIEDE2000",
+          "mean": 0,
+          "max": 0,
+          "above2": 0,
+          "threshold": 2
+        },
+        "automaticApproval": false
+      }
+    }
+  ],
+  "checks": [
+    {
+      "region": "ceiling",
+      "pass": true
+    },
+    {
+      "region": "floor",
+      "pass": true
+    },
+    {
+      "region": "shelves",
+      "pass": true
+    }
+  ]
+}

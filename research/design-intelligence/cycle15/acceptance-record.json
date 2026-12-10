@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "scope": "Quiet Hall architectural dossier, independent craft pending",
+  "motion_required": false,
+  "checks": [
+    {
+      "id": "tasks",
+      "gate": "functional",
+      "request": "Choose frame, reading zone, note and export exact provenance",
+      "expected": "Actual keyboard selection, display and download",
+      "observed": "55/55 final Chromium checks; actual two downloads, all 12 frame hashes, six fixture controls",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "test_run",
+          "ref": "evidence/browser-final01.json",
+          "note": "Actual browser test"
+        }
+      ]
+    },
+    {
+      "id": "original-render",
+      "gate": "brief",
+      "request": "Actual original path traced architectural scene with professional asset",
+      "expected": "Verified model and raw/denoised PNG",
+      "observed": "Actual 256 spp and original denoiser; visible noise and blur remain",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "screenshot",
+          "ref": "evidence/hall-model01-256.png",
+          "note": "Original actual render"
+        },
+        {
+          "kind": "screenshot",
+          "ref": "evidence/hall-model01-denoised-03.png",
+          "note": "Actual denoiser"
+        }
+      ]
+    },
+    {
+      "id": "independent-craft",
+      "gate": "brief",
+      "request": "Independent craft and artistic review",
+      "expected": "Blind independent judge",
+      "observed": "No authorized independent reviewer verified; unresolved noise, blur and palette",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "motion",
+      "gate": "motion",
+      "request": "Static dossier",
+      "expected": "No required motion",
+      "observed": "Static rendering",
+      "status": "not_applicable",
+      "evidence": []
+    }
+  ],
+  "hygiene": {
+    "selectedAxeStates": 5,
+    "violations": 0,
+    "incomplete": "SVG and textarea color-contrast; nominal pairs and note hit test checked"
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "report": {
+    "viewport": {
+      "width": 1280,
+      "height": 900,
+      "dpr": 1
+    },
+    "results": {
+      "normal": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": 10,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 1,
+        "ancestorClips": [],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [
+          {
+            "x": 60,
+            "y": 30,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "normal"
+            }
+          },
+          {
+            "x": 25,
+            "y": 16,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "normal"
+            }
+          },
+          {
+            "x": 95,
+            "y": 16,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "normal"
+            }
+          },
+          {
+            "x": 25,
+            "y": 44,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "normal"
+            }
+          },
+          {
+            "x": 95,
+            "y": 44,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "normal"
+            }
+          }
+        ],
+        "nonTargetHits": 0
+      },
+      "clipped": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": 70,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 0.5,
+        "viewportVisibleFraction": 0.5,
+        "ancestorClips": [
+          {
+            "axis": "x",
+            "tag": "DIV",
+            "id": "clip"
+          },
+          {
+            "axis": "y",
+            "tag": "DIV",
+            "id": "clip"
+          }
+        ],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [
+          {
+            "x": 35,
+            "y": 90,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "clipped"
+            }
+          },
+          {
+            "x": 17.5,
+            "y": 76,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "clipped"
+            }
+          },
+          {
+            "x": 52.5,
+            "y": 76,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "clipped"
+            }
+          },
+          {
+            "x": 17.5,
+            "y": 104,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "clipped"
+            }
+          },
+          {
+            "x": 52.5,
+            "y": 104,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "clipped"
+            }
+          }
+        ],
+        "nonTargetHits": 0
+      },
+      "covered": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": 130,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 1,
+        "ancestorClips": [],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [
+          {
+            "x": 60,
+            "y": 150,
+            "targetHit": false,
+            "hit": {
+              "tag": "DIV",
+              "id": "cover"
+            }
+          },
+          {
+            "x": 25,
+            "y": 136,
+            "targetHit": false,
+            "hit": {
+              "tag": "DIV",
+              "id": "cover"
+            }
+          },
+          {
+            "x": 95,
+            "y": 136,
+            "targetHit": false,
+            "hit": {
+              "tag": "DIV",
+              "id": "cover"
+            }
+          },
+          {
+            "x": 25,
+            "y": 164,
+            "targetHit": false,
+            "hit": {
+              "tag": "DIV",
+              "id": "cover"
+            }
+          },
+          {
+            "x": 95,
+            "y": 164,
+            "targetHit": false,
+            "hit": {
+              "tag": "DIV",
+              "id": "cover"
+            }
+          }
+        ],
+        "nonTargetHits": 5
+      },
+      "off": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": 2000,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 0,
+        "ancestorClips": [],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [],
+        "nonTargetHits": 0
+      },
+      "transparent": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": 190,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 1,
+        "ancestorClips": [],
+        "opacityZero": true,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [
+          {
+            "x": 60,
+            "y": 210,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "transparent"
+            }
+          },
+          {
+            "x": 25,
+            "y": 196,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "transparent"
+            }
+          },
+          {
+            "x": 95,
+            "y": 196,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "transparent"
+            }
+          },
+          {
+            "x": 25,
+            "y": 224,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "transparent"
+            }
+          },
+          {
+            "x": 95,
+            "y": 224,
+            "targetHit": true,
+            "hit": {
+              "tag": "DIV",
+              "id": "transparent"
+            }
+          }
+        ],
+        "nonTargetHits": 0
+      },
+      "missing": {
+        "status": "missing",
+        "count": 0
+      }
+    },
+    "automaticApproval": false
+  },
+  "checks": [
+    {
+      "name": "visible target all hits",
+      "pass": true
+    },
+    {
+      "name": "half clipped by ancestor",
+      "pass": true
+    },
+    {
+      "name": "cover intercepts all samples",
+      "pass": true
+    },
+    {
+      "name": "outside viewport",
+      "pass": true
+    },
+    {
+      "name": "opacity zero separately",
+      "pass": true
+    },
+    {
+      "name": "missing unresolved",
+      "pass": true
+    }
+  ]
+}

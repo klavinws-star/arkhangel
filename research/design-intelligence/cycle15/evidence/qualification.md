@@ -1,0 +1,2 @@
+# Qualification 015
+Base 84d1f87efc9893433d8892688eace805937e1a38 clean local/remote. Four actual deferred render captures, six actual new model captures, original model and loader exact. 39/41 old browser (35 own +4/6 fixture), new first29/30 test error, final55/55 incl old fixture6/6, axe incomplete, no WCAG/AT. Metrics3/3 identity controls, Design Pro needs_revision. Host27/27 exact64 SHA256 12320e659c2dddb35f213b77fcecc3d7f0b82f5a0cccb4e545c23250ce55843f. No independent evaluation, trained inference, activation or production changes.

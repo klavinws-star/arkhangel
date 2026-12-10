@@ -1,0 +1,138 @@
+{
+  "report": {
+    "viewport": {
+      "width": 1280,
+      "height": 900,
+      "dpr": 1
+    },
+    "results": {
+      "normal": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": -709,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 0,
+        "ancestorClips": [],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [],
+        "nonTargetHits": 0
+      },
+      "clipped": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": -649,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 0.5,
+        "viewportVisibleFraction": 0,
+        "ancestorClips": [
+          {
+            "axis": "x",
+            "tag": "DIV",
+            "id": "clip"
+          },
+          {
+            "axis": "y",
+            "tag": "DIV",
+            "id": "clip"
+          }
+        ],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [],
+        "nonTargetHits": 0
+      },
+      "covered": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": -589,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 0,
+        "ancestorClips": [],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [],
+        "nonTargetHits": 0
+      },
+      "off": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": 1281,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 0,
+        "ancestorClips": [],
+        "opacityZero": false,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [],
+        "nonTargetHits": 0
+      },
+      "transparent": {
+        "status": "measured",
+        "rect": {
+          "x": 10,
+          "y": -529,
+          "width": 100,
+          "height": 40
+        },
+        "ancestorVisibleFraction": 1,
+        "viewportVisibleFraction": 0,
+        "ancestorClips": [],
+        "opacityZero": true,
+        "complexGeometry": false,
+        "pointerEvents": "auto",
+        "hitSamples": [],
+        "nonTargetHits": 0
+      },
+      "missing": {
+        "status": "missing",
+        "count": 0
+      }
+    },
+    "automaticApproval": false
+  },
+  "checks": [
+    {
+      "name": "visible target all hits",
+      "pass": false
+    },
+    {
+      "name": "half clipped by ancestor",
+      "pass": true
+    },
+    {
+      "name": "cover intercepts all samples",
+      "pass": false
+    },
+    {
+      "name": "outside viewport",
+      "pass": true
+    },
+    {
+      "name": "opacity zero separately",
+      "pass": true
+    },
+    {
+      "name": "missing unresolved",
+      "pass": true
+    }
+  ]
+}

@@ -42,6 +42,18 @@ for(const [f,t] of Object.entries({"board.html":"text/html","board.css":"text/cs
 for(const f of ["hall-1","hall-32"])routes["/cycle14/scene/images/"+f+".png"]=["cycle14/scene/images/"+f+".png","image/png"];
 for(const n of ["wood_floor","white_plaster_02"])for(const role of ["color","normal","roughness"]){const f="/cycle14/scene/materials/"+n+"-"+role+".jpg";routes[f]=[f.slice(1),"image/jpeg"]}
 routes["/cycle14/gallery.html"]=["cycle14/gallery.html","text/html"];
+for(const [f,t] of Object.entries({"board.html":"text/html","board.css":"text/css","board.mjs":"text/javascript","board-data.mjs":"text/javascript"}))routes["/cycle15/board/"+f]=["cycle15/board/"+f,t];
+routes["/cycle15/evidence/hall-cycle015-01-1.png"]=["cycle15/evidence/hall-cycle015-01-1.png","image/png"];
+routes["/cycle15/evidence/hall-cycle015-01-32.png"]=["cycle15/evidence/hall-cycle015-01-32.png","image/png"];
+routes["/cycle15/evidence/hall-cycle015-01-128.png"]=["cycle15/evidence/hall-cycle015-01-128.png","image/png"];
+routes["/cycle15/evidence/hall-cycle015-01-denoised.png"]=["cycle15/evidence/hall-cycle015-01-denoised.png","image/png"];
+routes["/cycle15/evidence/hall-model01-1.png"]=["cycle15/evidence/hall-model01-1.png","image/png"];
+routes["/cycle15/evidence/hall-model01-32.png"]=["cycle15/evidence/hall-model01-32.png","image/png"];
+routes["/cycle15/evidence/hall-model01-128.png"]=["cycle15/evidence/hall-model01-128.png","image/png"];
+routes["/cycle15/evidence/hall-model01-256.png"]=["cycle15/evidence/hall-model01-256.png","image/png"];
+routes["/cycle15/evidence/hall-model01-denoised-01.png"]=["cycle15/evidence/hall-model01-denoised-01.png","image/png"];
+routes["/cycle15/evidence/hall-model01-denoised-03.png"]=["cycle15/evidence/hall-model01-denoised-03.png","image/png"];
+routes["/cycle15/gallery.html"]=["cycle15/gallery.html","text/html"];
 const server=http.createServer((req,res)=>{const entry=req.method==='GET'&&Object.hasOwn(routes,req.url)&&routes[req.url];if(!entry){res.writeHead(404);res.end('Not found');return}try{const bytes=fs.readFileSync(path.join(__dirname,entry[0]));res.writeHead(200,{'Content-Type':entry[1]+'; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(bytes)}catch{res.writeHead(503);res.end('Missing local asset')}});
 server.on('error',e=>{console.error(e.message);process.exitCode=1});
 server.listen(Number(process.env.DESIGN_PORT||0),'127.0.0.1',()=>console.log('http://127.0.0.1:'+server.address().port+'/'));

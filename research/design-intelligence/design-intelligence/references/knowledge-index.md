@@ -31,3 +31,6 @@ Cycle 013: original multi-object still life and four 1100x760 renders with 1/24 
 
 
 Cycle014: original three-gpu-pathtracer 0.0.22 / BVH0.7.4 / Three r163; exact original source/packages and six CC0 scanned maps. Actual 1/32-sample 640x440 render, no raster fallback; r160 CPU12/12 but WebGL failed due missing rotations. r163 initial/refined CPU12/12, 182/243 meshes. Revised 128-sample and denoise unexecuted (RAM gate), architecture dossier HTTP15/15, UI unqualified. Fixed region sensitivity8/8. No independent A/B or pretrained art. See cycle14 evidence.
+
+
+Cycle015: real 128-sample refined scene and original .1 denoise; exact CC0 glTF asset replaced six procedural chair meshes, actual 256 spp and .1/.3 filter; 10 new 640x440 captures. Persistent structured dark noise and blur, no craft approval. Original Impeccable source methods applied to new architectural spread. Final browser55/55 including previous visibility fixture6/6 in fresh page; 5 selected axe states zero violations/incomplete contrast. Original Design Pro needs_revision; 3/3 diagnostic identity controls; no trained-model inference or independent A/B.

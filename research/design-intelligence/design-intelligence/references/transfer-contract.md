@@ -16,3 +16,6 @@ Cycle013: deliver matched scene conditions, sample positions, camera, tone mappi
 
 
 Cycle014: provide exact renderer tuple, original licenses, asset URLs/MD5/SHA256, color spaces and geometry/lighting/camera. CPU BVH success is not GPU compatibility; GPU image is not UI or artistic approval. Keep raw and denoised images separately, no fallback as path trace. Dossier must disclose concept, selected frame hash, material provenance and unqualified UX state. Do not dispatch independent sessions without authorization.
+
+
+Cycle015: include original asset manifests and actual placement bounds; frame export carries model provenance only when used. Pair raw/filtered render with sample/denoise parameters. Separate experience and operate surfaces, place decision context adjacent, test actual geometry at multiple sizes. Use fresh pages for fixtures; retain failures. No automated artistry claim.

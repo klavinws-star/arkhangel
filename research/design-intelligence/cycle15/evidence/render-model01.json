@@ -1,0 +1,307 @@
+{
+  "status": "rendered",
+  "mem": 3306.55859375,
+  "records": [
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32,
+          128,
+          256
+        ],
+        "sceneId": "quiet-hall-03-cc0-chair",
+        "units": "metres",
+        "camera": [
+          1.85,
+          1.62,
+          4.35
+        ],
+        "look": [
+          -0.55,
+          1.62,
+          -2.45
+        ],
+        "fov": 50
+      },
+      "samples": 1,
+      "elapsedMs": 34568,
+      "meshes": 238,
+      "modelInfo": {
+        "source": "Poly Haven painted_wooden_chair_01",
+        "removed": 6,
+        "originalSize": [
+          0.43175144493579865,
+          0.9564821355743334,
+          0.5398241728544235
+        ],
+        "finalMin": [
+          0.19833091511478373,
+          0,
+          -0.8553182634466614
+        ],
+        "finalMax": [
+          0.7216690848852163,
+          0.9599999999999999,
+          -0.2446817365533387
+        ],
+        "meshCount": 238
+      },
+      "width": 640,
+      "height": 440,
+      "file": "hall-model01-1.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "6d5480f973515913b6021db3631e97aebb57242d4c0d6bfeb25c72c9290c4dec"
+    },
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32,
+          128,
+          256
+        ],
+        "sceneId": "quiet-hall-03-cc0-chair",
+        "units": "metres",
+        "camera": [
+          1.85,
+          1.62,
+          4.35
+        ],
+        "look": [
+          -0.55,
+          1.62,
+          -2.45
+        ],
+        "fov": 50
+      },
+      "samples": 32,
+      "elapsedMs": 7583,
+      "meshes": 238,
+      "modelInfo": {
+        "source": "Poly Haven painted_wooden_chair_01",
+        "removed": 6,
+        "originalSize": [
+          0.43175144493579865,
+          0.9564821355743334,
+          0.5398241728544235
+        ],
+        "finalMin": [
+          0.19833091511478373,
+          0,
+          -0.8553182634466614
+        ],
+        "finalMax": [
+          0.7216690848852163,
+          0.9599999999999999,
+          -0.2446817365533387
+        ],
+        "meshCount": 238
+      },
+      "width": 640,
+      "height": 440,
+      "file": "hall-model01-32.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "06ad63a2049500beca8aac2c4032d55bf3b950edf26b9e48f7b88467ca514459"
+    },
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32,
+          128,
+          256
+        ],
+        "sceneId": "quiet-hall-03-cc0-chair",
+        "units": "metres",
+        "camera": [
+          1.85,
+          1.62,
+          4.35
+        ],
+        "look": [
+          -0.55,
+          1.62,
+          -2.45
+        ],
+        "fov": 50
+      },
+      "samples": 128,
+      "elapsedMs": 24554,
+      "meshes": 238,
+      "modelInfo": {
+        "source": "Poly Haven painted_wooden_chair_01",
+        "removed": 6,
+        "originalSize": [
+          0.43175144493579865,
+          0.9564821355743334,
+          0.5398241728544235
+        ],
+        "finalMin": [
+          0.19833091511478373,
+          0,
+          -0.8553182634466614
+        ],
+        "finalMax": [
+          0.7216690848852163,
+          0.9599999999999999,
+          -0.2446817365533387
+        ],
+        "meshCount": 238
+      },
+      "width": 640,
+      "height": 440,
+      "file": "hall-model01-128.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "6ed4c9710980e621f9aa1bfb2ce8d8b29c9812a43a20848c8d61f40a9cf8b4e1"
+    },
+    {
+      "engine": "three-gpu-pathtracer 0.0.22",
+      "three": "163",
+      "caps": {
+        "webgl2": true,
+        "floatColor": true,
+        "floatLinear": true,
+        "floatBlend": true,
+        "maxTexture": 16384
+      },
+      "config": {
+        "width": 640,
+        "height": 440,
+        "bounces": 5,
+        "transmissiveBounces": 2,
+        "textureSize": 512,
+        "targets": [
+          1,
+          32,
+          128,
+          256
+        ],
+        "sceneId": "quiet-hall-03-cc0-chair",
+        "units": "metres",
+        "camera": [
+          1.85,
+          1.62,
+          4.35
+        ],
+        "look": [
+          -0.55,
+          1.62,
+          -2.45
+        ],
+        "fov": 50
+      },
+      "samples": 256,
+      "elapsedMs": 33136,
+      "meshes": 238,
+      "modelInfo": {
+        "source": "Poly Haven painted_wooden_chair_01",
+        "removed": 6,
+        "originalSize": [
+          0.43175144493579865,
+          0.9564821355743334,
+          0.5398241728544235
+        ],
+        "finalMin": [
+          0.19833091511478373,
+          0,
+          -0.8553182634466614
+        ],
+        "finalMax": [
+          0.7216690848852163,
+          0.9599999999999999,
+          -0.2446817365533387
+        ],
+        "meshCount": 238
+      },
+      "width": 640,
+      "height": 440,
+      "file": "hall-model01-256.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "16a9b82513863d3b360fea4ecdd7e55c481656e209e7bcd0c7719274c34c26e4"
+    },
+    {
+      "engine": "original DenoiseMaterial (smartDeNoise)",
+      "sigma": 2.5,
+      "kSigma": 1.6,
+      "threshold": 0.1,
+      "samples": 256,
+      "width": 640,
+      "height": 440,
+      "file": "hall-model01-denoised-01.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "777c08b71857c3e1974e01d4010474514dd35bad3b69727e74e279ad1c50c171"
+    },
+    {
+      "engine": "original DenoiseMaterial (smartDeNoise)",
+      "sigma": 2.5,
+      "kSigma": 1.6,
+      "threshold": 0.3,
+      "samples": 256,
+      "width": 640,
+      "height": 440,
+      "file": "hall-model01-denoised-03.png",
+      "min": 0,
+      "max": 255,
+      "sha256": "bcd393be388a30092b4bbe76a7d91cb04a5257a7c9779ae25302aa698cb4ac2b"
+    }
+  ],
+  "errors": [],
+  "logs": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "warning",
+      "text": "THREE.WebGLProgram: Program Info Log: (3988,1): warning X4000: use of potentially uninitialized variable (f_getSurfaceRecord__sMaterial_0__sSurfaceHit_0__sSurfaceRecord_0Lod0)\n(3082,1): warning X4000: use of potentially uninitialized variable (f_bsdfSample__sSurfaceRecord_0)"
+    }
+  ]
+}

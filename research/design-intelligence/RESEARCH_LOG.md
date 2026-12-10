@@ -51,3 +51,6 @@ Original multi-object still life and four 1100x760 PNGs, actual soft-shadow accu
 
 ## Cycle 014
 Original path tracer r163/0.0.22/BVH0.7.4, six CC0 maps, actual 1/32 sample 640x440 render, initial/refined CPU12/12, r160 GPU fail retained. Refined GPU and board browser blocked RAM. Sensitivity8/8, HTTP15/15, host25/25 exact64 SHA256 49fe174c0579895eb1d49ac504a953509155f7d3bc01f208a39c7374e706785a. No independent A/B, trained inference, activation. See cycle14 evidence.
+
+## Cycle 015
+Actual 128/256 sample path tracing and original denoise, exact CC0 glTF model and original loader, ten new PNGs. Persistent noise and blur. Impeccable source methods, architectural spread, final55/55 incl historic fixture6/6, actual exports and incomplete axe contrast. Design Pro needs_revision, metrics3/3, host27/27 exact64 SHA256 12320e659c2dddb35f213b77fcecc3d7f0b82f5a0cccb4e545c23250ce55843f. No independent A/B, trained inference, activation.
