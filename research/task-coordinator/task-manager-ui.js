@@ -47,7 +47,7 @@ async function refresh(){
   const {tasks,enabled,stopping,health,catalog,readOnly=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
-  if(readOnly)health.textContent+=' | Read-only audit';
+  if(readOnly)$('health').textContent+=' | Read-only audit';
   const client=health.client;
   $('client-revoke').hidden=!client?.configured;
   $('client-revoke').disabled=!client?.configured||client.revoked;

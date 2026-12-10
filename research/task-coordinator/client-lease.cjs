@@ -44,7 +44,28 @@ function createClientLease({enabled,provisioning=false,binding,submit,cancel,vie
     }
     return submit('file-inventory',id);
    }
-   case 'cancel':return owned.has(body.id)&&cancel(body.id)?{code:200,data:{cancellationRequested:true}}:{code:409,data:{error:'not an owned cancellable task'}};
+   case 'cancel':{
+    // Known terminal state is a definitive no-op, not a lost response.
+    const denied={code:409,data:{error:'not an owned cancellable task'}};
+    if(!owned.has(body.id))return denied;
+    const find=()=>view(true).find(t=>t.id===body.id);
+    const reply=(state,outcome,cancellationRequested=false)=>({code:200,data:{id:body.id,state,outcome,cancellationRequested}});
+    function observed(t){
+     if(!t)return denied;
+     if(['succeeded','failed'].includes(t.state))return reply(t.state,'already_finished');
+     if(t.state==='cancelled')return reply(t.state,'already_cancelled');
+     if(t.state==='uncertain'||t.needsReview)return reply(t.state,'requires_review');
+     if(t.state==='cancel_requested')return reply(t.state,'already_requested');
+     return null;
+    }
+    const before=find(),known=observed(before);
+    if(known)return known;
+    if(!['queued','running'].includes(before.state))return denied;
+    if(!cancel(body.id))return observed(find())??denied;
+    const after=find();
+    if(after&&['cancelled','cancel_requested'].includes(after.state))return reply(after.state,'requested',true);
+    return observed(after)??denied;
+   }
    case 'stop':return {code:202,data:revoke()};
    default:return {code:400,data:{error:'invalid action'}};
   }

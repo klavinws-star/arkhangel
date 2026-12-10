@@ -170,15 +170,48 @@ func (l *taskLinkQA) call(ctx context.Context, name string, a map[string]any) (a
 		}
 		out["tasks"] = rows
 	case "qa_cancel":
-		if v["cancellationRequested"] != true {
-			return nil, errors.New("cancel acknowledgement absent")
+		if v["id"] != a["id"] || !validCancelOutcome(v) {
+			return nil, errors.New("cancel acknowledgement absent or inconsistent")
 		}
 		out["id"] = a["id"]
-		out["cancellationRequested"] = true
+		out["cancellationRequested"] = v["cancellationRequested"]
+		out["state"] = v["state"]
+		out["outcome"] = v["outcome"]
 	}
 	encoded, e := json.Marshal(out)
 	if e != nil {
 		return nil, e
 	}
 	return map[string]any{"jsonrpc": "2.0", "id": 1, "result": map[string]any{"isError": false, "content": []any{map[string]any{"type": "text", "text": string(encoded)}}}}, nil
+}
+
+// A structured acknowledgement reports only the cancellation request, never
+// claims that a running process stopped or an unknown result is resolved.
+func validCancelOutcome(v map[string]any) bool {
+	state, ok := v["state"].(string)
+	if !ok {
+		return false
+	}
+	outcome, ok := v["outcome"].(string)
+	if !ok {
+		return false
+	}
+	requested, ok := v["cancellationRequested"].(bool)
+	if !ok {
+		return false
+	}
+	if requested {
+		return outcome == "requested" && (state == "cancelled" || state == "cancel_requested")
+	}
+	switch outcome {
+	case "already_finished":
+		return state == "succeeded" || state == "failed"
+	case "already_cancelled":
+		return state == "cancelled"
+	case "already_requested":
+		return state == "cancel_requested"
+	case "requires_review":
+		return state == "running" || state == "cancel_requested" || state == "uncertain"
+	}
+	return false
 }

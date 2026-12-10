@@ -76,12 +76,18 @@ test('actual Relay OAuth verifier, Agent durable journal and guarded Task Manage
  await owner('/api/stop',{});
  const foreign=await owner('/api/tasks',{kind:'native-check'});
  const second=parse(await call('inventory',{grantId,requestId:'fedcba9876543210fedcba9876543210'}));
- A.notEqual(second.id,first.id);A.equal(parse(await call('cancel',{grantId,id:second.id})).cancellationRequested,true);
+ A.notEqual(second.id,first.id);
+ const completed=parse(await call('cancel',{grantId,id:first.id}));
+ A.deepEqual(completed,{grantId,id:first.id,cancellationRequested:false,state:'succeeded',outcome:'already_finished'});
+ const cancelled=parse(await call('cancel',{grantId,id:second.id}));
+ A.deepEqual(cancelled,{grantId,id:second.id,cancellationRequested:true,state:'cancelled',outcome:'requested'});
+ const repeatedCancel=parse(await call('cancel',{grantId,id:second.id}));
+ A.deepEqual(repeatedCancel,{grantId,id:second.id,cancellationRequested:false,state:'cancelled',outcome:'already_cancelled'});
  const scope=parse(await call('tasks',{grantId}));A.equal(scope.tasks.length,2);A(!scope.tasks.some(x=>x.id===foreign.id));
  A.equal(scope.tasks.find(x=>x.id===second.id).state,'cancelled');
  const ownerRows=(await owner('/api/tasks')).tasks;A.equal(ownerRows.find(x=>x.id===foreign.id).state,'queued');
  function relayRows(){const db=new DatabaseSync(dbPath,{readOnly:true});try{return db.prepare('SELECT digest,state FROM relay_outcomes').all()}finally{db.close()}}
- A.equal(relayRows().length,4);A(relayRows().every(x=>x.state==='settled'));
+ A.equal(relayRows().length,6);A(relayRows().every(x=>x.state==='settled'));
  // No generic site execution route for the task tools.
  const generic=await fetch(origin+'/api/execute',{method:'POST',headers:{Authorization:'Bearer '+site,'Content-Type':'application/json'},body:JSON.stringify({name:'qa_inventory',arguments:args})});A.equal(generic.status,400);
  // A failed control acknowledgement is kept unknown, while the still-valid
@@ -96,7 +102,7 @@ test('actual Relay OAuth verifier, Agent durable journal and guarded Task Manage
  A.deepEqual(relayRows().map(r=>({...r})),before);
  A.equal((await owner('/api/tasks')).tasks.length,3);
  const blocked=await call('inventory',{grantId,requestId:'2'.repeat(32)});
- A.equal(blocked.body.result.isError,true);A.equal(relayRows().length,5);
+ A.equal(blocked.body.result.isError,true);A.equal(relayRows().length,7);
  await owner('/api/client/revoke',{});
  A.equal((await call('tasks',{grantId})).body.result.isError,true);
  A.equal((await call('inventory',{grantId,requestId:'1'.repeat(32)})).body.result.isError,true);
@@ -105,7 +111,7 @@ test('actual Relay OAuth verifier, Agent durable journal and guarded Task Manage
  agent.p.kill();await agent.ended;
  const journal=fs.readFileSync(path.join(journalPath,'events.log'),'utf8').trim().split(/\r?\n/);
  const begins=journal.filter(x=>x.startsWith('begin ')).map(x=>x.slice(6)),done=journal.filter(x=>x.startsWith('done ')).map(x=>x.slice(5));
- A.equal(begins.length,5);A.equal(done.length,4);A.equal(begins.filter(x=>!done.includes(x)).length,1);
+ A.equal(begins.length,7);A.equal(done.length,6);A.equal(begins.filter(x=>!done.includes(x)).length,1);
  A(relayRows().every(x=>begins.includes(x.digest)));A(relayRows().filter(x=>x.state==='settled').every(x=>done.includes(x.digest)));
- console.log(JSON.stringify({result:'PASS actual isolated Relay-Agent-Task Manager',verifiedFiles:expected.length,inventoryAndReadbackMs:elapsed,localTasks:2,relaySettled:4,relayUnknown:1,readAfterUnknown:true,revokedReadDenied:true,realBridgeStatusBeforeAndAfterUnknown:true,agentPending:1,realChatGPTRegistration:false}));
+ console.log(JSON.stringify({result:'PASS actual isolated Relay-Agent-Task Manager',verifiedFiles:expected.length,inventoryAndReadbackMs:elapsed,localTasks:2,relaySettled:6,relayUnknown:1,terminalCancelNoOp:true,repeatedCancelNoOp:true,readAfterUnknown:true,revokedReadDenied:true,realBridgeStatusBeforeAndAfterUnknown:true,agentPending:1,realChatGPTRegistration:false}));
 });

@@ -20,7 +20,7 @@ test('real Relay fences unnegotiated and wrong-session results; malformed acknow
  let seq=0;async function rpc(method,params){const r=await fetch(origin+'/mcp',{method:'POST',headers:{Authorization:'Bearer '+token(),'Content-Type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:++seq,method,params}),signal:AbortSignal.timeout(26000)});return r.json()}
  const call=requestId=>rpc('tools/call',{name:'direct_pc_qa_inventory',arguments:{grantId,requestId}});
  const diag=async()=>{const r=await fetch(origin+'/api/diagnostics/queue',{headers:{Authorization:'Bearer '+site}});A(r.ok);return r.json()};
- const poll=(sid,g,modern=true,lane='control')=>fetch(origin+'/api/agent/next?lane='+lane+'&slot='+(lane==='read'?0:3)+'&outcomeProtocol=1&session='+sid+'&taskLink='+g+(modern?'&taskRead=1':''),{headers:{Authorization:'Bearer '+agent},signal:AbortSignal.timeout(16000)}).then(r=>r.json());
+ const poll=(sid,g,modern=true,lane='control')=>fetch(origin+'/api/agent/next?lane='+lane+'&slot='+(lane==='read'?0:3)+'&outcomeProtocol=1&session='+sid+'&taskLink='+g+(modern?'&taskRead=1&taskCancel=2':''),{headers:{Authorization:'Bearer '+agent},signal:AbortSignal.timeout(16000)}).then(r=>r.json());
  const result=(id,sid,response)=>fetch(origin+'/api/agent/result',{method:'POST',headers:{Authorization:'Bearer '+agent,'Content-Type':'application/json'},body:JSON.stringify({id,session:sid,response})});
  await start(false);
  const off=(await rpc('tools/list',{})).result.tools;A.equal(off.filter(x=>x.name.startsWith('direct_pc_qa_')).length,0);await stop();

@@ -50,3 +50,6 @@ See CLOUD_TASK_LINK_QA.md. Actual isolated single-owner Relay and Agent now rout
 
 ## Checkpoint 015 — read-only recovery and normal Bridge compatibility
 See READ_RECOVERY_QA.md, PLUGIN_SCOPE_QA.md and NEXT_STAGE_016.md. Actual scoped status after unknown, ordinary Bridge/Desktop status and legacy negotiation fence tested. Production authorization/update remains separate.
+
+## Checkpoint 017
+See CANCEL_LIFECYCLE_QA.md, PROFESSIONAL_BROWSER_017.md and NEXT_STAGE_018.md. Cancellation v2 qualified on real disposable product chains, professional Chromium review and adaptive parallel inventory tested. Existing published connection preserved; coordinated v2 deployment pending.
