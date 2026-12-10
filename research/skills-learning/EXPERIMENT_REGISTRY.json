@@ -1,5 +1,5 @@
 {
-    "cycle":  21,
+    "cycle":  22,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -597,6 +597,19 @@
                             "pixels":  489600,
                             "different":  0,
                             "artifact":  "paint-skill/v21/lantern-final.png"
+                        },
+                        {
+                            "id":  "E68",
+                            "status":  "pass-real-ui-feedback-art-limited",
+                            "groups":  148,
+                            "manual":  28,
+                            "planned":  80,
+                            "exports":  3,
+                            "pixels":  159600,
+                            "different":  0,
+                            "maeInitial":  36.588672839506174,
+                            "maeFinal":  20.111790123456789,
+                            "artifact":  "paint-skill/v22/final.png"
                         }
                     ],
     "release":  "experimental",

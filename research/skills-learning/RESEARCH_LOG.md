@@ -79,3 +79,7 @@ E64 12 live brush tips measured, atlas 198000 equal decoded pixels. E65a first b
 
 # Cycle 21 — early tonal checkpoint and two visual passes
 E67 one JSPaint winter lantern scene, 14 coarse groups, 36 structure actions after first visual review, 48 finishing actions after second review; 98 groups, three native exports/489600 equal decoded pixels. Artwork remains flat, no artistic breakthrough. PyPainterly source and multiscale trajectory planning investigated, not run; no new model weights/characters/native Paint. Candidate profile 1.1 for process only. See v21/LESSONS_RU.md.
+
+
+# Cycle 22 — reference-guided real UI brush planner
+E68 CC0 coffee photo, two panels, 40 base groups +28 manual +80 computed strokes in 3 feedback batches. RGB MAE left 36.497->35.504; right 36.589->20.112. Three native exports/159600 equal decoded pixels. Unequal budgets and limited visual quality; no universal or aesthetic superiority. PyPainterly GPLv3 reviewed, independent JS method based on Hertzmann, no external code copied/run. Candidate profile 1.2. See v22/LESSONS_RU.md.

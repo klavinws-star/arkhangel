@@ -1,0 +1,17 @@
+[
+    {
+        "Stage":  "baseline",
+        "Pixels":  53200,
+        "Different":  0
+    },
+    {
+        "Stage":  "developed",
+        "Pixels":  53200,
+        "Different":  0
+    },
+    {
+        "Stage":  "final",
+        "Pixels":  53200,
+        "Different":  0
+    }
+]
