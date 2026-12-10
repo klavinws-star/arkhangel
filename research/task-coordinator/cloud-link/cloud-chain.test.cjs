@@ -51,7 +51,7 @@ test('actual Relay OAuth verifier, Agent durable journal and guarded Task Manage
  const agent=child(agentExe,['-config',agentConfig,'-local-test','-bridge','http://127.0.0.1:1','-parallel-lanes','-maintenance-quiescence','-durable-outcomes','-task-link-qa'],{...env,ARK_QA_LINK_ORIGIN:manager.url,ARK_QA_LINK_TOKEN:grant.token,ARK_QA_LINK_ROOT:root,ARK_QA_LINK_ROOT_PIN:rootPin,ARK_QA_LINK_GRANT_HASH:grant.binding.grantHash});
  const diag=async()=>{const r=await fetch(origin+'/api/diagnostics/queue',{headers:{Authorization:'Bearer '+site}});A(r.ok);return r.json()};
  const journalPath=path.join(local,'ArkhangelCloudSupervisor','outcome-journal');
- await until(async()=>{if(agent.p.exitCode!==null)throw Error('isolated Agent exited');return fs.existsSync(journalPath)&&(await diag()).maintenance.agentOnline});await sleep(500);
+ await until(async()=>{if(agent.p.exitCode!==null)throw Error('isolated Agent exited');return fs.existsSync(journalPath)&&(await diag()).maintenance.taskLinkReady});
  const parse=r=>{A.equal(r.code,200);A(!r.body.error);A.equal(r.body.result.isError,false,JSON.stringify(r.body.result));const envelope=JSON.parse(r.body.result.content[0].text);return JSON.parse(envelope.content[0].text)};
  const started=performance.now();
  const first=parse(await call('inventory',args));A.equal(first.accepted,true);A.equal(first.reused,false);A.equal(first.grantId,grantId);A.equal(first.requestId,args.requestId);

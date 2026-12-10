@@ -25,3 +25,5 @@ Checkpoint 011: read OWNER_LINK_QA.md, PROFESSIONAL_CATALOG_QA.md, NEXT_STAGE_01
 Checkpoint 012: read PRODUCT_PANEL_QA.md, APP_REVIEW_QA.md, NEXT_STAGE_013.md. Native product panel integration passed external UIA; next prioritize supported deployment/actual plugin integration and browser professional review when safe physical RAM permits. Existing production unchanged.
 
 Checkpoint 013: read SCOPED_RETRY_QA.md, REVIEW_ACCESS_QA.md, RELEASE_BLOCKERS_013.md and NEXT_STAGE_014.md. Qualify matching owner C# build, real browser review at safe RAM, actual authenticated product transport and supported plugin source/rollback. No live replacement yet.
+
+Checkpoint 014: read CLOUD_TASK_LINK_QA.md final addendum and NEXT_STAGE_015.md. Actual isolated Relay-Agent-Task Manager integration and negotiated grant/session fences passed. Continue authoritative plugin source and secure production transport, MSI release blocker and professional browser qualification. No production replacement yet.

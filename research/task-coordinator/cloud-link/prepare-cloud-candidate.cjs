@@ -19,6 +19,8 @@ agent=once(agent,'fmt.Printf("ARKHANGEL OUTBOUND AGENT v1.3.10-rc.1','if *taskQA
 relay=once(relay,'const outcomeSessions=new Map<string,number>();',`const outcomeSessions=new Map<string,number>();
 const taskGrant=Bun.env.ARKHANGEL_TASK_LINK_QA_GRANT||"";
 const taskLinkEnabled=!!taskGrant;
+const taskSessions=new Map<string,number>();
+function taskSession(){const id=outcomeSession();return id&&performance.now()-(taskSessions.get(id)??-Infinity)<=sessionWindowMs?id:null}
 if(taskLinkEnabled&&(!/^[a-f0-9]{64}$/.test(taskGrant)||!outcomeProtocolEnabled))throw Error("Explicit durable task-link QA required");
 const taskName=(n)=>["qa_inventory","qa_tasks","qa_cancel"].includes(n);
 function validTaskArgs(name,a){
@@ -36,6 +38,16 @@ function validTaskResult(job,response){
   return job.name==="qa_cancel"&&x.id===job.args.id&&x.cancellationRequested===true;
  }catch{return false}
 }`);
+relay=once(relay,'outcomeSessions.delete(id)}}','outcomeSessions.delete(id);taskSessions.delete(id)}}');
+relay=once(relay,'const outcome=await makeRequest(crypto.randomUUID(),alias,args);',`const boundTaskSession=taskName(alias)?taskSession():null;
+  if(taskName(alias)&&!boundTaskSession)return rpc(body.id,{isError:true,content:[{type:"text",text:"Compatible owner task session unavailable; not dispatched."}]});
+  const outcome=await makeRequest(crypto.randomUUID(),alias,args,false,boundTaskSession);`);
+relay=once(relay,'if(outcomeProtocolEnabled&&session&&recentSessions.has(session)&&lane==="control"){if(params.get("outcomeProtocol")==="1")outcomeSessions.set(session,performance.now());else outcomeSessions.delete(session);}',`if(outcomeProtocolEnabled&&session&&recentSessions.has(session)&&lane==="control"){
+      if(params.get("outcomeProtocol")==="1")outcomeSessions.set(session,performance.now());else outcomeSessions.delete(session);
+      if(taskLinkEnabled&&params.get("taskLink")===taskGrant&&params.get("outcomeProtocol")==="1")taskSessions.set(session,performance.now());else taskSessions.delete(session);
+    }`);
+relay=once(relay,'(!j.requiredSession||(j.requiredSession===session&&verificationSession()===session&&params.get("shareVerify")==="1"))','(!j.requiredSession||(taskName(j.name)?j.requiredSession===session&&taskSession()===session&&params.get("taskLink")===taskGrant:j.requiredSession===session&&verificationSession()===session&&params.get("shareVerify")==="1"))');
+relay=once(relay,'return {enabled:maintenanceEnabled,admissionPaused:','return {taskLinkReady:!!taskSession(),enabled:maintenanceEnabled,admissionPaused:');
 relay=once(relay,'const explicitPreDispatch=response?.error?.code===-32001||response?.error?.code===-32003;',`if(taskName(job.name)&&!response?.error&&!validTaskResult(job,response))response={jsonrpc:"2.0",id:1,error:{code:-32002,message:"Task acknowledgement unconfirmed; review locally."}};
  const explicitPreDispatch=response?.error?.code===-32001||response?.error?.code===-32003;`);
 relay=once(relay,'const allMcpTools=(fullControlEnabled?[...mcpTools,...fullMcpTools]:mcpTools)',`const taskMcpTools=taskLinkEnabled?[
@@ -47,7 +59,7 @@ const allMcpTools=[...(fullControlEnabled?[...mcpTools,...fullMcpTools]:mcpTools
 relay=once(relay,'if(alias==="status"||alias==="list_processes"){','if(taskName(alias)&&!validTaskArgs(alias,args))return rpcError(body.id,-32602,"Invalid task grant or arguments");\n  if(alias==="status"||alias==="list_processes"){');
 relay=once(relay,'const oauthScopes=["pc:ping",oauthScope,...(fullControlEnabled?["pc:control"]:[])];','const oauthScopes=["pc:ping",oauthScope,...(fullControlEnabled?["pc:control"]:[]),...(taskLinkEnabled?["pc:tasks"]:[])];');
 relay=once(relay,'function requiredScope(alias){return alias==="ping"?','function requiredScope(alias){return taskName(alias)?"pc:tasks":alias==="ping"?');
-relay=once(relay,'if(laneOf(j.name)==="control"&&!durableAssign(id))',`if(taskName(j.name)&&(!taskLinkEnabled||params.get("taskLink")!==taskGrant||!session||session!==outcomeSession()||lane!=="control")){jobs.delete(id);clearTimeout(j.timer);j.resolve(error("Compatible owner task session required; not dispatched.",503));wakeAgent();continue;}
+relay=once(relay,'if(laneOf(j.name)==="control"&&!durableAssign(id))',`if(taskName(j.name)&&(!taskLinkEnabled||params.get("taskLink")!==taskGrant||!session||session!==taskSession()||j.requiredSession!==session||lane!=="control")){jobs.delete(id);clearTimeout(j.timer);j.resolve(error("Compatible owner task session required; not dispatched.",503));wakeAgent();continue;}
        if(laneOf(j.name)==="control"&&!durableAssign(id))`);
 const issuer=/const oauthOrigin="[^"]+";/g;
 if([...relay.matchAll(issuer)].length!==1)throw Error('issuer anchor');
