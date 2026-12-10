@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "full database integrity",
+    "foreign keys intact",
+    "account hash and auth preserved",
+    "membership and role restored",
+    "restored authorization denies viewer write",
+    "receipt retained with task",
+    "full job payload retained",
+    "source not overwritten",
+    "restored copy writable and independent"
+  ],
+  "method": "SQLite Online Backup API on synthetic active Workbench DB; restore to independent destination; full database contains credential hashes; no live user database"
+}

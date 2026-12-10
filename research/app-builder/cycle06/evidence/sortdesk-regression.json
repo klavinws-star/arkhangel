@@ -1,0 +1,38 @@
+{
+  "passed": [
+    "preview no output",
+    "cancel rejects old plan",
+    "path traversal and Windows device rejected",
+    "no overwrite import",
+    "changed source blocks execute",
+    "real disk sorted files",
+    "source intact",
+    "history on reopen",
+    "undo archives without deletion",
+    "restore returns copies",
+    "modified output retained",
+    "partial failure retained, no publication",
+    "recovery new batch preserves original partial",
+    "missing token denied",
+    "foreign origin denied",
+    "API traversal denied",
+    "browser import real file",
+    "browser preview before write",
+    "browser cancel",
+    "browser execute",
+    "browser undo",
+    "browser restore",
+    "browser reload history",
+    "keyboard selection retains focus",
+    "preview uses real destination category",
+    "history shows complete batch location",
+    "mobile no horizontal overflow",
+    "no page errors"
+  ],
+  "errors": [],
+  "environment": {
+    "node": "v24.20.0",
+    "browser": "157.0.8103.81"
+  },
+  "failure": "injected EACCES, not OS ACL denial"
+}

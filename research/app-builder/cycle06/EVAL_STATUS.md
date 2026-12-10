@@ -1,0 +1,2 @@
+# Independent skill evaluation
+Not run; no separate model-session runner available. Freeze versions 0.1.0–0.6.0; choose unseen tasks (not any of the six implemented apps), identical model, budgets and available tools, independent context and blind outcome grading. Test product behavior and visual quality separately. Repo-map AST artifact and test counts are not comparative model results or evidence of weight training.

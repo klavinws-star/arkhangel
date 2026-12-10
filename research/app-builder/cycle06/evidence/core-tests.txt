@@ -1,0 +1,24 @@
+=== RUN   TestCompare
+--- PASS: TestCompare (0.00s)
+=== RUN   TestKnownCounts
+--- PASS: TestKnownCounts (0.00s)
+=== RUN   TestBounds
+--- PASS: TestBounds (0.00s)
+=== RUN   TestReconstructionRandom
+--- PASS: TestReconstructionRandom (0.00s)
+=== RUN   TestLargeBounded
+    core_test.go:74: real 6000+6000 unrelated lines elapsed=192.4708ms
+--- PASS: TestLargeBounded (0.20s)
+=== RUN   TestArchive
+--- PASS: TestArchive (0.01s)
+=== RUN   TestPartialArchive
+--- PASS: TestPartialArchive (0.00s)
+=== RUN   TestInvalidReport
+--- PASS: TestInvalidReport (0.00s)
+=== RUN   TestNegativeLine
+--- PASS: TestNegativeLine (0.00s)
+=== RUN   TestActualWorkerCancellation
+    worker_test.go:31: real worker started pid 3260
+--- PASS: TestActualWorkerCancellation (0.16s)
+PASS
+ok  	arkhangel.local/delta	1.301s

@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -23,12 +23,15 @@
     "collab-edit",
     "collab-share",
     "backup-start",
-    "backup-restore"
+    "backup-restore",
+    "hybrid-compare",
+    "hybrid-export"
   ],
   "assets": [
     "references/collaborative-apps.md",
     "references/database-apps.md",
     "references/evaluation.md",
+    "references/hybrid-desktop.md",
     "references/native-windows.md",
     "references/stateful-operations.md",
     "references/workflow.md",

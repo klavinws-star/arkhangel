@@ -1,0 +1,58 @@
+{
+  "attempts": [
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    },
+    {
+      "status": 401,
+      "code": "AUTH"
+    }
+  ],
+  "unrelatedValidAccount": {
+    "status": 409,
+    "code": "LIMIT"
+  },
+  "baseline": true,
+  "method": "isolated fixture; not a production auth audit"
+}

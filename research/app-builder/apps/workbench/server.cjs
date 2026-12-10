@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),{Worker}=require('node:worker_threads'),{randomBytes,randomUUID}=require('node:crypto'),{open,error,digest}=require('./model.cjs');
 function create(file,{workerDelay=0}={}){
- const m=open(file),sessions=new Map(),plans=new Map(),workers=new Map(),html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');let attempts=[],closing=false;
+ const m=open(file),sessions=new Map(),plans=new Map(),workers=new Map(),html=fs.readFileSync(path.join(__dirname,'index.html'),'utf8');let attempts=[],byAccount=new Map(),closing=false;
  const server=http.createServer(async(req,res)=>{
   const origin='http://127.0.0.1:'+server.address().port;
   const send=(code,data,extra={})=>{res.writeHead(code,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",...extra});res.end(typeof data==='string'?data:JSON.stringify(data))};
@@ -23,7 +23,7 @@ function create(file,{workerDelay=0}={}){
    if(req.method!=='POST'||req.headers.origin!==origin||!String(req.headers['content-type']).startsWith('application/json'))return send(403,{code:'DENIED'});
    const chunks=[];let n=0;for await(const c of req){n+=c.length;if(n>6_000_000)return send(413,{code:'LIMIT'});chunks.push(c)}
    const b=JSON.parse(Buffer.concat(chunks).toString('utf8'));if(!b||typeof b!=='object'||Array.isArray(b))error('INPUT','Некорректный запрос');
-   if(req.url==='/api/login'){attempts=attempts.filter(t=>Date.now()-t<60000);if(attempts.length>=12)error('LIMIT','Слишком много попыток входа');attempts.push(Date.now());const user=m.authenticate(b.name,b.password);if(sid){sessions.delete(digest(sid));plans.delete(digest(sid))}for(const [k,s] of sessions)if(s.expiry<Date.now()){sessions.delete(k);plans.delete(k)}if(sessions.size>=40)error('LIMIT','Лимит сеансов');const token=randomBytes(32).toString('hex');sessions.set(digest(token),{user,expiry:Date.now()+3600000});return send(200,user,{'Set-Cookie':'wb='+token+'; HttpOnly; SameSite=Strict; Path=/; Max-Age=3600'})}
+   if(req.url==='/api/login'){const now=Date.now(),bucket=typeof b.name==='string'&&/^[a-z][a-z0-9_]{2,23}$/.test(b.name)?b.name:'!invalid';attempts=attempts.filter(t=>now-t<60000);for(const [k,v] of byAccount){const fresh=v.filter(t=>now-t<60000);if(fresh.length)byAccount.set(k,fresh);else byAccount.delete(k)}const local=byAccount.get(bucket)||[];if(attempts.length>=60||local.length>=6)error('LIMIT','Слишком много попыток входа');attempts.push(now);local.push(now);byAccount.set(bucket,local);const user=m.authenticate(b.name,b.password);if(sid){sessions.delete(digest(sid));plans.delete(digest(sid))}for(const [k,s] of sessions)if(s.expiry<Date.now()){sessions.delete(k);plans.delete(k)}if(sessions.size>=40)error('LIMIT','Лимит сеансов');const token=randomBytes(32).toString('hex');sessions.set(digest(token),{user,expiry:Date.now()+3600000});return send(200,user,{'Set-Cookie':'wb='+token+'; HttpOnly; SameSite=Strict; Path=/; Max-Age=3600'})}
    if(!u||sessions.get(digest(sid))!==session||session.expiry<=Date.now())error('AUTH','Войдите в систему');
    let result;switch(req.url){
     case '/api/logout':sessions.delete(digest(sid));plans.delete(digest(sid));return send(200,{ok:true},{'Set-Cookie':'wb=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0'});

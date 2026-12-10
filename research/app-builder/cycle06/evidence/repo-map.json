@@ -1,0 +1,221 @@
+[
+  {
+    "path": "apps/delta/core.go",
+    "sha256": "86f442f99aabab09c03e26fe318188f6f04c0cb25de3353f727f9bbb8bf840e9",
+    "symbols": [
+      {
+        "name": "hash",
+        "line": 42,
+        "end": 42
+      },
+      {
+        "name": "normalize",
+        "line": 43,
+        "end": 43
+      },
+      {
+        "name": "lines",
+        "line": 44,
+        "end": 53
+      },
+      {
+        "name": "validate",
+        "line": 54,
+        "end": 66
+      },
+      {
+        "name": "compare",
+        "line": 67,
+        "end": 147
+      },
+      {
+        "name": "verify",
+        "line": 148,
+        "end": 206
+      },
+      {
+        "name": "bytesReport",
+        "line": 207,
+        "end": 216
+      },
+      {
+        "name": "parseReport",
+        "line": 217,
+        "end": 235
+      }
+    ],
+    "imports": [
+      "crypto/sha256",
+      "encoding/hex",
+      "encoding/json",
+      "errors",
+      "fmt",
+      "github.com/sergi/go-diff/diffmatchpatch",
+      "strings",
+      "time",
+      "unicode/utf8"
+    ]
+  },
+  {
+    "path": "apps/delta/main.go",
+    "sha256": "b8aa890a5c106891fe3ec6035e6d786456bce3c7031caa953e45643e0b9a942a",
+    "symbols": [
+      {
+        "name": "Write",
+        "line": 57,
+        "end": 62
+      },
+      {
+        "name": "worker",
+        "line": 63,
+        "end": 83
+      },
+      {
+        "name": "Start",
+        "line": 84,
+        "end": 155
+      },
+      {
+        "name": "Poll",
+        "line": 156,
+        "end": 156
+      },
+      {
+        "name": "Cancel",
+        "line": 157,
+        "end": 166
+      },
+      {
+        "name": "shutdown",
+        "line": 167,
+        "end": 179
+      },
+      {
+        "name": "read",
+        "line": 180,
+        "end": 198
+      },
+      {
+        "name": "Export",
+        "line": 199,
+        "end": 240
+      },
+      {
+        "name": "History",
+        "line": 241,
+        "end": 269
+      },
+      {
+        "name": "Restore",
+        "line": 270,
+        "end": 282
+      },
+      {
+        "name": "main",
+        "line": 283,
+        "end": 329
+      }
+    ],
+    "imports": [
+      "bytes",
+      "context",
+      "embed",
+      "encoding/json",
+      "errors",
+      "fmt",
+      "github.com/wailsapp/wails/v2",
+      "github.com/wailsapp/wails/v2/pkg/options",
+      "github.com/wailsapp/wails/v2/pkg/options/assetserver",
+      "github.com/wailsapp/wails/v2/pkg/options/windows",
+      "io",
+      "io/fs",
+      "os",
+      "os/exec",
+      "path/filepath",
+      "regexp",
+      "strings",
+      "sync",
+      "time"
+    ]
+  },
+  {
+    "path": "apps/delta/core_test.go",
+    "sha256": "9d612a142a99a950d2450e3d901fba204f822074b31c3a1c915af89215a5a5dc",
+    "symbols": [
+      {
+        "name": "TestCompare",
+        "line": 14,
+        "end": 29
+      },
+      {
+        "name": "TestKnownCounts",
+        "line": 30,
+        "end": 35
+      },
+      {
+        "name": "TestBounds",
+        "line": 36,
+        "end": 42
+      },
+      {
+        "name": "TestReconstructionRandom",
+        "line": 43,
+        "end": 62
+      },
+      {
+        "name": "TestLargeBounded",
+        "line": 63,
+        "end": 78
+      },
+      {
+        "name": "TestArchive",
+        "line": 79,
+        "end": 133
+      },
+      {
+        "name": "TestPartialArchive",
+        "line": 134,
+        "end": 159
+      },
+      {
+        "name": "TestInvalidReport",
+        "line": 160,
+        "end": 167
+      },
+      {
+        "name": "TestNegativeLine",
+        "line": 169,
+        "end": 178
+      }
+    ],
+    "imports": [
+      "fmt",
+      "math/rand",
+      "os",
+      "path/filepath",
+      "reflect",
+      "strings",
+      "testing",
+      "time"
+    ]
+  },
+  {
+    "path": "apps/delta/worker_test.go",
+    "sha256": "81d547659fe934623f47086ed31a6c15a05a4f0fada19b8cc52ffa1cf75bb2c0",
+    "symbols": [
+      {
+        "name": "TestActualWorkerCancellation",
+        "line": 12,
+        "end": 52
+      }
+    ],
+    "imports": [
+      "fmt",
+      "os",
+      "path/filepath",
+      "strings",
+      "testing",
+      "time"
+    ]
+  }
+]

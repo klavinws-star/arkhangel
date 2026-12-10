@@ -1,0 +1,28 @@
+{
+  "passed": [
+    "actual native Wails HWND",
+    "actual Go compare through native WebView UI",
+    "changed-only filter excludes equal line",
+    "search empty result",
+    "actual report filename equals SHA256",
+    "report reconstructs both texts",
+    "repeat export single report",
+    "dirty input disables export",
+    "HTML visible as literal text",
+    "large comparison rendered",
+    "real 6000\u002B6000 comparison counts",
+    "pagination available",
+    "second page actual rows",
+    "search across entire result",
+    "archive restores exact earlier report",
+    "actual compact native size",
+    "owned native process exited",
+    "graceful exit removes owner lock",
+    "actual native Wails HWND",
+    "restart sees both saved reports",
+    "restart restores exact original report",
+    "owned native process exited"
+  ],
+  "dpi": 96,
+  "method": "external Windows UI Automation against real Wails WebView2 HWND; PrintWindow owned HWND; no debug port or global keyboard injection"
+}
