@@ -1,0 +1,9 @@
+{
+  "status": "verified-isolated",
+  "pin": "b4c4083b55cc8e6c415f71a722998b8014ab2f27",
+  "previous": "36a4ad4bd49560df6c6fc17b9357ee23f74a3339f0edcaa9ee0f822d942cd539",
+  "hash": "da1b21a70cc88ed8d8b4502f0e560ec722167142f6be4eadd2c7c130a9ac47bc",
+  "members": 64,
+  "version": "0.19.0",
+  "activated": false
+}

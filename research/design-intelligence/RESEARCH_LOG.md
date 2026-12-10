@@ -57,3 +57,6 @@ Actual 128/256 sample path tracing and original denoise, exact CC0 glTF model an
 
 ## Cycles 016–018
 Recovered festival, shift planner, workshop and built mobile transit concept. Chrome final 37/37, 390px visual corrections, recorded failed run, isolated 64-member candidate 0.18.0. See cycle18/LESSONS.md. No independent aesthetic acceptance or activation.
+
+## Cycle 019
+Original Hiroshige visual essay: 3 verified Met assets, actual first 18/18 and final 23/23, desktop caption and narrow compare improvements; existing 64-member candidate 0.19.0 isolated verified. No independent approval/activation.

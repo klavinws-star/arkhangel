@@ -9,3 +9,7 @@ Impeccable original source pin 765eaf150c11e7460129e1d30643678d6eae55b2, Apache-
 
 ## Mobile-first operation (cycle018)
 Compare a reduced desktop structure against mobile task states; choose by task not convention. Keep route comparison rows consistent, expose duration and transfer/walk costs, distinguish current step with text, shape and color. Put context actions near thumb, keep navigation separate, test short viewports, ensure map geometry matches selection. Use native controls when appropriate. Actual Chrome visual review and corrections at 390 CSS px; 37 checks across four prototypes, not aesthetic acceptance. See ../../cycle18/LESSONS.md and SOURCE_AUDIT.md. No live transit or native platform qualification.
+
+
+## Editorial reading with licensed artwork (cycle019)
+Choose a subject-specific reading sequence instead of an equal-card catalog when interpretation is the task. Select actual rights-cleared artwork before design, preserve entire image proportions, record exact source ID, license status, file and SHA256; keep attribution directly adjacent. Establish editorial rhythm through scale, typography and asymmetric sequence, not faux period decoration. Separate reading from comparison; test native modal focus return and alternate paired/stacked narrow layout. Actual The Met Open Access images and Chrome 23/23, desktop caption and narrow pair confirmed visually. No independent aesthetic or scholarly acceptance. See ../../cycle19/LESSONS.md and SOURCE_AUDIT.md.

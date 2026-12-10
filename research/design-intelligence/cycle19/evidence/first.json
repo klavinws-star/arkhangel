@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "name": "asset 36520 rights and hash",
+      "pass": true
+    },
+    {
+      "name": "asset 36521 rights and hash",
+      "pass": true
+    },
+    {
+      "name": "asset 56915 rights and hash",
+      "pass": true
+    },
+    {
+      "name": "320 no overflow",
+      "pass": true
+    },
+    {
+      "name": "320 all art decodes",
+      "pass": true
+    },
+    {
+      "name": "390 no overflow",
+      "pass": true
+    },
+    {
+      "name": "390 all art decodes",
+      "pass": true
+    },
+    {
+      "name": "768 no overflow",
+      "pass": true
+    },
+    {
+      "name": "768 all art decodes",
+      "pass": true
+    },
+    {
+      "name": "1280 no overflow",
+      "pass": true
+    },
+    {
+      "name": "1280 all art decodes",
+      "pass": true
+    },
+    {
+      "name": "viewer opens correct art",
+      "pass": true
+    },
+    {
+      "name": "viewer returns focus",
+      "pass": true
+    },
+    {
+      "name": "comparison opens",
+      "pass": true
+    },
+    {
+      "name": "comparison changes image and caption",
+      "pass": true
+    },
+    {
+      "name": "compare focus return",
+      "pass": true
+    },
+    {
+      "name": "comparison no clipping",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

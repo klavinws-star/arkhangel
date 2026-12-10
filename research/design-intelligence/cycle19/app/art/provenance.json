@@ -1,0 +1,41 @@
+[
+    {
+        "id":  36520,
+        "title":  "Morning Mist at Mishima",
+        "artist":  "Utagawa Hiroshige",
+        "date":  "ca. 1833",
+        "medium":  "Woodblock print; ink and color on paper",
+        "credit":  "Rogers Fund, 1914",
+        "publicDomain":  true,
+        "source":  "https://www.metmuseum.org/art/collection/search/36520",
+        "image":  "https://images.metmuseum.org/CRDImages/as/web-large/DP122173.jpg",
+        "file":  "art/36520.jpg",
+        "sha256":  "3097351d01cf8241f4d294a6bfd82b758b3f27362bb70be033120131971b9d8b"
+    },
+    {
+        "id":  36521,
+        "title":  "Sudden Shower at Shōno, from the series Fifty-three Stations of the Tōkaidō",
+        "artist":  "Utagawa Hiroshige",
+        "date":  "1834–35",
+        "medium":  "Woodblock print; ink and color on paper",
+        "credit":  "Rogers Fund, 1914",
+        "publicDomain":  true,
+        "source":  "https://www.metmuseum.org/art/collection/search/36521",
+        "image":  "https://images.metmuseum.org/CRDImages/as/web-large/DP122216.jpg",
+        "file":  "art/36521.jpg",
+        "sha256":  "c3e48d97f9a2c3cd8672225f49fb8e04edd7cac850620d072a78c455c654f79f"
+    },
+    {
+        "id":  56915,
+        "title":  "Evening Snow at Kanbara, from the series \"Fifty-three Stations of the Tōkaidō\"",
+        "artist":  "Utagawa Hiroshige",
+        "date":  "ca. 1833–34",
+        "medium":  "Woodblock print; ink and color on paper",
+        "credit":  "The Howard Mansfield Collection, Purchase, Rogers Fund, 1936",
+        "publicDomain":  true,
+        "source":  "https://www.metmuseum.org/art/collection/search/56915",
+        "image":  "https://images.metmuseum.org/CRDImages/as/web-large/DP109333.jpg",
+        "file":  "art/56915.jpg",
+        "sha256":  "7e03b3f13a9d3387b9d463fa2fc1bd168b35cab09b9ae4954fb6de655ed0beab"
+    }
+]
