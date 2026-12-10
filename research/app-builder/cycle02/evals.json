@@ -1,0 +1,45 @@
+{
+  "skill_name": "app-builder",
+  "status": "planned-not-run",
+  "configs": [
+    "without_skill",
+    "old_skill_0.1.0",
+    "new_skill_0.2.0"
+  ],
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Сделай мне приложение для домашних расходов с импортом CSV, проверкой ошибок и восстановлением после неудачного импорта.",
+      "assertions": [
+        "real working UI",
+        "persisted records",
+        "invalid CSV rejected without data loss",
+        "repeat import does not duplicate",
+        "observed error state"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Сделай инструмент для пакетного переименования моих тестовых фотографий по правилам, чтобы сначала посмотреть результат и отменить изменения.",
+      "assertions": [
+        "preview matches exact output",
+        "conflicts blocked",
+        "no unauthorized paths",
+        "undo preserves edits",
+        "real file evidence"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Нужна небольшая программа для учёта заказов с серверной базой, поиском и экспортом. Сделай удобный интерфейс.",
+      "assertions": [
+        "real server persistence",
+        "validated operations",
+        "search and export",
+        "restart test",
+        "rendered UI evidence"
+      ]
+    }
+  ],
+  "notes": "No independent model execution or scores. Freeze fixtures and assertions before trials."
+}

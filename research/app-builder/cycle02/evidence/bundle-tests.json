@@ -1,0 +1,23 @@
+{
+  "passed": [
+    "exact candidate bundle verified under synthetic pin",
+    "allowed grants intersect",
+    "file commit not granted by manifest",
+    "untrusted pin rejected",
+    "tamper rejected",
+    "undeclared file rejected even with matching pin",
+    "read snapshot immutable",
+    "actual candidate remains inactive and unreviewed",
+    "stale rollback rejected",
+    "rollback to prior approved fixture"
+  ],
+  "hostRevision": "00fcdd5e6d0d81819666d0e1e83c10f5d6fa058a",
+  "moduleHashes": {
+    "skill-bundle.cjs": "7d4e659dbbf6264e1f9cb494e30de700ac40edf9b7c8aa3f058edd2c6fff50e6",
+    "skill-review.cjs": "11051ff1679db6e8500da2bfcf1a22d799f8ca0b766cebbb480a20773f94afa4",
+    "learning-registry.cjs": "32e54047fc4419a318004ffc20f487760f5cd1f298f13701b88b1b5ee54fbc0e"
+  },
+  "candidateHash": "c5baccf025b9eaa32a177079f7b248d597fc3c7c975760e04e22a74c1c0bceb6",
+  "memberCount": 16,
+  "approval": "none; verifier used synthetic lab pin; registry isolated"
+}

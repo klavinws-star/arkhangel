@@ -1,0 +1,18 @@
+# Source audit — cycle 002
+Actual source inspected via GitHub connector, pinned revisions. No external runtime installed or executed. License headers checked from repository files; complete dependency and per-file license audit is not claimed.
+## Bolt.diy — MIT root license
+Revision 5b1f276f26c0f116c88833ecf9d36c54a7f1135d.
+- app/lib/runtime/message-parser.ts lines 1–115: streaming state per message, artifact/action IDs, callbacks, partial closing tags. Useful separation of proposed content and parsed action. Not a grant boundary.
+- app/lib/runtime/action-runner.ts lines 1–300: per-action abort controller, status, executed guard, promise serialization, typed dispatch, error alerts, asynchronous start. Fixed 2-second startup delay is weaker than readiness observation. Depends on @webcontainer/api, nanostores and app-specific shell and stores. Do not port as standalone runner: coordinator already exists. Adapt action identity, explicit states, pre-commit cancellation, failure visibility.
+- app/components/workbench/diff-model.ts lines 1–100: binary/size gate and line-based presentation; trimEnd hides trailing-space changes, therefore not exact content verification. Keep SHA256 bytes for write identity.
+## OpenHands — MIT root license
+App revision e4fa18414cf494c5660c412dfd3aa8f76d80ab11, SDK revision f2cdcb011a73e99bf61494351587eed4c844048e (separate repo).
+- App src/api/workspace-upload-path.ts lines 1–100: resolves working directory from current conversation/agent server and isolates file name. Basename filtering alone insufficient for Windows device names/ADS/reparse points.
+- SDK openhands-sdk/openhands/sdk/workspace/base.py and local.py lines 1–110: typed results, context lifetime, workspace abstraction; local implementation calls host command/copy APIs. LocalWorkspace is not OS sandbox. SDK depends on Python/pydantic/httpx and own package graph; not installed.
+- SDK openhands-tools/openhands/tools/file_editor/utils/history.py lines 1–110: bounded disk-backed per-file history via FileCache, max 5 default, pop history. Adapt principle but use persistent archive and conservative content verification for batch copies; do not silently delete recovery evidence.
+## Anthropic Skill Creator — Apache-2.0
+Revision c82f95bc9d46711013adb11f692bcd915f559ce0. SKILL.md lines 1–255 and scripts/aggregate_benchmark.py lines 1–125: paired independent runs, old skill for regression baseline, assertions, grading artifacts, tokens/duration and aggregate sample variance. Original SKILL.md/license retained unchanged in bundle; no Python scripts executed. Evaluation protocol adapted, held-out tasks specified. No independent session runner available here.
+## UI references
+Microsoft PowerRename https://learn.microsoft.com/windows/powertoys/powerrename (preview old/new names and undo); File Explorer https://support.microsoft.com/en-us/windows/experience/fileexplorer/file-explorer-in-windows (details, lists); keyboard navigation https://support.microsoft.com/en-us/accessibility/windows/use-a-screen-reader-to-explore-and-navigate-file-explorer-in-windows. Applied compact rows, preview, separate confirmation and recovery area. No visual assets copied.
+## Reuse decisions
+Retain complete reference-only skill instructions where licenses allow; no Bolt/OpenHands code vendored. Adapt patterns rather than bringing competing WebContainer/Python agent runtimes. Sortdesk implementation is authored here, uses Node stdlib plus existing Playwright in test only. Source links are pinned by commit in the above paths; see https://github.com/stackblitz-labs/bolt.diy, https://github.com/OpenHands/OpenHands, https://github.com/OpenHands/software-agent-sdk, https://github.com/anthropics/skills.

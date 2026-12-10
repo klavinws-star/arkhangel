@@ -1,15 +1,33 @@
 {
+  "id": "app-builder",
   "name": "app-builder",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
     "app-design",
     "workspace-code",
     "owned-app-test",
-    "visual-review"
+    "visual-review",
+    "file-preview",
+    "file-commit",
+    "file-recovery"
   ],
-  "permissions": "host-resolved; no grants inferred",
-  "compatibility": "Agent Skills format; ARKHANGEL registry/coordinator integration not yet validated",
-  "evidence": "../evidence/test-results.json"
+  "assets": [
+    "references/evaluation.md",
+    "references/stateful-operations.md",
+    "references/workflow.md",
+    "upstream/frontend-design/LICENSE.txt",
+    "upstream/frontend-design/SKILL.md",
+    "upstream/playwright/LICENSE.txt",
+    "upstream/playwright/NOTICE.txt",
+    "upstream/playwright/SKILL.md",
+    "upstream/skill-creator/LICENSE.txt",
+    "upstream/skill-creator/SKILL.md",
+    "upstream/web-artifacts-builder/LICENSE.txt",
+    "upstream/web-artifacts-builder/SKILL.md",
+    "upstream/webapp-testing/LICENSE.txt",
+    "upstream/webapp-testing/SKILL.md"
+  ],
+  "permissions": "host-resolved; no grants inferred"
 }

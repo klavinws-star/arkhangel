@@ -1,0 +1,8 @@
+# Cycle 002 lessons
+- Applied previous cycle workflow to a different architecture: real server-side filesystem rather than browser-only persistence. Same installed Playwright/Chrome, no new dependencies. This is within-session application of method, not independent evidence of skill advantage.
+- Product checks initially 25; after inspecting rendered desktop/mobile states, actual destination paths and complete history paths added, list height bounded and checkbox focus retained. Three added checks; 28 total. Evidence snapshots preserved. Test uses synthetic data and separate browser contexts.
+- Simulated EACCES between copies left a real partially populated pending directory; reopening the engine and making a new plan worked. Existing output modified by external write blocked archive move. API denied missing token, foreign origin and traversal; OS-level ACL failure and abrupt process kill not executed.
+- Copy-first and archive-undo remove unnecessary destructive operations. Bounded app-local storage and a typed plan are portable to other domains. Recovery should preserve the incomplete batch; do not confuse retry with restoration of partial contents.
+- No production promotion, no independent A/B, no model-weight learning. Main and engineering worktrees not edited. Design is functional but screen-reader review and independent usability remain pending.
+
+Additional validation: 9 checks from crash-test.cjs, including actual child process exit at a controlled copy checkpoint, reopen/retry and Windows junction/hard-link rejection. Not power-loss or random kill testing. 10 existing host bundle/registry checks and 15 Folio regression checks separately. Total 62 final assertions across four suites; not a benchmark of model skill improvement.

@@ -1,5 +1,5 @@
 # ARKHANGEL App Builder Research Lab
-Cycle 001 — research candidate. Start with CURRENT_STATE.md, SOURCES.md, app-builder/SKILL.md and CONTINUE.md.
-Folio: from apps/folio run `node serve.cjs`, then open http://127.0.0.1:18743/; stop with Ctrl+C. No external runtime dependencies beyond Node. Stable browser origin preserves localStorage; export JSON before clearing browser data. No restore UI in v1.
-Tests: set PLAYWRIGHT_CORE to an approved installed playwright-core path, CHROME_PATH to approved Chrome executable, then `node apps/folio/test.cjs`. Tests use a separate browser context and ephemeral loopback; evidence is synthetic test tasks, not user data. Existing release-qa installation reused on the test PC.
-Upstream files are retained for review; not a complete install and not approved to execute. The candidate must be reviewed before integration.
+Cycle 002 — research candidate 0.2.0. Start with CURRENT_STATE.md, SOURCES.md, app-builder/SKILL.md and CONTINUE.md. Detailed source audit, integration test, eval plan and evidence in cycle02/.
+- Folio (cycle001): personal planner, localStorage; from apps/folio run node serve.cjs and open http://127.0.0.1:18743/. No restore UI in v1.
+- Sortdesk (cycle002): safe copy-first file organizer with real Node filesystem backend, preview, archive undo, recovery. See apps/sortdesk/README.md for start/resume/test and limits. Local URL http://127.0.0.1:18744/.
+Both use existing Node, with Playwright/Chrome only for tests. Test screenshots use synthetic data, not user files. Original upstream references retained with licenses; not a runnable distribution and not approved to execute. The candidate must be independently reviewed before integration.
