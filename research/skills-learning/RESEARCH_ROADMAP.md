@@ -31,3 +31,6 @@ Controlled spray measurement, finished ceramic still life, fox portrait and cand
 
 ## Cycle 12
 First human portrait complete; candidate art profile 0.2 and independent test protocol prepared. Next: connected tonal masses and three-quarter head.
+
+## Cycle 13
+Three-quarter portrait complete; connected masses applied, candidate art profile 0.3 and independent test execution addendum. Next: directional strokes and atmospheric control landscape.

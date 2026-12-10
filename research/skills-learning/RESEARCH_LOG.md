@@ -48,3 +48,6 @@ E34 airbrush 12 trials, diameters 9/15/23 px. E35a invalid path at 6 groups, E35
 
 # Cycle 12 — first human portrait
 E38a invalid point after 7 construction groups. E38b native portrait 520x600, 64 groups including construction, 18 visually motivated corrections, 312000 pixels match intrinsic before/after and screenshot, 179.712s incl review, exit 0. Mask-like face and closed cheek patches remain. E39 candidate profile 0.2 and A/B protocol prepared, not run. See v12/LESSONS_RU.md. No new house or production changes.
+
+# Cycle 13 — connected tonal masses and three-quarter portrait
+E40 native portrait 480x520, 58 groups including construction, 16 visually motivated corrections, 249600 pixels match intrinsic before/after and screenshot, 133.814s incl review, exit 0. No isolated cheek rings, proportions and stepped tones remain imperfect. E41 candidate profile 0.3 and transfer execution addendum prepared, A/B not run. See v13/LESSONS_RU.md. No new house or production changes.

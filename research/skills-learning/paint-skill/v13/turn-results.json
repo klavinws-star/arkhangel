@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 58,
+  "memory": [
+    3541,
+    2651,
+    2641
+  ],
+  "review": "Actual baseline viewed: silhouette and turned features read more clearly than frontal v12, broad connected light is retained; forehead has stepped bands, cheek transition abrupt, chin dark accent too harsh, eye reflections absent, ear and hair too flat. Use narrow connected half-tone corrections, soften chin contrast, add only restrained eye/ear/hair accents and scarf/coat strokes. No separate cheek rings or random spray.",
+  "corrections": 16,
+  "saved": {
+    "filename": "turn-export.png",
+    "bytes": 5973,
+    "sha256": "69420385fbc3b6c7da7f0731ca06db7b06786fb41e997fa1a39bc01a9553522f",
+    "width": 480,
+    "height": 520,
+    "exactCanvasEncoding": false
+  },
+  "ms": 133814
+}

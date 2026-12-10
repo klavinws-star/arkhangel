@@ -20,3 +20,5 @@ Cycle 09: native brush and airbrush study, original flower and control house wit
 Cycles 10–11: recovered completed native ceramic still life, controlled airbrush study, new fox portrait and candidate ART_PRACTICE_PROFILE.md. See paint-skill/v10 and v11. Fox screenshot mismatch 71 pixels; intrinsic export checks pass. No independent transfer result.
 
 Cycle 12: first original human portrait, native export and all decoded comparisons pass. See paint-skill/v12/LESSONS_RU.md, candidate ART_PRACTICE_PROFILE.md and unrun TRANSFER_TEST.md.
+
+Cycle 13: original three-quarter portrait, connected tonal masses, all decoded export comparisons pass. See paint-skill/v13/LESSONS_RU.md, profile candidate 0.3 and transfer execution addendum. Independent test not run.

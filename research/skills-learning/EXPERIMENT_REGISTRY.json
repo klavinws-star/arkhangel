@@ -1,5 +1,5 @@
 {
-    "cycle":  12,
+    "cycle":  13,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -353,6 +353,20 @@
                             "id":  "E39",
                             "status":  "protocol-prepared-not-run",
                             "artifact":  "paint-skill/v12/TRANSFER_TEST.md"
+                        },
+                        {
+                            "id":  "E40",
+                            "status":  "pass",
+                            "groups":  58,
+                            "corrections":  16,
+                            "pixels":  249600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v13/turn-export.png"
+                        },
+                        {
+                            "id":  "E41",
+                            "status":  "candidate-and-protocol-prepared-not-run",
+                            "artifact":  "paint-skill/v13/TRANSFER_EXECUTION.md"
                         }
                     ],
     "release":  "experimental",
