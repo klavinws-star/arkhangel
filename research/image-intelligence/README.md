@@ -1,2 +1,2 @@
 # ARKHANGEL Image Intelligence
-Cycle 012 — research candidate 0.1.0-pre.12, not activated. One new baseline generation on Windows, incomplete reference experiment, nine actual spatial-processing derivatives. No proven universal aesthetic improvement. See CURRENT_STATE.md, CONTINUE.md, cycle012.
+Cycle 013 — research candidate 0.1.0-pre.13, not activated. Exact Clean Remake composition-map method tested; no reference reconstruction yet. See CURRENT_STATE.md, RESEARCH_LOG.md, CONTINUE.md and cycle013. Research only.

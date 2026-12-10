@@ -1,0 +1,60 @@
+{
+  "cycle": "013",
+  "priorHead": "ed71ccd19b88b2980b067f83afc5ef0abc05bbd7",
+  "upstream": {
+    "repository": "kevinchin12/clean-remake-image-skill",
+    "commit": "6bf35bcd045a119bdea62153345ecd34fc005467",
+    "codeBlob": "e4067e823ebc53fcb2326021f9d7b2b1c2ad7e62",
+    "licenseBlob": "1c6d7a11d0c2fa884e6b02ba4ff45167d31e3a59",
+    "skillBlob": "690307b5114d59639363bbca2e73ed9d0b83d0eb"
+  },
+  "inputs": [
+    {
+      "id": "R01",
+      "sha256": "f50f8168a0c97c5367e0d6d388ba82690b8a98c2573c610197687e8d7f104500"
+    },
+    {
+      "id": "R02",
+      "sha256": "48fab75f96cb4ae7fbe7f9205be5678ea4698bce82f5656ae58a2b78eee63c04"
+    },
+    {
+      "id": "R03",
+      "sha256": "508e683f0603006429f9fdb7053cf7f94ed20a783ac78de4b407c6e6961599f2"
+    },
+    {
+      "id": "I-A",
+      "sha256": "0286c3201455c99afaac76e558bbc54b771bbc14348e923208135917f3ad4319"
+    }
+  ],
+  "mapCount": 12,
+  "variants": {
+    "Q30": {
+      "colors": 30,
+      "blur": 1.2288
+    },
+    "Q64": {
+      "colors": 64,
+      "blur": 1.2288
+    },
+    "G": {
+      "blur": 7.68
+    }
+  },
+  "workingCrops": 32,
+  "repeatPixelIdentical": true,
+  "repeatFileIdentical": true,
+  "sourceOverwriteRejected": true,
+  "independentReview": null,
+  "newGenerations": 0,
+  "referenceReconstruction": "not tested",
+  "pendingReferenceStudy": "cycle012 H/C pending; competing desktop activity",
+  "evidence": {
+    "file": "ARKHANGEL_ImageIntelligence_013_Map_Evidence.zip",
+    "sha256": "59886617dec09a011528d1e894a213929e5946100e81d0d696a358090c1212d5",
+    "bytes": 29514267,
+    "entries": 76,
+    "verifiedEntries": 75,
+    "location": "session only"
+  },
+  "activation": false
+}

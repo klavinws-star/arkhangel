@@ -61,3 +61,7 @@ Existing solutions audit; exact MIT photo finishing script tested, rejected for 
 
 ## Cycle 012
 Reference A saved; H/C pending due shared desktop interference. Exact Mi-Ripple spatial module tested, 9 PNG derivatives, 24 crops. Strict nearly inert; loose loses fur and cloth texture. No automatic use. Candidate pre.12; incomplete reference study.
+
+
+## Cycle 013
+Exact MIT Clean Remake map script tested: four inputs, 12 maps, 32 working-resolution crops, deterministic repeat and source overwrite gate. Map-only qualification; H/C and redraw pending; no new generation. Candidate pre.13.

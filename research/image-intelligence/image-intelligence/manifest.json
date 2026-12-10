@@ -1,6 +1,6 @@
 {
     "name":  "image-intelligence",
-    "version":  "0.1.0-pre.12",
+    "version":  "0.1.0-pre.13",
     "status":  "research-candidate",
     "entry":  "SKILL.md",
     "scope":  "advisory image-generation and visual-quality competence",
@@ -19,7 +19,8 @@
                        "references/repeated-art-direction.md",
                        "references/complex-scene-naturalness.md",
                        "references/anti-default-aesthetic.md",
-                       "references/structure-aware-recovery.md"
+                       "references/structure-aware-recovery.md",
+                       "references/composition-bottleneck.md"
                    ],
     "evidence":  [
                      "../RESEARCH_LOG.md",
@@ -59,7 +60,10 @@
                      "../cycle012/protocol.json",
                      "../cycle012/UPSTREAM_AUDIT.md",
                      "../cycle012/RESULTS.md",
-                     "../cycle012/registry.json"
+                     "../cycle012/registry.json",
+                     "../cycle013/PROTOCOL.md",
+                     "../cycle013/RESULTS.md",
+                     "../cycle013/registry.json"
                  ],
     "hostIntegration":  "candidate; not approved or activated; no runtime validation",
     "id":  "ark.image-intelligence",
@@ -80,6 +84,7 @@
                    "references/repeated-art-direction.md",
                    "references/complex-scene-naturalness.md",
                    "references/anti-default-aesthetic.md",
-                   "references/structure-aware-recovery.md"
+                   "references/structure-aware-recovery.md",
+                   "references/composition-bottleneck.md"
                ]
 }
