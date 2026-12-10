@@ -22,6 +22,7 @@ type QARoot struct {
 	path     string
 	anchor   *os.Root
 	physical string
+	pinned   bool
 	handles  []*os.File
 	ids      []QAIdentity
 }
