@@ -1,0 +1,52 @@
+using System;
+using System.Drawing;
+using System.Diagnostics;
+using System.Windows.Forms;
+using System.Threading.Tasks;
+
+namespace Arkhangel.QA {
+ internal sealed class QaOwnerShell:Form {
+  readonly QaManagerSession session=new QaManagerSession();
+  readonly string config;
+  readonly Label status=new Label();
+  readonly TextBox token=new TextBox{ReadOnly=true,UseSystemPasswordChar=true};
+  readonly Button start=new Button(),stop=new Button(),open=new Button(),refresh=new Button();
+  readonly CheckBox reveal=new CheckBox{Text="Reveal local session code"};
+  bool busy;
+  internal QaOwnerShell(string configPath){
+   config=configPath;Text="ARKHANGEL / Owner QA";ClientSize=new Size(580,250);Font=new Font("Segoe UI",10);AutoScaleMode=AutoScaleMode.Dpi;FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;
+   var title=new Label{Text="Task Manager",Font=new Font("Segoe UI",20,FontStyle.Bold)};title.SetBounds(18,14,540,40);Controls.Add(title);
+   status.Text="Stopped — explicit local start";status.SetBounds(20,62,540,46);Controls.Add(status);
+   token.SetBounds(20,112,540,26);Controls.Add(token);reveal.SetBounds(20,142,300,28);Controls.Add(reveal);reveal.CheckedChanged+=delegate{token.UseSystemPasswordChar=!reveal.Checked;};
+   Add(start,"Start QA",20);Add(open,"Open panel",155);Add(refresh,"Diagnostics",290);Add(stop,"Stop QA",425);
+   start.Click+=async delegate{await Work(delegate{session.Start(config);session.WaitReady(10000);return session.Status();});};
+   refresh.Click+=async delegate{await Work(session.Status);};
+   stop.Click+=async delegate{await Work(delegate{return session.Stop()?"Stopped — process exit confirmed":"Stop not confirmed; review required";});};
+   open.Click+=delegate{if(session.Running&&session.Url!=null)Process.Start(new ProcessStartInfo(session.Url){UseShellExecute=true});};
+   UpdateButtons();
+  }
+  void Add(Button b,string caption,int x){b.Text=caption;b.SetBounds(x,185,125,36);Controls.Add(b);}
+  void UpdateButtons(){start.Enabled=!busy&&!session.Running;stop.Enabled=!busy&&session.Running;open.Enabled=refresh.Enabled=!busy&&session.Running&&session.Url!=null;token.Text=session.Code??"";}
+  async Task Work(Func<string> action){if(busy)return;busy=true;UpdateButtons();try{status.Text=await Task.Run(action);}catch{status.Text="Operation unconfirmed — review or stop";}finally{busy=false;UpdateButtons();}}
+  protected override void OnFormClosing(FormClosingEventArgs e){
+   if(busy||session.Running){e.Cancel=true;status.Text="Stop the owned QA manager before closing.";return;}
+   session.Dispose();base.OnFormClosing(e);
+  }
+  [STAThread] static int Main(string[] args){
+   if(args.Length<1||args.Length>2)return 2;
+   if(args.Length==2){
+    if(args[1]!="--self-test")return 2;
+    var s=new QaManagerSession();
+    try{
+     s.Start(args[0]);s.WaitReady(10000);Console.WriteLine(s.Status());
+     if(!s.Stop())return 3;
+     s.Start(args[0]);s.WaitReady(10000);Console.WriteLine(s.Status());
+     if(!s.Stop(true))return 4;
+     Console.WriteLine("PASS owned start/status/quit, restart/status/EOF, confirmed process exit");return 0;
+    }catch{Console.Error.WriteLine("QA owner lifecycle unconfirmed");return 5;}
+    finally{if(s.Running)s.Stop();if(!s.Running)s.Dispose();}
+   }
+   Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);Application.Run(new QaOwnerShell(args[0]));return 0;
+  }
+ }
+}

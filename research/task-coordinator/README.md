@@ -29,3 +29,6 @@ See REGISTERED_INVENTORY_QA.md, QA_REPORT.md and NEXT_STAGE_007.md. Actual read-
 
 ## Checkpoint 007 / lab 0.8 candidate
 See WORKSPACE_REPORT_QA.md, QA_REPORT.md and NEXT_STAGE_008.md. Verified local physical root approval, exclusive report with independent readback and crash/unknown retention; optional pinned Task Manager read adapter is runtime-pending. No production-ready write capability or native GUI isolation.
+
+## Checkpoint 008 / lab 0.9 candidate
+See REPORT_RECOVERY_QA.md, OWNER_SHELL_QA.md, QA_REPORT.md and NEXT_STAGE_009.md. Prior pinned API and browser tests qualified; guarded report and explicit recovery, C# owner lifecycle start/status/quit/EOF tested. Not production-ready; no native GUI isolation or installer fix.

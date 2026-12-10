@@ -17,7 +17,7 @@ function configuration(file){
 }
 async function main(){
  const args=process.argv.slice(2);
- if(args.length!==1&&!(args.length===2&&args[1]==='--check'))throw Error('Usage: node launch-manager.cjs ABSOLUTE_CONFIG [--check]');
+ if(args.length!==1&&!(args.length===2&&['--check','--managed-stdio'].includes(args[1])))throw Error('Usage: node launch-manager.cjs ABSOLUTE_CONFIG [--check|--managed-stdio]');
  const c=configuration(args[0]);
  if(args[1]==='--check'){console.log('PASS configuration, helper pin, canonical directory and browser dependency');return}
  process.env.PLAYWRIGHT_CORE=c.playwright;process.env.CHROME_EXE=c.chrome;
@@ -27,6 +27,7 @@ async function main(){
  let stop=false;
  async function close(){if(stop)return;stop=true;try{await m.close();input.close();process.stdin.pause()}catch(e){stop=false;console.error(e.message);process.exitCode=1}}
  input.on('line',line=>{if(line.trim()==='quit')close()});
+ if(args[1]==='--managed-stdio')input.on('close',close);
  process.on('SIGINT',close);process.on('SIGTERM',close);
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
