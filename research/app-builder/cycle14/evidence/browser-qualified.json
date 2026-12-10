@@ -1,0 +1,60 @@
+{
+  "passed": [
+    "HTTP denies missing session",
+    "HTTP rejects foreign origin",
+    "HTTP rejects mutation without explicit origin",
+    "real browser opens persisted CodeMirror",
+    "real user edit and native undo redo",
+    "save checkpoint produces actual DB state",
+    "native history survives browser reload",
+    "second checkpoint saved with original first preserved",
+    "TanStack filter uses real row model",
+    "TanStack sort changes actual order",
+    "historical preview is immutable; restore appends",
+    "two tabs stale mutation rejected and draft retained",
+    "download draft reads actual bytes",
+    "lost HTTP response reconciles by receipt without new write",
+    "definitively unsent request can retry identical operation after reload",
+    "desktop viewport has no horizontal overflow",
+    "mobile viewport has no horizontal overflow",
+    "keyboard focus visible on save control",
+    "no JS page errors or external requests"
+  ],
+  "errors": [],
+  "unexpected": 0,
+  "screens": [
+    {
+      "name": "qualified-desktop.png",
+      "sha256": "872045b45099118c820eef1c06c0d56e81d3732dcd131fdcbe9b2333406cbef9",
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "name": "qualified-mobile.png",
+      "sha256": "a5e5b997bb80c4b71c27bbba7efc862ba29ad7325995c0ac0471616c74051bc0",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "audits": [
+    {
+      "name": "desktop",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    },
+    {
+      "name": "mobile",
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr",
+        "color-contrast"
+      ]
+    }
+  ],
+  "chrome": "157.0.8103.81",
+  "appSha256": "e5c467bdc6f78846e1850a2b9af4e8aa907296715792f4e7b9e05a0f2be9db56",
+  "minimumFreeGateMiB": 3072
+}

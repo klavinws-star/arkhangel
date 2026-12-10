@@ -1,0 +1,91 @@
+{
+  "externalSourceBlobs": 63,
+  "packages": 15,
+  "appSourceSha256": {
+    "README.md": "5cba0f1ea24b34e53a707ec9348584d8410727a4da75dd4648bdd7cfdd533804",
+    "app.mjs": "a2d9133cdfb01d1fa8c296fe141c3d55d679bde4663f0b918aadf7fd14ee8c99",
+    "browser-test.cjs": "f509c2d5c2816c23674c784476292c94f84ee1a773d8c42fdde6c2a604221dd9",
+    "editor-validator.cjs": "28753e97359fea027db614cc63c40ea90b14bbdd1f5b84fcd3372018fd79356e",
+    "index.html": "645063bff330e72ccaf9cd66bf49672213049fe5f34c2ee0ee8ea31618f1ce97",
+    "package-lock.json": "e775d2e7463e113fd6b3ccc1d5d11df21c692b680c9a1ca5c9a1002f5d003f15",
+    "package.json": "a0ef0b12597d2a1a2d7f237970495d451c55daf3d7e21f740c57f388837e496e",
+    "server.cjs": "a153fccde8b073569431f7daf4d70cc47dbc0f21f08f14695856aa67127dd39b",
+    "store-test.cjs": "4984f94466e53d99a64dea75b440410ae384bc43a8d8cdc36f37abe1a8943183",
+    "store.cjs": "474b90ec1e82d01f6d649a3462a2fcabed287366a72f13b0800fc9828ac19f45",
+    "style.css": "01cce5d3004f72fc32d590c9927df8d81296d55bf99d52159c006d36337021af"
+  },
+  "appBundleSha256": "e5c467bdc6f78846e1850a2b9af4e8aa907296715792f4e7b9e05a0f2be9db56",
+  "storeChecks": 19,
+  "browserChecks": 19,
+  "dbReceipt": {
+    "revisions": 7,
+    "receipts": 6,
+    "schema": 2,
+    "integrity": "ok",
+    "hashes": [
+      {
+        "rev": 1,
+        "sha256": "6ac78796b89c1e6b95cbd7f5717b7d18a5a924d70fbe30837380586beba27a61",
+        "parent": null,
+        "restoredFrom": null
+      },
+      {
+        "rev": 2,
+        "sha256": "786bca491f458c45477b6affa5d5eeebb726eba3eac117bbd83a3fd23be30d77",
+        "parent": 1,
+        "restoredFrom": null
+      },
+      {
+        "rev": 3,
+        "sha256": "8bf24a9d57ec5e54486e8dcc9b66767f7e6aa1a619628e18df7d4f2c44d80189",
+        "parent": 2,
+        "restoredFrom": null
+      },
+      {
+        "rev": 4,
+        "sha256": "786bca491f458c45477b6affa5d5eeebb726eba3eac117bbd83a3fd23be30d77",
+        "parent": 3,
+        "restoredFrom": 2
+      },
+      {
+        "rev": 5,
+        "sha256": "5208cf3149cafc539980509b7c5b46ac671105c9ca50c7959ca27dc3fc69416a",
+        "parent": 4,
+        "restoredFrom": null
+      },
+      {
+        "rev": 6,
+        "sha256": "4e60a62bffe95fce7c0536f45d58edd50c47f5020753dc952722ee91c7b04934",
+        "parent": 5,
+        "restoredFrom": null
+      },
+      {
+        "rev": 7,
+        "sha256": "be620fdaad1459b1a60eb3c654959ebfcfffa030874559aaf8b654e9e72c201a",
+        "parent": 6,
+        "restoredFrom": null
+      }
+    ]
+  },
+  "axe": {
+    "violations": 0,
+    "incomplete": [
+      "aria-prohibited-attr",
+      "color-contrast"
+    ]
+  },
+  "search": {
+    "historicalRrf": "11/18 -> 11/18; no gain",
+    "newLexical": "4/18 RU structural, 9/18 English AST",
+    "newWindowedInference": "blocked twice by memory gate",
+    "tokenBodyCoverage": 110284,
+    "windows": 1064,
+    "documents": 771
+  },
+  "hostChecks": 32,
+  "packageChecks": 3,
+  "candidateHash": "595d0e126de4b0fd7edc71dda49692ee1eed835dcdd0060814090201f4bf2ffd",
+  "members": 63,
+  "packageSha256": "d70965093b66fb1e8e83a5cda14b6ffc3b29937e9f583295260e8490bdc51c2b",
+  "approved": false
+}

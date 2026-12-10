@@ -1,0 +1,36 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{randomUUID,createHash}=require('node:crypto'),{spawnSync}=require('node:child_process'),{RevisionStore,Rejected}=require('./store.cjs'),{initial}=require('./server.cjs');
+const stage=process.argv[2];assert.ok(path.isAbsolute(stage)&&path.basename(stage)==='cycle14-app');
+const root=path.join(stage,'store-qualified');assert.ok(!fs.existsSync(root));fs.mkdirSync(root);const file=path.join(root,'revisions.sqlite'),passed=[];
+const check=(n,fn)=>{fn();passed.push(n);console.log('PASS '+n)};
+const validate=require('./editor-validator.cjs').editorValidator(stage);
+const state=doc=>({...initial,doc});const input=(base,label,doc)=>({base,label,op:randomUUID(),state:state(doc)});
+let s=new RevisionStore(file,initial,validate),b;
+try{
+ check('initial revision is actual durable document',()=>{assert.equal(s.head(),1);assert.equal(s.get().state.doc,initial.doc)});
+ const workspaceId=s.workspaceId;
+ check('invalid actual CodeMirror selection rejected',()=>assert.throws(()=>s.mutate({...input(1,'bad history','abc'),state:{...state('abc'),selection:{ranges:[{anchor:99,head:99}],main:0}}},'save'),/CodeMirror/));
+ check('invalid CodeMirror history rejected',()=>assert.throws(()=>s.mutate({...input(1,'bad history','abc'),state:{...state('abc'),history:{done:[{}],undone:[]}}},'save'),/CodeMirror/));
+ const a=input(1,'first','first document');
+ check('save inserts revision and receipt atomically',()=>{const r=s.mutate(a,'save');assert.equal(r.revision.rev,2);assert.equal(s.receipt(a.op).rev,2);assert.equal(s.get().state.doc,'first document')});
+ check('identical replay returns original result',()=>{assert.equal(s.mutate(a,'save').replayed,true);assert.equal(s.head(),2)});
+ check('operation ID conflict rejected',()=>assert.throws(()=>s.mutate({...a,label:'different'},'save'),/identifier conflict/));
+ b=new RevisionStore(file,initial,validate);
+ check('two connections reject stale update and retain prior bytes',()=>{assert.throws(()=>b.mutate(input(1,'stale','bad'),'save'),/Revision conflict/);assert.equal(b.get().state.doc,'first document')});
+ const n=input(2,'second','second document');
+ check('second client sees committed new revision',()=>{b.mutate(n,'save');assert.equal(s.head(),3);assert.equal(s.get().state.doc,'second document')});
+ const restore={base:3,label:'restore first',op:randomUUID(),target:2};
+ check('restore is append-only, original and current preserved',()=>{const r=s.mutate(restore,'restore').revision;assert.equal(r.rev,4);assert.equal(r.parent,3);assert.equal(r.restored_from,2);assert.equal(r.state.doc,'first document');assert.equal(s.get(3).state.doc,'second document')});
+ check('restore replay returns same revision',()=>{assert.equal(s.mutate(restore,'restore').replayed,true);assert.equal(s.head(),4)});
+ check('restore missing revision leaves no receipt',()=>{const r={base:4,label:'missing',op:randomUUID(),target:99};assert.throws(()=>s.mutate(r,'restore'),/not found/);assert.equal(s.receipt(r.op),null);assert.equal(s.head(),4)});
+ check('reject excessive document and unknown fields',()=>{assert.throws(()=>s.mutate(input(4,'large','x'.repeat(100001)),'save'),/Invalid editor state/);assert.throws(()=>s.mutate({...input(4,'bad','bad'),path:'arbitrary'},'save'),/Invalid mutation/)});
+ check('transaction rollback after receipt failure',()=>{const op=input(4,'failed','not durable');s.db.exec("CREATE TRIGGER reject_receipt BEFORE INSERT ON receipts BEGIN SELECT RAISE(ABORT,'injected receipt failure'); END");assert.throws(()=>s.mutate(op,'save'),/injected receipt failure/);s.db.exec('DROP TRIGGER reject_receipt');assert.equal(s.head(),4);assert.equal(s.receipt(op.op),null)});
+ check('real abrupt child exit inside uncommitted transaction',()=>{const r=spawnSync(process.execPath,['-e',"const {DatabaseSync}=require('node:sqlite');const d=new DatabaseSync(process.argv[1]);d.exec('BEGIN IMMEDIATE');d.exec(\"INSERT INTO revisions SELECT 5,4,NULL,created,'interrupted',state,state_hash,chars FROM revisions WHERE rev=4\");process.exit(73)",file],{timeout:10000});assert.equal(r.status,73,r.stderr?.toString());assert.equal(s.head(),4);assert.equal(s.db.prepare('PRAGMA integrity_check').get().integrity_check,'ok')});
+ check('lost response simulated by committing before client observes receipt',()=>{const n=input(4,'lost response','durable');b.mutate(n,'save');assert.equal(s.receipt(n.op).rev,5);assert.equal(s.mutate(n,'save').replayed,true);assert.equal(s.head(),5)});
+ b.close();b=null;s.close();s=new RevisionStore(file,initial,validate);
+ check('restart preserves revision and receipt history',()=>{assert.equal(s.head(),5);assert.equal(s.workspaceId,workspaceId);assert.equal(s.get().state.doc,'durable');assert.equal(s.list().length,5);assert.equal(s.db.prepare('SELECT count(*) AS n FROM receipts').get().n,4)});
+ check('corrupted state digest fails closed',()=>{s.db.exec("UPDATE revisions SET state_hash=printf('%064d',0) WHERE rev=1");assert.throws(()=>s.get(1),/digest mismatch/);assert.equal(s.head(),5)});
+ check('schema v1 migration preserves bytes and creates identity',()=>{const dir=path.join(root,'v1');fs.mkdirSync(dir);const f=path.join(dir,'revisions.sqlite');let old=new RevisionStore(f,initial,validate);const n=input(1,'old saved','old state');old.mutate(n,'save');old.db.exec('DROP TABLE workspace_identity; PRAGMA user_version=1');old.close();old=new RevisionStore(f,initial,validate);assert.equal(old.get().state.doc,'old state');assert.equal(old.receipt(n.op).rev,2);assert.equal(old.db.prepare('PRAGMA user_version').get().user_version,2);assert.ok(old.workspaceId);old.close()});
+ check('unsupported newer schema rejected',()=>{const dir=path.join(root,'newer');fs.mkdirSync(dir);const f=path.join(dir,'revisions.sqlite');const x=new (require('node:sqlite').DatabaseSync)(f);x.exec('PRAGMA user_version=9');x.close();assert.throws(()=>new RevisionStore(f,initial,validate),/Unsupported/);});
+}finally{if(b)b.close();s.close()}
+fs.writeFileSync(path.join(__dirname,'../evidence/store-tests.json'),JSON.stringify({passed,engine:'node:sqlite',sourceSha256:createHash('sha256').update(fs.readFileSync(path.join(__dirname,'store.cjs'))).digest('hex')},null,2)+'\n');console.log('CHECKS '+passed.length);

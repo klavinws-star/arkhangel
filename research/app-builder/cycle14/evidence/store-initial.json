@@ -1,0 +1,22 @@
+{
+  "passed": [
+    "initial revision is actual durable document",
+    "save inserts revision and receipt atomically",
+    "identical replay returns original result",
+    "operation ID conflict rejected",
+    "two connections reject stale update and retain prior bytes",
+    "second client sees committed new revision",
+    "restore is append-only, original and current preserved",
+    "restore replay returns same revision",
+    "restore missing revision leaves no receipt",
+    "reject excessive document and unknown fields",
+    "transaction rollback after receipt failure",
+    "real abrupt child exit inside uncommitted transaction",
+    "lost response simulated by committing before client observes receipt",
+    "restart preserves revision and receipt history",
+    "corrupted state digest fails closed",
+    "unsupported newer schema rejected"
+  ],
+  "engine": "node:sqlite",
+  "sourceSha256": "bd593c864d65e2b186f4db75240b2b207b9ffa9234d895774fe1889255ac2746"
+}

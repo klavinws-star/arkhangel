@@ -1,0 +1,22 @@
+{
+  "name": "cycle14-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@codemirror/commands": "6.10.3",
+    "@codemirror/language": "6.11.3",
+    "@codemirror/state": "6.6.0",
+    "@codemirror/view": "6.38.6",
+    "@tanstack/table-core": "8.21.3",
+    "esbuild": "0.25.12",
+    "playwright-core": "1.58.2"
+  }
+}

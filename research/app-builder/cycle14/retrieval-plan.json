@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "budget": 3500,
+  "note": "New external production source snapshots only. Six author-selected cases frozen before inference. Natural Russian queries may contain names of APIs when task naturally does; English controls separate. No optimization on observed scores.",
+  "cases": [
+    {
+      "repo": "state",
+      "id": "state-json",
+      "ru": "Как сохранить состояние редактора в JSON, восстановить его с расширениями и создать новый экземпляр?",
+      "en": "serialize editor state to JSON deserialize fields extensions create state",
+      "anchors": [
+        [
+          "src/state.ts",
+          "EditorState.toJSON"
+        ],
+        [
+          "src/state.ts",
+          "EditorState.fromJSON"
+        ],
+        [
+          "src/state.ts",
+          "EditorState.create"
+        ]
+      ]
+    },
+    {
+      "repo": "state",
+      "id": "change-map",
+      "ru": "Как ChangeSet вычисляет обратное изменение документа, объединяет последовательные правки и переносит изменение через другую правку?",
+      "en": "ChangeSet invert compose changes mapSet composeSets",
+      "anchors": [
+        [
+          "src/change.ts",
+          "ChangeSet.invert"
+        ],
+        [
+          "src/change.ts",
+          "mapSet",
+          428
+        ],
+        [
+          "src/change.ts",
+          "composeSets",
+          494
+        ]
+      ]
+    },
+    {
+      "repo": "state",
+      "id": "ranges",
+      "ru": "Как RangeSet добавляет и удаляет диапазоны декораций, перемещает их после редактирования и обходит заданный интервал?",
+      "en": "RangeSet update map change descriptions between ranges",
+      "anchors": [
+        [
+          "src/rangeset.ts",
+          "RangeSet.update"
+        ],
+        [
+          "src/rangeset.ts",
+          "RangeSet.map"
+        ],
+        [
+          "src/rangeset.ts",
+          "RangeSet.between"
+        ]
+      ]
+    },
+    {
+      "repo": "table",
+      "id": "sort",
+      "ru": "Как сортируются строки таблицы по нескольким столбцам с сохранением стабильного порядка, включая буквенно-числовые значения?",
+      "en": "stable sort rows multiple columns alphanumeric compare basic sortData",
+      "anchors": [
+        [
+          "packages/table-core/src/utils/getSortedRowModel.ts",
+          "getSortedRowModel.sortData"
+        ],
+        [
+          "packages/table-core/src/sortingFns.ts",
+          "compareAlphanumeric"
+        ],
+        [
+          "packages/table-core/src/sortingFns.ts",
+          "compareBasic"
+        ]
+      ]
+    },
+    {
+      "repo": "table",
+      "id": "filter",
+      "ru": "Как фильтрация строк таблицы проходит по иерархии от корневых узлов или от листьев и применяет общий фильтр?",
+      "en": "filter hierarchical row model from leafs root filterRows global",
+      "anchors": [
+        [
+          "packages/table-core/src/utils/getFilteredRowModel.ts",
+          "getFilteredRowModel.filterRowsImpl"
+        ],
+        [
+          "packages/table-core/src/utils/filterRowsUtils.ts",
+          "filterRowModelFromLeafs"
+        ],
+        [
+          "packages/table-core/src/utils/filterRowsUtils.ts",
+          "filterRowModelFromRoot"
+        ]
+      ]
+    },
+    {
+      "repo": "table",
+      "id": "rows",
+      "ru": "Как из исходных записей строится иерархия строк, обрабатывается раскрытие дочерних строк и постраничное представление?",
+      "en": "core row model accessRows expanded rows pagination handleRow",
+      "anchors": [
+        [
+          "packages/table-core/src/utils/getCoreRowModel.ts",
+          "getCoreRowModel.accessRows"
+        ],
+        [
+          "packages/table-core/src/utils/getExpandedRowModel.ts",
+          "getExpandedRowModel"
+        ],
+        [
+          "packages/table-core/src/utils/getPaginationRowModel.ts",
+          "getPaginationRowModel.handleRow"
+        ]
+      ]
+    }
+  ]
+}

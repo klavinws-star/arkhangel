@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -41,6 +41,7 @@
     "references/native-windows.md",
     "references/precise-repair.md",
     "references/repository-evidence.md",
+    "references/revision-workspaces.md",
     "references/stateful-operations.md",
     "references/workflow.md",
     "scripts/ast-packet.py",

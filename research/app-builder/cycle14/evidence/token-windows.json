@@ -1,0 +1,24 @@
+{
+  "algorithmSourceSha256": "39c9708f21d4a4614982c94129211aa7d6b3e283c2d8a95c25c7bed847c018dc",
+  "results": [
+    {
+      "repo": "state",
+      "documents": 365,
+      "windows": 451,
+      "longDocuments": 55,
+      "originalTokens": 41427,
+      "coveredTokens": 41427,
+      "inputSha256": "88aaca91c245135e7f209968522a505ec9e366b3d1c2dc5be25c9bd41826eb95"
+    },
+    {
+      "repo": "table",
+      "documents": 406,
+      "windows": 613,
+      "longDocuments": 131,
+      "originalTokens": 68857,
+      "coveredTokens": 68857,
+      "inputSha256": "42388669fbb3c2cf5f4608df982a89012f4e5aea190c43390bca3fda11d28930"
+    }
+  ],
+  "note": "Actual tokenizer and exact reassembly for every source document; no model inference or cache performance qualification."
+}

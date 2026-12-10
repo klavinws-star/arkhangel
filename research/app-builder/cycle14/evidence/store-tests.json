@@ -1,0 +1,25 @@
+{
+  "passed": [
+    "initial revision is actual durable document",
+    "invalid actual CodeMirror selection rejected",
+    "invalid CodeMirror history rejected",
+    "save inserts revision and receipt atomically",
+    "identical replay returns original result",
+    "operation ID conflict rejected",
+    "two connections reject stale update and retain prior bytes",
+    "second client sees committed new revision",
+    "restore is append-only, original and current preserved",
+    "restore replay returns same revision",
+    "restore missing revision leaves no receipt",
+    "reject excessive document and unknown fields",
+    "transaction rollback after receipt failure",
+    "real abrupt child exit inside uncommitted transaction",
+    "lost response simulated by committing before client observes receipt",
+    "restart preserves revision and receipt history",
+    "corrupted state digest fails closed",
+    "schema v1 migration preserves bytes and creates identity",
+    "unsupported newer schema rejected"
+  ],
+  "engine": "node:sqlite",
+  "sourceSha256": "474b90ec1e82d01f6d649a3462a2fcabed287366a72f13b0800fc9828ac19f45"
+}
