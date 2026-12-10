@@ -1,0 +1,147 @@
+{
+  "checks": [
+    "all three distances and ascent independently recalculated",
+    "initial selected ridge",
+    "fictional model visibly disclosed",
+    "three actual route choices",
+    "computed contour paths rendered",
+    "active route actual geometry",
+    "route selection updates title",
+    "route selection updates active geometry",
+    "route selection updates stop list",
+    "route choice retains keyboard focus",
+    "profile midpoint updates map marker",
+    "profile reports distance and altitude",
+    "profile end returns to trailhead",
+    "stop seeks actual map position",
+    "contours hidden",
+    "contours restored",
+    "other routes hidden while selected retained",
+    "other routes restored",
+    "zoom changes actual viewport",
+    "scale bar increases proportionally to zoom",
+    "keyboard pans viewport",
+    "pointer drag pans viewport",
+    "fit includes all route points",
+    "layer visibility retains profile position",
+    "same route view and profile position across alternatives",
+    "alternative changes DOM order",
+    "alternative map area smaller",
+    "map-first restored",
+    "map layout no outer overflow 768",
+    "map controls visible 768",
+    "route layout no outer overflow 768",
+    "map layout no outer overflow 390",
+    "map controls visible 390",
+    "route layout no outer overflow 390",
+    "map layout no outer overflow 320",
+    "map controls visible 320",
+    "route layout no outer overflow 320",
+    "mobile numbered stops replace dense labels",
+    "mobile route choices fill available width",
+    "no JavaScript errors",
+    "no external requests"
+  ],
+  "browser": "144.0.7559.96",
+  "screens": [
+    {
+      "name": "map-desktop.png",
+      "sha256": "805919bde7c0dc98364a11da1000d21b9f1fe8532cc0a03a01bca513b34059f7",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "route-desktop.png",
+      "sha256": "e0547a0421b82ba90bf69902dd41ceaa52c238ccbb97df4d362d3642ed38ba74",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "name": "map-mobile.png",
+      "sha256": "09964730362266c360df7d9ccdf3c35d553b518d666be821ca2e90b56a82e702",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "name": "route-mobile.png",
+      "sha256": "511cce213de8cf1c6d4b86915ef551e80b4e562c57df2b3a70e00ab73e20f0a6",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "name": "map-led",
+      "map": {
+        "x": 43.1875,
+        "y": 286.203125,
+        "width": 938.546875,
+        "height": 675.75,
+        "top": 286.203125,
+        "right": 981.734375,
+        "bottom": 961.953125,
+        "left": 43.1875
+      },
+      "inspector": {
+        "x": 1005.734375,
+        "y": 259.203125,
+        "width": 391.078125,
+        "height": 1063.890625,
+        "top": 259.203125,
+        "right": 1396.8125,
+        "bottom": 1323.09375,
+        "left": 1005.734375
+      },
+      "route": "Каменный гребень",
+      "view": "0 0 1000 720",
+      "position": "0",
+      "order": [
+        "map-panel",
+        "inspector"
+      ]
+    },
+    {
+      "name": "route-led",
+      "map": {
+        "x": 763.65625,
+        "y": 286.203125,
+        "width": 633.15625,
+        "height": 455.859375,
+        "top": 286.203125,
+        "right": 1396.8125,
+        "bottom": 742.0625,
+        "left": 763.65625
+      },
+      "inspector": {
+        "x": 43.1875,
+        "y": 259.203125,
+        "width": 696.46875,
+        "height": 1070.609375,
+        "top": 259.203125,
+        "right": 739.65625,
+        "bottom": 1329.8125,
+        "left": 43.1875
+      },
+      "route": "Каменный гребень",
+      "view": "0 0 1000 720",
+      "position": "0",
+      "order": [
+        "inspector",
+        "map-panel"
+      ]
+    }
+  ],
+  "sourceSha256": "b8a4b909aac764468af8e269c9118c436d0cf7680b2aae31e4837fbf16232dbe",
+  "dataSha256": "ed5c1a98a8e89b1f07a3467da36bc0bc41ef578f52f478b0d8a95373e3a478a5",
+  "errors": [],
+  "external": [],
+  "scope": "container Chromium set_content because direct loopback navigation blocked by administrator; not Windows; author tests, no independent aesthetic or accessibility certification"
+}

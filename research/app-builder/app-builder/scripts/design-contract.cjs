@@ -12,7 +12,7 @@ function changes(a,b){return axes.filter(k=>a[k].trim().toLowerCase()!==b[k].tri
 function validateBrief(p){
  assert.ok(p&&p.version===1&&id(p.id)&&nonempty(p.audience)&&nonempty(p.primaryJob)&&nonempty(p.object)&&nonempty(p.constraints),'brief missing user, job, object or constraints');
  assert.ok(Array.isArray(p.invariants)&&p.invariants.length>=2&&p.invariants.every(nonempty),'missing preserved behavior');
- assert.ok(Array.isArray(p.references)&&p.references.length>=2&&p.references.every(r=>nonempty(r.name)&&/^https:\/\//.test(r.url)&&nonempty(r.observation)&&nonempty(r.transfer)&&nonempty(r.reject)),'reference observation, transfer and non-transfer required');
+ assert.ok(Array.isArray(p.references)&&p.references.length>=2&&p.references.every(r=>(typeof r.name==="string"&&r.name.trim().length>=2&&r.name.length<=1000)&&/^https:\/\//.test(r.url)&&nonempty(r.observation)&&nonempty(r.transfer)&&nonempty(r.reject)),'reference observation, transfer and non-transfer required');
  assert.ok(Array.isArray(p.directions)&&p.directions.length>=2&&p.directions.length<=5,'compare at least two genuine directions');p.directions.forEach(direction);assert.equal(new Set(p.directions.map(d=>d.id)).size,p.directions.length);
  const selected=p.directions.find(d=>d.id===p.selected);assert.ok(selected&&nonempty(p.decision),'choose and justify a direction');
  const contrasts=p.directions.filter(d=>d!==selected).map(d=>({alternative:d.id,axes:changes(d,selected)}));

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "research/task-coordinator/app-review-runner.cjs",
+    "blob": "dabed6cddeebee9a7ab9563713cac6e852fe3178",
+    "size": 5975,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  },
+  {
+    "path": "research/task-coordinator/dispatch-contract.cjs",
+    "blob": "7c2f9e36e886a2c8dd27d5aa1e8cc0019fa35274",
+    "size": 7623,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  },
+  {
+    "path": "research/task-coordinator/learning-registry.cjs",
+    "blob": "a7ea777daad073fee80638f8d5872bbb97a42587",
+    "size": 3932,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  },
+  {
+    "path": "research/task-coordinator/owner-lease.cjs",
+    "blob": "3972adafeff8c0965e9a44a4c7e1ae2a07f6b1af",
+    "size": 1459,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  },
+  {
+    "path": "research/task-coordinator/resource-keys.cjs",
+    "blob": "0d9b3824fcf081390ed27bea5c4c12da7d32c70c",
+    "size": 816,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  },
+  {
+    "path": "research/task-coordinator/review-access.cjs",
+    "blob": "dc41ec0d1095a239094f0f019f157273c98990fb",
+    "size": 1933,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  },
+  {
+    "path": "research/task-coordinator/skill-bundle.cjs",
+    "blob": "e8e4ee8c7a39913bdc3ab74bfff99d9d02bc521c",
+    "size": 3438,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  },
+  {
+    "path": "research/task-coordinator/skill-review.cjs",
+    "blob": "af1686d8518976d6f7422e6acff2627448f403da",
+    "size": 1614,
+    "ref": "cd3e826578de0cf8e0dd9823508a3c3ccab43515"
+  }
+]

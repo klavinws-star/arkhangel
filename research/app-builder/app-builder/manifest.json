@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [

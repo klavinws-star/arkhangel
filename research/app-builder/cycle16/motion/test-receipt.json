@@ -1,0 +1,363 @@
+{
+  "browser": "144.0.7559.96",
+  "checks": [
+    "ready state and first target",
+    "four recipe steps",
+    "dose is accessible and enabled",
+    "lower dose arithmetic",
+    "upper dose arithmetic",
+    "all cumulative water targets",
+    "start switches to running and locks dose",
+    "monotonic countdown advances 10s",
+    "pause explicit status",
+    "paused time does not advance",
+    "automatic transition changes instruction and target",
+    "elapsed phase separately marked",
+    "phase transition animation duration",
+    "pause in next phase",
+    "skip while paused advances without resuming",
+    "skip never marked elapsed",
+    "reset confirmation is visible",
+    "cancel retains state",
+    "large time jump catches up through remaining stages",
+    "completed summary does not claim sensed water",
+    "skip still visible on completion",
+    "all progress marks filled",
+    "new session resets while retaining dose",
+    "confirmed reset returns to ready",
+    "live 320px no outer overflow",
+    "live 320px DOM and visual order",
+    "live 320px 44px action targets",
+    "recipe 320px no outer overflow",
+    "recipe 320px DOM and visual order",
+    "recipe 320px 44px action targets",
+    "live 390px no outer overflow",
+    "live 390px DOM and visual order",
+    "live 390px 44px action targets",
+    "recipe 390px no outer overflow",
+    "recipe 390px DOM and visual order",
+    "recipe 390px 44px action targets",
+    "live 768px no outer overflow",
+    "live 768px DOM and visual order",
+    "live 768px 44px action targets",
+    "recipe 768px no outer overflow",
+    "recipe 768px DOM and visual order",
+    "recipe 768px 44px action targets",
+    "live 1440px no outer overflow",
+    "live 1440px DOM and visual order",
+    "live 1440px 44px action targets",
+    "recipe 1440px no outer overflow",
+    "recipe 1440px DOM and visual order",
+    "recipe 1440px 44px action targets",
+    "reduced motion preserves phase logic",
+    "reduced motion disables phase animation",
+    "keyboard starts session",
+    "keyboard pauses session",
+    "no page errors",
+    "no external requests"
+  ],
+  "screens": [
+    {
+      "file": "screens/mobile-ready.png",
+      "sha256": "0642745ed7659591df0dbd28fbb8beb894568df8eaf22ad978cfe9adcdead69e",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "screens/mobile-paused.png",
+      "sha256": "ff9421657ad81a4304fb4411398d86f2c866183f32f98b6d2040a040c7267c32",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "screens/mobile-done.png",
+      "sha256": "ee99796c293e17d0c9266eca186ca73f09e9d83e320542cbd96873e1ddc59055",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "screens/recipe-mobile.png",
+      "sha256": "8765c012b6b2a90505f9ae857b6285f5cc50af424270c56227cde9b08d4efc2e",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "screens/live-desktop.png",
+      "sha256": "fcfbf1b276c3fb69f5de4503eecc2443a635ed444b66d1610bd67aa5a66f35e8",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "screens/recipe-desktop.png",
+      "sha256": "ad6ad3a5b5c7987d00e2f965cc6811b2fd0a032b29a7f6e445de1208070bead3",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  ],
+  "geometry": {
+    "live-320": {
+      "width": 320,
+      "client": 320,
+      "first": "instrument",
+      "instrument": [
+        16,
+        195.390625,
+        288,
+        477.28125
+      ],
+      "recipe": [
+        16,
+        696.671875,
+        288,
+        529.046875
+      ],
+      "controls": [
+        [
+          163.46875,
+          55
+        ],
+        [
+          56.34375,
+          55
+        ],
+        [
+          56.1875,
+          55
+        ]
+      ]
+    },
+    "recipe-320": {
+      "width": 320,
+      "client": 320,
+      "first": "recipe",
+      "instrument": [
+        16,
+        753.4375,
+        288,
+        477.28125
+      ],
+      "recipe": [
+        16,
+        195.390625,
+        288,
+        529.046875
+      ],
+      "controls": [
+        [
+          163.46875,
+          55
+        ],
+        [
+          56.34375,
+          55
+        ],
+        [
+          56.1875,
+          55
+        ]
+      ]
+    },
+    "live-390": {
+      "width": 390,
+      "client": 390,
+      "first": "instrument",
+      "instrument": [
+        16,
+        195.390625,
+        358,
+        449.03125
+      ],
+      "recipe": [
+        16,
+        668.421875,
+        358,
+        529.046875
+      ],
+      "controls": [
+        [
+          233.46875,
+          55
+        ],
+        [
+          56.34375,
+          55
+        ],
+        [
+          56.1875,
+          55
+        ]
+      ]
+    },
+    "recipe-390": {
+      "width": 390,
+      "client": 390,
+      "first": "recipe",
+      "instrument": [
+        16,
+        753.4375,
+        358,
+        449.03125
+      ],
+      "recipe": [
+        16,
+        195.390625,
+        358,
+        529.046875
+      ],
+      "controls": [
+        [
+          233.46875,
+          55
+        ],
+        [
+          56.34375,
+          55
+        ],
+        [
+          56.1875,
+          55
+        ]
+      ]
+    },
+    "live-768": {
+      "width": 768,
+      "client": 768,
+      "first": "instrument",
+      "instrument": [
+        89.71875,
+        218.25,
+        588.5625,
+        487.9375
+      ],
+      "recipe": [
+        89.71875,
+        735.1875,
+        588.5625,
+        527.453125
+      ],
+      "controls": [
+        [
+          445.796875,
+          58.390625
+        ],
+        [
+          63.46875,
+          58.390625
+        ],
+        [
+          63.296875,
+          58.390625
+        ]
+      ]
+    },
+    "recipe-768": {
+      "width": 768,
+      "client": 768,
+      "first": "recipe",
+      "instrument": [
+        89.71875,
+        774.703125,
+        588.5625,
+        487.9375
+      ],
+      "recipe": [
+        89.71875,
+        218.25,
+        588.5625,
+        527.453125
+      ],
+      "controls": [
+        [
+          445.796875,
+          58.390625
+        ],
+        [
+          63.46875,
+          58.390625
+        ],
+        [
+          63.296875,
+          58.390625
+        ]
+      ]
+    },
+    "live-1440": {
+      "width": 1440,
+      "client": 1440,
+      "first": "instrument",
+      "instrument": [
+        178,
+        253.84375,
+        637.296875,
+        538.640625
+      ],
+      "recipe": [
+        845.296875,
+        253.84375,
+        416.6875,
+        530.453125
+      ],
+      "controls": [
+        [
+          494.53125,
+          58.390625
+        ],
+        [
+          63.46875,
+          58.390625
+        ],
+        [
+          63.296875,
+          58.390625
+        ]
+      ]
+    },
+    "recipe-1440": {
+      "width": 1440,
+      "client": 1440,
+      "first": "recipe",
+      "instrument": [
+        624.6875,
+        253.84375,
+        637.3125,
+        538.640625
+      ],
+      "recipe": [
+        178,
+        253.84375,
+        416.6875,
+        530.453125
+      ],
+      "controls": [
+        [
+          494.546875,
+          58.390625
+        ],
+        [
+          63.46875,
+          58.390625
+        ],
+        [
+          63.296875,
+          58.390625
+        ]
+      ]
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "sourceSha256": "c78909ae363f1b27a2cfae98f6d795b71832834db68849dfa58995fb71a3a16e",
+  "method": "Chromium set_content, virtual monotonic clock, actual DOM and keyboard; not real-time background/OS notification or independent aesthetic review"
+}

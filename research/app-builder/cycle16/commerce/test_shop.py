@@ -1,0 +1,41 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
+from threading import Thread
+import json, hashlib, re
+P=Path(__file__).parent
+source=(P/'sechenie.html').read_bytes(); results=[]; screens=[]; geometry={}; errors=[]; foreign=[]
+class Handler(BaseHTTPRequestHandler):
+ def do_GET(self):
+  if self.path!='/':self.send_error(404);return
+  self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Security-Policy',"default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'");self.end_headers();self.wfile.write(source)
+ def log_message(self,*a):pass
+srv=ThreadingHTTPServer(('127.0.0.1',0),Handler);Thread(target=srv.serve_forever,daemon=True).start();url=f'http://127.0.0.1:{srv.server_port}/'
+def check(n,v):
+ assert v,n;results.append(n);print('PASS',n,flush=True)
+def sha(b):return hashlib.sha256(b).hexdigest()
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--disable-gpu','--no-sandbox']);ctx=browser.new_context(viewport={'width':1440,'height':1000},reduced_motion='reduce');pg=ctx.new_page();pg.on('pageerror',lambda e:errors.append(str(e)));pg.on('request',lambda r:foreign.append(r.url) if not r.url.startswith((url,'data:')) else None)
+ pg.set_content(source.decode());pg.locator('#product-title').wait_for();pg.wait_for_timeout(200)
+ def shot(name):
+  path=P/'screens'/f'{name}.png';pg.screenshot(path=str(path),full_page=True,animations='disabled');screens.append({'file':str(path.relative_to(P)),'sha256':sha(path.read_bytes()),'viewport':pg.viewport_size})
+ def num(sel):return int(re.sub(r'\D','',pg.locator(sel).inner_text()))
+ def measure(name):
+  geometry[name]=pg.evaluate('''()=>({viewport:[innerWidth,innerHeight],documentWidth:document.documentElement.scrollWidth,order:[...document.querySelector('#content').children].map(x=>x.id),state:{selected:document.getElementById('product-title').textContent,price:document.getElementById('price').textContent,cart:document.getElementById('cart-count').textContent,configuration:document.getElementById('config-note').textContent,view:document.getElementById('view-art').getAttribute('aria-pressed')},regions:Object.fromEntries(['stage','series','work','add'].map(id=>{const r=document.getElementById(id).getBoundingClientRect();return [id,[r.x,r.y+scrollY,r.width,r.height]]}))})''')
+ check('four actual vector products with decoded images',pg.locator('[data-product]').count()==4 and pg.evaluate("[...document.images].every(x=>x.complete&&x.naturalWidth>0)"));check('default selected artwork and exact variant price',pg.locator('#product-title').inner_text()=='Устье' and num('#price')==4400);measure('edition-desktop');shot('edition-desktop')
+ pg.locator('#view-scale').click();pg.locator('[data-size=s]').click();a=pg.locator('#print-wrap').bounding_box()['width'];guide=pg.locator('#scale-guide').bounding_box()['width'];check('scale small width proportional to 100 cm reference',abs(a/guide-.30)<.003);pg.locator('[data-size=l]').click();b=pg.locator('#print-wrap').bounding_box()['width'];check('scale large width doubles correctly',abs(b/a-2)<.01);pg.locator('[data-frame=oak]').click();check('price includes actual large size and frame',num('#price')==7600);check('selected frame visibly applied', 'frame-oak' in pg.locator('#print-wrap').get_attribute('class'));check('frame preserves actual sheet dimensions',abs(pg.locator('#main-art').bounding_box()['width']/guide-.60)<.003);shot('scale-desktop');pg.locator('#add').click();check('cart updates count',num('#cart-count')==1);pg.locator('#add').click();check('same exact configuration increments quantity',num('#cart-count')==2);pg.locator('[data-product=strata]').click();check('different artwork retains configuration and updates price',pg.locator('#product-title').inner_text()=='Слои' and num('#price')==7900);pg.locator('[data-size=s]').click();pg.locator('[data-frame=none]').click();pg.locator('#add').click();check('second variant added separately',num('#cart-count')==3);pg.locator('#cart-open').click();check('cart price recomputed from integer unit prices',num('#total')==18700 and pg.locator('.cart-line').count()==2);shot('cart-desktop');pg.locator('.cart-line').first.locator('[data-op=minus]').click();check('quantity decrement updates total',num('#total')==11100);pg.locator('.cart-line').last.locator('[data-op=remove]').click();check('removal updates total and count',num('#total')==7600 and num('#cart-count')==1);pg.keyboard.press('Escape');check('native dialog escape and focus restore',not pg.locator('#cart').is_visible() and pg.locator('#cart-open').evaluate('(x)=>document.activeElement===x'))
+ storage=pg.evaluate("(()=>{try{localStorage.setItem('__probe','1');localStorage.removeItem('__probe');return true}catch{return false}})()")
+ if storage:
+  pg.reload();pg.locator('#product-title').wait_for();check('cart persists across actual reload',num('#cart-count')==1);pg.evaluate("localStorage.setItem('sechenie-study-cart-v1','[{\"id\":\"invalid\"}]')");pg.reload();check('invalid stored cart rejected with explicit warning',num('#cart-count')==0 and 'сессия' in pg.locator('#session-mode').text_content())
+ else:
+  pg.locator('#cart-open').click();check('storage denial clearly reported','недоступно' in pg.locator('#cart-warning').inner_text() and 'без подтверждённого' in pg.locator('#session-mode').text_content());pg.locator('#cart-clear').click();pg.locator('#cart-close').click()
+ pg.locator('[data-product=estuary]').click();pg.locator('[data-size=m]').click();pg.locator('[data-frame=none]').click();pg.locator('#view-art').click();pg.locator('#catalog').click();pg.wait_for_timeout(100);measure('catalog-desktop');shot('catalog-desktop');check('catalog really changes DOM ordering',geometry['catalog-desktop']['order']==['series','work'] and geometry['edition-desktop']['order']==['work','series']);check('catalog same product, configuration, price and cart as edition',geometry['edition-desktop']['state']==geometry['catalog-desktop']['state']);check('catalog has same four actual products',pg.locator('[data-product]').count()==4);pg.locator('[data-product=orbit]').click();check('catalog selection controls actual product',pg.locator('#product-title').inner_text()=='Орбита');pg.locator('#edition').click();pg.locator('[data-product=estuary]').click();pg.locator('[data-size=m]').click();pg.locator('[data-frame=none]').click();pg.locator('#view-art').click();check('keyboard focus preserved through option rerender',pg.locator('#view-art').evaluate('(x)=>document.activeElement===x'))
+ for w in [390,320,768]:
+  pg.set_viewport_size({'width':w,'height':844});pg.wait_for_timeout(150);check(f'edition {w}px no outer overflow',pg.evaluate('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));measure(f'edition-{w}');
+  if w==390:shot('edition-mobile')
+  pg.locator('#catalog').click();check(f'catalog {w}px no outer overflow',pg.evaluate('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'));measure(f'catalog-{w}');
+  if w==390:shot('catalog-mobile')
+  pg.locator('#edition').click()
+ pg.set_viewport_size({'width':390,'height':844});pg.locator('#add').click();pg.locator('#cart-open').click();check('mobile cart fits viewport',pg.locator('#cart').evaluate('(x)=>x.scrollWidth<=x.clientWidth+1'));pg.locator('#cart-clear').click();check('explicit clear reaches empty state',num('#cart-count')==0 and pg.locator('.cart-empty').is_visible());pg.locator('#cart-close').click();check('no external requests',not foreign);check('no browser page errors',not errors)
+ report={'checks':results,'count':len(results),'browser':browser.version,'sourceSha256':sha(source),'briefSha256':sha((P/'brief.json').read_bytes()),'storageAvailable':storage,'geometry':geometry,'screens':screens,'limitations':'Browser functional and layout checks, not independent artistic evaluation or full WCAG audit; original vector art, no real product photographs, no payment or backend.'};(P/'test-receipt.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n');print('TOTAL',len(results));browser.close()
+srv.shutdown()

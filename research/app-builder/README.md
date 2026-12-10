@@ -1,2 +1,2 @@
 # ARKHANGEL App Builder Intelligence
-Cycle 015, candidate 0.15.0, inactive research. Owner priority: brief-specific visual design and individual interface craft. Read CURRENT_STATE, SOURCES, SKILL, CONTINUE and cycle15. Prior practical application and retrieval evidence preserved; new design contract and actual compared UI studies; independent aesthetic acceptance pending.
+Cycle 016, inactive candidate 0.16.0. Design individuality and purposeful motion. Read CURRENT_STATE, SOURCES, SKILL, CONTINUE and cycle16. Functional and visual diagnostics only; independent artistic approval pending.

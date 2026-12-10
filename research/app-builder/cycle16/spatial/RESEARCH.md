@@ -1,0 +1,25 @@
+# Cycle016, spatial interface study
+Prior work: SILT audio editor and Sechenie commerce, archived separately. Owner priority: avoid interchangeable generic AI design; task-specific structure and art direction. No production modification.
+
+## Reference observations and transfer
+- MapLibre GL JS examples https://maplibre.org/maplibre-gl-js/docs/examples/ and https://maplibre.org/maplibre-gl-js/docs/examples/fit-a-map-to-a-bounding-box/ : camera bounds and feature-local context. Transfer: independent view state, route fit, explicit controls. Reject: claiming use of MapLibre or real geography; native SVG is enough for the bounded synthetic case. No upstream source executed or copied.
+- QGIS https://docs.qgis.org/3.44/en/docs/user_manual/map_views/map_view.html and https://docs.qgis.org/3.44/en/docs/user_manual/introduction/qgis_gui.html : map canvas, layer visibility and scale. Transfer: make the working spatial object large, preserve camera and selection when layer changes. Reject: full desktop GIS chrome for a novice.
+- National Park Service Park Tiles https://www.nps.gov/maps/web/tools/park-tiles/legend/index.html and https://www.nps.gov/subjects/gisandmapping/data-sources-and-accuracy.htm : symbols distinguish roads, paths, water and geography; map scope and authority matter. Transfer: clear line styles, local scale, legend, clear provenance. Reject: real place names, borrowed park imagery, navigation claims. Documentary reference review, not source-code audit or copying.
+
+## Visual direction
+A field atlas with warm paper, restrained terrain colors, serif headings, high-contrast selected trail, thin editorial rules. Different interaction model from commerce and audio: dominant continuous space, synchronized map/profile, independent layers, local camera. The two recent atlas/commerce directions share some editorial typography and cream backgrounds; this is a residual visual-family repetition risk, not proof of broad aesthetic diversity. Future briefs should test materially different art directions, not just reuse this aesthetic.
+
+## Controlled alternatives
+Identical route (ridge), same initial viewBox, position zero and geometry; 1440×1000 CSS pixels. Map-first 938.5×675.8, route-first 633.2×455.9. Actual DOM order changes with visual order. Map-first selected for spatial comparison; route-first is legitimate for reading a known itinerary. No beauty score inferred. Responsive tests at 320/390/768. User may toggle both.
+
+## Findings and fixes
+1. Initial direct loopback navigation blocked by administrator; actual tests used set_content without changing browser policy. No real serving claim.
+2. Initial alternate narrow map overflow from inherited min-height/aspect-ratio. Constrained map width and removed conflicting mobile minimum. Both compositions rechecked.
+3. Initial straight selected route crossed depicted lake. Changed the original model and route vertices to follow shore and include river bridge, masked contour strokes under lake, recomputed all lengths and sampled heights. Visual review, not full topological/hydrological validation.
+4. Initial crowded stop labels and tiny mobile text. Explicit label offsets on desktop, fixed-size numbered stop symbols on narrow screens with matching text list and full-width choices. Zoom and keyboard preserve a readable way to inspect. Remaining small-scale marker crowding possible; not a mature label-placement engine.
+5. Scale bar responds to actual camera and SVG rendered area; changing visible layers retains position. Marker and elevation profile share route samples. 41 checks, including independent recomputation from sampled geometry, actual browser events, screenshots, no external requests/errors. Author-generated test, not independent review.
+
+## Proposed workflow transfer (not active)
+- For spatial, waveform, timeline, 3D or other continuous working surfaces, use meaningful data-derived geometry; define camera, coordinate system, layers, selected object and linked views as separate state. Treat scale, labels, marker collision, view bounds, selection preservation as functional and visual invariants. Test at actual rendered sizes and keyboard input. Use mature GIS/3D/media libraries when actual scope needs them; do not write a toy replacement and call it a professional engine.
+- Test meaningful alternate compositions on identical data/state; keep keyboard and visual order coherent. Use responsive information density: change how details are presented, preserve access, not simply hide them. Pair symbols with text alternatives; use restrained layer hierarchy rather than generic cards. Separate actual data provenance, illustrative models, and reality claims.
+- In image-rich work distinguish real assets, original art, renders and diagrams. In all domains derive visual language from usage, assets and audience; avoid repeating an editorial or SaaS style blindly. Record actual observed deficiencies and fixes, not only clean screenshots. Independent aesthetic and accessibility review still needed.

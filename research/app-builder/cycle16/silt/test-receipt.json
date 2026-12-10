@@ -1,0 +1,146 @@
+{
+  "checks": [
+    "actual 24-second stereo sample",
+    "default range 13.6 seconds",
+    "same fixture different working surface order",
+    "alternative DOM order follows visual order",
+    "waveform-first waveform at least 1.8 times taller",
+    "drag selects roughly 6 to 12 seconds",
+    "undo restores original range",
+    "numeric range exact",
+    "zoom changes viewport but preserves bounds",
+    "invalid range cannot export or play",
+    "recover from invalid range",
+    "real audio playback advances clock",
+    "playhead reuses cached waveform and pixel peaks",
+    "stop restores stopped state",
+    "export exact PCM16 stereo sample count",
+    "fade reaches zero at both endpoints",
+    "export nonzero audio",
+    "original sample exact equality on both channels",
+    "import local WAV exact duration",
+    "invalid import preserves last usable recording",
+    "mobile no document overflow",
+    "320px no document overflow",
+    "720px equivalent 200% layout fits",
+    "no page errors",
+    "no external network requests"
+  ],
+  "screens": [
+    {
+      "file": "screens/silt-desktop.png",
+      "sha256": "0289f44f4eeb0f0824be6714ff9d21ec83d8f61135459e67adaf923fef2b5db3",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "screens/silt-parameter-first.png",
+      "sha256": "0fba0acfb32dfd86e6d5a3c28050a7cc44dab559f50d6caaac3e62c0e04be02d",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "screens/silt-mobile.png",
+      "sha256": "2a3e1fc56058b01c88495b8afe5b71e7e5e7ca28d6869fea6f133a651eff4cae",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "screens/silt-narrow.png",
+      "sha256": "2bbcba0647b2728ef402f407c0b594b334293e2c82bd565b19de89b660b76fba",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      }
+    }
+  ],
+  "browser": "144.0.7559.96",
+  "geometry": {
+    "waveform-first": {
+      ".signal": [
+        35,
+        219.40625,
+        1370,
+        463.5
+      ],
+      ".transport": [
+        35,
+        682.90625,
+        1370,
+        87.390625
+      ],
+      ".edit": [
+        35,
+        770.296875,
+        1370,
+        196.6875
+      ],
+      ".range-panel": [
+        35,
+        770.296875,
+        650,
+        196.6875
+      ],
+      ".export-panel": [
+        1185,
+        770.296875,
+        220,
+        196.6875
+      ],
+      "canvas": [
+        87,
+        274.40625,
+        1318,
+        370
+      ]
+    },
+    "parameter-first": {
+      ".signal": [
+        35,
+        417.09375,
+        1370,
+        262
+      ],
+      ".transport": [
+        35,
+        679.09375,
+        1370,
+        86.390625
+      ],
+      ".edit": [
+        35,
+        219.40625,
+        1370,
+        197.6875
+      ],
+      ".range-panel": [
+        35,
+        219.40625,
+        650,
+        196.6875
+      ],
+      ".export-panel": [
+        1185,
+        219.40625,
+        220,
+        196.6875
+      ],
+      "canvas": [
+        87,
+        472.09375,
+        1318,
+        170
+      ]
+    }
+  },
+  "fixture": "synthetic nonmusical PCM; author-owned deterministic algorithm",
+  "errors": [],
+  "externalRequests": [],
+  "note": "Container Chromium via set_content (URL navigation blocked by policy); alternate layout function updates CSS and DOM order. Actual WebAudio lifecycle verified with muted headless output; no audio listening, independent aesthetic or usability score; no full WCAG certification."
+}

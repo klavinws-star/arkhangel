@@ -1,0 +1,58 @@
+{
+  "passed": [
+    "exact transferred text inventory and original SILT source pins",
+    "actual brief sechenie-print-studio",
+    "actual brief sever-atlas",
+    "actual brief relay-brew",
+    "actual short genuine reference Filtru accepted",
+    "empty reference name refused",
+    "short non-substantive observation refused",
+    "portfolio review diagnostic only",
+    "silt source/receipt and screenshot manifest",
+    "commerce source/receipt and screenshot manifest",
+    "spatial source/receipt and screenshot manifest",
+    "motion source/receipt and screenshot manifest",
+    "prior contract regression preserved",
+    "actual candidate host and official package"
+  ],
+  "studies": [
+    {
+      "name": "silt",
+      "checks": 25,
+      "sourceSha256": "e3a07507015fa67c93305681c115d92bb169a8898e1919f074d0a1a410ac8878",
+      "receiptSha256": "c2b15d33d7423ee611306503715d81fe2d299a2d6ecf13f5ce9c30bc356fbf21",
+      "screens": 4
+    },
+    {
+      "name": "commerce",
+      "checks": 31,
+      "sourceSha256": "d92a35f50137354ccc11311a92700334c5f2fd096ccbad0e644363f8b4448e63",
+      "receiptSha256": "28424f389e62c2d927c57b4480755ad2f0cea5a7c69edb73f636606023f06599",
+      "screens": 6
+    },
+    {
+      "name": "spatial",
+      "checks": 41,
+      "sourceSha256": "b8a4b909aac764468af8e269c9118c436d0cf7680b2aae31e4837fbf16232dbe",
+      "receiptSha256": "878769359b122b616e19ec8034a72f76b7eeec29ac8408eded36f577550b7f2e",
+      "screens": 4
+    },
+    {
+      "name": "motion",
+      "checks": 54,
+      "sourceSha256": "c78909ae363f1b27a2cfae98f6d795b71832834db68849dfa58995fb71a3a16e",
+      "receiptSha256": "89e5bb285018024051964faac3375a9751009a9fb296b7b29086f49a15951eb7",
+      "screens": 6
+    }
+  ],
+  "isolatedBrowserChecks": 151,
+  "previousContractChecks": 17,
+  "hostChecks": 32,
+  "packageChecks": 3,
+  "candidateHash": "948ce98d2c6d9ea154575ccbf7b52bab1523b1ab9930a7272c9b4b3f15564a04",
+  "packageSha256": "d97eb69f25190faced59c877e901cf84d5c9f8c73b6a3eaf3044b04ab44a48dd",
+  "members": 64,
+  "portableArchiveSha256": "427a8c468839dcc4b890c31eb43e49d32202eac940bb348bed98d4bf3342224d",
+  "screenCount": 20,
+  "scope": "Exact local source and receipt verification, screenshot hashes matched to portable archive manifest; screenshot bytes remain in conversation portable archive. Browser studies in isolated Linux Chromium; not rerun on Windows. No independent artistic acceptance or activation."
+}

@@ -1,0 +1,39 @@
+import json, pathlib, hashlib, threading, functools, http.server, math
+from playwright.sync_api import sync_playwright
+root=pathlib.Path(__file__).parent
+server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root))); threading.Thread(target=server.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{server.server_port}/sever.html';data=json.loads((root/'terrain.json').read_text());checks=[];shots=[];errors=[];external=[];geometry=[]
+def check(name,condition):
+ assert condition,name
+ checks.append(name)
+def hashfile(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+for r in data['routes']:
+ pts=[p[:2] for p in r['samples']];distance=sum(math.dist(a,b)/100 for a,b in zip(pts,pts[1:]));assert abs(distance-r['distance'])<.001
+ ascent=sum(max(0,b[3]-a[3]) for a,b in zip(r['samples'],r['samples'][1:]));assert abs(ascent-r['ascent'])<=.5
+check('all three distances and ascent independently recalculated',True)
+with sync_playwright() as pw:
+ browser=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage']);ctx=browser.new_context(viewport={'width':1440,'height':1000},reduced_motion='reduce')
+ def route(r):
+  if r.request.url.startswith(base.rsplit('/',1)[0]+'/'):r.continue_()
+  else:external.append(r.request.url);r.abort()
+ ctx.route('**/*',route);p=ctx.new_page();p.on('pageerror',lambda e:errors.append(str(e)));source=(root/'sever.html').read_text();p.set_content(source);p.locator('#route-name').wait_for()
+ def shot(name):
+  f=root/'screens'/f'{name}.png';p.screenshot(path=str(f),full_page=True,animations='disabled');shots.append({'name':f.name,'sha256':hashfile(f),'viewport':p.viewport_size})
+ def geom(name):
+  g=p.evaluate('''() => ({map:document.querySelector('.mapframe').getBoundingClientRect().toJSON(),inspector:document.querySelector('#inspector').getBoundingClientRect().toJSON(),route:document.querySelector('#route-name').textContent,view:document.querySelector('#map').getAttribute('viewBox'),position:document.querySelector('#position').value,order:[...document.querySelector('#layout').children].map(x=>x.id)})''');geometry.append({'name':name,**g});return g
+ def select(id):p.locator(f'button[data-route={id}]').click()
+ def view():return [float(x) for x in p.locator('#map').get_attribute('viewBox').split()]
+ def cursor():return [float(p.locator('#cursor').get_attribute(x)) for x in ('cx','cy')]
+ def pos(n):p.locator('#position').fill(str(n))
+ def no_overflow():return p.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth+1')
+ check('initial selected ridge',p.locator('#route-name').inner_text()=='Каменный гребень');check('fictional model visibly disclosed',p.locator('.notice').is_visible());check('three actual route choices',p.locator('.route-choice').count()==3);check('computed contour paths rendered',p.locator('#contours path').count()>10);check('active route actual geometry',p.locator('.route-line.active').get_attribute('d')==data['routes'][1]['path']);shot('map-desktop');g1=geom('map-led')
+ select('shore');check('route selection updates title',p.locator('#route-name').inner_text()=='У воды');check('route selection updates active geometry',p.locator('.route-line.active').get_attribute('d')==data['routes'][0]['path']);check('route selection updates stop list',p.locator('#stop-list li').count()==len(data['routes'][0]['stops']));check('route choice retains keyboard focus',p.evaluate('document.activeElement.dataset.route')=='shore');pos(500);check('profile midpoint updates map marker',math.dist(cursor(),data['points']['gate'])>30);check('profile reports distance and altitude',p.locator('#position-km').inner_text()!='0,00 км' and 'м' in p.locator('#position-alt').inner_text());pos(1000);check('profile end returns to trailhead',math.dist(cursor(),data['points']['gate'])<.1);p.locator('#stop-list button').nth(1).click();check('stop seeks actual map position',math.dist(cursor(),data['points']['bridge'])<.1)
+ p.locator('#layer-contours').uncheck();check('contours hidden',not p.locator('#contours').is_visible());p.locator('#layer-contours').check();check('contours restored',p.locator('#contours').is_visible());p.locator('#layer-routes').uncheck();check('other routes hidden while selected retained',p.locator('.route-line').count()==1);p.locator('#layer-routes').check();check('other routes restored',p.locator('.route-line').count()==3)
+ old=view();old_scale=p.locator('#scale-line').bounding_box()['width'];p.locator('#zoom-in').click();check('zoom changes actual viewport',view()[2]<old[2]);new_scale=p.locator('#scale-line').bounding_box()['width'];check('scale bar increases proportionally to zoom',abs(new_scale/old_scale-old[2]/view()[2])<.02);before=view();p.locator('#map').focus();p.keyboard.press('ArrowRight');check('keyboard pans viewport',view()[0]>before[0]);before=view();box=p.locator('#map').bounding_box();p.mouse.move(box['x']+box['width']/2,box['y']+box['height']/2);p.mouse.down();p.mouse.move(box['x']+box['width']/2+40,box['y']+box['height']/2+20,steps=6);p.mouse.up();check('pointer drag pans viewport',view()!=before);p.locator('#fit').click();v=view();check('fit includes all route points',all(v[0]-.01<=a[0]<=v[0]+v[2]+.01 and v[1]-.01<=a[1]<=v[1]+v[3]+.01 for a in data['routes'][0]['samples']));p.locator('#position').fill('400');saved_cursor=cursor();p.locator('#layer-routes').uncheck();check('layer visibility retains profile position',cursor()==saved_cursor and p.locator('#position').input_value()=='400');p.locator('#layer-routes').check();
+ # identical state for comparison (reset to initial bounds, route and position by reload).
+ p.close();p=ctx.new_page();p.on('pageerror',lambda e:errors.append(str(e)));p.set_content(source);p.locator('#route-name').wait_for();p.locator('#route-led').click();p.wait_for_timeout(100);g2=geom('route-led');shot('route-desktop');check('same route view and profile position across alternatives',all(g1[k]==g2[k] for k in ('route','view','position')));check('alternative changes DOM order',g2['order']==['inspector','map-panel'] and g1['order']==['map-panel','inspector']);check('alternative map area smaller',g2['map']['width']*g2['map']['height']<g1['map']['width']*g1['map']['height']);p.locator('#map-led').click();check('map-first restored',p.evaluate("document.querySelector('#layout').firstElementChild.id")=='map-panel');
+ for w in [768,390,320]:
+  p.set_viewport_size({'width':w,'height':844});p.wait_for_timeout(80);check(f'map layout no outer overflow {w}',no_overflow());check(f'map controls visible {w}',p.locator('#zoom-in').is_visible() and p.locator('#position').is_visible());p.locator('#route-led').click();check(f'route layout no outer overflow {w}',no_overflow());p.locator('#map-led').click()
+ p.set_viewport_size({'width':390,'height':844});p.wait_for_timeout(100);check('mobile numbered stops replace dense labels',p.locator('.stop-number').first.is_visible() and not p.locator('.stop-label').first.is_visible());check('mobile route choices fill available width',abs(p.locator('.route-choice').first.bounding_box()['width']-p.locator('#route-selector').bounding_box()['width'])<=1);shot('map-mobile');p.locator('#route-led').click();shot('route-mobile');check('no JavaScript errors',not errors);check('no external requests',not external)
+ report={'checks':checks,'browser':browser.version,'screens':shots,'geometry':geometry,'sourceSha256':hashfile(root/'sever.html'),'dataSha256':hashfile(root/'terrain.json'),'errors':errors,'external':external,'scope':'container Chromium set_content because direct loopback navigation blocked by administrator; not Windows; author tests, no independent aesthetic or accessibility certification'};(root/'test-receipt.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n');print('PASS',len(checks));ctx.close();browser.close()
+server.shutdown()

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "estuary",
+    "title": "Устье",
+    "subtitle": "Течение и берег",
+    "colors": "Охра, графит, тёплая бумага",
+    "paper": "#e8d8ae",
+    "number": "01",
+    "price": 3200,
+    "sha256": "d43eeca815a181111f32c8bf5640e450080f31c8e9a1db0b6e27adda9d6428f2"
+  },
+  {
+    "id": "strata",
+    "title": "Слои",
+    "subtitle": "Разрез земли",
+    "colors": "Кобальт, глина, песок",
+    "paper": "#e6d3b2",
+    "number": "02",
+    "price": 3500,
+    "sha256": "41b85e0adbcec23339e5898abb4423147f90ec0f23d5de57b8119ddaba1685f1"
+  },
+  {
+    "id": "orbit",
+    "title": "Орбита",
+    "subtitle": "Свет над горизонтом",
+    "colors": "Чернильный, шафран, мел",
+    "paper": "#dedbd1",
+    "number": "03",
+    "price": 3800,
+    "sha256": "2a749de26f165c30ffca7866161fd8203c52ff165d98178fede3d252ee1605fa"
+  },
+  {
+    "id": "dune",
+    "title": "Дюна",
+    "subtitle": "Ветер и тишина",
+    "colors": "Олива, терракота, лён",
+    "paper": "#ddcfa9",
+    "number": "04",
+    "price": 4100,
+    "sha256": "d5023f738ae0380d4a8f4825443e71c90b77b650245f5d0cad092048a0d1b782"
+  }
+]

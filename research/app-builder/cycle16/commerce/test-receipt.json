@@ -1,0 +1,445 @@
+{
+  "checks": [
+    "four actual vector products with decoded images",
+    "default selected artwork and exact variant price",
+    "scale small width proportional to 100 cm reference",
+    "scale large width doubles correctly",
+    "price includes actual large size and frame",
+    "selected frame visibly applied",
+    "frame preserves actual sheet dimensions",
+    "cart updates count",
+    "same exact configuration increments quantity",
+    "different artwork retains configuration and updates price",
+    "second variant added separately",
+    "cart price recomputed from integer unit prices",
+    "quantity decrement updates total",
+    "removal updates total and count",
+    "native dialog escape and focus restore",
+    "storage denial clearly reported",
+    "catalog really changes DOM ordering",
+    "catalog same product, configuration, price and cart as edition",
+    "catalog has same four actual products",
+    "catalog selection controls actual product",
+    "keyboard focus preserved through option rerender",
+    "edition 390px no outer overflow",
+    "catalog 390px no outer overflow",
+    "edition 320px no outer overflow",
+    "catalog 320px no outer overflow",
+    "edition 768px no outer overflow",
+    "catalog 768px no outer overflow",
+    "mobile cart fits viewport",
+    "explicit clear reaches empty state",
+    "no external requests",
+    "no browser page errors"
+  ],
+  "count": 31,
+  "browser": "144.0.7559.96",
+  "sourceSha256": "d92a35f50137354ccc11311a92700334c5f2fd096ccbad0e644363f8b4448e63",
+  "briefSha256": "e27932267f31fe27e9755d6ac91a419afb1f993f03181b5f991d021a84ee763b",
+  "storageAvailable": false,
+  "geometry": {
+    "edition-desktop": {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "documentWidth": 1440,
+      "order": [
+        "work",
+        "series"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          61.90625,
+          250.390625,
+          742.484375,
+          590
+        ],
+        "series": [
+          61.90625,
+          1036.890625,
+          1316.1875,
+          381.453125
+        ],
+        "work": [
+          61.90625,
+          250.390625,
+          1316.1875,
+          738.5
+        ],
+        "add": [
+          876.390625,
+          787.890625,
+          501.703125,
+          54
+        ]
+      }
+    },
+    "catalog-desktop": {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "documentWidth": 1440,
+      "order": [
+        "series",
+        "work"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          61.90625,
+          776.8125,
+          742.484375,
+          590
+        ],
+        "series": [
+          61.90625,
+          250.390625,
+          1316.1875,
+          466.421875
+        ],
+        "work": [
+          61.90625,
+          750.8125,
+          1316.1875,
+          764.5
+        ],
+        "add": [
+          876.390625,
+          1314.3125,
+          501.703125,
+          54
+        ]
+      }
+    },
+    "edition-390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "order": [
+        "work",
+        "series"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          15,
+          256.6875,
+          360,
+          370.5
+        ],
+        "series": [
+          15,
+          1422.6875,
+          360,
+          627
+        ],
+        "work": [
+          15,
+          256.6875,
+          360,
+          1136
+        ],
+        "add": [
+          15,
+          1198.6875,
+          360,
+          54
+        ]
+      }
+    },
+    "catalog-390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "documentWidth": 390,
+      "order": [
+        "series",
+        "work"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          15,
+          933.6875,
+          360,
+          370.5
+        ],
+        "series": [
+          15,
+          256.6875,
+          360,
+          617
+        ],
+        "work": [
+          15,
+          907.6875,
+          360,
+          1162
+        ],
+        "add": [
+          15,
+          1875.6875,
+          360,
+          54
+        ]
+      }
+    },
+    "edition-320": {
+      "viewport": [
+        320,
+        844
+      ],
+      "documentWidth": 320,
+      "order": [
+        "work",
+        "series"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          15,
+          302.5,
+          290,
+          300
+        ],
+        "series": [
+          15,
+          1426,
+          290,
+          544.3125
+        ],
+        "work": [
+          15,
+          302.5,
+          290,
+          1093.5
+        ],
+        "add": [
+          15,
+          1185.5,
+          290,
+          54
+        ]
+      }
+    },
+    "catalog-320": {
+      "viewport": [
+        320,
+        844
+      ],
+      "documentWidth": 320,
+      "order": [
+        "series",
+        "work"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          15,
+          886.15625,
+          290,
+          300
+        ],
+        "series": [
+          15,
+          302.5,
+          290,
+          523.65625
+        ],
+        "work": [
+          15,
+          860.15625,
+          290,
+          1119.5
+        ],
+        "add": [
+          15,
+          1769.15625,
+          290,
+          54
+        ]
+      }
+    },
+    "edition-768": {
+      "viewport": [
+        768,
+        844
+      ],
+      "documentWidth": 768,
+      "order": [
+        "work",
+        "series"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          33.015625,
+          233.484375,
+          366.46875,
+          420
+        ],
+        "series": [
+          33.015625,
+          1015.984375,
+          701.96875,
+          355.328125
+        ],
+        "work": [
+          33.015625,
+          233.484375,
+          701.96875,
+          734.5
+        ],
+        "add": [
+          423.484375,
+          766.984375,
+          311.5,
+          54
+        ]
+      }
+    },
+    "catalog-768": {
+      "viewport": [
+        768,
+        844
+      ],
+      "documentWidth": 768,
+      "order": [
+        "series",
+        "work"
+      ],
+      "state": {
+        "selected": "Устье",
+        "price": "4 400 ₽",
+        "cart": "0",
+        "configuration": "45 × 60 см · Без рамы · учебная конфигурация",
+        "view": "true"
+      },
+      "regions": {
+        "stage": [
+          33.015625,
+          629.484375,
+          366.46875,
+          420
+        ],
+        "series": [
+          33.015625,
+          233.484375,
+          701.96875,
+          336
+        ],
+        "work": [
+          33.015625,
+          603.484375,
+          701.96875,
+          760.5
+        ],
+        "add": [
+          423.484375,
+          1162.984375,
+          311.5,
+          54
+        ]
+      }
+    }
+  },
+  "screens": [
+    {
+      "file": "screens/edition-desktop.png",
+      "sha256": "2d6428c32393500cdd3a554651b424276b7596fa4c5f5bebfd617bfb0d3beec0",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "screens/scale-desktop.png",
+      "sha256": "2fd4e4ebddc71aa38bf29d9476ee8f208c0a5ccbcd64a67e15b14c68a3038131",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "screens/cart-desktop.png",
+      "sha256": "0327f1f1ce9949f31d59db6c3da37144060f3f726a3122c2a34efb16ac3273f7",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "screens/catalog-desktop.png",
+      "sha256": "eb080d8a13816eb08438131f4b89ace3016bb45c8a4b23911cc73420f8a1cce0",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "screens/edition-mobile.png",
+      "sha256": "076a02b403e9dd9299bee55dcfde75d72aee96d9d7320266c61befa2e8e762df",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "screens/catalog-mobile.png",
+      "sha256": "c69f4cff2b52c803bbf178c003d092d795579e7e2955677f5dbc8644d65a57d9",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "limitations": "Browser functional and layout checks, not independent artistic evaluation or full WCAG audit; original vector art, no real product photographs, no payment or backend."
+}
