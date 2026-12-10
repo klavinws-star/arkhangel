@@ -1,0 +1,106 @@
+{
+  "status": "FAIL",
+  "buttons": [
+    {
+      "text": "File",
+      "role": "menuitem",
+      "label": null,
+      "html": "<div class=\"menu-button file-menu-button\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"menuitem\" id=\"menu-button-&amp;File-fgrbophodfeo\" aria-controls=\"menu-popup-0hd5yazw0mti\" tabindex=\"-1\"><span><span class=\"menu-hotkey\">F</span>ile</span></div"
+    },
+    {
+      "text": "Edit",
+      "role": "menuitem",
+      "label": null,
+      "html": "<div class=\"menu-button edit-menu-button\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"menuitem\" id=\"menu-button-&amp;Edit-r03mmcpa460f9\" aria-controls=\"menu-popup-gv58qk51qlm\" tabindex=\"-1\"><span><span class=\"menu-hotkey\">E</span>dit</span></div"
+    },
+    {
+      "text": "View",
+      "role": "menuitem",
+      "label": null,
+      "html": "<div class=\"menu-button view-menu-button\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"menuitem\" id=\"menu-button-&amp;View-173hur4yx27jv\" aria-controls=\"menu-popup-shhm17lexl3w\" tabindex=\"-1\"><span><span class=\"menu-hotkey\">V</span>iew</span></di"
+    },
+    {
+      "text": "Image",
+      "role": "menuitem",
+      "label": null,
+      "html": "<div class=\"menu-button image-menu-button\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"menuitem\" id=\"menu-button-&amp;Image-1fdmax22tzi8j\" aria-controls=\"menu-popup-180qkyanvz9g1\" tabindex=\"-1\"><span><span class=\"menu-hotkey\">I</span>mage</span>"
+    },
+    {
+      "text": "Colors",
+      "role": "menuitem",
+      "label": null,
+      "html": "<div class=\"menu-button colors-menu-button\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"menuitem\" id=\"menu-button-&amp;Colors-1kn6z49bghcfg\" aria-controls=\"menu-popup-1gzuc897rep4b\" tabindex=\"-1\"><span><span class=\"menu-hotkey\">C</span>olors</sp"
+    },
+    {
+      "text": "Help",
+      "role": "menuitem",
+      "label": null,
+      "html": "<div class=\"menu-button help-menu-button\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"menuitem\" id=\"menu-button-&amp;Help-1oorl5t5vhx7b\" aria-controls=\"menu-popup-1l5zyf6vsvt9l\" tabindex=\"-1\"><span><span class=\"menu-hotkey\">H</span>elp</span></d"
+    },
+    {
+      "text": "Extras",
+      "role": "menuitem",
+      "label": null,
+      "html": "<div class=\"menu-button extras-menu-button\" aria-expanded=\"false\" aria-haspopup=\"true\" role=\"menuitem\" id=\"menu-button-E&amp;xtras-3924h4033i4au\" aria-controls=\"menu-popup-1phip4hkhxm0h\" tabindex=\"-1\"><span>E<span class=\"menu-hotkey\">x</span>tras</sp"
+    }
+  ],
+  "items": [
+    {
+      "text": "UndoCtrl+Z",
+      "label": "Undo",
+      "disabled": null
+    },
+    {
+      "text": "RepeatF4",
+      "label": "Repeat",
+      "disabled": "true"
+    },
+    {
+      "text": "HistoryCtrl+Shift+Y",
+      "label": "History",
+      "disabled": null
+    },
+    {
+      "text": "CutCtrl+X",
+      "label": "Cut",
+      "disabled": "true"
+    },
+    {
+      "text": "CopyCtrl+C",
+      "label": "Copy",
+      "disabled": "true"
+    },
+    {
+      "text": "PasteCtrl+V",
+      "label": "Paste",
+      "disabled": null
+    },
+    {
+      "text": "Clear SelectionDel",
+      "label": "Clear Selection",
+      "disabled": "true"
+    },
+    {
+      "text": "Select AllCtrl+A",
+      "label": "Select All",
+      "disabled": null
+    },
+    {
+      "text": "Copy To...",
+      "label": "Copy To...",
+      "disabled": "true"
+    },
+    {
+      "text": "Paste From...",
+      "label": "Paste From...",
+      "disabled": null
+    }
+  ],
+  "undoRestored": true,
+  "active": {
+    "tag": "BODY",
+    "cls": ""
+  },
+  "afterSaveRestored": false,
+  "error": "The expression evaluated to a falsy value:\n\n  A(r.afterSaveRestored)\n"
+}

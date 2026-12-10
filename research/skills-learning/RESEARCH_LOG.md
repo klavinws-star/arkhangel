@@ -83,3 +83,7 @@ E67 one JSPaint winter lantern scene, 14 coarse groups, 36 structure actions aft
 
 # Cycle 22 — reference-guided real UI brush planner
 E68 CC0 coffee photo, two panels, 40 base groups +28 manual +80 computed strokes in 3 feedback batches. RGB MAE left 36.497->35.504; right 36.589->20.112. Three native exports/159600 equal decoded pixels. Unequal budgets and limited visual quality; no universal or aesthetic superiority. PyPainterly GPLv3 reviewed, independent JS method based on Hertzmann, no external code copied/run. Candidate profile 1.2. See v22/LESSONS_RU.md.
+
+
+# Cycle 23 — guarded modular planner and exact undo
+E69a failed post-save Ctrl+Z and menu locator retry, probe ordinary Edit Undo PASS / after-save FAIL. E69b exact baseline replay, 12 manual vs 12 planned attempts, all 12 accepted/zero mask violations; deliberate crossing 819 outside pixels rejected and exactly undone. MAE 36.497->36.034 manual vs 33.166 planned; five native exports/133000 decoded pixels equal. Masks baseline-color derived, art still crude, no independent transfer. Candidate profile 1.3. See v23/LESSONS_RU.md.

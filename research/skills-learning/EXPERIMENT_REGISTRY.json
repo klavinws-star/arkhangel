@@ -1,5 +1,5 @@
 {
-    "cycle":  22,
+    "cycle":  23,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -610,6 +610,29 @@
                             "maeInitial":  36.588672839506174,
                             "maeFinal":  20.111790123456789,
                             "artifact":  "paint-skill/v22/final.png"
+                        },
+                        {
+                            "id":  "E69a",
+                            "status":  "failed-post-save-undo-and-menu-locator",
+                            "artifact":  "paint-skill/v23/results.json",
+                            "probe":  "paint-skill/v23/undo-probe.json"
+                        },
+                        {
+                            "id":  "E69b",
+                            "status":  "pass-guarded-ui-equal-attempts-art-limited",
+                            "manual":  12,
+                            "planned":  12,
+                            "accepted":  12,
+                            "outside":  0,
+                            "diagnosticOutside":  819,
+                            "undoRestored":  true,
+                            "exports":  5,
+                            "pixels":  133000,
+                            "different":  0,
+                            "maeInitial":  36.497083333333336,
+                            "maeManual":  36.03441358024691,
+                            "maeFinal":  33.16632716049383,
+                            "artifact":  "paint-skill/v23/verified/final.png"
                         }
                     ],
     "release":  "experimental",

@@ -1,0 +1,27 @@
+[
+    {
+        "Stage":  "baseline",
+        "Pixels":  26600,
+        "Different":  0
+    },
+    {
+        "Stage":  "manual",
+        "Pixels":  26600,
+        "Different":  0
+    },
+    {
+        "Stage":  "verified\\baseline",
+        "Pixels":  26600,
+        "Different":  0
+    },
+    {
+        "Stage":  "verified\\developed",
+        "Pixels":  26600,
+        "Different":  0
+    },
+    {
+        "Stage":  "verified\\final",
+        "Pixels":  26600,
+        "Different":  0
+    }
+]

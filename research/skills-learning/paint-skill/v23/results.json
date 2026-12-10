@@ -1,0 +1,385 @@
+{
+  "status": "FAIL",
+  "memory": [
+    3117
+  ],
+  "saved": [
+    {
+      "filename": "baseline.png",
+      "bytes": 1596,
+      "sha256": "ec563ef73df8d0550c5a4b082a27050223429a71d11e938948e383561ce5e140",
+      "width": 190,
+      "height": 140,
+      "exactCanvasEncoding": false
+    },
+    {
+      "filename": "manual.png",
+      "bytes": 2003,
+      "sha256": "b809bc2ac07969e9c80f59535a88e44ada91f41a0e8131847eec08edd49d03b4",
+      "width": 190,
+      "height": 140,
+      "exactCanvasEncoding": false
+    }
+  ],
+  "manual": [
+    {
+      "stroke": {
+        "color": [
+          255,
+          236,
+          205
+        ],
+        "points": [
+          [
+            58,
+            21
+          ],
+          [
+            62,
+            15
+          ],
+          [
+            72,
+            10
+          ],
+          [
+            85,
+            8
+          ],
+          [
+            98,
+            10
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 36.297978395061726
+    },
+    {
+      "stroke": {
+        "color": [
+          247,
+          231,
+          201
+        ],
+        "points": [
+          [
+            57,
+            39
+          ],
+          [
+            62,
+            50
+          ],
+          [
+            73,
+            58
+          ],
+          [
+            87,
+            61
+          ],
+          [
+            100,
+            59
+          ],
+          [
+            111,
+            54
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 35.874845679012346
+    },
+    {
+      "stroke": {
+        "color": [
+          228,
+          183,
+          126
+        ],
+        "points": [
+          [
+            65,
+            36
+          ],
+          [
+            72,
+            29
+          ],
+          [
+            83,
+            27
+          ],
+          [
+            95,
+            28
+          ],
+          [
+            105,
+            32
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 36.227283950617284
+    },
+    {
+      "stroke": {
+        "color": [
+          222,
+          147,
+          69
+        ],
+        "points": [
+          [
+            78,
+            48
+          ],
+          [
+            88,
+            49
+          ],
+          [
+            100,
+            45
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 36.18351851851852
+    },
+    {
+      "stroke": {
+        "color": [
+          112,
+          36,
+          19
+        ],
+        "points": [
+          [
+            57,
+            52
+          ],
+          [
+            61,
+            64
+          ],
+          [
+            71,
+            72
+          ]
+        ],
+        "brush": 0
+      },
+      "changed": true,
+      "mae": 36.008796296296296
+    },
+    {
+      "stroke": {
+        "color": [
+          183,
+          89,
+          44
+        ],
+        "points": [
+          [
+            68,
+            64
+          ],
+          [
+            80,
+            68
+          ],
+          [
+            95,
+            69
+          ],
+          [
+            107,
+            65
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 36.14367283950617
+    },
+    {
+      "stroke": {
+        "color": [
+          234,
+          146,
+          73
+        ],
+        "points": [
+          [
+            65,
+            76
+          ],
+          [
+            70,
+            72
+          ],
+          [
+            72,
+            73
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 36.27285493827161
+    },
+    {
+      "stroke": {
+        "color": [
+          222,
+          202,
+          165
+        ],
+        "points": [
+          [
+            119,
+            24
+          ],
+          [
+            117,
+            35
+          ],
+          [
+            114,
+            48
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 35.742145061728394
+    },
+    {
+      "stroke": {
+        "color": [
+          250,
+          236,
+          193
+        ],
+        "points": [
+          [
+            106,
+            82
+          ],
+          [
+            109,
+            81
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 35.744737654320986
+    },
+    {
+      "stroke": {
+        "color": [
+          235,
+          194,
+          139
+        ],
+        "points": [
+          [
+            32,
+            79
+          ],
+          [
+            34,
+            92
+          ],
+          [
+            42,
+            102
+          ],
+          [
+            52,
+            108
+          ]
+        ],
+        "brush": 2
+      },
+      "changed": true,
+      "mae": 35.83410493827161
+    },
+    {
+      "stroke": {
+        "color": [
+          225,
+          190,
+          154
+        ],
+        "points": [
+          [
+            7,
+            76
+          ],
+          [
+            19,
+            65
+          ],
+          [
+            36,
+            55
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 36.009614197530865
+    },
+    {
+      "stroke": {
+        "color": [
+          128,
+          65,
+          35
+        ],
+        "points": [
+          [
+            148,
+            85
+          ],
+          [
+            160,
+            73
+          ],
+          [
+            174,
+            63
+          ]
+        ],
+        "brush": 1
+      },
+      "changed": true,
+      "mae": 36.03441358024691
+    }
+  ],
+  "planned": [],
+  "diagnostic": null,
+  "maskCounts": [
+    342,
+    10828,
+    5162,
+    1255,
+    1825,
+    1104,
+    1084
+  ],
+  "initialMAE": 36.497083333333336,
+  "review": "Viewed actual baseline and CC0 reference. Cup body flat, rim irregular, saucer nearly uniform, spoon looks like a plain rod. Twelve manually chosen marks address rim, reflected coffee and cup planes, handle, spoon, saucer and two wood accents. Same exact canvas will be restored by verified Undo before planner arm.",
+  "manualMAE": 36.03441358024691,
+  "error": "Undo did not restore exact RGB"
+}

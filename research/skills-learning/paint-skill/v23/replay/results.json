@@ -1,0 +1,35 @@
+{
+  "status": "FAIL",
+  "memory": [
+    3314
+  ],
+  "saved": [
+    {
+      "filename": "baseline.png",
+      "bytes": 1596,
+      "sha256": "ec563ef73df8d0550c5a4b082a27050223429a71d11e938948e383561ce5e140",
+      "width": 190,
+      "height": 140,
+      "exactCanvasEncoding": false
+    }
+  ],
+  "manual": [],
+  "planned": [],
+  "diagnostic": null,
+  "maskCounts": [
+    342,
+    10828,
+    5162,
+    1255,
+    1825,
+    1104,
+    1084
+  ],
+  "initialMAE": 36.497083333333336,
+  "exactBaselineReplayed": true,
+  "manualMAE": 36.03441358024691,
+  "manualSource": "first session manual.png",
+  "review": "Viewed actual baseline and CC0 reference. Cup body flat, rim irregular, saucer nearly uniform, spoon looks like a plain rod. Twelve manually chosen marks address rim, reflected coffee and cup planes, handle, spoon, saucer and two wood accents. Same exact canvas will be restored by verified Undo before planner arm.",
+  "manualAttempts": 12,
+  "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem', { name: 'Edit', exact: true })\u001b[22m\n"
+}
