@@ -26,15 +26,33 @@ class Coordinator {
     catch(e){this.db.exec('ROLLBACK');throw e}}
   event(id,state,note=''){this.db.prepare('INSERT INTO events(task,state,note,at) VALUES(?,?,?,?)').run(id,state,note,Date.now())}
   get(id){const t=this.db.prepare('SELECT * FROM tasks WHERE id=?').get(id);return t?{...t,resources:JSON.parse(t.resources)}:null}
-  enqueue({id=randomUUID(),kind,resources}){
+  #prepareTask({id=randomUUID(),kind,resources}){
     if(!valid(id)||!valid(kind)||!Array.isArray(resources)||!resources.length||resources.length>16||resources.some(r=>!valid(r)))throw Error('invalid request');
-    const keys=[...new Set(resources.map(normalizeResource))].sort();
+    return {id,kind,keys:[...new Set(resources.map(normalizeResource))].sort()};
+  }
+  enqueue(item){
+    const {id,kind,keys}=this.#prepareTask(item);
     return this.tx(()=>{let old=this.get(id);if(old){
       if(old.kind!==kind||JSON.stringify(old.resources)!==JSON.stringify(keys))throw Error('id conflict');
       return old;
     }
     this.db.prepare("INSERT INTO tasks VALUES(?,?,?,'queued',NULL,NULL,?)").run(id,kind,JSON.stringify(keys),Date.now());
     this.event(id,'queued');return this.get(id)});
+  }
+  // Trusted owner plan registration and all task inserts share one transaction.
+  enqueueBatch(items,register){
+    if(!Array.isArray(items)||items.length<1||items.length>6||typeof register!=='function')throw Error('invalid batch');
+    const tasks=items.map(x=>this.#prepareTask(x));
+    if(new Set(tasks.map(x=>x.id)).size!==tasks.length)throw Error('duplicate task');
+    return this.tx(()=>{
+      for(const {id,kind,keys} of tasks){
+        if(this.get(id))throw Error('batch task exists');
+        this.db.prepare("INSERT INTO tasks VALUES(?,?,?,'queued',NULL,NULL,?)").run(id,kind,JSON.stringify(keys),Date.now());
+        this.event(id,'queued');
+      }
+      register();
+      return tasks.map(x=>this.get(x.id));
+    });
   }
   claim(admit=()=>true){return this.tx(()=>{
     const count=this.db.prepare(`SELECT count(*) n FROM tasks WHERE state IN (${ACTIVE})`).get().n;

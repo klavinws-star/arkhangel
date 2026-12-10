@@ -41,10 +41,33 @@ async function renderProfessional(readOnly=false){
   }root.append(item)
  }
 }
+let planStamp='';
+function hidePlans(){
+ $('plans').hidden=true;$('plan-submit').disabled=true;$('plan-json').disabled=true;$('plan-list').replaceChildren();planStamp='';
+}
+async function renderPlans(allowed){
+ if(!allowed){hidePlans();return}
+ const credential=token,data=await api('/api/plans');
+ if(credential!==token||!data.enabled){hidePlans();return}
+ $('plans').hidden=false;$('plan-submit').disabled=false;$('plan-json').disabled=false;
+ const stamp=JSON.stringify(data);if(stamp===planStamp)return;planStamp=stamp;
+ const root=$('plan-list');root.replaceChildren();
+ const states={...labels,requires_review:'Требуется проверка',budget_exhausted:'Лимит времени исчерпан',stopping:'Останавливается',incomplete:'Не завершён'};
+ for(const p of data.plans){
+  const item=node('article','');item.className='task';
+  item.append(node('strong',p.goal),node('p',states[p.state]||p.state),node('small','Лимит: '+Math.round((p.deadline-p.created)/1000)+' сек. · '+p.id));
+  for(const s of p.steps){
+   const line=node('p','');line.className='plan-step';line.append(node('span',s.step+' · '+(labels[s.state]||s.state)),node('small',(s.after.length?'После: '+s.after.join(', ')+' · ':'')+s.kind+(s.receipt?' · доказательство сохранено':'')));item.append(line);
+  }
+  if(!p.stopRequested&&p.steps.some(s=>['queued','running','cancel_requested'].includes(s.state))){const b=node('button','Остановить поручение');b.dataset.planStop=p.id;b.onclick=()=>act('/api/plans/stop',{id:p.id});item.append(b)}
+  root.append(item);
+ }
+}
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog,readOnly=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  await renderPlans(!readOnly&&workPlansEnabled);
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
   if(readOnly)$('health').textContent+=' | Read-only audit';
@@ -65,10 +88,11 @@ async function refresh(){
    if(!readOnly&&!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
- }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true)}finally{busy=false}
+ }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans()}finally{busy=false}
 }
 async function act(url,b){try{await api(url,b);msg('Запрос принят');await refresh()}catch(e){msg(e.message)}}
-$('connect').onclick=()=>{token=$('code').value;$('code').value='';msg('');refresh()};
+$('connect').onclick=()=>{hidePlans();$('plan-json').value='';token=$('code').value;$('code').value='';msg('');refresh()};
+$('plan-submit').onclick=async()=>{try{const p=JSON.parse($('plan-json').value);await act('/api/plans',p)}catch(e){msg('Некорректный JSON-план')}};
 $('client-revoke').onclick=()=>act('/api/client/revoke',{});
 $('stop').onclick=()=>act('/api/stop',{});
 $('resume').onclick=()=>act('/api/resume',{});

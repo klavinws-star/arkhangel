@@ -39,11 +39,11 @@ async function runAppReview({coordinator:c,job,signal,origin,reviewCode,spec}){
   if(!response?.ok())throw Error('actual application not reachable');
   const denied=await page.evaluate(async()=>{const r=await fetch('/api/tasks');return r.status});
   check(CHECKS[0],denied===401,'HTTP '+denied);
-  check(CHECKS[1],await page.locator('[data-kind]:enabled,#stop:enabled,#resume:enabled').count()===0,'Before owner connection');
+  check(CHECKS[1],await page.locator('[data-kind]:enabled,#stop:enabled,#resume:enabled,#plan-submit:enabled').count()===0&&await page.locator('#plans').isHidden(),'Before owner connection; owner plans hidden');
   const expected=(await (await fetch(origin+'/api/professional',{headers:{Authorization:'Bearer '+reviewCode},signal:AbortSignal.timeout(3000)})).json()).candidates;
   await page.locator('#code').fill(reviewCode);await page.locator('#connect').click();
   await page.waitForFunction(()=>document.querySelector('#health').textContent.includes('Lease: held'),{},{timeout:3000});
-  check(CHECKS[2],await page.locator('#code').inputValue()===''&&await page.locator('#health').textContent().then(s=>s.includes('Lease: held')&&s.includes('Read-only audit'))&&await page.locator('[data-kind]:enabled,#stop:enabled,#resume:enabled').count()===0,'Scoped code cleared; real read-only view and disabled actions');
+  check(CHECKS[2],await page.locator('#code').inputValue()===''&&await page.locator('#health').textContent().then(s=>s.includes('Lease: held')&&s.includes('Read-only audit'))&&await page.locator('[data-kind]:enabled,#stop:enabled,#resume:enabled,#plan-submit:enabled').count()===0&&await page.locator('#plans').isHidden(),'Scoped code cleared; read-only view, actions disabled and owner plans hidden');
   const display=await page.locator('#professional').textContent();
   check(CHECKS[3],expected.length>0&&expected.every(p=>display.includes(p.id+' '+p.version)&&display.includes(p.hash)),'Compared to authenticated catalog');
   const overflow=()=>page.evaluate(()=>({viewport:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));

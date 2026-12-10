@@ -14,12 +14,12 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,reviewExecutor}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,reviewExecutor}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
  if(typeof clientEnabled!=='boolean'||typeof clientProvisioning!=='boolean'||((clientEnabled||clientProvisioning)&&(!inventory?.rootPin||!inventory?.guard)))throw Error('explicit guarded client grant required');
- if(typeof allowAppReview!=='boolean')throw Error('explicit app review opt-in required');
+ if(typeof allowAppReview!=='boolean'||typeof allowWorkPlans!=='boolean')throw Error('explicit professional task opt-in required');
  let CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:inventory.rootPin?'Pinned file inventory':'File inventory (legacy QA)',workspace:inventory.rootPin?'pinned-read-only':'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
  const resourcesFor=kind=>Object.hasOwn(CATALOG,kind)?(CATALOG[kind].resources||[CATALOG[kind].resource]):null;
  const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
@@ -38,6 +38,10 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  const activeKinds=()=>[...active.keys()].map(id=>c.get(id).kind);
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
  let enabled=false,closing=false,stopping=false,pausedByOwner=c.db.prepare("SELECT count(*) n FROM tasks").get().n>0;
+ const needsReview=t=>faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id));
+ let plans;
+ try{plans=new (require('./work-plans.cjs').WorkPlans)(c,kind=>kind==='file-inventory'&&(!inventory?.rootPin||!inventory?.guard)?null:resourcesFor(kind),{enabled:allowWorkPlans,needsReview})}
+ catch(e){learning.close();c.close();release();throw e}
  const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(!matches(t)?"configuration-unavailable-or-changed":pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id),timing:taskTiming(c.history(t.id))}));
  async function runReview(job,signal){
   if(signal.aborted)throw Error('review cancelled before launch');
@@ -48,7 +52,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  function pump(){
   if(!enabled||closing||stopping)return;
   for(;;){
-   const job=c.claim(t=>matches(t)&&!admission.reason(t.kind,activeKinds()));if(!job)return;
+   const job=c.claim(t=>matches(t)&&plans.eligible(t)&&!admission.reason(t.kind,activeKinds()));if(!job)return;
    const descriptor=Object.hasOwn(CATALOG,job.kind)?CATALOG[job.kind]:null;
    if(!descriptor||!matches(job)){faults.add(job.id);continue}
    const abort=new AbortController();active.set(job.id,abort);
@@ -99,7 +103,8 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
     const r=client.call(b);return reply(res,r.code,r.data);
    }
    if(!auth(req))return reply(res,401,{error:'owner session required'});
-   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/plans')return reply(res,200,{enabled:allowWorkPlans,plans:plans.list()});
    if(req.method==='GET'&&req.url==='/api/professional')return reply(res,200,{candidates:professional.view()});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
@@ -115,6 +120,16 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
     return reply(res,202,{ok:true,activeOwned:active.size});
    }
    if(req.url==='/api/resume'&&Object.keys(b).length===0){if(stopping)return reply(res,409,{error:'stop pending'});pausedByOwner=false;enabled=true;pump();return reply(res,200,{ok:true})}
+   if(req.url==='/api/plans'){
+    if(!allowWorkPlans||stopping)return reply(res,409,{error:'plans unavailable'});
+    const result=plans.create(b);
+    if(!pausedByOwner)enabled=true;pump();
+    return reply(res,200,result);
+   }
+   if(req.url==='/api/plans/stop'&&Object.keys(b).length===1){
+    plans.stop(b.id);plans.sweep(cancelOwned);
+    return reply(res,200,plans.view(b.id));
+   }
    if(req.url==='/api/tasks'&&Object.keys(b).length===1&&Object.hasOwn(CATALOG,b.kind)){
     const r=enqueue(b.kind);return reply(res,r.code,r.data);
    }
@@ -130,7 +145,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  });
  server.requestTimeout=5000;server.headersTimeout=5000;
  try{await new Promise((ok,fail)=>{server.once('error',fail);server.listen(port,'127.0.0.1',ok)})}catch(e){learning.close();c.close();release();throw e}
- const scheduler=setInterval(()=>{try{admission.refresh();pump()}catch{enabled=false;pausedByOwner=true}},500);
+ const scheduler=setInterval(()=>{try{admission.refresh();plans.sweep(cancelOwned);pump()}catch{enabled=false;pausedByOwner=true}},500);
  return {url:'http://127.0.0.1:'+server.address().port,session,clientSession:client.token,async close(){
   closing=true;enabled=false;client.revoke();clearInterval(scheduler);for(const [id,a] of active){c.cancel(id);a.abort()}
   const until=Date.now()+15000;while(active.size&&Date.now()<until)await new Promise(r=>setTimeout(r,25));

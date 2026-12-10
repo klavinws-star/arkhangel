@@ -53,3 +53,6 @@ See READ_RECOVERY_QA.md, PLUGIN_SCOPE_QA.md and NEXT_STAGE_016.md. Actual scoped
 
 ## Checkpoint 017
 See CANCEL_LIFECYCLE_QA.md, PROFESSIONAL_BROWSER_017.md and NEXT_STAGE_018.md. Cancellation v2 qualified on real disposable product chains, professional Chromium review and adaptive parallel inventory tested. Existing published connection preserved; coordinated v2 deployment pending.
+
+## Checkpoint 018
+Owner-authenticated work plans in the existing task database and UI, verified receipt dependencies and bounded budget; real ordered inventory/app-review qualified. See WORK_PLANS_018.md, ROLLOUT_PRESERVATION_018.md, PROFILE_IMPORT_018.md and NEXT_STAGE_019.md. Current cloud connection unchanged pending authorized coordinated release.
