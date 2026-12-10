@@ -1,0 +1,25 @@
+{
+  "exit": 1,
+  "states": [
+    {
+      "name": "TestArkIssue69419Immediate",
+      "status": "fail"
+    },
+    {
+      "name": "TestArkPreserveFutureReservation",
+      "status": "pass"
+    },
+    {
+      "name": "TestArkPreserveLateCancellation",
+      "status": "pass"
+    },
+    {
+      "name": "TestArkPreserveInvalidCancellation",
+      "status": "pass"
+    }
+  ],
+  "rawSha256": "b6c29ae1783832d4cb233e211ebcd4cad56f4c94cf2493177312864c64a627cf",
+  "oracleSha256": "62d656851a66c84fc8154ffc25940386fa18a435d84bdbafb39f6c227f1e5a78",
+  "planSha256": "cc5396df2793be25aadac30121dbc619cb50146ffa093ae3ed2464e2855d18b0",
+  "note": "Reporter requested behavior, not confirmed upstream acceptance."
+}

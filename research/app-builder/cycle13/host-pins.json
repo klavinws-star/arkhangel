@@ -1,0 +1,50 @@
+[
+  {
+    "path": "research/task-coordinator/app-review-runner.cjs",
+    "blob": "dabed6cddeebee9a7ab9563713cac6e852fe3178",
+    "size": 5975,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  },
+  {
+    "path": "research/task-coordinator/dispatch-contract.cjs",
+    "blob": "c7380cfedaa91db2d4fda3e5f38d30dfc43789a4",
+    "size": 6542,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  },
+  {
+    "path": "research/task-coordinator/learning-registry.cjs",
+    "blob": "a7ea777daad073fee80638f8d5872bbb97a42587",
+    "size": 3932,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  },
+  {
+    "path": "research/task-coordinator/owner-lease.cjs",
+    "blob": "3972adafeff8c0965e9a44a4c7e1ae2a07f6b1af",
+    "size": 1459,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  },
+  {
+    "path": "research/task-coordinator/resource-keys.cjs",
+    "blob": "0d9b3824fcf081390ed27bea5c4c12da7d32c70c",
+    "size": 816,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  },
+  {
+    "path": "research/task-coordinator/review-access.cjs",
+    "blob": "dc41ec0d1095a239094f0f019f157273c98990fb",
+    "size": 1933,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  },
+  {
+    "path": "research/task-coordinator/skill-bundle.cjs",
+    "blob": "e8e4ee8c7a39913bdc3ab74bfff99d9d02bc521c",
+    "size": 3438,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  },
+  {
+    "path": "research/task-coordinator/skill-review.cjs",
+    "blob": "af1686d8518976d6f7422e6acff2627448f403da",
+    "size": 1614,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e"
+  }
+]

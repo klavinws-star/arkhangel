@@ -1,0 +1,23 @@
+{
+  "passed": [
+    "actual standard context and testing types resolve",
+    "resolved receiver through standard typed signature",
+    "native OS suffix selects Windows",
+    "native release and cgo constraints are explicit",
+    "target selection requires explicit diagnostics callback",
+    "build exclusions reported to index consumer",
+    "unapproved standard import stays unresolved",
+    "toolchain/target mismatch rejected",
+    "bad export digest rejected",
+    "actual byte tampering is rejected",
+    "native Go statement boundaries used and complete",
+    "Python and TypeScript actual AST boundaries produced",
+    "AST modes preserve mandatory ranges and exact token cap",
+    "oversized statement fallback is bounded and complete"
+  ],
+  "adapterSha256": "936969a71b8ff6a11f362230660424f8f74a9b8b9c45d882695e683d3cce26c0",
+  "exeSha256": "8fdda5b7d824ef43929c43dd2c0549f78a58c1bce295fc91672ae70ada1d0bd2",
+  "indexSha256": "530b2705ab4e48bf1858bb84e1c1eed5bdabf4d0b64b0fd20aa0150052166c17",
+  "pythonSha256": "bfb08702099f909ba6ea4c737feb3f9c10bc40ba16f9c62803079c78b4321182",
+  "standardManifestSha256": "28750ddf3a138ca5d39c2e2654ad19aa7c0524a9269391ec2715559a3b9405d4"
+}

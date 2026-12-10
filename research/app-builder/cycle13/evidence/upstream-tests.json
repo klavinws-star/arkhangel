@@ -1,0 +1,49 @@
+{
+  "runs": [
+    {
+      "repo": "golang/time",
+      "ref": "384619452bf36722f210e36ad5dc26d510f54351",
+      "exit": 0,
+      "signal": null,
+      "error": null,
+      "elapsedMs": 5589,
+      "passed": 36,
+      "failed": 0,
+      "skipped": 0,
+      "skippedNames": [],
+      "packages": [
+        {
+          "name": "golang.org/x/time/rate",
+          "status": "pass"
+        }
+      ],
+      "identitySha256": "b45c6520571725636d4c3b74139bc1f890f9469ac92aad97fe176e84b292d1a2",
+      "rawSha256": "d8067e5cfee683055ae7125f5e4b5e293c1686f427a7c7dc7905b1569fc407ec",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceDrift": []
+    },
+    {
+      "repo": "google/btree",
+      "ref": "aeba20f7a1e1315badec4eca4fdc9f754f5f880a",
+      "exit": 0,
+      "signal": null,
+      "error": null,
+      "elapsedMs": 3709,
+      "passed": 22,
+      "failed": 0,
+      "skipped": 0,
+      "skippedNames": [],
+      "packages": [
+        {
+          "name": "github.com/google/btree",
+          "status": "pass"
+        }
+      ],
+      "identitySha256": "5f39ea92d6c76552da6061b30aadcf6feb22d6b066be48cb8ddd1acf7da246fd",
+      "rawSha256": "d81d9b0143232307cbd175d9bcd4af669301a16e207b1330a7a623c55de3d1da",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceDrift": []
+    }
+  ],
+  "scope": "Original pinned Go sources in disposable owned copies; no network module resolution, cgo disabled. Counts include subtests; not a new patch or model benchmark."
+}

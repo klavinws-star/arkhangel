@@ -1,0 +1,2147 @@
+{
+  "inputSha256": "c9cfff1752361792c1657fe70ccfa82671947f17d2e465f0f4c9ca2b95adf64a",
+  "inferenceSha256": "e7dab4837d34cbc5b3c1d95d37835580b7dc6e994b08b07fbc474111bb76c73b",
+  "indexSha256": "21c2d5dca57a53be216a0ee5298b1084c36e5df97224cdd789318783921f3108",
+  "passed": [
+    "stale chunk digest rejected",
+    "duplicate indices rejected",
+    "required SHA range preserved with semantic ranking"
+  ],
+  "budget": 3500,
+  "totals": {
+    "semantic": {
+      "start": 11,
+      "full": 11,
+      "tokens": 20753,
+      "total": 18,
+      "coveredLines": 286,
+      "totalLines": 378
+    },
+    "semantic-graph": {
+      "start": 11,
+      "full": 11,
+      "tokens": 20769,
+      "total": 18,
+      "coveredLines": 281,
+      "totalLines": 378
+    }
+  },
+  "results": [
+    {
+      "id": "wait-cancel",
+      "repo": "time",
+      "variants": {
+        "semantic": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 80,
+          "totalLines": 90,
+          "tokens": 3474,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.WaitN",
+              "first": 241,
+              "last": 250,
+              "key": "rate/rate.go::Limiter.WaitN@241",
+              "coverage": 0,
+              "lines": 10,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.wait",
+              "first": 253,
+              "last": 296,
+              "key": "rate/rate.go::Limiter.wait@253",
+              "coverage": 44,
+              "lines": 44,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Reservation.CancelAt",
+              "first": 169,
+              "last": 204,
+              "key": "rate/rate.go::Reservation.CancelAt@169",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "rate/rate.go",
+              "first": 169,
+              "last": 204,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Reservation.CancelAt",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 293,
+              "last": 296,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 337,
+              "last": 376,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 377,
+              "last": 381,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 389,
+              "last": 397,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestCancel0Tokens",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 414,
+              "last": 419,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limit.tokensFromDuration",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 253,
+              "last": 292,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 435,
+              "last": 443,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestReserveJumpBackCancel",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 86,
+              "last": 91,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.TokensAt",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 553,
+              "last": 569,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestWaitCancel",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 421,
+              "last": 433,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestReserveJumpBack",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 233,
+              "last": 235,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.Wait",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 399,
+              "last": 407,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestCancel1Token",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 404,
+              "last": 410,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limit.durationFromTokens",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 94,
+              "last": 96,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.Tokens",
+              "reason": "semantic"
+            }
+          ]
+        },
+        "semantic-graph": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 80,
+          "totalLines": 90,
+          "tokens": 3454,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.WaitN",
+              "first": 241,
+              "last": 250,
+              "key": "rate/rate.go::Limiter.WaitN@241",
+              "coverage": 0,
+              "lines": 10,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.wait",
+              "first": 253,
+              "last": 296,
+              "key": "rate/rate.go::Limiter.wait@253",
+              "coverage": 44,
+              "lines": 44,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Reservation.CancelAt",
+              "first": 169,
+              "last": 204,
+              "key": "rate/rate.go::Reservation.CancelAt@169",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "rate/rate.go",
+              "first": 169,
+              "last": 204,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Reservation.CancelAt",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 293,
+              "last": 296,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 337,
+              "last": 376,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 377,
+              "last": 381,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 389,
+              "last": 397,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestCancel0Tokens",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 253,
+              "last": 292,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 414,
+              "last": 419,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limit.tokensFromDuration",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 386,
+              "last": 400,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.advance",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 57,
+              "last": 66,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 435,
+              "last": 443,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestReserveJumpBackCancel",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 404,
+              "last": 410,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limit.durationFromTokens",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 86,
+              "last": 91,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.TokensAt",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 333,
+              "last": 341,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "runReserveMax",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 553,
+              "last": 569,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestWaitCancel",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 233,
+              "last": 235,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.Wait",
+              "reason": "semantic-graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "limit-change",
+      "repo": "time",
+      "variants": {
+        "semantic": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 10,
+          "totalLines": 35,
+          "tokens": 3477,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetBurstAt",
+              "first": 323,
+              "last": 332,
+              "key": "rate/rate.go::Limiter.SetBurstAt@323",
+              "coverage": 0,
+              "lines": 10,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetLimitAt",
+              "first": 306,
+              "last": 315,
+              "key": "rate/rate.go::Limiter.SetLimitAt@306",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.advance",
+              "first": 386,
+              "last": 400,
+              "key": "rate/rate.go::Limiter.advance@386",
+              "coverage": 0,
+              "lines": 15,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "rate/rate.go",
+              "first": 299,
+              "last": 301,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetLimit",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 377,
+              "last": 381,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 154,
+              "last": 157,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTimer",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 293,
+              "last": 296,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 337,
+              "last": 376,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 189,
+              "last": 193,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.advance",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 318,
+              "last": 320,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetBurst",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 182,
+              "last": 186,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.since",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 421,
+              "last": 433,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestReserveJumpBack",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 306,
+              "last": 315,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetLimitAt",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 414,
+              "last": 419,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limit.tokensFromDuration",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 266,
+              "last": 302,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestLongRunningQPS",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 139,
+              "last": 141,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Reservation.Delay",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 227,
+              "last": 230,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.ReserveN",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 160,
+              "last": 164,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.now",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 67,
+              "last": 72,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "allow",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 227,
+              "last": 231,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "makeTestTime",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 253,
+              "last": 292,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 147,
+              "last": 151,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 54,
+              "last": 54,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "d",
+              "reason": "semantic"
+            }
+          ]
+        },
+        "semantic-graph": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 25,
+          "totalLines": 35,
+          "tokens": 3470,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetBurstAt",
+              "first": 323,
+              "last": 332,
+              "key": "rate/rate.go::Limiter.SetBurstAt@323",
+              "coverage": 0,
+              "lines": 10,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetLimitAt",
+              "first": 306,
+              "last": 315,
+              "key": "rate/rate.go::Limiter.SetLimitAt@306",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.advance",
+              "first": 386,
+              "last": 400,
+              "key": "rate/rate.go::Limiter.advance@386",
+              "coverage": 15,
+              "lines": 15,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "rate/rate.go",
+              "first": 299,
+              "last": 301,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetLimit",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 377,
+              "last": 381,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 293,
+              "last": 296,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 154,
+              "last": 157,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTimer",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 337,
+              "last": 376,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 189,
+              "last": 193,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.advance",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 57,
+              "last": 66,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 147,
+              "last": 151,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 266,
+              "last": 302,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestLongRunningQPS",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 306,
+              "last": 315,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetLimitAt",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 182,
+              "last": 186,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.since",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 318,
+              "last": 320,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetBurst",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 227,
+              "last": 230,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.ReserveN",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 421,
+              "last": 433,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestReserveJumpBack",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 386,
+              "last": 400,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.advance",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 333,
+              "last": 341,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "runReserveMax",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 414,
+              "last": 419,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limit.tokensFromDuration",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 116,
+              "last": 118,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.AllowN",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 160,
+              "last": 164,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.now",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 19,
+              "last": 19,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limit",
+              "reason": "semantic-graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sometimes",
+      "repo": "time",
+      "variants": {
+        "semantic": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 37,
+          "totalLines": 37,
+          "tokens": 3430,
+          "hits": [
+            {
+              "path": "rate/sometimes.go",
+              "qualified": "Sometimes.Do",
+              "first": 56,
+              "last": 67,
+              "key": "rate/sometimes.go::Sometimes.Do@56",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "ExampleSometimes_mix",
+              "first": 57,
+              "last": 76,
+              "key": "rate/sometimes_test.go::ExampleSometimes_mix@57",
+              "coverage": 20,
+              "lines": 20,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "TestSometimesZero",
+              "first": 78,
+              "last": 82,
+              "key": "rate/sometimes_test.go::TestSometimesZero@78",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "rate/rate.go",
+              "first": 377,
+              "last": 381,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes.go",
+              "first": 56,
+              "last": 67,
+              "sha256": "9a986c9fc76eff7214d2dae2612bd48f98298578e56cf1938f965a9125dfc37c",
+              "symbol": "Sometimes.Do",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 293,
+              "last": 296,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 46,
+              "last": 55,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_interval",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 78,
+              "last": 82,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "TestSometimesZero",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 25,
+              "last": 30,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Every",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 90,
+              "last": 94,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "TestSometimesNegative",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes.go",
+              "first": 22,
+              "last": 30,
+              "sha256": "9a986c9fc76eff7214d2dae2612bd48f98298578e56cf1938f965a9125dfc37c",
+              "symbol": "Sometimes",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 26,
+              "last": 34,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_first",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 57,
+              "last": 76,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_mix",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 182,
+              "last": 186,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.since",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 299,
+              "last": 301,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetLimit",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 16,
+              "last": 24,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_once",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 154,
+              "last": 157,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTimer",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 266,
+              "last": 302,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestLongRunningQPS",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 538,
+              "last": 551,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestWaitSimple",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 189,
+              "last": 193,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.advance",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 196,
+              "last": 208,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.advanceUnlocked",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 67,
+              "last": 72,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "allow",
+              "reason": "semantic"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 233,
+              "last": 235,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.Wait",
+              "reason": "semantic"
+            }
+          ]
+        },
+        "semantic-graph": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 37,
+          "totalLines": 37,
+          "tokens": 3453,
+          "hits": [
+            {
+              "path": "rate/sometimes.go",
+              "qualified": "Sometimes.Do",
+              "first": 56,
+              "last": 67,
+              "key": "rate/sometimes.go::Sometimes.Do@56",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "ExampleSometimes_mix",
+              "first": 57,
+              "last": 76,
+              "key": "rate/sometimes_test.go::ExampleSometimes_mix@57",
+              "coverage": 20,
+              "lines": 20,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "TestSometimesZero",
+              "first": 78,
+              "last": 82,
+              "key": "rate/sometimes_test.go::TestSometimesZero@78",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "rate/sometimes.go",
+              "first": 56,
+              "last": 67,
+              "sha256": "9a986c9fc76eff7214d2dae2612bd48f98298578e56cf1938f965a9125dfc37c",
+              "symbol": "Sometimes.Do",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes.go",
+              "first": 22,
+              "last": 30,
+              "sha256": "9a986c9fc76eff7214d2dae2612bd48f98298578e56cf1938f965a9125dfc37c",
+              "symbol": "Sometimes",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 377,
+              "last": 381,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.reserveN",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 293,
+              "last": 296,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.wait",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 46,
+              "last": 55,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_interval",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 78,
+              "last": 82,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "TestSometimesZero",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 90,
+              "last": 94,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "TestSometimesNegative",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 26,
+              "last": 34,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_first",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 25,
+              "last": 30,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Every",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 57,
+              "last": 76,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_mix",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 16,
+              "last": 24,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_once",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 182,
+              "last": 186,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.since",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 266,
+              "last": 302,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "TestLongRunningQPS",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate.go",
+              "first": 299,
+              "last": 301,
+              "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+              "symbol": "Limiter.SetLimit",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 490,
+              "last": 504,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "runWait",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 154,
+              "last": 157,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTimer",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "first": 36,
+              "last": 44,
+              "sha256": "fddf474fc4ad704eafe491c821fd6f8fd14d6dbdf12e4197e2237f98e039f075",
+              "symbol": "ExampleSometimes_every",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 147,
+              "last": 151,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 189,
+              "last": 193,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "testTime.advance",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "rate/rate_test.go",
+              "first": 67,
+              "last": 72,
+              "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+              "symbol": "allow",
+              "reason": "semantic-graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "copy-on-write",
+      "repo": "btree",
+      "variants": {
+        "semantic": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 32,
+          "totalLines": 37,
+          "tokens": 3474,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.Clone",
+              "first": 624,
+              "last": 635,
+              "key": "btree_generic.go::BTreeG.Clone@624",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableFor",
+              "first": 235,
+              "last": 254,
+              "key": "btree_generic.go::node.mutableFor@235",
+              "coverage": 20,
+              "lines": 20,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableChild",
+              "first": 256,
+              "last": 260,
+              "key": "btree_generic.go::node.mutableChild@256",
+              "coverage": 0,
+              "lines": 5,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "btree_generic.go",
+              "first": 624,
+              "last": 635,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTreeG.Clone",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 462,
+              "last": 484,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "BenchmarkGetCloneEachTimeG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 477,
+              "last": 499,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkGetCloneEachTime",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 656,
+              "last": 669,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "cloneTest",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 398,
+              "last": 411,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "BenchmarkDeleteInsertCloneEachTimeG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 540,
+              "last": 566,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.iterate",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 383,
+              "last": 396,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "BenchmarkDeleteInsertCloneOnceG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 626,
+              "last": 652,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDescendLessOrEqual",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 398,
+              "last": 411,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDeleteInsertCloneOnce",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 628,
+              "last": 641,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "cloneTestG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 683,
+              "last": 683,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestCloneConcurrentOperationsG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 235,
+              "last": 254,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.mutableFor",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 413,
+              "last": 426,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDeleteInsertCloneEachTime",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 648,
+              "last": 652,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "copyOnWriteContext.newNode",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 608,
+              "last": 611,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "copyOnWriteContext",
+              "reason": "semantic"
+            }
+          ]
+        },
+        "semantic-graph": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 12,
+          "totalLines": 37,
+          "tokens": 3470,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.Clone",
+              "first": 624,
+              "last": 635,
+              "key": "btree_generic.go::BTreeG.Clone@624",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableFor",
+              "first": 235,
+              "last": 254,
+              "key": "btree_generic.go::node.mutableFor@235",
+              "coverage": 0,
+              "lines": 20,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableChild",
+              "first": 256,
+              "last": 260,
+              "key": "btree_generic.go::node.mutableChild@256",
+              "coverage": 0,
+              "lines": 5,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "btree_generic.go",
+              "first": 624,
+              "last": 635,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTreeG.Clone",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 462,
+              "last": 484,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "BenchmarkGetCloneEachTimeG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 477,
+              "last": 499,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkGetCloneEachTime",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 656,
+              "last": 669,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "cloneTest",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 398,
+              "last": 411,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "BenchmarkDeleteInsertCloneEachTimeG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 350,
+              "last": 350,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "benchmarkTreeSize",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 540,
+              "last": 566,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.iterate",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 383,
+              "last": 396,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "BenchmarkDeleteInsertCloneOnceG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 76,
+              "last": 76,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "btreeDegree",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 626,
+              "last": 652,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDescendLessOrEqual",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 628,
+              "last": 641,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "cloneTestG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 683,
+              "last": 683,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestCloneConcurrentOperationsG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 398,
+              "last": 411,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDeleteInsertCloneOnce",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 583,
+              "last": 588,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTreeG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 654,
+              "last": 654,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "cloneTestSize",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 949,
+              "last": 951,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTree.Clone",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 608,
+              "last": 611,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "copyOnWriteContext",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 711,
+              "last": 711,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "TestCloneConcurrentOperations",
+              "reason": "semantic-graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "remove",
+      "repo": "btree",
+      "variants": {
+        "semantic": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 100,
+          "totalLines": 100,
+          "tokens": 3470,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.remove",
+              "first": 369,
+              "last": 416,
+              "key": "btree_generic.go::node.remove@369",
+              "coverage": 48,
+              "lines": 48,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.growChildAndRemove",
+              "first": 437,
+              "last": 472,
+              "key": "btree_generic.go::node.growChildAndRemove@437",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.deleteItem",
+              "first": 729,
+              "last": 744,
+              "key": "btree_generic.go::BTreeG.deleteItem@729",
+              "coverage": 16,
+              "lines": 16,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "btree_generic.go",
+              "first": 729,
+              "last": 744,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTreeG.deleteItem",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 437,
+              "last": 472,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.growChildAndRemove",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 151,
+              "last": 151,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "ExampleBTreeG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 369,
+              "last": 408,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.remove",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 540,
+              "last": 566,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.iterate",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 409,
+              "last": 416,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.remove",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 683,
+              "last": 683,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestCloneConcurrentOperationsG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 481,
+              "last": 484,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "optionalItem",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 626,
+              "last": 652,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDescendLessOrEqual",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 273,
+              "last": 297,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "TestDescendLessOrEqual",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 753,
+              "last": 792,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDeleteAndRestore",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 868,
+              "last": 873,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTreeG.Clear",
+              "reason": "semantic"
+            }
+          ]
+        },
+        "semantic-graph": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 100,
+          "totalLines": 100,
+          "tokens": 3476,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.remove",
+              "first": 369,
+              "last": 416,
+              "key": "btree_generic.go::node.remove@369",
+              "coverage": 48,
+              "lines": 48,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.growChildAndRemove",
+              "first": 437,
+              "last": 472,
+              "key": "btree_generic.go::node.growChildAndRemove@437",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.deleteItem",
+              "first": 729,
+              "last": 744,
+              "key": "btree_generic.go::BTreeG.deleteItem@729",
+              "coverage": 16,
+              "lines": 16,
+              "start": true,
+              "full": true
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "btree_generic.go",
+              "first": 729,
+              "last": 744,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTreeG.deleteItem",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 437,
+              "last": 472,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.growChildAndRemove",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 151,
+              "last": 151,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "ExampleBTreeG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 360,
+              "last": 360,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "toRemove",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 540,
+              "last": 566,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.iterate",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 369,
+              "last": 408,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.remove",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 481,
+              "last": 484,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "optionalItem",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 409,
+              "last": 416,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.remove",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 683,
+              "last": 683,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestCloneConcurrentOperationsG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 626,
+              "last": 652,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDescendLessOrEqual",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 273,
+              "last": 297,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "TestDescendLessOrEqual",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 364,
+              "last": 364,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "removeMin",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 229,
+              "last": 233,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 686,
+              "last": 707,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "BTreeG.ReplaceOrInsert",
+              "reason": "semantic-graph"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "range",
+      "repo": "btree",
+      "variants": {
+        "semantic": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 27,
+          "totalLines": 79,
+          "tokens": 3428,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.iterate",
+              "first": 500,
+              "last": 566,
+              "key": "btree_generic.go::node.iterate@500",
+              "coverage": 27,
+              "lines": 67,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.AscendRange",
+              "first": 748,
+              "last": 753,
+              "key": "btree_generic.go::BTreeG.AscendRange@748",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.DescendRange",
+              "first": 784,
+              "last": 789,
+              "key": "btree_generic.go::BTreeG.DescendRange@784",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "btree_generic_test.go",
+              "first": 57,
+              "last": 96,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestBTreeG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 285,
+              "last": 309,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestAscendGreaterOrEqualG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 259,
+              "last": 283,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestDescendLessOrEqualG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 97,
+              "last": 109,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestBTreeG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 233,
+              "last": 257,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestAscendLessThanG",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 273,
+              "last": 297,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "TestDescendLessOrEqual",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 540,
+              "last": 566,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.iterate",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 626,
+              "last": 652,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "BenchmarkDescendLessOrEqual",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 29,
+              "last": 39,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "intRange",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 477,
+              "last": 477,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "descend",
+              "reason": "semantic"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 151,
+              "last": 151,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "ExampleBTreeG",
+              "reason": "semantic"
+            }
+          ]
+        },
+        "semantic-graph": {
+          "start": 0,
+          "full": 0,
+          "coveredLines": 27,
+          "totalLines": 79,
+          "tokens": 3446,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.iterate",
+              "first": 500,
+              "last": 566,
+              "key": "btree_generic.go::node.iterate@500",
+              "coverage": 27,
+              "lines": 67,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.AscendRange",
+              "first": 748,
+              "last": 753,
+              "key": "btree_generic.go::BTreeG.AscendRange@748",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.DescendRange",
+              "first": 784,
+              "last": 789,
+              "key": "btree_generic.go::BTreeG.DescendRange@784",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ],
+          "excerpts": [
+            {
+              "path": "btree_generic_test.go",
+              "first": 29,
+              "last": 39,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "intRange",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 57,
+              "last": 96,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestBTreeG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 76,
+              "last": 76,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "btreeDegree",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 285,
+              "last": 309,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestAscendGreaterOrEqualG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 259,
+              "last": 283,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestDescendLessOrEqualG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 140,
+              "last": 142,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "NewOrderedG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 97,
+              "last": 109,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestBTreeG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 233,
+              "last": 257,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "TestAscendLessThanG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 540,
+              "last": 566,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "node.iterate",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_test.go",
+              "first": 273,
+              "last": 297,
+              "sha256": "5e8105f3254c19c7c7160405d330e2f977ddd2fb9b1264a893bab59e66fbc804",
+              "symbol": "TestDescendLessOrEqual",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 477,
+              "last": 477,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "descend",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic_test.go",
+              "first": 151,
+              "last": 151,
+              "sha256": "013f82e59337ff46204b721d47114ca5cf506b0d34141e4797401b4766d3009d",
+              "symbol": "ExampleBTreeG",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 481,
+              "last": 484,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "optionalItem",
+              "reason": "semantic-graph"
+            },
+            {
+              "path": "btree_generic.go",
+              "first": 478,
+              "last": 478,
+              "sha256": "b142f61abc330e951155eb476dbda696849808b26fa97005c1609daedcc1e48f",
+              "symbol": "ascend",
+              "reason": "semantic-graph"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

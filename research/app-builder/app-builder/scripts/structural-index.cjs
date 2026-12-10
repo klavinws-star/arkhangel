@@ -27,7 +27,7 @@ function typescript(files,ts){
   let end=n.getEnd();if(header&&n.members?.length)end=n.members[0].getStart(sf)-1;
   const last=Math.max(first,sf.getLineAndCharacterOfPosition(Math.max(n.getStart(sf),end-1)).line+1);
   const k=sf.fileName.slice(1)+'::'+qualified+'@'+first;
-  const e={path:sf.fileName.slice(1),key:k,name,qualified,first,last,kind,node:n,links:[]};entries.push(e);byNode.set(n,e);return e;
+  const cuts=new Set();function visitCuts(x){if(ts.isStatement(x)&&x!==n){const p=sf.getLineAndCharacterOfPosition(x.getEnd()-1).line+1;if(p>=first&&p<last)cuts.add(p)}ts.forEachChild(x,visitCuts)}visitCuts(n);const e={path:sf.fileName.slice(1),key:k,name,qualified,first,last,kind,node:n,links:[],cuts:[...cuts].sort((a,b)=>a-b)};entries.push(e);byNode.set(n,e);return e;
  }
  for(const sf of program.getSourceFiles()){
   function visit(n,scope=''){
@@ -55,17 +55,17 @@ function typescript(files,ts){
  }
  return entries;
 }
-function goIndex(files,{goExecutable,goModule}){
+function goIndex(files,{goExecutable,goModule,goStandard,goTarget}){
  assert.ok(path.isAbsolute(goExecutable)&&typeof goModule==='string'&&goModule.length<=200,'approved Go adapter/module required');
- const r=spawnSync(goExecutable,[],{input:JSON.stringify({module:goModule,files:files.map(({path,text})=>({path,text}))}),encoding:'utf8',timeout:20000,maxBuffer:8*1024*1024,windowsHide:true});
+ const r=spawnSync(goExecutable,[],{input:JSON.stringify({module:goModule,standard:goStandard,target:goTarget,files:files.map(({path,text})=>({path,text}))}),encoding:'utf8',timeout:20000,maxBuffer:8*1024*1024,windowsHide:true});
  assert.equal(r.status,0,r.stderr);const out=JSON.parse(r.stdout);
  assert.ok(Array.isArray(out.entries)&&out.entries.length<=10000&&Number.isSafeInteger(out.typeErrors)&&Array.isArray(out.unresolvedImports));
  const fm=new Map(files.map(f=>[f.path,f]));
  for(const e of out.entries)assert.ok(fm.has(e.path)&&Number.isSafeInteger(e.first)&&Number.isSafeInteger(e.last)&&e.first>=1&&e.last>=e.first&&e.last<=fm.get(e.path).lines.length&&Array.isArray(e.links));
  return out;
 }
-function index(files,{ts,python,pythonScript,goExecutable,goModule,onGoDiagnostics}){
- let entries=[];const tf=files.filter(f=>!f.path.endsWith('.py')&&!f.path.endsWith('.go')),pf=files.filter(f=>f.path.endsWith('.py')),gf=files.filter(f=>f.path.endsWith('.go'));if(gf.length){const g=goIndex(gf,{goExecutable,goModule});if(g.typeErrors||g.unresolvedImports.length)assert.equal(typeof onGoDiagnostics,'function','Go partial type resolution; use goIndex or explicit diagnostics callback');if(typeof onGoDiagnostics==='function')onGoDiagnostics({typeErrors:g.typeErrors,unresolvedImports:g.unresolvedImports});entries.push(...g.entries)}
+function index(files,{ts,python,pythonScript,goExecutable,goModule,onGoDiagnostics,goStandard,goTarget}){
+ let entries=[];const tf=files.filter(f=>!f.path.endsWith('.py')&&!f.path.endsWith('.go')),pf=files.filter(f=>f.path.endsWith('.py')),gf=files.filter(f=>f.path.endsWith('.go'));if(gf.length){const g=goIndex(gf,{goExecutable,goModule,goStandard,goTarget});if(g.typeErrors||g.unresolvedImports.length||g.excluded?.length)assert.equal(typeof onGoDiagnostics,'function','Go partial type resolution; use goIndex or explicit diagnostics callback');if(typeof onGoDiagnostics==='function')onGoDiagnostics({typeErrors:g.typeErrors,unresolvedImports:g.unresolvedImports,...(goTarget?{excluded:g.excluded,standardImports:g.standardImports}: {})});entries.push(...g.entries)}
  if(tf.length){assert.ok(ts&&ts.version==='5.9.3','pinned TypeScript required');entries.push(...typescript(tf,ts))}
  if(pf.length){assert.ok(path.isAbsolute(python)&&path.isAbsolute(pythonScript));const r=spawnSync(python,['-I','-B',pythonScript],{input:JSON.stringify(pf.map(({path,text})=>({path,text}))),encoding:'utf8',timeout:20000,maxBuffer:8*1024*1024,windowsHide:true});assert.equal(r.status,0,r.stderr);entries.push(...JSON.parse(r.stdout))}
  assert.ok(entries.length<=10000,'symbol limit');const keys=new Set(entries.map(e=>e.key)),unique=keys.size===entries.length;
@@ -79,16 +79,17 @@ function chunks(files,entries,mode){
  const map=new Map(files.map(f=>[f.path,f])),out=[];
  const push=(p,first,last,e)=>{const f=map.get(p);assert.ok(f&&first>=1&&last>=first&&last<=f.lines.length);out.push({path:p,first,last,key:e?.key||p+'@'+first,name:e?.name||p,qualified:e?.qualified||p,kind:e?.kind||'lexical',links:e?.links||[],sha256:f.sha256,text:f.lines.slice(first-1,last).join('\n')})};
  if(mode==='lexical'||mode==='lexical40'){const step=mode==='lexical40'?40:28,span=mode==='lexical40'?40:36;for(const f of files){for(let first=1;first<=f.lines.length;first+=step){const last=Math.min(first+span-1,f.lines.length);push(f.path,first,last);if(last===f.lines.length)break}}}
- else{for(const e of entries){for(let first=e.first;first<=e.last;first+=40)push(e.path,first,Math.min(first+39,e.last),e)}}
+ else{for(const e of entries){let first=e.first;while(first<=e.last){const limit=Math.min(first+39,e.last);let last=limit;if((mode==='ast-chunks'||mode==='ast-graph')&&limit<e.last){const boundaries=(e.cuts||[]).filter(n=>Number.isSafeInteger(n)&&n>=first+15&&n<=limit);if(boundaries.length)last=Math.max(...boundaries)}push(e.path,first,last,e);first=last+1}}}
  assert.ok(out.length<=20000,'chunk limit');return out;
 }
-function packet(files,entries,query,mode,budget,encoder,required=[]){
- assert.ok(['lexical','lexical40','structural','graph'].includes(mode)&&typeof query==='string'&&query.length<=512&&Number.isSafeInteger(budget)&&budget>=512&&budget<=12000&&Array.isArray(required)&&required.length<=12);
+function chunkDigest(cs){return sha(JSON.stringify(cs.map(({path,first,last,key,sha256,text})=>({path,first,last,key,sha256,text}))))}
+function packet(files,entries,query,mode,budget,encoder,required=[],externalRanks){
+ assert.ok(['lexical','lexical40','structural','graph','ast-chunks','ast-graph','semantic','semantic-graph'].includes(mode)&&typeof query==='string'&&query.length<=512&&Number.isSafeInteger(budget)&&budget>=512&&budget<=12000&&Array.isArray(required)&&required.length<=12);
  const q=[...new Set(terms(query))].slice(0,30);assert.ok(q.length);
  const cs=chunks(files,entries,mode),db=new DatabaseSync(':memory:');let ranks;
- try{db.exec("CREATE VIRTUAL TABLE idx USING fts5(name,body,tokenize='unicode61')");const ins=db.prepare('INSERT INTO idx(rowid,name,body) VALUES(?,?,?)');cs.forEach((c,i)=>ins.run(i+1,terms(c.qualified+' '+c.path).join(' '),terms(c.text).join(' ')));ranks=db.prepare('SELECT rowid FROM idx WHERE idx MATCH ? ORDER BY bm25(idx,5.0,1.0),rowid LIMIT 400').all(q.map(w=>'"'+w+'"').join(' OR ')).map(r=>r.rowid-1)}finally{db.close()}
+ try{if(mode==='semantic'||mode==='semantic-graph'){assert.ok(externalRanks&&externalRanks.chunkDigest===chunkDigest(cs)&&externalRanks.querySha256===sha(Buffer.from(query))&&Array.isArray(externalRanks.order)&&externalRanks.order.length===cs.length&&new Set(externalRanks.order).size===cs.length&&externalRanks.order.every(i=>Number.isSafeInteger(i)&&i>=0&&i<cs.length),'invalid semantic rank binding');ranks=externalRanks.order.slice(0,400)}else{db.exec("CREATE VIRTUAL TABLE idx USING fts5(name,body,tokenize='unicode61')");const ins=db.prepare('INSERT INTO idx(rowid,name,body) VALUES(?,?,?)');cs.forEach((c,i)=>ins.run(i+1,terms(c.qualified+' '+c.path).join(' '),terms(c.text).join(' ')));ranks=db.prepare('SELECT rowid FROM idx WHERE idx MATCH ? ORDER BY bm25(idx,5.0,1.0),rowid LIMIT 400').all(q.map(w=>'"'+w+'"').join(' OR ')).map(r=>r.rowid-1)}}finally{db.close()}
  const scores=new Map(ranks.map((i,k)=>[i,1/(12+k)])),keys=new Map(),incoming=new Map();cs.forEach((c,i)=>{if(!keys.has(c.key))keys.set(c.key,[]);keys.get(c.key).push(i);for(const l of c.links){if(!incoming.has(l.key))incoming.set(l.key,new Set());incoming.get(l.key).add(i)}});
- if(mode==='graph')for(const [k,i] of ranks.slice(0,12).entries()){
+ if(mode==='graph'||mode==='ast-graph'||mode==='semantic-graph')for(const [k,i] of ranks.slice(0,12).entries()){
   const c=cs[i],linked=new Set([...c.links.flatMap(l=>keys.get(l.key)||[]),...(incoming.get(c.key)||[])]);
   for(const j of linked)if(j!==i)scores.set(j,(scores.get(j)||0)+0.25/(12+k)/Math.max(1,Math.sqrt(linked.size)));
  }
@@ -103,4 +104,4 @@ function packet(files,entries,query,mode,budget,encoder,required=[]){
  for(const r of required){const f=files.find(f=>f.path===r.path);assert.ok(f&&f.sha256===r.sha256&&Number.isSafeInteger(r.first)&&Number.isSafeInteger(r.last)&&r.first>=1&&r.last>=r.first&&r.last<=f.lines.length&&r.last-r.first<80,'required hash/range');append({path:f.path,first:r.first,last:r.last,sha256:f.sha256,qualified:'required',text:f.lines.slice(r.first-1,r.last).join('\n')},'required',true)}
  for(const i of order)append(cs[i],mode,false);assert.ok(count()<=budget,'metadata exceeds token budget');return out;
 }
-module.exports={read,index,packet,typescript,terms,goIndex};
+module.exports={read,index,packet,typescript,terms,goIndex,chunks,chunkDigest};

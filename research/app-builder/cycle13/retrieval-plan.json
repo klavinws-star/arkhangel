@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "budget": 3500,
+  "note": "Six new author-selected cases on independently sourced repositories. Freeze before any retrieval/inference. Natural Russian queries without English hints; English queries separate controls. No solution patches. Not blind independent.",
+  "cases": [
+    {
+      "repo": "time",
+      "id": "wait-cancel",
+      "ru": "Ожидание разрешения на действие с ограничением частоты, отмена контекстом, возврат зарезервированных токенов",
+      "en": "rate limiter wait context cancellation reservation restore tokens",
+      "anchors": [
+        [
+          "rate/rate.go",
+          "Limiter.WaitN"
+        ],
+        [
+          "rate/rate.go",
+          "Limiter.wait"
+        ],
+        [
+          "rate/rate.go",
+          "Reservation.CancelAt"
+        ]
+      ]
+    },
+    {
+      "repo": "time",
+      "id": "limit-change",
+      "ru": "Изменение скорости и размера корзины с учётом накопленных разрешений и прошедшего времени",
+      "en": "change limiter burst rate advance accrued tokens time",
+      "anchors": [
+        [
+          "rate/rate.go",
+          "Limiter.SetBurstAt"
+        ],
+        [
+          "rate/rate.go",
+          "Limiter.SetLimitAt"
+        ],
+        [
+          "rate/rate.go",
+          "Limiter.advance"
+        ]
+      ]
+    },
+    {
+      "repo": "time",
+      "id": "sometimes",
+      "ru": "Выполнение действия только первые несколько раз, периодически или после заданного интервала",
+      "en": "sometimes execute callback first every interval",
+      "anchors": [
+        [
+          "rate/sometimes.go",
+          "Sometimes.Do"
+        ],
+        [
+          "rate/sometimes_test.go",
+          "ExampleSometimes_mix"
+        ],
+        [
+          "rate/sometimes_test.go",
+          "TestSometimesZero"
+        ]
+      ]
+    },
+    {
+      "repo": "btree",
+      "id": "copy-on-write",
+      "ru": "Клонирование дерева с разделением узлов и копированием при записи без изменения исходной версии",
+      "en": "clone tree copy on write mutable shared node",
+      "anchors": [
+        [
+          "btree_generic.go",
+          "BTreeG.Clone"
+        ],
+        [
+          "btree_generic.go",
+          "node.mutableFor"
+        ],
+        [
+          "btree_generic.go",
+          "node.mutableChild"
+        ]
+      ]
+    },
+    {
+      "repo": "btree",
+      "id": "remove",
+      "ru": "Удаление элемента из сбалансированного дерева, перераспределение узлов и слияние дочерних ветвей",
+      "en": "balanced tree remove delete item child grow merge",
+      "anchors": [
+        [
+          "btree_generic.go",
+          "node.remove"
+        ],
+        [
+          "btree_generic.go",
+          "node.growChildAndRemove"
+        ],
+        [
+          "btree_generic.go",
+          "BTreeG.deleteItem"
+        ]
+      ]
+    },
+    {
+      "repo": "btree",
+      "id": "range",
+      "ru": "Обход дерева по диапазону значений в прямом и обратном порядке с ограничением границ",
+      "en": "tree iterate ascending descending range bounds",
+      "anchors": [
+        [
+          "btree_generic.go",
+          "node.iterate"
+        ],
+        [
+          "btree_generic.go",
+          "BTreeG.AscendRange"
+        ],
+        [
+          "btree_generic.go",
+          "BTreeG.DescendRange"
+        ]
+      ]
+    }
+  ]
+}

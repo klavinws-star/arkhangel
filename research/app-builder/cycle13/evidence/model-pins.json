@@ -1,0 +1,63 @@
+{
+  "originalLicense": "MIT (upstream model card)",
+  "port": "Xenova ONNX conversion; upstream model card retained privately",
+  "files": [
+    {
+      "repo": "Xenova/multilingual-e5-small",
+      "ref": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+      "path": "onnx/model_quantized.onnx",
+      "local": "model.onnx",
+      "size": 118308185,
+      "pinType": "sha256",
+      "pin": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+      "sha256": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+      "url": "https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78/onnx/model_quantized.onnx"
+    },
+    {
+      "repo": "Xenova/multilingual-e5-small",
+      "ref": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+      "path": "tokenizer.json",
+      "local": "tokenizer.json",
+      "size": 17082730,
+      "pinType": "sha256",
+      "pin": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "url": "https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78/tokenizer.json"
+    },
+    {
+      "repo": "Xenova/multilingual-e5-small",
+      "ref": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+      "path": "config.json",
+      "local": "config.json",
+      "size": 658,
+      "pinType": "gitBlob",
+      "pin": "4104f38273cc595fd9500fd243124e9f6cf383dc",
+      "sha256": "cb99455288675345e1a4f411438d5d0adbba5fbd3a67ea4fb03c015433b996c1",
+      "url": "https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78/config.json"
+    },
+    {
+      "repo": "Xenova/multilingual-e5-small",
+      "ref": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+      "path": "README.md",
+      "local": "PORT_README.md",
+      "size": 1077,
+      "pinType": "gitBlob",
+      "pin": "53e76ac0e07cb45ebbf3870244998e0f08632d4f",
+      "sha256": "561a19594636657fe033f8b4427a7743b5f6f3a12f16cecc5f286feca0453245",
+      "url": "https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78/README.md"
+    },
+    {
+      "repo": "intfloat/multilingual-e5-small",
+      "ref": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "path": "README.md",
+      "local": "UPSTREAM_README.md",
+      "size": 497538,
+      "pinType": "gitBlob",
+      "pin": "e56327af55e9742caf76bff9ba83b6904cd2003d",
+      "sha256": "0038de97aee16258cecbad7ffda4b4febd6953e747a00e0ddbc8e6ed241e9c1c",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/README.md"
+    }
+  ],
+  "totalBytes": 135890188,
+  "wheelCount": 23
+}

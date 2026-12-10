@@ -1,0 +1,74 @@
+[
+  {
+    "path": "research/task-coordinator/app-review-runner.cjs",
+    "blob": "dabed6cddeebee9a7ab9563713cac6e852fe3178",
+    "size": 5975,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "app-review-runner.cjs",
+    "sha256": "dc736835833454303dcf9caf9df4b35c04627df2d7b0672d5c9817e5640ffbf4",
+    "source": "exact raw GitHub"
+  },
+  {
+    "path": "research/task-coordinator/dispatch-contract.cjs",
+    "blob": "c7380cfedaa91db2d4fda3e5f38d30dfc43789a4",
+    "size": 6542,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "dispatch-contract.cjs",
+    "sha256": "136e9c1d558ccae304c71e642f59040842b507b83644644e03ed91f15307ddbc",
+    "source": "prior exact staged bytes"
+  },
+  {
+    "path": "research/task-coordinator/learning-registry.cjs",
+    "blob": "a7ea777daad073fee80638f8d5872bbb97a42587",
+    "size": 3932,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "learning-registry.cjs",
+    "sha256": "af27028d685870e6c57e2cdf7d4c71efc05eb68c53690f704595272aa7acf464",
+    "source": "prior exact staged bytes"
+  },
+  {
+    "path": "research/task-coordinator/owner-lease.cjs",
+    "blob": "3972adafeff8c0965e9a44a4c7e1ae2a07f6b1af",
+    "size": 1459,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "owner-lease.cjs",
+    "sha256": "af1e65194966445a1f4b4b9f8cf3df72c30d9c7e6f0e7f28e8002e2aa9ac5ed0",
+    "source": "prior exact staged bytes"
+  },
+  {
+    "path": "research/task-coordinator/resource-keys.cjs",
+    "blob": "0d9b3824fcf081390ed27bea5c4c12da7d32c70c",
+    "size": 816,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "resource-keys.cjs",
+    "sha256": "e006c236d0b9158ed5e12c4110ca437e0f9902d2fd26a1de2c195d19c5eb6632",
+    "source": "prior exact staged bytes"
+  },
+  {
+    "path": "research/task-coordinator/review-access.cjs",
+    "blob": "dc41ec0d1095a239094f0f019f157273c98990fb",
+    "size": 1933,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "review-access.cjs",
+    "sha256": "25dc1e09209c239fdc56fd3dcb3833421327859962d14d272a282bb38a3bdeed",
+    "source": "exact raw GitHub"
+  },
+  {
+    "path": "research/task-coordinator/skill-bundle.cjs",
+    "blob": "e8e4ee8c7a39913bdc3ab74bfff99d9d02bc521c",
+    "size": 3438,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "skill-bundle.cjs",
+    "sha256": "7d4e659dbbf6264e1f9cb494e30de700ac40edf9b7c8aa3f058edd2c6fff50e6",
+    "source": "prior exact staged bytes"
+  },
+  {
+    "path": "research/task-coordinator/skill-review.cjs",
+    "blob": "af1686d8518976d6f7422e6acff2627448f403da",
+    "size": 1614,
+    "ref": "c8f76eee550af26a3005fd4c235f6d77f1c05c4e",
+    "name": "skill-review.cjs",
+    "sha256": "11051ff1679db6e8500da2bfcf1a22d799f8ca0b766cebbb480a20773f94afa4",
+    "source": "prior exact staged bytes"
+  }
+]

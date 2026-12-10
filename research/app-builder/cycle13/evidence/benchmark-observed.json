@@ -1,0 +1,538 @@
+{
+  "planSha256": "cc5396df2793be25aadac30121dbc619cb50146ffa093ae3ed2464e2855d18b0",
+  "oracleSha256": "62d656851a66c84fc8154ffc25940386fa18a435d84bdbafb39f6c227f1e5a78",
+  "baselineSha256": "a43f8de6ec6b022fab9b2da08c8b4db53cf8d5074a5c29a35b25123df38a5a04",
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "packetInfo": {
+    "baseline": {
+      "sha256": "c3a4fc43ecdba1b76f5e7575ed4444b2c44bdcd64df09216f4f9abcb2a448b6c",
+      "tokens": 3463,
+      "excerpts": [
+        {
+          "path": "rate/rate.go",
+          "first": 161,
+          "last": 200,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "rate/rate.go",
+          "reason": "lexical40"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 121,
+          "last": 160,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "rate/rate.go",
+          "reason": "lexical40"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 321,
+          "last": 360,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "rate/rate.go",
+          "reason": "lexical40"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 201,
+          "last": 240,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "rate/rate.go",
+          "reason": "lexical40"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 441,
+          "last": 480,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "rate/rate_test.go",
+          "reason": "lexical40"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 361,
+          "last": 400,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "rate/rate.go",
+          "reason": "lexical40"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 41,
+          "last": 80,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "rate/rate.go",
+          "reason": "lexical40"
+        }
+      ]
+    },
+    "v012": {
+      "sha256": "549d0db964339b49e1c6ce05d4367c1a6db264212e235f05a781b9fb625c73a5",
+      "tokens": 3480,
+      "excerpts": [
+        {
+          "path": "rate/rate.go",
+          "first": 169,
+          "last": 204,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.CancelAt",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 122,
+          "last": 129,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 337,
+          "last": 376,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter.reserveN",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 162,
+          "last": 164,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.Cancel",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 57,
+          "last": 66,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 371,
+          "last": 378,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelLast",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 553,
+          "last": 569,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestWaitCancel",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 362,
+          "last": 369,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelInvalid",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 463,
+          "last": 471,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestReserveSetLimitCancel",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 100,
+          "last": 106,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "NewLimiter",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 325,
+          "last": 328,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "runReserve",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 409,
+          "last": 419,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelMulti",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 134,
+          "last": 136,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.OK",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 473,
+          "last": 480,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestReserveMax",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 293,
+          "last": 296,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter.wait",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 389,
+          "last": 397,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancel0Tokens",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 139,
+          "last": 141,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.Delay",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 58,
+          "last": 58,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "t0",
+          "reason": "graph"
+        }
+      ]
+    },
+    "v013-graph": {
+      "sha256": "549d0db964339b49e1c6ce05d4367c1a6db264212e235f05a781b9fb625c73a5",
+      "tokens": 3480,
+      "excerpts": [
+        {
+          "path": "rate/rate.go",
+          "first": 169,
+          "last": 204,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.CancelAt",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 122,
+          "last": 129,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 337,
+          "last": 376,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter.reserveN",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 162,
+          "last": 164,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.Cancel",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 57,
+          "last": 66,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 371,
+          "last": 378,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelLast",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 553,
+          "last": 569,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestWaitCancel",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 362,
+          "last": 369,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelInvalid",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 463,
+          "last": 471,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestReserveSetLimitCancel",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 100,
+          "last": 106,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "NewLimiter",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 325,
+          "last": 328,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "runReserve",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 409,
+          "last": 419,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelMulti",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 134,
+          "last": 136,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.OK",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 473,
+          "last": 480,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestReserveMax",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 293,
+          "last": 296,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter.wait",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 389,
+          "last": 397,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancel0Tokens",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 139,
+          "last": 141,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.Delay",
+          "reason": "graph"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 58,
+          "last": 58,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "t0",
+          "reason": "graph"
+        }
+      ]
+    },
+    "v013-ast": {
+      "sha256": "affc13e331f3e28b5da4f984de04c6ba9efe901bb5433bd9dd5ca13960882ea3",
+      "tokens": 3477,
+      "excerpts": [
+        {
+          "path": "rate/rate.go",
+          "first": 169,
+          "last": 204,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.CancelAt",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 337,
+          "last": 376,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter.reserveN",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 162,
+          "last": 164,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.Cancel",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 122,
+          "last": 129,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 553,
+          "last": 569,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestWaitCancel",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 291,
+          "last": 296,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter.wait",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 57,
+          "last": 66,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 371,
+          "last": 378,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelLast",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 362,
+          "last": 369,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelInvalid",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 463,
+          "last": 471,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestReserveSetLimitCancel",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 409,
+          "last": 419,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancelMulti",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 473,
+          "last": 480,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestReserveMax",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate_test.go",
+          "first": 389,
+          "last": 397,
+          "sha256": "7e951ac39048bf6b047db58e7df35da502d497eeb6755cf82d471df537b3a08c",
+          "symbol": "TestCancel0Tokens",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 134,
+          "last": 136,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.OK",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 139,
+          "last": 141,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.Delay",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 150,
+          "last": 159,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Reservation.DelayFrom",
+          "reason": "ast-chunks"
+        },
+        {
+          "path": "rate/rate.go",
+          "first": 207,
+          "last": 209,
+          "sha256": "f2608ba83f9204963d6446394a7f050e7627aa08dcd4975c35de064c8c2ccf56",
+          "symbol": "Limiter.Reserve",
+          "reason": "ast-chunks"
+        }
+      ]
+    }
+  },
+  "guidanceHashes": {
+    "baseline": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "v012": "82d022970f6e6f8a1e887d4718ad4a8dc4c3c30be055ea66e64e7468e4ddc8ea",
+    "v013-graph": "493fbf323f46f48b86b5f90e3d00d9789aa34b055f6af497d6251604cec597ef",
+    "v013-ast": "493fbf323f46f48b86b5f90e3d00d9789aa34b055f6af497d6251604cec597ef"
+  },
+  "runs": [
+    {
+      "variant": "baseline",
+      "index": 1,
+      "freeMiB": 4458,
+      "elapsedMs": 6561,
+      "exitCode": 1,
+      "signal": null,
+      "error": null,
+      "rawHash": "d13d86aa74d16bf606d4b0f482e9f53e7880a003823dcc8ef4e04923087ab36f",
+      "stderrHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "promptHash": "9003108ecc3ebb7a80d9b3268796f6f4976d496a3f1a22cf4d86f23b1cdf994a",
+      "proxyPromptTokens": 3679,
+      "status": "unverified",
+      "reason": "provider usage/rate limit"
+    }
+  ],
+  "stopReason": "provider usage/rate limit; no retry",
+  "complete": false
+}

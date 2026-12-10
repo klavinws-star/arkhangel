@@ -1,0 +1,28 @@
+{
+  "passed": [
+    "exact Git blob and SHA256 provenance",
+    "real TypeScript compiler alias resolves correct definition not duplicate",
+    "TypeScript private method declaration resolves",
+    "Python relative alias resolves module candidate not duplicate",
+    "Python self candidate resolves same class",
+    "Python parameter shadowing blocks imported name candidate",
+    "long Python function retained in index",
+    "long function emitted as bounded windows not silently dropped",
+    "actual proxy token budget all modes",
+    "deterministic graph ranking",
+    "exact required source range regardless of query",
+    "stale required hash rejected",
+    "overlapping required ranges rejected",
+    "metadata or mandatory overflow rejected",
+    "traversal rejected before read",
+    "device names rejected",
+    "case aliases rejected",
+    "changed bytes rejected",
+    "actual TypeScript syntax error rejected",
+    "external module is not loaded by virtual compiler"
+  ],
+  "parser": "5.9.3",
+  "tokenizer": "o200k_base",
+  "sourceSha256": "d33d1ec0327f4daadc7e01968827716a8b42c93b9901e6b127969ba9751d0833",
+  "pythonSha256": "bfb08702099f909ba6ea4c737feb3f9c10bc40ba16f9c62803079c78b4321182"
+}

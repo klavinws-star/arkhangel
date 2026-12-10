@@ -1,0 +1,25 @@
+{
+  "sourceFiles": 14,
+  "stdlibExports": 196,
+  "stdlibBytes": 93371834,
+  "goTypeErrorsBefore": 94,
+  "goTypeErrorsAfter": 0,
+  "modelFiles": 5,
+  "modelBytes": 135890188,
+  "wheelCount": 23,
+  "candidateChecks": 90,
+  "originalTestPassEvents": 58,
+  "originalTestFailEvents": 0,
+  "originalTestSkipEvents": 0,
+  "independentModel": {
+    "attempted": 1,
+    "valid": 0,
+    "planned": 8,
+    "stop": "provider usage/rate limit"
+  },
+  "package": {
+    "members": 62,
+    "sha256": "4254bda230ec55ac8b1b28fc1ac7783bb03435292b9e81ea01a81e90baf1d3c3"
+  },
+  "approval": false
+}

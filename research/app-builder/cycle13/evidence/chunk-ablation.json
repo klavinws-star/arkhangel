@@ -1,0 +1,1814 @@
+{
+  "inputEvidenceSha256": "2f699ff89f114af5724a07a0a3f7a930b518500f619aab85b5e7e0cc1f7e709b",
+  "budget": 3500,
+  "totals": {
+    "cycle11": {
+      "structural": {
+        "start": 13,
+        "full": 11,
+        "tokens": 20691,
+        "total": 24,
+        "coveredLines": 314,
+        "totalLines": 741
+      },
+      "ast-chunks": {
+        "start": 13,
+        "full": 11,
+        "tokens": 20692,
+        "total": 24,
+        "coveredLines": 313,
+        "totalLines": 741
+      }
+    },
+    "cycle12": {
+      "structural": {
+        "start": 10,
+        "full": 9,
+        "tokens": 19689,
+        "total": 18,
+        "coveredLines": 133,
+        "totalLines": 435
+      },
+      "ast-chunks": {
+        "start": 10,
+        "full": 10,
+        "tokens": 19725,
+        "total": 18,
+        "coveredLines": 133,
+        "totalLines": 435
+      }
+    },
+    "new": {
+      "structural": {
+        "start": 18,
+        "full": 17,
+        "tokens": 20796,
+        "total": 18,
+        "coveredLines": 374,
+        "totalLines": 378
+      },
+      "ast-chunks": {
+        "start": 18,
+        "full": 18,
+        "tokens": 20370,
+        "total": 18,
+        "coveredLines": 378,
+        "totalLines": 378
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "cancel-waiting",
+      "set": "cycle11",
+      "variants": {
+        "structural": {
+          "start": 2,
+          "full": 1,
+          "coveredLines": 50,
+          "totalLines": 103,
+          "tokens": 3467,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.add",
+              "first": 279,
+              "last": 327,
+              "key": "source/index.ts::PQueue.add@279",
+              "coverage": 40,
+              "lines": 49,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#tryToStartAnother",
+              "first": 138,
+              "last": 177,
+              "key": "source/index.ts::PQueue.#tryToStartAnother@138",
+              "coverage": 0,
+              "lines": 40,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.dequeue",
+              "first": 46,
+              "last": 49,
+              "key": "source/priority-queue.ts::PriorityQueue.dequeue@46",
+              "coverage": 0,
+              "lines": 4,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "test/test.ts",
+              "qualified": "test:should skip an aborted job",
+              "first": 1099,
+              "last": 1108,
+              "key": "test/test.ts::test:should skip an aborted job@1099",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 2,
+          "full": 1,
+          "coveredLines": 49,
+          "totalLines": 103,
+          "tokens": 3475,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.add",
+              "first": 279,
+              "last": 327,
+              "key": "source/index.ts::PQueue.add@279",
+              "coverage": 39,
+              "lines": 49,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#tryToStartAnother",
+              "first": 138,
+              "last": 177,
+              "key": "source/index.ts::PQueue.#tryToStartAnother@138",
+              "coverage": 0,
+              "lines": 40,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.dequeue",
+              "first": 46,
+              "last": 49,
+              "key": "source/priority-queue.ts::PriorityQueue.dequeue@46",
+              "coverage": 0,
+              "lines": 4,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "test/test.ts",
+              "qualified": "test:should skip an aborted job",
+              "first": 1099,
+              "last": 1108,
+              "key": "test/test.ts::test:should skip an aborted job@1099",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "reprioritize",
+      "set": "cycle11",
+      "variants": {
+        "structural": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 9,
+          "totalLines": 53,
+          "tokens": 3427,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.setPriority",
+              "first": 270,
+              "last": 272,
+              "key": "source/index.ts::PQueue.setPriority@270",
+              "coverage": 0,
+              "lines": 3,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.setPriority",
+              "first": 36,
+              "last": 44,
+              "key": "source/priority-queue.ts::PriorityQueue.setPriority@36",
+              "coverage": 9,
+              "lines": 9,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.enqueue",
+              "first": 12,
+              "last": 34,
+              "key": "source/priority-queue.ts::PriorityQueue.enqueue@12",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/lower-bound.ts",
+              "qualified": "lowerBound",
+              "first": 3,
+              "last": 20,
+              "key": "source/lower-bound.ts::lowerBound@3",
+              "coverage": 0,
+              "lines": 18,
+              "start": false,
+              "full": false
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 9,
+          "totalLines": 53,
+          "tokens": 3444,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.setPriority",
+              "first": 270,
+              "last": 272,
+              "key": "source/index.ts::PQueue.setPriority@270",
+              "coverage": 0,
+              "lines": 3,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.setPriority",
+              "first": 36,
+              "last": 44,
+              "key": "source/priority-queue.ts::PriorityQueue.setPriority@36",
+              "coverage": 9,
+              "lines": 9,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/priority-queue.ts",
+              "qualified": "PriorityQueue.enqueue",
+              "first": 12,
+              "last": 34,
+              "key": "source/priority-queue.ts::PriorityQueue.enqueue@12",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "source/lower-bound.ts",
+              "qualified": "lowerBound",
+              "first": 3,
+              "last": 20,
+              "key": "source/lower-bound.ts::lowerBound@3",
+              "coverage": 0,
+              "lines": 18,
+              "start": false,
+              "full": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "queue-lifecycle",
+      "set": "cycle11",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 24,
+          "totalLines": 38,
+          "tokens": 3482,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onIdle",
+              "first": 412,
+              "last": 419,
+              "key": "source/index.ts::PQueue.onIdle@412",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onEmpty",
+              "first": 382,
+              "last": 389,
+              "key": "source/index.ts::PQueue.onEmpty@382",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onSizeLessThan",
+              "first": 398,
+              "last": 405,
+              "key": "source/index.ts::PQueue.onSizeLessThan@398",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#onEvent",
+              "first": 421,
+              "last": 434,
+              "key": "source/index.ts::PQueue.#onEvent@421",
+              "coverage": 0,
+              "lines": 14,
+              "start": false,
+              "full": false
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 24,
+          "totalLines": 38,
+          "tokens": 3417,
+          "hits": [
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onIdle",
+              "first": 412,
+              "last": 419,
+              "key": "source/index.ts::PQueue.onIdle@412",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onEmpty",
+              "first": 382,
+              "last": 389,
+              "key": "source/index.ts::PQueue.onEmpty@382",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.onSizeLessThan",
+              "first": 398,
+              "last": 405,
+              "key": "source/index.ts::PQueue.onSizeLessThan@398",
+              "coverage": 8,
+              "lines": 8,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "source/index.ts",
+              "qualified": "PQueue.#onEvent",
+              "first": 421,
+              "last": 434,
+              "key": "source/index.ts::PQueue.#onEvent@421",
+              "coverage": 0,
+              "lines": 14,
+              "start": false,
+              "full": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "options",
+      "set": "cycle11",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 99,
+          "totalLines": 122,
+          "tokens": 3452,
+          "hits": [
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._process_opts",
+              "first": 499,
+              "last": 529,
+              "key": "click.parser.OptionParser._process_opts",
+              "coverage": 31,
+              "lines": 31,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_long_opt",
+              "first": 391,
+              "last": 419,
+              "key": "click.parser.OptionParser._match_long_opt",
+              "coverage": 29,
+              "lines": 29,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_short_opt",
+              "first": 421,
+              "last": 459,
+              "key": "click.parser.OptionParser._match_short_opt",
+              "coverage": 39,
+              "lines": 39,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.parse_args",
+              "first": 1399,
+              "last": 1421,
+              "key": "click.core.Command.parse_args",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 99,
+          "totalLines": 122,
+          "tokens": 3472,
+          "hits": [
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._process_opts",
+              "first": 499,
+              "last": 529,
+              "key": "click.parser.OptionParser._process_opts",
+              "coverage": 31,
+              "lines": 31,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_long_opt",
+              "first": 391,
+              "last": 419,
+              "key": "click.parser.OptionParser._match_long_opt",
+              "coverage": 29,
+              "lines": 29,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/parser.py",
+              "qualified": "OptionParser._match_short_opt",
+              "first": 421,
+              "last": 459,
+              "key": "click.parser.OptionParser._match_short_opt",
+              "coverage": 39,
+              "lines": 39,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.parse_args",
+              "first": 1399,
+              "last": 1421,
+              "key": "click.core.Command.parse_args",
+              "coverage": 0,
+              "lines": 23,
+              "start": false,
+              "full": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "completion",
+      "set": "cycle11",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 92,
+          "totalLines": 147,
+          "tokens": 3436,
+          "hits": [
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "ShellComplete.get_completions",
+              "first": 263,
+              "last": 275,
+              "key": "click.shell_completion.ShellComplete.get_completions",
+              "coverage": 13,
+              "lines": 13,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_context",
+              "first": 495,
+              "last": 549,
+              "key": "click.shell_completion._resolve_context",
+              "coverage": 0,
+              "lines": 55,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_incomplete",
+              "first": 552,
+              "last": 596,
+              "key": "click.shell_completion._resolve_incomplete",
+              "coverage": 45,
+              "lines": 45,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.shell_complete",
+              "first": 1436,
+              "last": 1469,
+              "key": "click.core.Command.shell_complete",
+              "coverage": 34,
+              "lines": 34,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 92,
+          "totalLines": 147,
+          "tokens": 3449,
+          "hits": [
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "ShellComplete.get_completions",
+              "first": 263,
+              "last": 275,
+              "key": "click.shell_completion.ShellComplete.get_completions",
+              "coverage": 13,
+              "lines": 13,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_context",
+              "first": 495,
+              "last": 549,
+              "key": "click.shell_completion._resolve_context",
+              "coverage": 0,
+              "lines": 55,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/shell_completion.py",
+              "qualified": "_resolve_incomplete",
+              "first": 552,
+              "last": 596,
+              "key": "click.shell_completion._resolve_incomplete",
+              "coverage": 45,
+              "lines": 45,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "src/click/core.py",
+              "qualified": "Command.shell_complete",
+              "first": 1436,
+              "last": 1469,
+              "key": "click.core.Command.shell_complete",
+              "coverage": 34,
+              "lines": 34,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cli-test",
+      "set": "cycle11",
+      "variants": {
+        "structural": {
+          "start": 1,
+          "full": 0,
+          "coveredLines": 40,
+          "totalLines": 278,
+          "tokens": 3427,
+          "hits": [
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.invoke",
+              "first": 349,
+              "last": 448,
+              "key": "click.testing.CliRunner.invoke",
+              "coverage": 40,
+              "lines": 100,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolation",
+              "first": 206,
+              "last": 347,
+              "key": "click.testing.CliRunner.isolation",
+              "coverage": 0,
+              "lines": 142,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolated_filesystem",
+              "first": 450,
+              "last": 479,
+              "key": "click.testing.CliRunner.isolated_filesystem",
+              "coverage": 0,
+              "lines": 30,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "Result.stdout",
+              "first": 138,
+              "last": 143,
+              "key": "click.testing.Result.stdout",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 1,
+          "full": 0,
+          "coveredLines": 40,
+          "totalLines": 278,
+          "tokens": 3435,
+          "hits": [
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.invoke",
+              "first": 349,
+              "last": 448,
+              "key": "click.testing.CliRunner.invoke",
+              "coverage": 40,
+              "lines": 100,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolation",
+              "first": 206,
+              "last": 347,
+              "key": "click.testing.CliRunner.isolation",
+              "coverage": 0,
+              "lines": 142,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "CliRunner.isolated_filesystem",
+              "first": 450,
+              "last": 479,
+              "key": "click.testing.CliRunner.isolated_filesystem",
+              "coverage": 0,
+              "lines": 30,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "src/click/testing.py",
+              "qualified": "Result.stdout",
+              "first": 138,
+              "last": 143,
+              "key": "click.testing.Result.stdout",
+              "coverage": 0,
+              "lines": 6,
+              "start": false,
+              "full": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cancel-wait",
+      "set": "cycle12",
+      "variants": {
+        "structural": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 11,
+          "totalLines": 30,
+          "tokens": 3473,
+          "hits": [
+            {
+              "path": "errgroup/errgroup.go",
+              "qualified": "Group.Go",
+              "first": 69,
+              "last": 87,
+              "key": "errgroup/errgroup.go::Group.Go@69",
+              "coverage": 0,
+              "lines": 19,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "errgroup/errgroup.go",
+              "qualified": "Group.Wait",
+              "first": 55,
+              "last": 61,
+              "key": "errgroup/errgroup.go::Group.Wait@55",
+              "coverage": 7,
+              "lines": 7,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "errgroup/errgroup.go",
+              "qualified": "WithContext",
+              "first": 48,
+              "last": 51,
+              "key": "errgroup/errgroup.go::WithContext@48",
+              "coverage": 4,
+              "lines": 4,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 11,
+          "totalLines": 30,
+          "tokens": 3483,
+          "hits": [
+            {
+              "path": "errgroup/errgroup.go",
+              "qualified": "Group.Go",
+              "first": 69,
+              "last": 87,
+              "key": "errgroup/errgroup.go::Group.Go@69",
+              "coverage": 0,
+              "lines": 19,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "errgroup/errgroup.go",
+              "qualified": "Group.Wait",
+              "first": 55,
+              "last": 61,
+              "key": "errgroup/errgroup.go::Group.Wait@55",
+              "coverage": 7,
+              "lines": 7,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "errgroup/errgroup.go",
+              "qualified": "WithContext",
+              "first": 48,
+              "last": 51,
+              "key": "errgroup/errgroup.go::WithContext@48",
+              "coverage": 4,
+              "lines": 4,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "weighted",
+      "set": "cycle12",
+      "variants": {
+        "structural": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 10,
+          "totalLines": 108,
+          "tokens": 3445,
+          "hits": [
+            {
+              "path": "semaphore/semaphore.go",
+              "qualified": "Weighted.Acquire",
+              "first": 38,
+              "last": 107,
+              "key": "semaphore/semaphore.go::Weighted.Acquire@38",
+              "coverage": 0,
+              "lines": 70,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "semaphore/semaphore.go",
+              "qualified": "Weighted.Release",
+              "first": 122,
+              "last": 131,
+              "key": "semaphore/semaphore.go::Weighted.Release@122",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "semaphore/semaphore.go",
+              "qualified": "Weighted.notifyWaiters",
+              "first": 133,
+              "last": 160,
+              "key": "semaphore/semaphore.go::Weighted.notifyWaiters@133",
+              "coverage": 0,
+              "lines": 28,
+              "start": false,
+              "full": false
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 10,
+          "totalLines": 108,
+          "tokens": 3455,
+          "hits": [
+            {
+              "path": "semaphore/semaphore.go",
+              "qualified": "Weighted.Acquire",
+              "first": 38,
+              "last": 107,
+              "key": "semaphore/semaphore.go::Weighted.Acquire@38",
+              "coverage": 0,
+              "lines": 70,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "semaphore/semaphore.go",
+              "qualified": "Weighted.Release",
+              "first": 122,
+              "last": 131,
+              "key": "semaphore/semaphore.go::Weighted.Release@122",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "semaphore/semaphore.go",
+              "qualified": "Weighted.notifyWaiters",
+              "first": 133,
+              "last": 160,
+              "key": "semaphore/semaphore.go::Weighted.notifyWaiters@133",
+              "coverage": 0,
+              "lines": 28,
+              "start": false,
+              "full": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dedup",
+      "set": "cycle12",
+      "variants": {
+        "structural": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 5,
+          "totalLines": 92,
+          "tokens": 3453,
+          "hits": [
+            {
+              "path": "singleflight/singleflight.go",
+              "qualified": "Group.Do",
+              "first": 91,
+              "last": 115,
+              "key": "singleflight/singleflight.go::Group.Do@91",
+              "coverage": 0,
+              "lines": 25,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "singleflight/singleflight.go",
+              "qualified": "Group.doCall",
+              "first": 144,
+              "last": 205,
+              "key": "singleflight/singleflight.go::Group.doCall@144",
+              "coverage": 0,
+              "lines": 62,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "singleflight/singleflight.go",
+              "qualified": "Group.Forget",
+              "first": 210,
+              "last": 214,
+              "key": "singleflight/singleflight.go::Group.Forget@210",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 5,
+          "totalLines": 92,
+          "tokens": 3464,
+          "hits": [
+            {
+              "path": "singleflight/singleflight.go",
+              "qualified": "Group.Do",
+              "first": 91,
+              "last": 115,
+              "key": "singleflight/singleflight.go::Group.Do@91",
+              "coverage": 0,
+              "lines": 25,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "singleflight/singleflight.go",
+              "qualified": "Group.doCall",
+              "first": 144,
+              "last": 205,
+              "key": "singleflight/singleflight.go::Group.doCall@144",
+              "coverage": 0,
+              "lines": 62,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "singleflight/singleflight.go",
+              "qualified": "Group.Forget",
+              "first": 210,
+              "last": 214,
+              "key": "singleflight/singleflight.go::Group.Forget@210",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "parse",
+      "set": "cycle12",
+      "variants": {
+        "structural": {
+          "start": 1,
+          "full": 0,
+          "coveredLines": 50,
+          "totalLines": 139,
+          "tokens": 3484,
+          "hits": [
+            {
+              "path": "uuid.go",
+              "qualified": "Parse",
+              "first": 68,
+              "last": 117,
+              "key": "uuid.go::Parse@68",
+              "coverage": 10,
+              "lines": 50,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "uuid.go",
+              "qualified": "ParseBytes",
+              "first": 120,
+              "last": 162,
+              "key": "uuid.go::ParseBytes@120",
+              "coverage": 0,
+              "lines": 43,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "uuid.go",
+              "qualified": "Validate",
+              "first": 195,
+              "last": 240,
+              "key": "uuid.go::Validate@195",
+              "coverage": 40,
+              "lines": 46,
+              "start": true,
+              "full": false
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 1,
+          "full": 1,
+          "coveredLines": 50,
+          "totalLines": 139,
+          "tokens": 3469,
+          "hits": [
+            {
+              "path": "uuid.go",
+              "qualified": "Parse",
+              "first": 68,
+              "last": 117,
+              "key": "uuid.go::Parse@68",
+              "coverage": 50,
+              "lines": 50,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "uuid.go",
+              "qualified": "ParseBytes",
+              "first": 120,
+              "last": 162,
+              "key": "uuid.go::ParseBytes@120",
+              "coverage": 0,
+              "lines": 43,
+              "start": false,
+              "full": false
+            },
+            {
+              "path": "uuid.go",
+              "qualified": "Validate",
+              "first": 195,
+              "last": 240,
+              "key": "uuid.go::Validate@195",
+              "coverage": 0,
+              "lines": 46,
+              "start": false,
+              "full": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "random",
+      "set": "cycle12",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 35,
+          "totalLines": 35,
+          "tokens": 3455,
+          "hits": [
+            {
+              "path": "version4.go",
+              "qualified": "NewRandom",
+              "first": 39,
+              "last": 44,
+              "key": "version4.go::NewRandom@39",
+              "coverage": 6,
+              "lines": 6,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "version4.go",
+              "qualified": "NewRandomFromReader",
+              "first": 47,
+              "last": 56,
+              "key": "version4.go::NewRandomFromReader@47",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "version4.go",
+              "qualified": "newRandomFromPool",
+              "first": 58,
+              "last": 76,
+              "key": "version4.go::newRandomFromPool@58",
+              "coverage": 19,
+              "lines": 19,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 35,
+          "totalLines": 35,
+          "tokens": 3469,
+          "hits": [
+            {
+              "path": "version4.go",
+              "qualified": "NewRandom",
+              "first": 39,
+              "last": 44,
+              "key": "version4.go::NewRandom@39",
+              "coverage": 6,
+              "lines": 6,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "version4.go",
+              "qualified": "NewRandomFromReader",
+              "first": 47,
+              "last": 56,
+              "key": "version4.go::NewRandomFromReader@47",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "version4.go",
+              "qualified": "newRandomFromPool",
+              "first": 58,
+              "last": 76,
+              "key": "version4.go::newRandomFromPool@58",
+              "coverage": 19,
+              "lines": 19,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "null",
+      "set": "cycle12",
+      "variants": {
+        "structural": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 22,
+          "totalLines": 31,
+          "tokens": 2379,
+          "hits": [
+            {
+              "path": "null.go",
+              "qualified": "NullUUID.Scan",
+              "first": 35,
+              "last": 49,
+              "key": "null.go::NullUUID.Scan@35",
+              "coverage": 15,
+              "lines": 15,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "null.go",
+              "qualified": "NullUUID.Value",
+              "first": 52,
+              "last": 58,
+              "key": "null.go::NullUUID.Value@52",
+              "coverage": 7,
+              "lines": 7,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "null.go",
+              "qualified": "NullUUID.UnmarshalJSON",
+              "first": 110,
+              "last": 118,
+              "key": "null.go::NullUUID.UnmarshalJSON@110",
+              "coverage": 0,
+              "lines": 9,
+              "start": false,
+              "full": false
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 2,
+          "full": 2,
+          "coveredLines": 22,
+          "totalLines": 31,
+          "tokens": 2385,
+          "hits": [
+            {
+              "path": "null.go",
+              "qualified": "NullUUID.Scan",
+              "first": 35,
+              "last": 49,
+              "key": "null.go::NullUUID.Scan@35",
+              "coverage": 15,
+              "lines": 15,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "null.go",
+              "qualified": "NullUUID.Value",
+              "first": 52,
+              "last": 58,
+              "key": "null.go::NullUUID.Value@52",
+              "coverage": 7,
+              "lines": 7,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "null.go",
+              "qualified": "NullUUID.UnmarshalJSON",
+              "first": 110,
+              "last": 118,
+              "key": "null.go::NullUUID.UnmarshalJSON@110",
+              "coverage": 0,
+              "lines": 9,
+              "start": false,
+              "full": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "wait-cancel",
+      "set": "new",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 2,
+          "coveredLines": 86,
+          "totalLines": 90,
+          "tokens": 3485,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.WaitN",
+              "first": 241,
+              "last": 250,
+              "key": "rate/rate.go::Limiter.WaitN@241",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.wait",
+              "first": 253,
+              "last": 296,
+              "key": "rate/rate.go::Limiter.wait@253",
+              "coverage": 40,
+              "lines": 44,
+              "start": true,
+              "full": false
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Reservation.CancelAt",
+              "first": 169,
+              "last": 204,
+              "key": "rate/rate.go::Reservation.CancelAt@169",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 90,
+          "totalLines": 90,
+          "tokens": 3478,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.WaitN",
+              "first": 241,
+              "last": 250,
+              "key": "rate/rate.go::Limiter.WaitN@241",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.wait",
+              "first": 253,
+              "last": 296,
+              "key": "rate/rate.go::Limiter.wait@253",
+              "coverage": 44,
+              "lines": 44,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Reservation.CancelAt",
+              "first": 169,
+              "last": 204,
+              "key": "rate/rate.go::Reservation.CancelAt@169",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "limit-change",
+      "set": "new",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 35,
+          "totalLines": 35,
+          "tokens": 3452,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetBurstAt",
+              "first": 323,
+              "last": 332,
+              "key": "rate/rate.go::Limiter.SetBurstAt@323",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetLimitAt",
+              "first": 306,
+              "last": 315,
+              "key": "rate/rate.go::Limiter.SetLimitAt@306",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.advance",
+              "first": 386,
+              "last": 400,
+              "key": "rate/rate.go::Limiter.advance@386",
+              "coverage": 15,
+              "lines": 15,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 35,
+          "totalLines": 35,
+          "tokens": 3440,
+          "hits": [
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetBurstAt",
+              "first": 323,
+              "last": 332,
+              "key": "rate/rate.go::Limiter.SetBurstAt@323",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.SetLimitAt",
+              "first": 306,
+              "last": 315,
+              "key": "rate/rate.go::Limiter.SetLimitAt@306",
+              "coverage": 10,
+              "lines": 10,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/rate.go",
+              "qualified": "Limiter.advance",
+              "first": 386,
+              "last": 400,
+              "key": "rate/rate.go::Limiter.advance@386",
+              "coverage": 15,
+              "lines": 15,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sometimes",
+      "set": "new",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 37,
+          "totalLines": 37,
+          "tokens": 3476,
+          "hits": [
+            {
+              "path": "rate/sometimes.go",
+              "qualified": "Sometimes.Do",
+              "first": 56,
+              "last": 67,
+              "key": "rate/sometimes.go::Sometimes.Do@56",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "ExampleSometimes_mix",
+              "first": 57,
+              "last": 76,
+              "key": "rate/sometimes_test.go::ExampleSometimes_mix@57",
+              "coverage": 20,
+              "lines": 20,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "TestSometimesZero",
+              "first": 78,
+              "last": 82,
+              "key": "rate/sometimes_test.go::TestSometimesZero@78",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 37,
+          "totalLines": 37,
+          "tokens": 3041,
+          "hits": [
+            {
+              "path": "rate/sometimes.go",
+              "qualified": "Sometimes.Do",
+              "first": 56,
+              "last": 67,
+              "key": "rate/sometimes.go::Sometimes.Do@56",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "ExampleSometimes_mix",
+              "first": 57,
+              "last": 76,
+              "key": "rate/sometimes_test.go::ExampleSometimes_mix@57",
+              "coverage": 20,
+              "lines": 20,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "rate/sometimes_test.go",
+              "qualified": "TestSometimesZero",
+              "first": 78,
+              "last": 82,
+              "key": "rate/sometimes_test.go::TestSometimesZero@78",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "copy-on-write",
+      "set": "new",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 37,
+          "totalLines": 37,
+          "tokens": 3431,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.Clone",
+              "first": 624,
+              "last": 635,
+              "key": "btree_generic.go::BTreeG.Clone@624",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableFor",
+              "first": 235,
+              "last": 254,
+              "key": "btree_generic.go::node.mutableFor@235",
+              "coverage": 20,
+              "lines": 20,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableChild",
+              "first": 256,
+              "last": 260,
+              "key": "btree_generic.go::node.mutableChild@256",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 37,
+          "totalLines": 37,
+          "tokens": 3447,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.Clone",
+              "first": 624,
+              "last": 635,
+              "key": "btree_generic.go::BTreeG.Clone@624",
+              "coverage": 12,
+              "lines": 12,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableFor",
+              "first": 235,
+              "last": 254,
+              "key": "btree_generic.go::node.mutableFor@235",
+              "coverage": 20,
+              "lines": 20,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.mutableChild",
+              "first": 256,
+              "last": 260,
+              "key": "btree_generic.go::node.mutableChild@256",
+              "coverage": 5,
+              "lines": 5,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "remove",
+      "set": "new",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 100,
+          "totalLines": 100,
+          "tokens": 3487,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.remove",
+              "first": 369,
+              "last": 416,
+              "key": "btree_generic.go::node.remove@369",
+              "coverage": 48,
+              "lines": 48,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.growChildAndRemove",
+              "first": 437,
+              "last": 472,
+              "key": "btree_generic.go::node.growChildAndRemove@437",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.deleteItem",
+              "first": 729,
+              "last": 744,
+              "key": "btree_generic.go::BTreeG.deleteItem@729",
+              "coverage": 16,
+              "lines": 16,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 100,
+          "totalLines": 100,
+          "tokens": 3481,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.remove",
+              "first": 369,
+              "last": 416,
+              "key": "btree_generic.go::node.remove@369",
+              "coverage": 48,
+              "lines": 48,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.growChildAndRemove",
+              "first": 437,
+              "last": 472,
+              "key": "btree_generic.go::node.growChildAndRemove@437",
+              "coverage": 36,
+              "lines": 36,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.deleteItem",
+              "first": 729,
+              "last": 744,
+              "key": "btree_generic.go::BTreeG.deleteItem@729",
+              "coverage": 16,
+              "lines": 16,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "range",
+      "set": "new",
+      "variants": {
+        "structural": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 79,
+          "totalLines": 79,
+          "tokens": 3465,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.iterate",
+              "first": 500,
+              "last": 566,
+              "key": "btree_generic.go::node.iterate@500",
+              "coverage": 67,
+              "lines": 67,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.AscendRange",
+              "first": 748,
+              "last": 753,
+              "key": "btree_generic.go::BTreeG.AscendRange@748",
+              "coverage": 6,
+              "lines": 6,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.DescendRange",
+              "first": 784,
+              "last": 789,
+              "key": "btree_generic.go::BTreeG.DescendRange@784",
+              "coverage": 6,
+              "lines": 6,
+              "start": true,
+              "full": true
+            }
+          ]
+        },
+        "ast-chunks": {
+          "start": 3,
+          "full": 3,
+          "coveredLines": 79,
+          "totalLines": 79,
+          "tokens": 3483,
+          "hits": [
+            {
+              "path": "btree_generic.go",
+              "qualified": "node.iterate",
+              "first": 500,
+              "last": 566,
+              "key": "btree_generic.go::node.iterate@500",
+              "coverage": 67,
+              "lines": 67,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.AscendRange",
+              "first": 748,
+              "last": 753,
+              "key": "btree_generic.go::BTreeG.AscendRange@748",
+              "coverage": 6,
+              "lines": 6,
+              "start": true,
+              "full": true
+            },
+            {
+              "path": "btree_generic.go",
+              "qualified": "BTreeG.DescendRange",
+              "first": 784,
+              "last": 789,
+              "key": "btree_generic.go::BTreeG.DescendRange@784",
+              "coverage": 6,
+              "lines": 6,
+              "start": true,
+              "full": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

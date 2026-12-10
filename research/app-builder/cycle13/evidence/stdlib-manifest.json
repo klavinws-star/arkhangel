@@ -1,0 +1,830 @@
+{
+  "toolchain": "go1.26.11",
+  "goos": "windows",
+  "goarch": "amd64",
+  "requested": [
+    "bytes",
+    "container/list",
+    "context",
+    "crypto/md5",
+    "crypto/rand",
+    "crypto/sha1",
+    "database/sql/driver",
+    "encoding/binary",
+    "encoding/hex",
+    "encoding/json",
+    "errors",
+    "flag",
+    "fmt",
+    "hash",
+    "io",
+    "io/ioutil",
+    "log",
+    "math",
+    "math/rand",
+    "net",
+    "net/http",
+    "os",
+    "os/exec",
+    "path/filepath",
+    "reflect",
+    "runtime",
+    "runtime/debug",
+    "sort",
+    "strings",
+    "sync",
+    "sync/atomic",
+    "testing",
+    "testing/quick",
+    "time",
+    "unsafe"
+  ],
+  "exports": {
+    "internal/goarch": {
+      "sha256": "745acebe7095cd24cc02b5e28f245bdfca9279d62c60a8f53c3507ae2aa760f3",
+      "size": 7718
+    },
+    "internal/abi": {
+      "sha256": "95b64f981c726e584b343d49beecb79de68ce7872039b11dab59421883d3ea3a",
+      "size": 1020828
+    },
+    "internal/unsafeheader": {
+      "sha256": "ba6ab630e168152602951ac94468e70a3562d14a1b96e1ca78065a9028ba7e4d",
+      "size": 3638
+    },
+    "internal/cpu": {
+      "sha256": "231c53063714e68a49ceaf16af70e51deb694b9de19f08cf3b64c16c1e3a621d",
+      "size": 134788
+    },
+    "internal/bytealg": {
+      "sha256": "792b421200199b505ecdc1a874665a48b0b7c3dff9ec30237195078c687f3f24",
+      "size": 57158
+    },
+    "internal/byteorder": {
+      "sha256": "0caa3364175e34446f97891051632d009acd1574e542c9559a912f7bd8e40d54",
+      "size": 38536
+    },
+    "internal/chacha8rand": {
+      "sha256": "269ccc757d15533a4cd0cb0e10a424b96c6a1e48b26981aa6bfda6535f9af524",
+      "size": 61902
+    },
+    "internal/coverage/rtcov": {
+      "sha256": "2e17006c5f68dd51e346c6c832de1f0e589b6115c0c08f0245a4aac605270ffd",
+      "size": 18928
+    },
+    "internal/godebugs": {
+      "sha256": "c0b6b41ba9e08314aeba12da623c12d9d752b93ab43e91be0255241d56be6a8a",
+      "size": 29656
+    },
+    "internal/goexperiment": {
+      "sha256": "492a6eb03a7443ea3e53eca371aa54f95ea0b95a8576ac2ebb88ea527c4916b4",
+      "size": 12530
+    },
+    "internal/goos": {
+      "sha256": "1f7c6f654ac001a9f9a5c386fd01a1c90f57112e7d8773a94a721a4eb77593fc",
+      "size": 3364
+    },
+    "internal/profilerecord": {
+      "sha256": "25feb56b4e1909b72a9d8fae2685e689d2643081733347523271ae0e611b468e",
+      "size": 10288
+    },
+    "internal/runtime/atomic": {
+      "sha256": "a7f07cf8de37fb6d70c645ce94cf9fe175c7c8ca67981b32f7c20ef5201bd482",
+      "size": 272958
+    },
+    "internal/runtime/exithook": {
+      "sha256": "28c3d7838d63e037e2f8e7fd47b914a7a988928162f1838b19d737dcedfa3a67",
+      "size": 27402
+    },
+    "internal/runtime/gc": {
+      "sha256": "228d8ae2f6b794d509d094f9a401b784e2b84a54c18e0f6e75fa6a7feb3ee5e4",
+      "size": 11852
+    },
+    "internal/runtime/sys": {
+      "sha256": "48c050f29192ba589175f1687dc16bd2fe112111b886f0a7467a999caa071795",
+      "size": 37716
+    },
+    "internal/runtime/gc/scan": {
+      "sha256": "3781ee01611b2bb18b6f586c3c94d822889f13ef60615a4fc33b55cee60da61b",
+      "size": 117706
+    },
+    "internal/asan": {
+      "sha256": "40fbe0ed0a6f9d3a7bcbbd1416cf3e09b261fe6fc4ea046472c162ea21e0f08b",
+      "size": 4218
+    },
+    "internal/msan": {
+      "sha256": "88b0eb4b8b3dfd783496cfba16efb2ee1e36252ceb30ca2cb80cb63e6d9089e2",
+      "size": 8686
+    },
+    "internal/race": {
+      "sha256": "adf7507f9827113ff4f8f4a151a96caed65fec9be4d80f1aec87981a53abf4e9",
+      "size": 26240
+    },
+    "internal/runtime/math": {
+      "sha256": "3308adc0f9ccd140eb5ce6d95cedcc60dd0a1a48daf4509eb3acef34d3d87f4c",
+      "size": 8574
+    },
+    "internal/runtime/maps": {
+      "sha256": "fd72c2998db0df6411686d656afba46ed883589f23ec1218c531aab7fdb5c244",
+      "size": 680426
+    },
+    "internal/runtime/pprof/label": {
+      "sha256": "2dd85a55234714eaf6d0369e3e8714862df0c3ec7b000071016c53b99a891fa2",
+      "size": 7828
+    },
+    "internal/runtime/syscall/windows": {
+      "sha256": "bd4bb6e6bf60322683c7f7b7b0f57a3b04044c8dbbb2f7c145595c024b56292b",
+      "size": 75636
+    },
+    "math/bits": {
+      "sha256": "e67cd7d12cbc512092832b6a7e9a25df4cf0ae2594c057bd248aed0f86f66b8f",
+      "size": 98820
+    },
+    "internal/strconv": {
+      "sha256": "372bf02142d05feeb0943a3188cc692cfcee8d8467c3a01552600106353a94a4",
+      "size": 371528
+    },
+    "internal/stringslite": {
+      "sha256": "397ce6d03f91a4e952ed476eb0aa620dff9bfe12b8fc4da9c3b7372bfd6bfaa5",
+      "size": 44094
+    },
+    "internal/trace/tracev2": {
+      "sha256": "183f16cd8aa02dbd4769d15a534d43842b36d7bcc75c1b6f3081094367354503",
+      "size": 96438
+    },
+    "runtime": {
+      "sha256": "7bf01ff7572f2da9c1dc7294797fdc52fcf00970c2ad5e5dbfe8a0c18fab5b6a",
+      "size": 13127530
+    },
+    "internal/reflectlite": {
+      "sha256": "5312e9028eeb55ee517d200de350cc6c359d848ec5feeaaae663570b9fd36c04",
+      "size": 534742
+    },
+    "errors": {
+      "sha256": "a89dc272bb5e1d58890ec12a88bd527f0b19a3c71acc6146d6ccb5de2c02d7a5",
+      "size": 92692
+    },
+    "sync/atomic": {
+      "sha256": "03a249f932992acb4eb9d015e7e1d9d67a5bb644504d1d9cba3c7b08f2485cec",
+      "size": 267120
+    },
+    "internal/sync": {
+      "sha256": "0f33f3dae3d08b00ebfdba76d0eec7b9f2c1b3b2123e68b71ab85a1c3024206c",
+      "size": 66310
+    },
+    "internal/synctest": {
+      "sha256": "37ee6df29014dccf17c1d64bee979d44346a5f70a7557472554f625c9190ee7c",
+      "size": 14564
+    },
+    "sync": {
+      "sha256": "1bda9c9a76cc03b1fb11d571108448bb53e477afa250fa7597f649dbaf260551",
+      "size": 905494
+    },
+    "io": {
+      "sha256": "489f7b809a28e6fbaa79ae3ae7857c8278288e23628bb7dc9bfb28a8085e7d92",
+      "size": 422482
+    },
+    "iter": {
+      "sha256": "d6d9c6430b7c999acf237226bd8f9501c0b9cfcad37f3db22dc495ce1810d8c7",
+      "size": 14194
+    },
+    "unicode": {
+      "sha256": "e6bad196adb71f7df8e72202d21addf780e1971ce83ab8780b19d96ed9029101",
+      "size": 480232
+    },
+    "unicode/utf8": {
+      "sha256": "06483f9efa933c3967403c990b5361161f996217e6ccc607864ab164c265c2d2",
+      "size": 69566
+    },
+    "bytes": {
+      "sha256": "05045c8f726bfb0d9b4c55c8308d2285e89135f956ecf918b766ec97490d0450",
+      "size": 467516
+    },
+    "container/list": {
+      "sha256": "7c7ce737cd7714b837d2e3b00e8c0344880c3428784fa854de57b07c6851facb",
+      "size": 90830
+    },
+    "internal/bisect": {
+      "sha256": "a03bceac50c4d912576e0d525ee9e2c759f6426b799f954ad6603122d6b057a2",
+      "size": 184482
+    },
+    "internal/godebug": {
+      "sha256": "e10b6b6c5788afc78d3178cb414b46642bb4e755b9d680b90018eaada38743b3",
+      "size": 702516
+    },
+    "internal/syscall/windows/sysdll": {
+      "sha256": "1a59e75a9ec399bff15ead03aee8dc067e97e834fd35d776bfac80257a45d739",
+      "size": 8874
+    },
+    "internal/oserror": {
+      "sha256": "f888764d87f38068ef2e3c0c0fffd630b5bc5858e604228b15be3c4c0071ea70",
+      "size": 6918
+    },
+    "cmp": {
+      "sha256": "f3def9e6c3ecdf37ffca8f2ef64db6ae7010daef65270e6a8ae6d1c0cd3c6ccb",
+      "size": 2486
+    },
+    "slices": {
+      "sha256": "56987775e47c8cf58e4f063eed71430bf1b19fc109a94790c551b164ca96843b",
+      "size": 70548
+    },
+    "unicode/utf16": {
+      "sha256": "85355636dd0dc902501778c0edbce483219f543650f88e89448d82e0c5ffc06b",
+      "size": 24860
+    },
+    "syscall": {
+      "sha256": "8b6275761c6db1b846c8f1c9bc932d3b1c9644fa93a14c4003213273d26d6ad5",
+      "size": 2308898
+    },
+    "internal/syscall/windows/registry": {
+      "sha256": "d24606f02b8c7d92d597e711b9c44d40b90b41eeb11ec094e6434c773399b668",
+      "size": 241030
+    },
+    "time": {
+      "sha256": "1c7258dbf87c538463189cbadf2cf78efe96f4667cc72a1be6756c1f078a6818",
+      "size": 1250946
+    },
+    "context": {
+      "sha256": "50e9d4bf2ee869f87d7566cb66f969835c2aa16533fae9f645ea173e0e3f6a49",
+      "size": 383396
+    },
+    "hash": {
+      "sha256": "61100d7b15fd92356b99507421671f70cbdce314d86c2cce5998cbccba89dc6d",
+      "size": 52630
+    },
+    "strconv": {
+      "sha256": "891e80a01b1f58fea8de0b27a0277d5a80ec845b6ac1a1d41922e54c5aa9bf18",
+      "size": 203010
+    },
+    "crypto": {
+      "sha256": "81e8caa3057c62e25dd224e88bcb1997b6945d64bce41a0689438756896e6bc5",
+      "size": 100194
+    },
+    "crypto/internal/fips140deps/godebug": {
+      "sha256": "06ca077b057164b594305bb31de6b9c61232c6b09bf2431210ba541974b7e670",
+      "size": 104170
+    },
+    "strings": {
+      "sha256": "cb773cdb2b0115b629e43d43a6726753f8702be82e37ca2659bb0c25227b0920",
+      "size": 553748
+    },
+    "crypto/internal/fips140": {
+      "sha256": "bb829439cfab73ca309974247289ad6fc001a91fb9903605e6c026a1f86aa839",
+      "size": 51608
+    },
+    "crypto/internal/fips140deps/byteorder": {
+      "sha256": "b17241854be6232f86920c2b1cef9cb6010b84ebf80b9e967552ca72d261d322",
+      "size": 37728
+    },
+    "crypto/internal/fips140deps/cpu": {
+      "sha256": "97025534ecfdbc4d960af17f23c8efedb8afd3711fe115bf05eda748deebc1b7",
+      "size": 11776
+    },
+    "crypto/internal/impl": {
+      "sha256": "28b3c73442672700f77ff83e556d3759091135a36aeef7334ebdf3c894d38560",
+      "size": 37810
+    },
+    "crypto/internal/fips140/sha256": {
+      "sha256": "bf944e4c80f45d4bbd0b540bbf8bee34814a67b3c113d319e771c04c8e52b055",
+      "size": 114932
+    },
+    "crypto/internal/constanttime": {
+      "sha256": "ed512e96bc07a3a71d1edbdfb9a1b7ae1664c22aec22d565644424ead89119cf",
+      "size": 10436
+    },
+    "crypto/internal/fips140/alias": {
+      "sha256": "4210cba9ccb87ecac4116c1029b0c2765dcb2b1e4628f17074ad039f5b7303d8",
+      "size": 6446
+    },
+    "crypto/internal/fips140/subtle": {
+      "sha256": "299a398621ee09b8d40e45f02396314d75067a09e8c85992d1bd7cffb52042ee",
+      "size": 23510
+    },
+    "crypto/internal/fips140/sha3": {
+      "sha256": "78bc1fe0af43331bfabc0bbec3452d09c4f72e89a1b83c3d29f8229975751de3",
+      "size": 200696
+    },
+    "crypto/internal/fips140/sha512": {
+      "sha256": "f1e8870cf5148d41004b4f0a60dcc1fd61cfe10bd05918a67b1c6ca409188541",
+      "size": 107916
+    },
+    "crypto/internal/fips140/hmac": {
+      "sha256": "39dda3012c682a6c611300602f2df5b9253e657ac78e44dff5f5e48d54c46f66",
+      "size": 97326
+    },
+    "crypto/internal/fips140/check": {
+      "sha256": "5330c4617c11d6c1b17781f8b64cd417230e6a2fa10396092245627e6ee04358",
+      "size": 62600
+    },
+    "crypto/fips140": {
+      "sha256": "bcafdae510071179abfd7e274c7f0aa1f0da029a1d50de9a92a91aea0dc60100",
+      "size": 96712
+    },
+    "structs": {
+      "sha256": "5e2cb3cb3288b2629b1346bdad5158e3b9d693da5e0cc02810922678c4aa2a8e",
+      "size": 4628
+    },
+    "internal/syscall/windows": {
+      "sha256": "11c95fd8ac330f23938b2bd84c79e4e142fa3158abbcb9e6a4ce3a088d362603",
+      "size": 796480
+    },
+    "crypto/internal/fips140deps/time": {
+      "sha256": "6c8fd76ceeaf675dfc92e4117c0c018e067330520928fc67d50036ea921fbc16",
+      "size": 5280
+    },
+    "crypto/internal/entropy/v1.0.0": {
+      "sha256": "3fc5344f3b89d561d948c04d46287df2936341fe216807906cb15f9f48740daa",
+      "size": 58488
+    },
+    "crypto/internal/fips140/aes": {
+      "sha256": "0c91f02104a0abd2f6d0289aec6d5f62ed48074b392c2db0893d2169bc9e8611",
+      "size": 223738
+    },
+    "path": {
+      "sha256": "f5946a588d08047196cecf4065bbd7fd2740bfbed547751624dd006dcb13f607",
+      "size": 62650
+    },
+    "io/fs": {
+      "sha256": "0964e1095a37db090741f07d361c97520f0b4e1427cdfb06f0429334f2fee5ce",
+      "size": 394014
+    },
+    "internal/filepathlite": {
+      "sha256": "e7f128eda27d9a697201d049fd5de0286b13f9673b1ed3804270c6bad0b41b91",
+      "size": 131814
+    },
+    "internal/poll": {
+      "sha256": "39bc7be38f57754f408962f7095081bbccd6fcec16e477f50c19363f0edf71ff",
+      "size": 778300
+    },
+    "internal/syscall/execenv": {
+      "sha256": "0ea0afd7f36f3f72317b8881bc1f021c0d32c55b86a7170228b2d79ddc9a2107",
+      "size": 13766
+    },
+    "internal/testlog": {
+      "sha256": "110d47efcfa2a87b11cd0e0c3f292317f9d545f8b21ced52234a1aa68f446900",
+      "size": 84434
+    },
+    "os": {
+      "sha256": "c26ff5bd5e2cec7dd2a34ddfbdfd74ca6589c774491336684cf9394bc4e3e319",
+      "size": 2259878
+    },
+    "crypto/internal/sysrand": {
+      "sha256": "3591e4704d06cb75de6f0444db7f71bccd3dabb3aa6925ce977ba7fe895ab597",
+      "size": 66708
+    },
+    "crypto/internal/fips140/drbg": {
+      "sha256": "83a56ad40eaada080e8eae3b2ce039df7180ea9f02d7ea44dbfd8a8480800ec3",
+      "size": 171768
+    },
+    "crypto/internal/fips140only": {
+      "sha256": "176d80b54990370bff483ee5785157cb737d169c3bca6435c11d500d8d53aeef",
+      "size": 38198
+    },
+    "crypto/md5": {
+      "sha256": "798d2627a148ded204a0ddee1fe32a4ce30506f9281cc254410df6d1f5f72c86",
+      "size": 91546
+    },
+    "math": {
+      "sha256": "1b55bfaa14dba152f32a9b9b7ac7ec2f93dc77f1143a81c943b812dddd60927e",
+      "size": 546628
+    },
+    "crypto/internal/fips140/aes/gcm": {
+      "sha256": "e27cf0b7a2a2978d9aab20a73048809e3728f9e3cbf50678a49145d4ce1529a6",
+      "size": 254990
+    },
+    "crypto/subtle": {
+      "sha256": "7ef477e894d1a26c0062903e4a96017c24a2c2b95c12fb67de2a412cbfa82f4c",
+      "size": 27810
+    },
+    "crypto/cipher": {
+      "sha256": "36823645af2e5209b459551942c5dfc02d46737a6eb00275c2a17dcc8fac2a4a",
+      "size": 312474
+    },
+    "crypto/internal/boring/sig": {
+      "sha256": "12192c658b2bca9132721e7a1c2021f337c569a06fc8bcd014326757cf1419e7",
+      "size": 7660
+    },
+    "crypto/internal/boring": {
+      "sha256": "c4c53baf52973b90693c8725bc467a8d2aa69f237bfc844a79b1341aee674958",
+      "size": 114774
+    },
+    "math/rand/v2": {
+      "sha256": "39c293cd384d6651ed024f07168156e52b9f7c20dedb51d1039197b5ee0f712b",
+      "size": 234686
+    },
+    "crypto/internal/randutil": {
+      "sha256": "262a1b8f4d7db10f87c5886c85c49943df2ef5a3316d1d36ac72729d76d32747",
+      "size": 7858
+    },
+    "crypto/internal/rand": {
+      "sha256": "f69888c7a4b19f1a9ed874ddc673ca8f9889ff7267053bf7cba95e27181ca9b9",
+      "size": 133074
+    },
+    "reflect": {
+      "sha256": "bb7b0775b3610efdab97018490149fa1bcd416e8dad8d02f4dd9b9020f18ab12",
+      "size": 3322138
+    },
+    "internal/fmtsort": {
+      "sha256": "4ab4c451161a0d6ceec80d291a528cf7e903609dd171d1079272faebb8bfc1ab",
+      "size": 294742
+    },
+    "fmt": {
+      "sha256": "86894ae485642466b004a7b2c5926507f9d213ff777934e4f7fba156d9b3b8f2",
+      "size": 1063486
+    },
+    "math/rand": {
+      "sha256": "b3c08bcff70a97ae75309175817bb4e857b0c7927daf297f1e83b809a5c21414",
+      "size": 358698
+    },
+    "math/big": {
+      "sha256": "dfc0e375914e92815f2a072246d42458cb9f26d0f326a8b47b2e0eadef24120f",
+      "size": 1851376
+    },
+    "crypto/rand": {
+      "sha256": "918a9b3bb8043ffc6b21ffd3548de181332cf8c5d993e4c26eaf42024540dd0f",
+      "size": 69964
+    },
+    "crypto/sha1": {
+      "sha256": "ffd9cf78042a38b480b163bf5c162d154dda8ca766594d2a3f98fbd8c95156c2",
+      "size": 121712
+    },
+    "database/sql/driver": {
+      "sha256": "761f258e82f1cd220a244eceeb591ba7add55fdbf1423157402d6339eead2593",
+      "size": 503254
+    },
+    "encoding/binary": {
+      "sha256": "932671c17d264c69a567f27b1eaa0d88fb02487ae5a0c9fac66308ef038b96a4",
+      "size": 1146726
+    },
+    "encoding/hex": {
+      "sha256": "5d83f43017b30b64f4c9a75a9cdb5f08797212b1220c8cf8981de92f3b3e3199",
+      "size": 93916
+    },
+    "encoding": {
+      "sha256": "8b0dcd4d5edb90046f89554180d306c31f0e36e4eee25aacf174ffc4110a9188",
+      "size": 19390
+    },
+    "encoding/base64": {
+      "sha256": "08b2015170ea178ab556777780f481669dec4bc2fef45f5ade00951b756afdfd",
+      "size": 148544
+    },
+    "encoding/json": {
+      "sha256": "ed1304ce2fdb9b0364c26169996770fe820cf441838063f34ad8f71b55cd36fc",
+      "size": 2157380
+    },
+    "flag": {
+      "sha256": "d3b6a530ad37b22acfb0fe955f024fc438db8a8b6867d2600f7026fbcb62693d",
+      "size": 795956
+    },
+    "io/ioutil": {
+      "sha256": "7e5af10e4d3eff622d5c444e2aa2c0c809b9e6d721b2fbe7c6b03c39048b5140",
+      "size": 215446
+    },
+    "log/internal": {
+      "sha256": "0bce9b825bf07dff48ed7ed43283c272c10c2ccb9daaf6abfa0542ba89db91ec",
+      "size": 2328
+    },
+    "log": {
+      "sha256": "02241bc96fa368e4d5a6b146024d8cfdd9e9cea389d6a2f00db867002e78fadc",
+      "size": 319756
+    },
+    "vendor/golang.org/x/net/dns/dnsmessage": {
+      "sha256": "8f63b6a4254e1b397f843b320d0b70c4364fb48e5f584240a189c914355f8921",
+      "size": 1074546
+    },
+    "internal/nettrace": {
+      "sha256": "95f80fbe24ae0af7df23f886b4659138ae163cc0c8c3cbdbb0751acdc550f5c8",
+      "size": 7034
+    },
+    "internal/singleflight": {
+      "sha256": "0187c454cf688619cc7aa7aa8cb1a36c29938014c8abb5226702ebfa61f053a5",
+      "size": 54288
+    },
+    "weak": {
+      "sha256": "5d308cd4b01c68f019520286208789c8f4e19caf92494c3158cc03aecacf5cf6",
+      "size": 4528
+    },
+    "unique": {
+      "sha256": "e0b5dfe240017073140062c6bf4dac7e1f9ef594dc831f14fc9c4ff6fe407d7e",
+      "size": 703696
+    },
+    "net/netip": {
+      "sha256": "50ed8968faf937f6fa78f87a7b3bfa37f65d51bccee1c550d381ac22053bfc4f",
+      "size": 1723256
+    },
+    "net": {
+      "sha256": "d1aa3eeac71b26c532f0970af45735eb8e0bdcb179e671696d2484c540967b76",
+      "size": 3963612
+    },
+    "bufio": {
+      "sha256": "4d242745302f1ab2bb3dee463296b04786f0326bf336aad3f88a1ffa7c675772",
+      "size": 362666
+    },
+    "sort": {
+      "sha256": "48ce1fe28ffd91233630c107e3e95e5ebe7588e76bc4c3e0b8067f89c6c39ce8",
+      "size": 487930
+    },
+    "compress/flate": {
+      "sha256": "41c49b809683fdf5033a1b276728783a7ebfc31efff6521bf3c424d978ae4b2b",
+      "size": 586212
+    },
+    "hash/crc32": {
+      "sha256": "75ce565fbc1a12629f7e764986bab6774be787d60091e5c7cdddbf1fb0bec7ed",
+      "size": 137326
+    },
+    "compress/gzip": {
+      "sha256": "b7ee6ac13a2f2ffd4478cb9547c2fdff631a81681df176ae6b0943ba00467a32",
+      "size": 148102
+    },
+    "crypto/aes": {
+      "sha256": "088472a0defad9af3ea8d3ab329e6e74048731999673efaec7af91459dfb43ac",
+      "size": 20494
+    },
+    "crypto/des": {
+      "sha256": "9224ab3cecf74cdcfecab8508db3eae9f25c686c9732e530cdda824df23b78a2",
+      "size": 94368
+    },
+    "crypto/internal/fips140/nistec/fiat": {
+      "sha256": "08a2d78a44036b0dd8e9b0bfc356ea33f25ab4a315b46f93b947b1f81bd41e04",
+      "size": 857702
+    },
+    "crypto/internal/fips140/nistec": {
+      "sha256": "d602d150800df8082954368410e0d74e251d4bceb21822742620f17e22631715",
+      "size": 827670
+    },
+    "crypto/internal/fips140/ecdh": {
+      "sha256": "fcca247d9b70fed29ed00a8a720bbadf876c7f927e530c940702d21cc4057fba",
+      "size": 98170
+    },
+    "crypto/internal/fips140/edwards25519/field": {
+      "sha256": "36b845cfac0a4ac1ff470481e2e282174b58fbd3f8d4ce46b4d0b89186edeadb",
+      "size": 186804
+    },
+    "crypto/ecdh": {
+      "sha256": "10266ad0e485ab4732175dee826b2b9b952b0836b5b6debabed3b9fa71a8ee38",
+      "size": 306036
+    },
+    "crypto/elliptic": {
+      "sha256": "ff24846ef4f0ef58f95615f709a8ccf1766243d2fceba49af4bd1f35c5086d3d",
+      "size": 474696
+    },
+    "crypto/internal/boring/bbig": {
+      "sha256": "ffc2c5744b7ade676db674cb61cc2493d18a7c40a5575f9fcbf7401732b53b32",
+      "size": 33628
+    },
+    "crypto/internal/fips140/bigmod": {
+      "sha256": "914338c63f527ef3cc4e0bcca37735324bb209f65549cbdef54dca9eec09bd6a",
+      "size": 331464
+    },
+    "crypto/internal/fips140/ecdsa": {
+      "sha256": "31ca325772f5dea3bf18ea2ae9a384a5a0ee8113b1cc72e34cc326afe1381aa9",
+      "size": 391054
+    },
+    "crypto/internal/fips140cache": {
+      "sha256": "7451a5638dede38bf5368a1d32e6f68b62f8832bf176ad1af5d4ac5663821fcd",
+      "size": 133434
+    },
+    "crypto/sha3": {
+      "sha256": "91bb1e2b2a04b0d4c3de3b8ec2cb4126125fd7e308772bc9f61adde56f72f413",
+      "size": 152440
+    },
+    "crypto/internal/fips140hash": {
+      "sha256": "d3996b4a5284fc0e51eeda03cf83ce84aa15e8e5760b5fbc9c1e204ac26f6c4f",
+      "size": 12314
+    },
+    "crypto/sha512": {
+      "sha256": "59bea8c12f3097774d2b1997c887496a189d6c98b77f247a9d7854a8514348d7",
+      "size": 37390
+    },
+    "internal/saferio": {
+      "sha256": "4a6162184329592474952d35f4f16a9c107ed2f70d7656892243c5120d1f3516",
+      "size": 18712
+    },
+    "encoding/asn1": {
+      "sha256": "56f2202c994cc36f1f25a7c88847e00cf481dd411100536bff34985c214c4402",
+      "size": 772608
+    },
+    "vendor/golang.org/x/crypto/cryptobyte/asn1": {
+      "sha256": "512b0abbe0d54822bd12f32b211aab60e848760cde3fe783de277f087f4525f9",
+      "size": 15196
+    },
+    "vendor/golang.org/x/crypto/cryptobyte": {
+      "sha256": "10e4bc6f52fc31b58a158cdef39b0f71f4cd6581c397d0e3515267df7edd25a4",
+      "size": 640408
+    },
+    "crypto/ecdsa": {
+      "sha256": "50117aa1422abfff2d0100c6d25200a4dce1d00c055514df7bdd1df5eef4e76e",
+      "size": 1906116
+    },
+    "crypto/internal/fips140/edwards25519": {
+      "sha256": "6030ebcdf462863ae940eb1dad03f91440c6794d35a900080ff8d86c5d05b451",
+      "size": 407784
+    },
+    "crypto/internal/fips140/ed25519": {
+      "sha256": "5e8733a715b1ddb056ada834566531e0920d88dbd329ce719e436c7d7416e736",
+      "size": 146436
+    },
+    "crypto/ed25519": {
+      "sha256": "e0eeccb1f2a3fb2febb7ea877a8334c06553b5472c73cb84fee7c4b968b872dc",
+      "size": 910470
+    },
+    "crypto/internal/fips140/hkdf": {
+      "sha256": "a19a13339c9f382d31c5aafdbad1dd39eb2905b8d85420a1b437c1d560ca5298",
+      "size": 50262
+    },
+    "crypto/hkdf": {
+      "sha256": "b114c3d250a1511c3b623390192df487d727b8e39b93b589c2497301d16a23c1",
+      "size": 16936
+    },
+    "crypto/hmac": {
+      "sha256": "0a70a4ac465008d2ec592b4a8917953ef795e1c98581d7e65d29c9b86b0f3ebd",
+      "size": 81704
+    },
+    "crypto/internal/fips140/mlkem": {
+      "sha256": "aad842519df26ee907bbb7a27e8038c7e4fa9dbeda981966c34f7c93547b8d64",
+      "size": 399108
+    },
+    "crypto/mlkem": {
+      "sha256": "7bc32f03590e38bb6940ac98370f4a3bb5d139df1b615ac433005fb961a41fe9",
+      "size": 85630
+    },
+    "crypto/sha256": {
+      "sha256": "8a4b95a7212ddbb502d77c126101d76f3b1255e9b9291a6382548f950c1bd112",
+      "size": 24950
+    },
+    "vendor/golang.org/x/crypto/internal/alias": {
+      "sha256": "db438d8f67b3d6f03ea1433c4cb92ac21875925556c5fd50d8f69ee3a1ee4fbc",
+      "size": 6614
+    },
+    "vendor/golang.org/x/crypto/chacha20": {
+      "sha256": "c660f3eee981f4ac44bc22aa7ee58092d7b215870faeb30091c8c8828f8fce6a",
+      "size": 92178
+    },
+    "vendor/golang.org/x/crypto/internal/poly1305": {
+      "sha256": "af43f70c456fc844111d409eb0fa8501782d05c8dd4ff33f490183cbb01435da",
+      "size": 97766
+    },
+    "vendor/golang.org/x/sys/cpu": {
+      "sha256": "3ec6d02aa423832b7a288e455b75f9566955851984a9732758441b6696e232d1",
+      "size": 174902
+    },
+    "vendor/golang.org/x/crypto/chacha20poly1305": {
+      "sha256": "e07613f65e19331b4bd77122742257eefb7c4c3bc12ed6cb0d66a43494ea81e5",
+      "size": 198376
+    },
+    "crypto/hpke": {
+      "sha256": "6fff3f68cbfdc7fb8037875a0795e8a097f3bc510af636e0fa676f95a07d2538",
+      "size": 658860
+    },
+    "crypto/internal/fips140/tls12": {
+      "sha256": "f567bdcb81fc5b85c1b059200f2a729911ad3d08206931f439f4458ad06c0970",
+      "size": 52508
+    },
+    "crypto/internal/fips140/tls13": {
+      "sha256": "a9d50ae5a5ba593877a11fcad026e699fac95d43881d871af1102d76182ced16",
+      "size": 178854
+    },
+    "crypto/rc4": {
+      "sha256": "8c1236e8821b3ccd54faa18ae6bf3bcfdedf00c02fe154f83ca50d400571cab1",
+      "size": 33426
+    },
+    "crypto/internal/fips140/rsa": {
+      "sha256": "4016063ab1e5b34e68d0def0db77161c11d9f25fbd066c6ec50f117799f1a1cf",
+      "size": 365278
+    },
+    "crypto/rsa": {
+      "sha256": "8f1b8f71398f711e136b65d00e9f1854bcdddc7d068d1ebb1ca55bf0c25f7b15",
+      "size": 419988
+    },
+    "crypto/tls/internal/fips140tls": {
+      "sha256": "e8f734432b7268512b1db700ec548e1a01f25990b4e04232a38ce04e1a179456",
+      "size": 13266
+    },
+    "crypto/dsa": {
+      "sha256": "d5969a78bb3631dc08cad0a8d39aac0398143648e8fbcd6454d6bd3b043a6b05",
+      "size": 81572
+    },
+    "crypto/x509/pkix": {
+      "sha256": "01484d7f3340e18b217e202fdc00d6fec0e9d6f38801ff0675dfb9370f272b4f",
+      "size": 134816
+    },
+    "encoding/pem": {
+      "sha256": "62e6f9f70d484184055d9e09864a1b6b9942c47a8143b5a9e6354601b235e15a",
+      "size": 142382
+    },
+    "maps": {
+      "sha256": "0a4e5e74fe0e34a3a8d26ee10db7287ea77f18d214a90ec795738544fba7c655",
+      "size": 8714
+    },
+    "net/url": {
+      "sha256": "b81de360bc691373971525a6ffa1d18493911ee5464b5b0b4d348bcf2afd24b1",
+      "size": 500428
+    },
+    "crypto/x509": {
+      "sha256": "798e42236ef5547fc1c3d54adb9bdcec737c13b818ffa0514dbd3ae3962c3f4e",
+      "size": 2305216
+    },
+    "crypto/tls": {
+      "sha256": "a7128eb590e6b60fef50cc59d1d0735cccc3f87e6803739dfb186c83c12ebe02",
+      "size": 4976782
+    },
+    "vendor/golang.org/x/text/transform": {
+      "sha256": "087fe214f1b73a1a0493a6cc78fae0b865e999fd21970396cb405b70d2cc391e",
+      "size": 167662
+    },
+    "vendor/golang.org/x/text/unicode/bidi": {
+      "sha256": "3b56cdfb242c66c0d2c3001859f85dea93a7f921db1fd24e7ec96fa1628f7224",
+      "size": 466996
+    },
+    "vendor/golang.org/x/text/secure/bidirule": {
+      "sha256": "6b32c4ecff47359439214e74b6ece57c9e24b34dd2e7d7623d79ffc0ccb57261",
+      "size": 67142
+    },
+    "vendor/golang.org/x/text/unicode/norm": {
+      "sha256": "612b69711d60422be20a0a561783538387fb9f47cc3590dc93fb415451b5d9ad",
+      "size": 806426
+    },
+    "vendor/golang.org/x/net/idna": {
+      "sha256": "deade94637473b8bd7751051e6564974ad630591628f5ed3e9077031ab08141a",
+      "size": 364070
+    },
+    "net/textproto": {
+      "sha256": "714ec6e89ce7151ae7bd87d6096735b3324f6d5f11660fdcb7d0dfe95799a9b9",
+      "size": 361018
+    },
+    "vendor/golang.org/x/net/http/httpguts": {
+      "sha256": "071bd3f0cc9b2ab2b80295169d74f559a681f7c3c20dc071abe8746c6caf27e0",
+      "size": 62820
+    },
+    "vendor/golang.org/x/net/http/httpproxy": {
+      "sha256": "9cafe3b05f7f7bf261cd0ff8f3470107064a39b9ac408cbcb8c00a88b80a2def",
+      "size": 150058
+    },
+    "vendor/golang.org/x/net/http2/hpack": {
+      "sha256": "071d601e4fc10fc39d1d5203564a49af78a055043e87e4a5c8f2645808bda023",
+      "size": 397220
+    },
+    "mime": {
+      "sha256": "c063895352e64325b1412903fbcd4202eb74ce507388f7856e75674bf83f4dfb",
+      "size": 974322
+    },
+    "mime/quotedprintable": {
+      "sha256": "15060ecb48a161ab48cbb64eb842c0aff0851233c5711f519823d170e7094501",
+      "size": 76310
+    },
+    "path/filepath": {
+      "sha256": "7583e64272828d2e82728e6ee7ba8da5aa72dda84d9128e1bafec5e832a7d805",
+      "size": 305276
+    },
+    "mime/multipart": {
+      "sha256": "daf603240900916c3d5abd8dd6b2d4f5f75d2f6a912b0a04d6319ec19e9f4115",
+      "size": 535020
+    },
+    "net/http/httptrace": {
+      "sha256": "ff4e12271e2492def0f0d96970c209b1582ab622f64b7c2a42a0a6fdd1200ef4",
+      "size": 253776
+    },
+    "net/http/internal": {
+      "sha256": "75c9d5b1eef5579e81c6f5a44b4bfd9a16a2b5ab6acb6ae2ec40aa99e2b0e27c",
+      "size": 128418
+    },
+    "net/http/internal/ascii": {
+      "sha256": "6566914e9379fad7f48ec8787b7ebb7f62bc2ee6738bdb5e98fa52d890c85c3a",
+      "size": 14738
+    },
+    "net/http/internal/httpcommon": {
+      "sha256": "44ab6835a3dececb63da7299f077b0b61fdfc37d5e04e4fa42ff695db85fb76b",
+      "size": 172078
+    },
+    "net/http": {
+      "sha256": "8402e30437884a26eadb0404a083e93d881f3ce71a0287b0c4f26c1ffa32fab5",
+      "size": 8832980
+    },
+    "os/exec": {
+      "sha256": "90019ad8f8604b2802dc9420cf6056d34090d80d196c5530a1ead265fabb3756",
+      "size": 545748
+    },
+    "runtime/debug": {
+      "sha256": "bbcea1e4a4f97969b67a417d92b7c0cdf2abbaf3b53d7dc741fccf43420a7f9f",
+      "size": 269726
+    },
+    "internal/sysinfo": {
+      "sha256": "1285f716c8d0f2d583a2dd6a877b2094d937357c72fd77e397a5e9557cc9c9bf",
+      "size": 36820
+    },
+    "runtime/trace": {
+      "sha256": "dc8991999c60126791d4f58df6df5ebb0eccc962c7c9d8e76a72aa66225d02fd",
+      "size": 234380
+    },
+    "testing": {
+      "sha256": "a80168de3e19e2f010c930ac7d7f1388c242bee514223a395d2f1c0673cf6886",
+      "size": 2495216
+    },
+    "testing/quick": {
+      "sha256": "d16889b5e9006fb82a4cd2c8e2205e0844b3796d00b3781bfd4830ca09e8cd61",
+      "size": 317122
+    }
+  },
+  "totalBytes": 93371834,
+  "source": "approved local standard-library go list -export -deps, offline, CGO disabled"
+}

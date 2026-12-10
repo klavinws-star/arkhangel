@@ -49,7 +49,7 @@ def index(files):
         walk(t.body)
     out=[]
     for e in entries:
-        n=e.pop("node");cls=e.pop("cls");p=e["path"];m=module(p);refs={}
+        n=e.pop("node");e["cuts"]=sorted({x.end_lineno for x in ast.walk(n) if isinstance(x,ast.stmt) and x is not n and e["first"]<=x.end_lineno<e["last"]});cls=e.pop("cls");p=e["path"];m=module(p);refs={}
         # Only imported names not locally rebound (including parameters), self attributes and unshadowed module definitions.
         local=set()
         if isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef)):
