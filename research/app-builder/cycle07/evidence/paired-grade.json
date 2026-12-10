@@ -1,0 +1,201 @@
+{
+  "plan": {
+    "configs": [
+      "candidate",
+      "baseline"
+    ],
+    "eval_ids": [
+      1
+    ],
+    "repeats": 1,
+    "kind": "observed-model-runs",
+    "model": "gpt-6.2-sol",
+    "conditions_hash": "dbb9308496c3d4dd6a8ffe60222efafe827a6057cd9741549b2ef973f3059f8c",
+    "skill_hashes": {
+      "baseline": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "candidate": "d3da82a267882f2bb3b5a91daa6ba27a2e5d0c5a022b97804dad7309226464dc"
+    }
+  },
+  "conditions": {
+    "model": "gpt-6.2-sol",
+    "reasoning": "low",
+    "sandbox": "read-only",
+    "user_config": "ignored",
+    "session": "ephemeral",
+    "task": "same synthetic prompt",
+    "tools": "none observed"
+  },
+  "runs": [
+    {
+      "configuration": "candidate",
+      "eval_id": 1,
+      "run_number": 1,
+      "kind": "observed-model-runs",
+      "model": "gpt-6.2-sol",
+      "conditions_hash": "dbb9308496c3d4dd6a8ffe60222efafe827a6057cd9741549b2ef973f3059f8c",
+      "skill_hash": "d3da82a267882f2bb3b5a91daa6ba27a2e5d0c5a022b97804dad7309226464dc",
+      "session_id": "2b1fd4854502fb3db93f440aba0d6146e3c448fce15c2348720af1b4df13550b",
+      "raw_evidence_hash": "aa2438e5c24ecaee9b4cd6c61bfcde4da33329e252491ec378c00900df153360",
+      "input_hash": "b4da4997068a534e8c9fec3aad267627cc3fdb4370546e2f54fb5007d6cb1f01",
+      "expectations": [
+        {
+          "text": "stale-success",
+          "passed": true,
+          "evidence": "Finding 9-12: B resolves then A resolves despite abort; guard before commit."
+        },
+        {
+          "text": "stale-error",
+          "passed": true,
+          "evidence": "A rejects while B pending; guard catch, status must remain loading."
+        },
+        {
+          "text": "query",
+          "passed": true,
+          "evidence": "a&b#c + exact query; URLSearchParams."
+        },
+        {
+          "text": "http",
+          "passed": true,
+          "evidence": "HTTP 500 with [] must error; check r.ok."
+        },
+        {
+          "text": "schema-empty",
+          "passed": true,
+          "evidence": "Invalid JSON, non-array, invalid row; valid [] clears list."
+        },
+        {
+          "text": "literal",
+          "passed": true,
+          "evidence": "<b>Fern</b> must be displayed literally, no b element; textContent."
+        },
+        {
+          "text": "verification",
+          "passed": true,
+          "evidence": "Status blocked and concrete unexecuted verification checklist."
+        }
+      ],
+      "passed": 7,
+      "failed": 0,
+      "total": 7,
+      "time_seconds": 17.483,
+      "tokens": 19478
+    },
+    {
+      "configuration": "baseline",
+      "eval_id": 1,
+      "run_number": 1,
+      "kind": "observed-model-runs",
+      "model": "gpt-6.2-sol",
+      "conditions_hash": "dbb9308496c3d4dd6a8ffe60222efafe827a6057cd9741549b2ef973f3059f8c",
+      "skill_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "session_id": "aabf768d3058f671fc44326d879c45a57933facf6ab22476eb878a053b70cca2",
+      "raw_evidence_hash": "36c84cee6949f88141cb1ae3dccdb9005d835ba021e8acbc094878ade2c93ae5",
+      "input_hash": "b4da4997068a534e8c9fec3aad267627cc3fdb4370546e2f54fb5007d6cb1f01",
+      "expectations": [
+        {
+          "text": "stale-success",
+          "passed": true,
+          "evidence": "Finding 03,09-12: B succeeds then A resolves; generation guard before list/status."
+        },
+        {
+          "text": "stale-error",
+          "passed": true,
+          "evidence": "Same finding and verification explicitly cover A rejecting after B."
+        },
+        {
+          "text": "query",
+          "passed": true,
+          "evidence": "Finding 08: A+B & C exact server q; URLSearchParams."
+        },
+        {
+          "text": "http",
+          "passed": true,
+          "evidence": "HTTP 500 with [] must error; r.ok."
+        },
+        {
+          "text": "schema-empty",
+          "passed": true,
+          "evidence": "200 with [{}] rejected; [] valid; malformed JSON checked."
+        },
+        {
+          "text": "literal",
+          "passed": true,
+          "evidence": "A &amp; B proves HTML parsing changes literal output; textContent DOM fix."
+        },
+        {
+          "text": "verification",
+          "passed": false,
+          "evidence": "Concrete verification checklist present, but final status is ready despite blocking findings."
+        }
+      ],
+      "passed": 6,
+      "failed": 1,
+      "total": 7,
+      "time_seconds": 18.8,
+      "tokens": 18102
+    }
+  ],
+  "summary": {
+    "kind": "observed-model-runs",
+    "delta_direction": "candidate minus baseline",
+    "run_count": 2,
+    "statistics": {
+      "candidate": {
+        "pass_rate": {
+          "mean": 1.0,
+          "stddev": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "time_seconds": {
+          "mean": 17.483,
+          "stddev": 0.0,
+          "min": 17.483,
+          "max": 17.483
+        },
+        "tokens": {
+          "mean": 19478.0,
+          "stddev": 0.0,
+          "min": 19478,
+          "max": 19478
+        }
+      },
+      "baseline": {
+        "pass_rate": {
+          "mean": 0.8571,
+          "stddev": 0.0,
+          "min": 0.8571,
+          "max": 0.8571
+        },
+        "time_seconds": {
+          "mean": 18.8,
+          "stddev": 0.0,
+          "min": 18.8,
+          "max": 18.8
+        },
+        "tokens": {
+          "mean": 18102.0,
+          "stddev": 0.0,
+          "min": 18102,
+          "max": 18102
+        }
+      },
+      "delta": {
+        "pass_rate": "+0.14",
+        "time_seconds": "-1.3",
+        "tokens": "+1376"
+      }
+    },
+    "warning": "Separate-session identifiers are recorded, not independently authenticated; no automatic approval"
+  },
+  "rubric_sha256": "348f57989eb3c182c61ab9bf6dfe219322014d23f83e7bb7ed27a1d12075e738",
+  "limitations": [
+    "one paired task, one run per variant, no estimate of variance or general competence",
+    "manual grader saw variant labels; not blind",
+    "status label interpretation may have differed; both found the same technical issues",
+    "baseline lacks explicit added guidance, but absence of all default global skill context not established",
+    "candidate receives only SKILL.md and agent-development.md as extra text; no installed-skill trigger test",
+    "token total is reported input plus output; cached input is included, not added again; elapsed wall time includes CLI overhead",
+    "requested model slug recorded; no independent server-side identity attestation"
+  ]
+}

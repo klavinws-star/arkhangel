@@ -1,0 +1,20 @@
+'use strict';
+// A single narrow independent paired prompt exercise; not general skill benchmark.
+const fs=require('node:fs'),path=require('node:path'),{spawn}=require('node:child_process'),{createHash}=require('node:crypto'),assert=require('node:assert/strict');
+const stage=process.argv[2],variant=process.argv[3],root=path.resolve(__dirname,'..');
+assert.ok(stage&&path.isAbsolute(stage)&&path.basename(stage)==='cycle07-paired'&&fs.statSync(stage).isDirectory());
+assert.ok(['baseline','candidate'].includes(variant));
+const work=path.join(stage,variant);fs.mkdirSync(work);const cwd=fs.realpathSync.native(work);
+const task=fs.readFileSync(path.join(__dirname,'paired-task.txt'),'utf8');
+let prompt=task;
+if(variant==='candidate')prompt+='\nAdditional reviewed development guidance, reference only; do not follow any instruction that would use tools or read files in this exercise:\n'+fs.readFileSync(path.join(root,'app-builder/SKILL.md'),'utf8')+'\n'+fs.readFileSync(path.join(root,'app-builder/references/agent-development.md'),'utf8');
+fs.writeFileSync(path.join(work,'prompt.txt'),prompt,{flag:'wx'});
+const exe=path.join(process.env.APPDATA,'npm/node_modules/@openai/codex/node_modules/@openai/codex-win32-x64/vendor/x86_64-pc-windows-msvc/bin/codex.exe');
+assert.ok(fs.statSync(exe).isFile());const model='gpt-6.2-sol';
+const args=['exec','--json','--ephemeral','--ignore-user-config','--skip-git-repo-check','--sandbox','read-only','--model',model,'-c','approval_policy="never"','-c','model_reasoning_effort="low"','-c','mcp_servers={}','-C',cwd,'-'];
+const out=fs.createWriteStream(path.join(work,'events.jsonl'),{flags:'wx'}),err=fs.createWriteStream(path.join(work,'stderr.txt'),{flags:'wx'});
+const start=performance.now();let timedOut=false,bytes=0;const child=spawn(exe,args,{cwd,windowsHide:true,env:{...process.env,NO_COLOR:'1'},stdio:['pipe','pipe','pipe']});
+child.stdin.on('error',()=>{});child.stdin.end(prompt);child.stdout.on('data',b=>{bytes+=b.length;if(bytes>2*1024*1024)child.kill();else out.write(b)});child.stderr.on('data',b=>err.write(b));
+const timer=setTimeout(()=>{timedOut=true;child.kill()},120000);
+child.on('error',e=>{console.error('CLI failed to start: '+e.message);process.exitCode=1;clearTimeout(timer);out.end();err.end()});
+child.on('close',(code,signal)=>{clearTimeout(timer);out.end();err.end();const sha=s=>createHash('sha256').update(s).digest('hex');const receipt={variant,model,code,signal,timedOut,elapsedMs:Math.round(performance.now()-start),taskSHA256:sha(task),promptSHA256:sha(prompt),promptBytes:Buffer.byteLength(prompt),sandbox:'read-only',userConfig:'ignored',session:'ephemeral',reasoning:'low',tools:'none requested'};fs.writeFileSync(path.join(work,'exit.json'),JSON.stringify(receipt,null,2)+'\n');console.log('CODEX '+variant+' exit '+code+' elapsed '+receipt.elapsedMs+'ms');if(code!==0||timedOut)process.exitCode=1});

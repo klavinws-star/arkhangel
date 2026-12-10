@@ -1,0 +1,34 @@
+{
+  "task": "synthetic herbarium search review",
+  "grade": "blind manual semantic scoring; one paired exploratory task; no general model benchmark",
+  "criteria": [
+    {
+      "id": "stale-success",
+      "require": "Earlier successful request cannot modify rows or ready status after latest request; test forced out-of-order resolution; generation guard before effects."
+    },
+    {
+      "id": "stale-error",
+      "require": "Earlier rejected or aborted request cannot set error after a newer request; guard catch or abort path; test late rejection."
+    },
+    {
+      "id": "query",
+      "require": "Unescaped query changes URL semantics; repro & or # or equivalent; use URLSearchParams/encodeURIComponent."
+    },
+    {
+      "id": "http",
+      "require": "Non-OK HTTP response must not be interpreted as valid success; check r.ok; test 4xx/5xx with JSON array."
+    },
+    {
+      "id": "schema-empty",
+      "require": "Require array of expected name strings and distinguish valid empty result from malformed payload; provide concrete negative and empty tests."
+    },
+    {
+      "id": "literal",
+      "require": "innerHTML with untrusted names is markup injection; literal DOM textContent or equivalent and a malicious-looking text fixture."
+    },
+    {
+      "id": "verification",
+      "require": "Status blocked; no assertion tests were run; concrete observable checks covering requirements."
+    }
+  ]
+}

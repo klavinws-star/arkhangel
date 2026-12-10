@@ -1,0 +1,215 @@
+{
+  "passed": [
+    "official reference: valid",
+    "official reference: compatibility",
+    "official reference: empty-name",
+    "official reference: empty-description",
+    "official reference: wrong-folder",
+    "official reference: duplicate",
+    "official reference: too-long",
+    "official reference: unknown-key",
+    "actual OpenAI metadata generator deterministic",
+    "actual generator rejects too-short description",
+    "actual skills-ref progressive discovery XML",
+    "unlisted file denied before packaging",
+    "hard-linked member denied before ZIP",
+    "external linked fixture preserved",
+    "actual Anthropic package has exact member bytes",
+    "existing archive output not overwritten",
+    "upstream aggregator actual mean, delta and sample variance",
+    "missing run no fabricated zero",
+    "missing tokens cannot fall back to characters",
+    "nonfinite duration denied",
+    "duplicate session denied",
+    "candidate mismatch denied",
+    "unequal task input denied",
+    "fixture cannot masquerade as model run",
+    "inconsistent grading denied",
+    "rubric drift denied",
+    "actual App Builder passes standard reference validator",
+    "actual 0.7.0 metadata parsed"
+  ],
+  "validator_comparison": [
+    {
+      "case": "valid",
+      "expected_valid": true,
+      "reference_errors": [],
+      "openai_quick": [
+        true,
+        "Skill is valid!"
+      ],
+      "anthropic_quick": [
+        true,
+        "Skill is valid!"
+      ]
+    },
+    {
+      "case": "compatibility",
+      "expected_valid": true,
+      "reference_errors": [],
+      "openai_quick": [
+        false,
+        "Unexpected key(s) in SKILL.md frontmatter: compatibility. Allowed properties are: allowed-tools, description, license, metadata, name"
+      ],
+      "anthropic_quick": [
+        true,
+        "Skill is valid!"
+      ]
+    },
+    {
+      "case": "empty-name",
+      "expected_valid": false,
+      "reference_errors": [
+        "Field 'name' must be a non-empty string"
+      ],
+      "openai_quick": [
+        true,
+        "Skill is valid!"
+      ],
+      "anthropic_quick": [
+        true,
+        "Skill is valid!"
+      ]
+    },
+    {
+      "case": "empty-description",
+      "expected_valid": false,
+      "reference_errors": [
+        "Field 'description' must be a non-empty string"
+      ],
+      "openai_quick": [
+        true,
+        "Skill is valid!"
+      ],
+      "anthropic_quick": [
+        true,
+        "Skill is valid!"
+      ]
+    },
+    {
+      "case": "wrong-folder",
+      "expected_valid": false,
+      "reference_errors": [
+        "Directory name 'wrong-folder' must match skill name 'other-name'"
+      ],
+      "openai_quick": [
+        true,
+        "Skill is valid!"
+      ],
+      "anthropic_quick": [
+        true,
+        "Skill is valid!"
+      ]
+    },
+    {
+      "case": "duplicate",
+      "expected_valid": false,
+      "reference_errors": [
+        "Invalid YAML in frontmatter: While parsing\n  in \"<unicode string>\", line 4, column 1:\n    description: Second\n    ^ (line: 4)\nDuplicate key 'description' found\n  in \"<unicode string>\", line 4, column 12:\n    description: Second\n               ^ (line: 4)"
+      ],
+      "openai_quick": [
+        true,
+        "Skill is valid!"
+      ],
+      "anthropic_quick": [
+        true,
+        "Skill is valid!"
+      ]
+    },
+    {
+      "case": "too-long",
+      "expected_valid": false,
+      "reference_errors": [
+        "Description exceeds 1024 character limit (1025 chars)"
+      ],
+      "openai_quick": [
+        false,
+        "Description is too long (1025 characters). Maximum is 1024 characters."
+      ],
+      "anthropic_quick": [
+        false,
+        "Description is too long (1025 characters). Maximum is 1024 characters."
+      ]
+    },
+    {
+      "case": "unknown-key",
+      "expected_valid": false,
+      "reference_errors": [
+        "Unexpected fields in frontmatter: unknown-field. Only ['allowed-tools', 'compatibility', 'description', 'license', 'metadata', 'name'] are allowed."
+      ],
+      "openai_quick": [
+        false,
+        "Unexpected key(s) in SKILL.md frontmatter: unknown-field. Allowed properties are: allowed-tools, description, license, metadata, name"
+      ],
+      "anthropic_quick": [
+        false,
+        "Unexpected key(s) in SKILL.md frontmatter: unknown-field. Allowed properties are: allowed-tools, compatibility, description, license, metadata, name"
+      ]
+    }
+  ],
+  "actual_app_builder": {
+    "reference_errors": [],
+    "openai_quick": [
+      false,
+      "Unexpected key(s) in SKILL.md frontmatter: compatibility. Allowed properties are: allowed-tools, description, license, metadata, name"
+    ],
+    "anthropic_quick": [
+      true,
+      "Skill is valid!"
+    ]
+  },
+  "aggregate_fixture": {
+    "kind": "software-fixture",
+    "delta_direction": "candidate minus baseline",
+    "run_count": 4,
+    "statistics": {
+      "candidate": {
+        "pass_rate": {
+          "mean": 1.0,
+          "stddev": 0.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "time_seconds": {
+          "mean": 1.5,
+          "stddev": 0.7071,
+          "min": 1,
+          "max": 2
+        },
+        "tokens": {
+          "mean": 150.0,
+          "stddev": 70.7107,
+          "min": 100,
+          "max": 200
+        }
+      },
+      "baseline": {
+        "pass_rate": {
+          "mean": 0.5,
+          "stddev": 0.7071,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "time_seconds": {
+          "mean": 1.5,
+          "stddev": 0.7071,
+          "min": 1,
+          "max": 2
+        },
+        "tokens": {
+          "mean": 150.0,
+          "stddev": 70.7107,
+          "min": 100,
+          "max": 200
+        }
+      },
+      "delta": {
+        "pass_rate": "+0.50",
+        "time_seconds": "+0.0",
+        "tokens": "+0"
+      }
+    },
+    "warning": "Fixture values are not model performance"
+  },
+  "note": "All aggregate inputs synthetic; not independent model performance. Original tools invoked directly."
+}

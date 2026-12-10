@@ -1,0 +1,12 @@
+{
+  "passed": [
+    "real child condition then actual exit 0",
+    "stdout readiness is not successful completion",
+    "observation abort clears pending wait",
+    "bounded timeout not treated as effect failure",
+    "existing event selected by predicate",
+    "source error propagated rather than swallowed",
+    "unbounded observation rejected"
+  ],
+  "method": "adapted MIT upstream waitForEventMatch; real Node child stdout and close events; no actual effect retried"
+}

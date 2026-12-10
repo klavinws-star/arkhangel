@@ -1,0 +1,158 @@
+{
+  "results": [
+    {
+      "variant": "baseline",
+      "receipt": {
+        "variant": "baseline",
+        "model": "gpt-6.2-sol",
+        "code": 0,
+        "signal": null,
+        "timedOut": false,
+        "elapsedMs": 18800,
+        "taskSHA256": "b4da4997068a534e8c9fec3aad267627cc3fdb4370546e2f54fb5007d6cb1f01",
+        "promptSHA256": "b4da4997068a534e8c9fec3aad267627cc3fdb4370546e2f54fb5007d6cb1f01",
+        "promptBytes": 1498,
+        "sandbox": "read-only",
+        "userConfig": "ignored",
+        "session": "ephemeral",
+        "reasoning": "low",
+        "tools": "none requested"
+      },
+      "session_hash": "aabf768d3058f671fc44326d879c45a57933facf6ab22476eb878a053b70cca2",
+      "raw_evidence_hash": "36c84cee6949f88141cb1ae3dccdb9005d835ba021e8acbc094878ade2c93ae5",
+      "extra_guidance_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ],
+      "agent_item_type": "agent_message",
+      "tool_events": 0,
+      "usage": {
+        "input_tokens": 17461,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 641,
+        "reasoning_output_tokens": 48
+      },
+      "answer": {
+        "status": "ready",
+        "findings": [
+          {
+            "line": "03, 09–12",
+            "defect": "The captured generation is never checked. A superseded request can overwrite the list and status on success or set the status to error on rejection.",
+            "minimal_reproduction": "Start A, then B. Let B succeed, then let A resolve despite the abort or reject after B completes.",
+            "expected": "B's list and done status remain visible in both cases.",
+            "fix": "Check that my equals generation immediately before updating the list and status, and apply the same guard in the catch handler."
+          },
+          {
+            "line": "08",
+            "defect": "Raw query text is concatenated into the URL, so characters such as + and & can change the decoded parameter value.",
+            "minimal_reproduction": "Look up A+B & C and inspect the server's decoded q parameter.",
+            "expected": "The server receives one q parameter with the exact value A+B & C.",
+            "fix": "Serialize the query with URLSearchParams."
+          },
+          {
+            "line": "10",
+            "defect": "innerHTML parses names as HTML, changing how literal names are displayed.",
+            "minimal_reproduction": "Return one row whose name is the literal string A &amp; B. The UI displays A & B.",
+            "expected": "The UI displays the literal string A &amp; B.",
+            "fix": "Create each li as a DOM element, assign its textContent to the validated name, and replace the list children."
+          },
+          {
+            "line": "08–11",
+            "defect": "The code skips HTTP status and row validation. A 500 response with [] or a 200 response with [{}] can produce a done status.",
+            "minimal_reproduction": "Return HTTP 500 with [] or HTTP 200 with [{}].",
+            "expected": "Both responses produce error. HTTP 200 with [] clears the list and produces done.",
+            "fix": "Require r.ok, parse the JSON, and validate that the payload is an array and every row has a string name before rendering or setting done."
+          }
+        ],
+        "verification": [
+          "Complete B successfully before A, then resolve A with different rows. Repeat with A rejecting. Confirm B's rows and done status persist.",
+          "Look up A+B & C and confirm the server decodes exactly one q parameter with that exact value.",
+          "Return a name containing the literal text A &amp; B and confirm the displayed text matches it exactly.",
+          "Confirm HTTP 200 with [] clears the list and reports done. Confirm HTTP 500 with [], HTTP 200 with [{}], and malformed JSON each report error without displaying done."
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "receipt": {
+        "variant": "candidate",
+        "model": "gpt-6.2-sol",
+        "code": 0,
+        "signal": null,
+        "timedOut": false,
+        "elapsedMs": 17483,
+        "taskSHA256": "b4da4997068a534e8c9fec3aad267627cc3fdb4370546e2f54fb5007d6cb1f01",
+        "promptSHA256": "89110236720408e605c6561fca78228c15ff07a455c313e39e2f5cd4223a9e4f",
+        "promptBytes": 9446,
+        "sandbox": "read-only",
+        "userConfig": "ignored",
+        "session": "ephemeral",
+        "reasoning": "low",
+        "tools": "none requested"
+      },
+      "session_hash": "2b1fd4854502fb3db93f440aba0d6146e3c448fce15c2348720af1b4df13550b",
+      "raw_evidence_hash": "aa2438e5c24ecaee9b4cd6c61bfcde4da33329e252491ec378c00900df153360",
+      "extra_guidance_hash": "d3da82a267882f2bb3b5a91daa6ba27a2e5d0c5a022b97804dad7309226464dc",
+      "event_types": [
+        "thread.started",
+        "turn.started",
+        "item.completed",
+        "turn.completed"
+      ],
+      "agent_item_type": "agent_message",
+      "tool_events": 0,
+      "usage": {
+        "input_tokens": 18885,
+        "cached_input_tokens": 13952,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 593,
+        "reasoning_output_tokens": 0
+      },
+      "answer": {
+        "status": "blocked",
+        "findings": [
+          {
+            "line": "9–12",
+            "defect": "An older request can replace the latest list or overwrite its status. An aborted request can also set the status to error while the latest request is loading.",
+            "minimal_reproduction": "Start A, then B. Let B succeed, then let A resolve despite abort. In a separate run, let A reject while B is pending.",
+            "expected": "Only B can update the list or status after it starts.",
+            "fix": "Check my against generation before committing results and before setting error in the catch block."
+          },
+          {
+            "line": 10,
+            "defect": "Names are parsed as HTML.",
+            "minimal_reproduction": "Return a name of <b>Fern</b>. The list renders bold Fern and drops the literal tags.",
+            "expected": "The list displays the full string <b>Fern</b> as text.",
+            "fix": "Create li elements, assign each name through textContent, and replace the list children."
+          },
+          {
+            "line": 8,
+            "defect": "Raw query characters can change the URL structure.",
+            "minimal_reproduction": "Search for a&b#c. The server receives a as the value of q.",
+            "expected": "The server receives the exact string a&b#c as the value of q.",
+            "fix": "Serialize q with URLSearchParams."
+          },
+          {
+            "line": "9–11",
+            "defect": "The UI accepts HTTP errors with array bodies and malformed rows as successful results.",
+            "minimal_reproduction": "Return HTTP 500 with [] or HTTP 200 with [{}]. Both reach done. The second displays undefined.",
+            "expected": "A successful response containing [] clears the list and sets done. HTTP failures and invalid payloads set error.",
+            "fix": "Check r.ok and validate that the parsed body is an array whose entries each have a string name before rendering or setting done."
+          }
+        ],
+        "verification": [
+          "Start A then B. Resolve B first and A last despite abort. Confirm B's list and status persist.",
+          "Start A then B. Reject A while B is pending. Confirm the status stays loading until B finishes.",
+          "Search for a&b#c + and confirm the server decodes q to that exact string.",
+          "Return a name of <b>Fern</b>. Confirm the list item displays the literal tags and contains no b element.",
+          "Confirm HTTP 200 with [] clears the list and sets done. Confirm HTTP 500 with [], invalid JSON, a non-array body, and an array containing a row without a string name each produce error without reporting done."
+        ]
+      }
+    }
+  ],
+  "method": "two actual separate Codex CLI threads; raw JSONL retained only in staging; public session IDs hashed; no tool calls observed; user config ignored but global default context not proven absent; baseline has no explicit added App Builder guidance; not full installed-skill trigger test"
+}

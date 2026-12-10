@@ -1,0 +1,4 @@
+interface:
+  display_name: "ARKHANGEL App Builder"
+  short_description: "Build, test and repair professional applications"
+  default_prompt: "Use App Builder to create a working application with verified reusable components."

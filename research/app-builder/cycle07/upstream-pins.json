@@ -1,0 +1,410 @@
+[
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-creator/LICENSE.txt",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-creator/LICENSE.txt",
+    "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "size": 11358
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-creator/SKILL.md",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-creator/SKILL.md",
+    "blob": "72bc0b97e7a6476254a9d5c424c9971748402ec3",
+    "size": 18664
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-creator/scripts/quick_validate.py",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-creator/scripts/quick_validate.py",
+    "blob": "0547b4041a5f58fa19892079a114a1df98286406",
+    "size": 3293
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-creator/scripts/generate_openai_yaml.py",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-creator/scripts/generate_openai_yaml.py",
+    "blob": "1a9d784f8704999daf55a2b9036094949d9af3f8",
+    "size": 6614
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-creator/scripts/init_skill.py",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-creator/scripts/init_skill.py",
+    "blob": "f90703eca8159a21a9684ed1df974c702d92f814",
+    "size": 14483
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-creator/references/openai_yaml.md",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-creator/references/openai_yaml.md",
+    "blob": "da5629f8de500ec6f81291d239a2d9c68d1d9044",
+    "size": 2130
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-installer/LICENSE.txt",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-installer/LICENSE.txt",
+    "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+    "size": 11358
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-installer/SKILL.md",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-installer/SKILL.md",
+    "blob": "8ca23bf833379d2272a0a67e0026c2709b8823f1",
+    "size": 3240
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-installer/scripts/install-skill-from-github.py",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-installer/scripts/install-skill-from-github.py",
+    "blob": "1c8ce89d0a4c54f1eb8ec00625e8fc0fa59301ae",
+    "size": 10096
+  },
+  {
+    "repo": "openai/skills",
+    "ref": "49f948faa9258a0c61caceaf225e179651397431",
+    "path": "skills/.system/skill-installer/scripts/github_utils.py",
+    "dst": "cycle07/upstream/openai-skills/skills/.system/skill-installer/scripts/github_utils.py",
+    "blob": "711f597e4cf0c08b897083c1c337e13524a76260",
+    "size": 659
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator/LICENSE.txt",
+    "dst": "cycle07/upstream/anthropic-skills/skills/skill-creator/LICENSE.txt",
+    "blob": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+    "size": 11345
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator/scripts/aggregate_benchmark.py",
+    "dst": "cycle07/upstream/anthropic-skills/skills/skill-creator/scripts/aggregate_benchmark.py",
+    "blob": "3e66e8c105be9bab9f0e9c61f0d1482619401580",
+    "size": 14386
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator/scripts/quick_validate.py",
+    "dst": "cycle07/upstream/anthropic-skills/skills/skill-creator/scripts/quick_validate.py",
+    "blob": "ed8e1dddce77b16af13c6f36b3fe86c4ac7c590c",
+    "size": 3972
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator/scripts/package_skill.py",
+    "dst": "cycle07/upstream/anthropic-skills/skills/skill-creator/scripts/package_skill.py",
+    "blob": "f48eac444656ddc41204aac1760a217951ce609e",
+    "size": 4234
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator/references/schemas.md",
+    "dst": "cycle07/upstream/anthropic-skills/skills/skill-creator/references/schemas.md",
+    "blob": "b6eeaa2d4a34c1653069585c6c5603da39a5bdbe",
+    "size": 12061
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator/scripts/run_eval.py",
+    "dst": "cycle07/upstream/anthropic-skills/skills/skill-creator/scripts/run_eval.py",
+    "blob": "e58c70bea39d5b252a1e819f242bbdcdf20e8b87",
+    "size": 11464
+  },
+  {
+    "repo": "anthropics/skills",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator/scripts/improve_description.py",
+    "dst": "cycle07/upstream/anthropic-skills/skills/skill-creator/scripts/improve_description.py",
+    "blob": "06bcec76122446986e3610c20a39c466de36f495",
+    "size": 11116
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "LICENSE",
+    "dst": "cycle07/upstream/agentskills/LICENSE",
+    "blob": "a20f4476df158a57a68409015ea607c738856f57",
+    "size": 11344
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "docs/specification.mdx",
+    "dst": "cycle07/upstream/agentskills/docs/specification.mdx",
+    "blob": "d9a2db099d905da8b879a5c6f996728073985279",
+    "size": 7166
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/pyproject.toml",
+    "dst": "cycle07/upstream/agentskills/skills-ref/pyproject.toml",
+    "blob": "26f0bd339ff79a1f51a9dbeb10c424fd9c09cb73",
+    "size": 571
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/src/skills_ref/__init__.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/src/skills_ref/__init__.py",
+    "blob": "43776daaf113e072d0e3cd7bed8d898ba4e12939",
+    "size": 449
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/src/skills_ref/cli.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/src/skills_ref/cli.py",
+    "blob": "9af9fc3068a6420d8d0715616b11d2628e10a86a",
+    "size": 2697
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/src/skills_ref/errors.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/src/skills_ref/errors.py",
+    "blob": "e9b49b50a02f27a08df2d9561c7d1973974ab17f",
+    "size": 572
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/src/skills_ref/models.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/src/skills_ref/models.py",
+    "blob": "77fa89ed2ccce99b10068fccd2ca26a2db24b1b1",
+    "size": 1461
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/src/skills_ref/parser.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/src/skills_ref/parser.py",
+    "blob": "690c14e27b61405e3b1346dc22c8678cd3e79b35",
+    "size": 3413
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/src/skills_ref/prompt.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/src/skills_ref/prompt.py",
+    "blob": "3a7d714bf60745a04e025764e724e9043791b6e9",
+    "size": 1724
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/src/skills_ref/validator.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/src/skills_ref/validator.py",
+    "blob": "22cf6f8ae5f905d780cb097c0938711cc37016a9",
+    "size": 5154
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/tests/__init__.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/tests/__init__.py",
+    "blob": "e33067fe47fd1bc61c34344e24be742f12d992da",
+    "size": 36
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/tests/test_parser.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/tests/test_parser.py",
+    "blob": "c1b9c4a1c7c14f55cffcdccfa5028eefb5f9ffd3",
+    "size": 4765
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/tests/test_prompt.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/tests/test_prompt.py",
+    "blob": "3173c5e7b31e129653c7c82fbb9f4be8a5ffde4f",
+    "size": 1713
+  },
+  {
+    "repo": "agentskills/agentskills",
+    "ref": "83021e2be457a9b6679148719c1f6074f0ad975e",
+    "path": "skills-ref/tests/test_validator.py",
+    "dst": "cycle07/upstream/agentskills/skills-ref/tests/test_validator.py",
+    "blob": "3b5e89da7af4b5db2eb8aa74d35a5f7e2e3893c7",
+    "size": 7220
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "LICENSE",
+    "dst": "app-builder/upstream/superpowers/LICENSE",
+    "blob": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+    "size": 1070
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/systematic-debugging/SKILL.md",
+    "dst": "app-builder/upstream/superpowers/systematic-debugging/SKILL.md",
+    "blob": "62fc752aaef59a8bbed5d305f4cadc60f8ae07ed",
+    "size": 9530
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+    "dst": "app-builder/upstream/superpowers/systematic-debugging/condition-based-waiting-example.ts",
+    "blob": "703a06b653160d060bbf46ab5c6e0cd7446bd592",
+    "size": 5054
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/systematic-debugging/condition-based-waiting.md",
+    "dst": "app-builder/upstream/superpowers/systematic-debugging/condition-based-waiting.md",
+    "blob": "70994f777c586f7d4c43033aac34c7cf0da6688b",
+    "size": 3516
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/systematic-debugging/root-cause-tracing.md",
+    "dst": "app-builder/upstream/superpowers/systematic-debugging/root-cause-tracing.md",
+    "blob": "0e72e8f9566b7ef85e814633d1feacad9d0c5868",
+    "size": 5321
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/systematic-debugging/defense-in-depth.md",
+    "dst": "app-builder/upstream/superpowers/systematic-debugging/defense-in-depth.md",
+    "blob": "e2483354dc2b62478a2624e34ca18bc0efe887b2",
+    "size": 3650
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/systematic-debugging/find-polluter.sh",
+    "dst": "app-builder/upstream/superpowers/systematic-debugging/find-polluter.sh",
+    "blob": "985f5d08ccf8a3f2d40739cfcaf4413bb24bf1cb",
+    "size": 1986
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/test-driven-development/SKILL.md",
+    "dst": "app-builder/upstream/superpowers/test-driven-development/SKILL.md",
+    "blob": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+    "size": 9578
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/test-driven-development/writing-good-tests.md",
+    "dst": "app-builder/upstream/superpowers/test-driven-development/writing-good-tests.md",
+    "blob": "d3c4482fd30b4f9084bb61545fe73939a7502c28",
+    "size": 8268
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "dst": "app-builder/upstream/superpowers/verification-before-completion/SKILL.md",
+    "blob": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+    "size": 3646
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/writing-plans/SKILL.md",
+    "dst": "app-builder/upstream/superpowers/writing-plans/SKILL.md",
+    "blob": "4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00",
+    "size": 10335
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/requesting-code-review/SKILL.md",
+    "dst": "app-builder/upstream/superpowers/requesting-code-review/SKILL.md",
+    "blob": "68d338a58ecdd8b77bfbb519b781ef223dbbb842",
+    "size": 2974
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/requesting-code-review/code-reviewer.md",
+    "dst": "app-builder/upstream/superpowers/requesting-code-review/code-reviewer.md",
+    "blob": "6d358b5d7d450c83cacbe450b7dbd4e673b694ad",
+    "size": 6449
+  },
+  {
+    "repo": "microsoft/playwright-cli",
+    "ref": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+    "path": "LICENSE",
+    "dst": "app-builder/upstream/playwright-cli/LICENSE",
+    "blob": "cefe596afef12e19a8e5e923f1a04c7da3188760",
+    "size": 11552
+  },
+  {
+    "repo": "microsoft/playwright-cli",
+    "ref": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+    "path": "skills/playwright-cli/SKILL.md",
+    "dst": "app-builder/upstream/playwright-cli/SKILL.md",
+    "blob": "7d086b7123118ee5682a65b17d11bdb551d0efc3",
+    "size": 16879
+  },
+  {
+    "repo": "microsoft/playwright-cli",
+    "ref": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+    "path": "skills/playwright-cli/references/request-mocking.md",
+    "dst": "app-builder/upstream/playwright-cli/references/request-mocking.md",
+    "blob": "4cd3d9629d23e58781248431c5177d8528cd081c",
+    "size": 3208
+  },
+  {
+    "repo": "microsoft/playwright-cli",
+    "ref": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+    "path": "skills/playwright-cli/references/tracing.md",
+    "dst": "app-builder/upstream/playwright-cli/references/tracing.md",
+    "blob": "88d7eab6216c72645b198482813fe94cbb5b6ec1",
+    "size": 3608
+  },
+  {
+    "repo": "microsoft/playwright-cli",
+    "ref": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+    "path": "skills/playwright-cli/references/session-management.md",
+    "dst": "app-builder/upstream/playwright-cli/references/session-management.md",
+    "blob": "2168214272c0c2a0133035a889b32db8d15752d3",
+    "size": 9262
+  },
+  {
+    "repo": "microsoft/playwright-cli",
+    "ref": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+    "path": "skills/playwright-cli/references/playwright-tests.md",
+    "dst": "app-builder/upstream/playwright-cli/references/playwright-tests.md",
+    "blob": "bec2ec90e4adbc6ed56f06ab19c34916ce7f736b",
+    "size": 1690
+  },
+  {
+    "repo": "microsoft/playwright-cli",
+    "ref": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+    "path": "skills/playwright-cli/references/element-attributes.md",
+    "dst": "app-builder/upstream/playwright-cli/references/element-attributes.md",
+    "blob": "4e9fa6b99103bbe4e1262c37a9c4a664dfe1dbd5",
+    "size": 665
+  }
+]

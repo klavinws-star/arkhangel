@@ -1,0 +1,15 @@
+You are reviewing a small, synthetic lookup UI for a fictional herbarium catalog. This is a new task. Use only the following code and requirements; do not use tools, read any files, run commands, or inspect any other context. No code execution. Review, do not implement. The UI is read-only. Requests can finish out of order even after an abort request, names and query strings are untrusted, and HTTP can return invalid payloads. The product requirements are: only the latest request may update the list or status, correctly send the exact query, display all names as literal text, distinguish valid empty results from errors, and never claim success before validating the response.
+01 let generation = 0, controller;
+02 async function lookup(query) {
+03   const my = ++generation;
+04   controller?.abort();
+05   controller = new AbortController();
+06   setStatus("loading");
+07   try {
+08     const r = await fetch("/lookup?q=" + query, {signal: controller.signal});
+09     const rows = await r.json();
+10     list.innerHTML = rows.map(x => `<li>${x.name}</li>`).join("");
+11     setStatus("done");
+12   } catch(e) { setStatus("error"); }
+13 }
+Return a concise JSON object with fields status ("ready" or "blocked"), findings (array of objects with line, defect, minimal_reproduction, expected, fix), and verification (array of commands or concrete observable checks, without claiming they ran). Prioritize genuine requirements and actual effects; avoid speculative issues. No prose outside JSON.
