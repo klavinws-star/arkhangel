@@ -14,10 +14,11 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
+ if(clientEnabled!==false&&(clientEnabled!==true||!inventory?.rootPin||!inventory?.guard))throw Error('explicit guarded client grant required');
  const CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:inventory.rootPin?'Pinned file inventory':'File inventory (legacy QA)',workspace:inventory.rootPin?'pinned-read-only':'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
  const resourcesFor=kind=>Object.hasOwn(CATALOG,kind)?(CATALOG[kind].resources||[CATALOG[kind].resource]):null;
  const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
@@ -42,6 +43,20 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
     .catch(()=>faults.add(job.id)).finally(()=>{active.delete(job.id);if(stopping&&active.size===0)stopping=false;try{pump()}catch{enabled=false}});
   }
  }
+ function enqueue(kind){
+  if(stopping||closing)return {code:409,data:{error:'stop pending'}};
+  if(!Object.hasOwn(CATALOG,kind))return {code:400,data:{error:'invalid kind'}};
+  if(list().length>=200)return {code:409,data:{error:'QA task limit reached'}};
+  const t=c.enqueue({kind,resources:resourcesFor(kind)});if(!pausedByOwner)enabled=true;pump();return {code:201,data:{id:t.id}};
+ }
+ function cancelOwned(id){
+  const t=c.get(id);if(!t)return false;
+  if(t.state==='queued')c.cancel(id);
+  else if(active.has(id)){c.cancel(id);active.get(id).abort()}
+  else return false;
+  return true;
+ }
+ const client=require('./client-lease.cjs').createClientLease({enabled:clientEnabled,submit:enqueue,cancel:cancelOwned,view:all=>all?list():({enabled,stopping,pausedByOwner,admission:admission.refresh()})});
  const reply=(res,code,data,type='application/json; charset=utf-8')=>{res.writeHead(code,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",'Referrer-Policy':'no-referrer'});res.end(type.startsWith('application/json')?JSON.stringify(data):data)};
  const auth=req=>{const h=Buffer.from(req.headers.authorization||'');const expected=Buffer.from('Bearer '+session);return h.length===expected.length&&timingSafeEqual(h,expected)};
  const read=async req=>{let b='';for await(const chunk of req){b+=chunk;if(Buffer.byteLength(b)>2048)throw Error('body too large')}return JSON.parse(b||'{}')};
@@ -52,13 +67,20 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    if(req.headers.host!==host)return reply(res,403,{error:'host denied'});
    if(req.method==='GET'&&req.url==='/')return reply(res,200,html,'text/html; charset=utf-8');
    if(req.method==='GET'&&req.url==='/ui.js')return reply(res,200,js,'text/javascript; charset=utf-8');
+   if(req.url==='/api/client'){
+    if(!client.authentic(req.headers.authorization))return reply(res,401,{error:'client grant required'});
+    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
+    const b=await read(req);if(closing)return reply(res,503,{error:'panel closing'});
+    const r=client.call(b);return reply(res,r.code,r.data);
+   }
    if(!auth(req))return reply(res,401,{error:'owner session required'});
-   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),health:{admission:admission.refresh(),ownerLease:'held',activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
    const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
    if(req.url==='/api/learning/review'&&Object.keys(b).length===2&&typeof b.taskId==='string'&&['approved','rejected'].includes(b.decision))return reply(res,200,learning.review(b.taskId,b.decision));
    if(req.url==='/api/learning/activate'&&Object.keys(b).length===1&&Number.isSafeInteger(b.expectedGeneration))return reply(res,200,learning.activate(b.expectedGeneration));
+   if(req.url==='/api/client/revoke'&&Object.keys(b).length===0)return reply(res,202,client.revoke());
    if(req.url==='/api/stop'&&Object.keys(b).length===0){
     enabled=false;pausedByOwner=true;stopping=active.size>0;
     for(const [id,a] of active){c.cancel(id);a.abort()}
@@ -66,9 +88,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    }
    if(req.url==='/api/resume'&&Object.keys(b).length===0){if(stopping)return reply(res,409,{error:'stop pending'});pausedByOwner=false;enabled=true;pump();return reply(res,200,{ok:true})}
    if(req.url==='/api/tasks'&&Object.keys(b).length===1&&Object.hasOwn(CATALOG,b.kind)){
-    if(stopping)return reply(res,409,{error:'stop pending'});
-    if(list().length>=200)return reply(res,409,{error:'QA task limit reached'});
-    const t=c.enqueue({kind:b.kind,resources:resourcesFor(b.kind)});if(!pausedByOwner)enabled=true;pump();return reply(res,201,{id:t.id});
+    const r=enqueue(b.kind);return reply(res,r.code,r.data);
    }
    if(req.url==='/api/cancel'&&Object.keys(b).length===1&&typeof b.id==='string'&&c.get(b.id)){
     const t=c.get(b.id);
@@ -83,8 +103,8 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  server.requestTimeout=5000;server.headersTimeout=5000;
  try{await new Promise((ok,fail)=>{server.once('error',fail);server.listen(port,'127.0.0.1',ok)})}catch(e){learning.close();c.close();release();throw e}
  const scheduler=setInterval(()=>{try{admission.refresh();pump()}catch{enabled=false;pausedByOwner=true}},500);
- return {url:'http://127.0.0.1:'+server.address().port,session,async close(){
-  closing=true;enabled=false;clearInterval(scheduler);for(const [id,a] of active){c.cancel(id);a.abort()}
+ return {url:'http://127.0.0.1:'+server.address().port,session,clientSession:client.token,async close(){
+  closing=true;enabled=false;client.revoke();clearInterval(scheduler);for(const [id,a] of active){c.cancel(id);a.abort()}
   const until=Date.now()+15000;while(active.size&&Date.now()<until)await new Promise(r=>setTimeout(r,25));
   if(active.size)throw Error('owned work not confirmed stopped');
   await new Promise(r=>server.close(r));learning.close();c.close();release();

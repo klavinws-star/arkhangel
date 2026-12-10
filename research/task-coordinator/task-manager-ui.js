@@ -30,6 +30,10 @@ async function refresh(){
   const {tasks,enabled,stopping,health,catalog}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
+  const client=health.client;
+  $('client-revoke').hidden=!client?.configured;
+  $('client-revoke').disabled=!client?.configured||client.revoked;
+  if(client?.configured)$('health').textContent+=' | AI client: '+(client.revoked?'revoked':'granted')+' | own tasks: '+client.owned;
   const a=health.admission;
   $('health').textContent+=' | RAM free: '+(a.freeMiB??'?')+' MiB | reserve: '+a.reserveMiB+' MiB | CPU: '+(a.cpuBusy===null?'?':a.cpuBusy.toFixed(1)+'%')+' | limit: '+a.limit+' | '+a.reason;
   const root=$('tasks'),opened=new Set([...root.querySelectorAll('details[open]')].map(e=>e.dataset.id));root.replaceChildren();
@@ -43,10 +47,11 @@ async function refresh(){
    if(!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
- }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>b.disabled=true)}finally{busy=false}
+ }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true)}finally{busy=false}
 }
 async function act(url,b){try{await api(url,b);msg('Запрос принят');await refresh()}catch(e){msg(e.message)}}
 $('connect').onclick=()=>{token=$('code').value;$('code').value='';msg('');refresh()};
+$('client-revoke').onclick=()=>act('/api/client/revoke',{});
 $('stop').onclick=()=>act('/api/stop',{});
 $('resume').onclick=()=>act('/api/resume',{});
 document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>act('/api/tasks',{kind:b.dataset.kind}));

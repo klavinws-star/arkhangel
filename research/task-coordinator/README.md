@@ -32,3 +32,6 @@ See WORKSPACE_REPORT_QA.md, QA_REPORT.md and NEXT_STAGE_008.md. Verified local p
 
 ## Checkpoint 008 / lab 0.9 candidate
 See REPORT_RECOVERY_QA.md, OWNER_SHELL_QA.md, QA_REPORT.md and NEXT_STAGE_009.md. Prior pinned API and browser tests qualified; guarded report and explicit recovery, C# owner lifecycle start/status/quit/EOF tested. Not production-ready; no native GUI isolation or installer fix.
+
+## Checkpoint 010 — shared Desktop task link candidate
+See DESKTOP_LINK_QA.md and NEXT_STAGE_011.md. Actual native Desktop opt-in tool catalog uses the same owner Task Manager with a distinct revocable client grant. No duplicate permanent service or production deployment.

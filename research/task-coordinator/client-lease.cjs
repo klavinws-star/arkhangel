@@ -1,0 +1,37 @@
+'use strict';
+// A single optional, manager-lifetime capability. No durable second task ledger.
+const {randomBytes,timingSafeEqual}=require('node:crypto');
+function createClientLease({enabled,submit,cancel,view}){
+ const token=enabled?randomBytes(32).toString('hex'):null;
+ const owned=new Set();let revoked=false;
+ function authentic(header){
+  if(!token||typeof header!=='string')return false;
+  const a=Buffer.from(header),b=Buffer.from('Bearer '+token);
+  return a.length===b.length&&timingSafeEqual(a,b);
+ }
+ function status(){return {configured:!!token,revoked,owned:owned.size};}
+ function revoke(){
+  revoked=true;
+  const requested=[];for(const id of owned)if(cancel(id))requested.push(id);
+  return {revoked:true,cancellationRequested:requested};
+ }
+ function call(body){
+  if(revoked)return {code:403,data:{error:'client revoked'}};
+  if(!body||typeof body!=='object'||Array.isArray(body))return {code:400,data:{error:'invalid request'}};
+  const action=body.action,keys=Object.keys(body).sort().join();
+  if(action==='cancel'?keys!=='action,id'||typeof body.id!=='string':keys!=='action')return {code:400,data:{error:'invalid arguments'}};
+  switch(action){
+   case 'status':return {code:200,data:{...view(false),client:status()}};
+   case 'tasks':return {code:200,data:{tasks:view(true).filter(t=>owned.has(t.id)).map(t=>({id:t.id,kind:t.kind,state:t.state,waitReason:t.waitReason,needsReview:t.needsReview,receipt:t.receipt}))}};
+   case 'inventory':{
+    if(owned.size>=20)return {code:409,data:{error:'client task limit'}};
+    const r=submit('file-inventory');if(r.code===201)owned.add(r.data.id);return r;
+   }
+   case 'cancel':return owned.has(body.id)&&cancel(body.id)?{code:200,data:{cancellationRequested:true}}:{code:409,data:{error:'not an owned cancellable task'}};
+   case 'stop':return {code:202,data:revoke()};
+   default:return {code:400,data:{error:'invalid action'}};
+  }
+ }
+ return {token,authentic,status,revoke,call};
+}
+module.exports={createClientLease};

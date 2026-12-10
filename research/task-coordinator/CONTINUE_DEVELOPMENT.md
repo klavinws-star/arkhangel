@@ -17,3 +17,5 @@ Checkpoint 006 supersedes earlier next-stage instructions. Start with NEXT_STAGE
 Checkpoint 007 supersedes earlier next-stage instructions. Start with NEXT_STAGE_008.md and WORKSPACE_REPORT_QA.md. Qualify pending read-only adapter before promotion.
 
 Checkpoint 008 supersedes earlier next-stage instructions. Start with NEXT_STAGE_009.md, REPORT_RECOVERY_QA.md and OWNER_SHELL_QA.md.
+
+Checkpoint 010: start with DESKTOP_LINK_QA.md and NEXT_STAGE_011.md; shared Desktop candidate qualified locally, owner grant lifecycle and actual plugin registration remain next priorities.
