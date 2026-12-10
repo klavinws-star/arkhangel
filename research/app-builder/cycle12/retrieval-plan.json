@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "budget": 3500,
+  "note": "New external repositories, author-selected anchors fixed before ranking. No independent review. Explicit active build files only. Manual English hints.",
+  "cases": [
+    {
+      "repo": "sync",
+      "id": "cancel-wait",
+      "query": "cancel context error wait group goroutine",
+      "anchors": [
+        [
+          "errgroup/errgroup.go",
+          "Group.Go"
+        ],
+        [
+          "errgroup/errgroup.go",
+          "Group.Wait"
+        ],
+        [
+          "errgroup/errgroup.go",
+          "WithContext"
+        ]
+      ]
+    },
+    {
+      "repo": "sync",
+      "id": "weighted",
+      "query": "weighted semaphore acquire release context cancellation waiting queue",
+      "anchors": [
+        [
+          "semaphore/semaphore.go",
+          "Weighted.Acquire"
+        ],
+        [
+          "semaphore/semaphore.go",
+          "Weighted.Release"
+        ],
+        [
+          "semaphore/semaphore.go",
+          "Weighted.notifyWaiters"
+        ]
+      ]
+    },
+    {
+      "repo": "sync",
+      "id": "dedup",
+      "query": "duplicate simultaneous request suppress shared result forget panic",
+      "anchors": [
+        [
+          "singleflight/singleflight.go",
+          "Group.Do"
+        ],
+        [
+          "singleflight/singleflight.go",
+          "Group.doCall"
+        ],
+        [
+          "singleflight/singleflight.go",
+          "Group.Forget"
+        ]
+      ]
+    },
+    {
+      "repo": "uuid",
+      "id": "parse",
+      "query": "parse identifier string hexadecimal format length invalid",
+      "anchors": [
+        [
+          "uuid.go",
+          "Parse"
+        ],
+        [
+          "uuid.go",
+          "ParseBytes"
+        ],
+        [
+          "uuid.go",
+          "Validate"
+        ]
+      ]
+    },
+    {
+      "repo": "uuid",
+      "id": "random",
+      "query": "random generation entropy pool read bytes mutex",
+      "anchors": [
+        [
+          "version4.go",
+          "NewRandom"
+        ],
+        [
+          "version4.go",
+          "NewRandomFromReader"
+        ],
+        [
+          "version4.go",
+          "newRandomFromPool"
+        ]
+      ]
+    },
+    {
+      "repo": "uuid",
+      "id": "null",
+      "query": "nullable identifier database scanner value marshaling",
+      "anchors": [
+        [
+          "null.go",
+          "NullUUID.Scan"
+        ],
+        [
+          "null.go",
+          "NullUUID.Value"
+        ],
+        [
+          "null.go",
+          "NullUUID.UnmarshalJSON"
+        ]
+      ]
+    }
+  ]
+}

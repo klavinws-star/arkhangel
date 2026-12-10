@@ -1,0 +1,67 @@
+{
+  "runs": [
+    {
+      "repo": "golang/sync",
+      "ref": "913fb63af28f446cd10c684ee847b5606cf328f7",
+      "exit": 0,
+      "signal": null,
+      "error": null,
+      "elapsedMs": 53193,
+      "passed": 31,
+      "failed": 0,
+      "skipped": 0,
+      "skippedNames": [],
+      "packages": [
+        {
+          "name": "golang.org/x/sync/errgroup",
+          "status": "pass"
+        },
+        {
+          "name": "golang.org/x/sync/singleflight",
+          "status": "pass"
+        },
+        {
+          "name": "golang.org/x/sync/syncmap",
+          "status": "pass"
+        },
+        {
+          "name": "golang.org/x/sync/semaphore",
+          "status": "pass"
+        }
+      ],
+      "identitySha256": "b764065c4f0804d2f7ed3c584541ab47fdc6defe51a26f6f0fc3fea78b59539f",
+      "rawSha256": "a77b0a281cb5b2ccbdf9a4519138abcc02d4d236cabeaf60f84f7d2fcac49f51",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceDrift": []
+    },
+    {
+      "repo": "google/uuid",
+      "ref": "0f11ee6918f41a04c201eceeadf612a377bc7fbc",
+      "exit": 0,
+      "signal": null,
+      "error": null,
+      "elapsedMs": 6291,
+      "passed": 201,
+      "failed": 0,
+      "skipped": 1,
+      "skippedNames": [
+        [
+          "github.com/google/uuid",
+          "TestClockSeqRace",
+          "skip"
+        ]
+      ],
+      "packages": [
+        {
+          "name": "github.com/google/uuid",
+          "status": "pass"
+        }
+      ],
+      "identitySha256": "116b5f605d126bd98451b568de5dbc0f0053b1c38560bcb13d8a7b573a9865c8",
+      "rawSha256": "06dd23f6e12937fddc4efea018533ac8cffe0f29bc37724dc6b233123e72d74b",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceDrift": []
+    }
+  ],
+  "scope": "Original pinned Go sources in disposable owned copies; no network module resolution, cgo disabled. Counts include subtests; not a new patch or model benchmark."
+}

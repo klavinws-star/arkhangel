@@ -3,7 +3,7 @@
 // Compiler only reads virtual approved text; no tsconfig, disk module search, or source execution.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{spawnSync}=require('node:child_process'),{createHash}=require('node:crypto'),{DatabaseSync}=require('node:sqlite');
 const sha=b=>createHash('sha256').update(b).digest('hex'),blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
-const valid=p=>typeof p==='string'&&p.length<=240&&/\.(?:py|tsx?|[cm]?js)$/.test(p)&&p.split('/').every(x=>/^[A-Za-z0-9_][A-Za-z0-9_.-]*$/.test(x)&&!x.endsWith('.')&&!/^(?:con|prn|aux|nul|com[0-9]|lpt[0-9])(?:\.|$)/i.test(x)&&!/^(?:node_modules|credentials|secrets|id_rsa|id_ed25519)/i.test(x));
+const valid=p=>typeof p==='string'&&p.length<=240&&/\.(?:py|go|tsx?|[cm]?js)$/.test(p)&&p.split('/').every(x=>/^[A-Za-z0-9_][A-Za-z0-9_.-]*$/.test(x)&&!x.endsWith('.')&&!/^(?:con|prn|aux|nul|com[0-9]|lpt[0-9])(?:\.|$)/i.test(x)&&!/^(?:node_modules|credentials|secrets|id_rsa|id_ed25519)/i.test(x));
 function read(root,pins){
  assert.ok(path.isAbsolute(root)&&Array.isArray(pins)&&pins.length>0&&pins.length<=96);
  root=fs.realpathSync.native(root);let total=0,lines=0;const names=new Set();
@@ -55,8 +55,17 @@ function typescript(files,ts){
  }
  return entries;
 }
-function index(files,{ts,python,pythonScript}){
- let entries=[];const tf=files.filter(f=>!f.path.endsWith('.py')),pf=files.filter(f=>f.path.endsWith('.py'));
+function goIndex(files,{goExecutable,goModule}){
+ assert.ok(path.isAbsolute(goExecutable)&&typeof goModule==='string'&&goModule.length<=200,'approved Go adapter/module required');
+ const r=spawnSync(goExecutable,[],{input:JSON.stringify({module:goModule,files:files.map(({path,text})=>({path,text}))}),encoding:'utf8',timeout:20000,maxBuffer:8*1024*1024,windowsHide:true});
+ assert.equal(r.status,0,r.stderr);const out=JSON.parse(r.stdout);
+ assert.ok(Array.isArray(out.entries)&&out.entries.length<=10000&&Number.isSafeInteger(out.typeErrors)&&Array.isArray(out.unresolvedImports));
+ const fm=new Map(files.map(f=>[f.path,f]));
+ for(const e of out.entries)assert.ok(fm.has(e.path)&&Number.isSafeInteger(e.first)&&Number.isSafeInteger(e.last)&&e.first>=1&&e.last>=e.first&&e.last<=fm.get(e.path).lines.length&&Array.isArray(e.links));
+ return out;
+}
+function index(files,{ts,python,pythonScript,goExecutable,goModule,onGoDiagnostics}){
+ let entries=[];const tf=files.filter(f=>!f.path.endsWith('.py')&&!f.path.endsWith('.go')),pf=files.filter(f=>f.path.endsWith('.py')),gf=files.filter(f=>f.path.endsWith('.go'));if(gf.length){const g=goIndex(gf,{goExecutable,goModule});if(g.typeErrors||g.unresolvedImports.length)assert.equal(typeof onGoDiagnostics,'function','Go partial type resolution; use goIndex or explicit diagnostics callback');if(typeof onGoDiagnostics==='function')onGoDiagnostics({typeErrors:g.typeErrors,unresolvedImports:g.unresolvedImports});entries.push(...g.entries)}
  if(tf.length){assert.ok(ts&&ts.version==='5.9.3','pinned TypeScript required');entries.push(...typescript(tf,ts))}
  if(pf.length){assert.ok(path.isAbsolute(python)&&path.isAbsolute(pythonScript));const r=spawnSync(python,['-I','-B',pythonScript],{input:JSON.stringify(pf.map(({path,text})=>({path,text}))),encoding:'utf8',timeout:20000,maxBuffer:8*1024*1024,windowsHide:true});assert.equal(r.status,0,r.stderr);entries.push(...JSON.parse(r.stdout))}
  assert.ok(entries.length<=10000,'symbol limit');const keys=new Set(entries.map(e=>e.key)),unique=keys.size===entries.length;
@@ -94,4 +103,4 @@ function packet(files,entries,query,mode,budget,encoder,required=[]){
  for(const r of required){const f=files.find(f=>f.path===r.path);assert.ok(f&&f.sha256===r.sha256&&Number.isSafeInteger(r.first)&&Number.isSafeInteger(r.last)&&r.first>=1&&r.last>=r.first&&r.last<=f.lines.length&&r.last-r.first<80,'required hash/range');append({path:f.path,first:r.first,last:r.last,sha256:f.sha256,qualified:'required',text:f.lines.slice(r.first-1,r.last).join('\n')},'required',true)}
  for(const i of order)append(cs[i],mode,false);assert.ok(count()<=budget,'metadata exceeds token budget');return out;
 }
-module.exports={read,index,packet,typescript,terms};
+module.exports={read,index,packet,typescript,terms,goIndex};

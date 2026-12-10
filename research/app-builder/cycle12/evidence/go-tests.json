@@ -1,0 +1,20 @@
+{
+  "passed": [
+    "native Go parser emits exact physical lines ignoring line directive",
+    "type checker cross-package alias resolves precise declaration",
+    "method selector resolves actual receiver",
+    "same-name different package does not link",
+    "local shadow does not link to import",
+    "external test package links approved production definition",
+    "fixture fully typechecks",
+    "Go analysis deterministic",
+    "all five retrieval modes stay within exact proxy budget",
+    "Go required exact lines and hash",
+    "unapproved import never loaded and reported",
+    "syntax errors fail closed",
+    "wrong hash rejected before parser"
+  ],
+  "adapterSha256": "e81254a044c491e47ff38b591503e317b4ed5eddcbc2efd0c674fa540555290a",
+  "exeSha256": "783c430c9e4279d6b624149abf511c11baea6cd96a3a29ea028991c12e108bb2",
+  "indexSha256": "1b4c9eef94698e96f9fcab77a351385a1827068d09c7cb65b648543a574e3e1d"
+}

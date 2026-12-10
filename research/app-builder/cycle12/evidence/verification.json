@@ -1,0 +1,18 @@
+{
+  "sourceFiles": 42,
+  "experimentalGoChecks": 13,
+  "candidateGoChecks": 14,
+  "priorParserChecks": 20,
+  "hostChecks": 32,
+  "packageChecks": 3,
+  "originalTestPassEvents": 232,
+  "originalTestFailEvents": 0,
+  "originalTestSkipEvents": 1,
+  "modelSessions": 0,
+  "modelAvailability": "Not rechecked; previous cycle provider usage limit. No new model result.",
+  "package": {
+    "members": 61,
+    "sha256": "e7f9b058ff0e40b7cfb71d12f8c9a1624e56cc02669bbb26a4d178730afc18ee"
+  },
+  "approval": false
+}

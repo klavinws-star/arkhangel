@@ -1,0 +1,21 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+let s=fs.readFileSync('cycle11/structural-index.cjs','utf8');
+const x=fs.readFileSync('cycle12/structural-index.cjs','utf8');
+function swap(a,b){assert.equal(s.split(a).length,2,a);s=s.replace(a,b)}
+swap('py|tsx?|[cm]?js','py|go|tsx?|[cm]?js');
+const adapter=x.slice(x.indexOf('function goIndex('),x.indexOf('function index('));
+assert.ok(adapter.includes('spawnSync(goExecutable'));
+swap('function index(files,{ts,python,pythonScript}){',adapter+'function index(files,{ts,python,pythonScript,goExecutable,goModule,onGoDiagnostics}){');
+swap("let entries=[];const tf=files.filter(f=>!f.path.endsWith('.py')),pf=files.filter(f=>f.path.endsWith('.py'));","let entries=[];const tf=files.filter(f=>!f.path.endsWith('.py')&&!f.path.endsWith('.go')),pf=files.filter(f=>f.path.endsWith('.py')),gf=files.filter(f=>f.path.endsWith('.go'));if(gf.length){const g=goIndex(gf,{goExecutable,goModule});if(g.typeErrors||g.unresolvedImports.length)assert.equal(typeof onGoDiagnostics,'function','Go partial type resolution; use goIndex or explicit diagnostics callback');if(typeof onGoDiagnostics==='function')onGoDiagnostics({typeErrors:g.typeErrors,unresolvedImports:g.unresolvedImports});entries.push(...g.entries)}");
+swap('module.exports={read,index,packet,typescript,terms};','module.exports={read,index,packet,typescript,terms,goIndex};');
+fs.writeFileSync('app-builder/scripts/structural-index.cjs',s);
+fs.copyFileSync('cycle12/go-symbols.go','app-builder/scripts/go-symbols.go');
+let g=fs.readFileSync('cycle12/go-test.cjs','utf8').replace("require('./structural-index.cjs')","require('../app-builder/scripts/structural-index.cjs')").replace("'graph','focused'","'graph'").replace("'unmatched','focused'","'unmatched','structural'").replace('all five retrieval modes','all four supported retrieval modes').replace('evidence/go-tests.json','evidence/candidate-go-tests.json').replace("path.join(__dirname,'structural-index.cjs')","path.join(__dirname,'../app-builder/scripts/structural-index.cjs')");
+const mark=" check('syntax errors fail closed'";
+assert.ok(g.includes(mark));
+g=g.replace(mark,` check('partial Go analysis cannot silently discard diagnostics',()=>{const p=put('bad/partial.go','package bad\\nimport "not.approved/another"\\nfunc F(){another.Run()}\\n'),f=M.read(root,[p]);assert.throws(()=>M.index(f,opts),/partial type resolution/);let diagnostics;const e=M.index(f,{...opts,onGoDiagnostics:x=>diagnostics=x});assert.ok(e.length&&diagnostics.typeErrors>0);assert.deepEqual(diagnostics.unresolvedImports,['not.approved/another'])});
+ check('syntax errors fail closed'`);
+fs.writeFileSync('cycle12/candidate-go-test.cjs',g);
+let p=fs.readFileSync('cycle11/structural-tests.cjs','utf8').replace("require('./structural-index.cjs')","require('../app-builder/scripts/structural-index.cjs')").replace("path.join(__dirname,'structural-index.cjs')","path.join(__dirname,'../app-builder/scripts/structural-index.cjs')");
+fs.writeFileSync('cycle12/structural-tests.cjs',p);
