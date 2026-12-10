@@ -1,0 +1,105 @@
+{
+  "assertions": 13,
+  "reportSHA256": "d0de934182542e43daad02c217541568fc13052a27e08ce5a0e8d54b37341be4",
+  "candidateStatus": "STATIC_BALANCE_CANDIDATE_NOT_INSTALLED",
+  "scenarios": [
+    {
+      "eligibleAttemptsPerSource": 1,
+      "old": 8.538653492156252e-05,
+      "candidate": 0.0013259672737875
+    },
+    {
+      "eligibleAttemptsPerSource": 3,
+      "old": 0.06396260091738218,
+      "candidate": 0.3034511624013819
+    },
+    {
+      "eligibleAttemptsPerSource": 5,
+      "old": 0.35041107778877634,
+      "candidate": 0.778865025086403
+    },
+    {
+      "eligibleAttemptsPerSource": 10,
+      "old": 0.8892300597461404,
+      "candidate": 0.9958936279943866
+    },
+    {
+      "eligibleAttemptsPerSource": 20,
+      "old": 0.9977069825427369,
+      "candidate": 0.999998996631823
+    }
+  ],
+  "sourceComparison": [
+    {
+      "entry": "data/endrem/loot_table/minecraft/entities/evoker.json",
+      "item": "endrem:magical_eye",
+      "old": 0.05,
+      "candidate": 0.2,
+      "variants": [
+        {
+          "source": "endrem-neoforge-1.21.1-6.3.0.jar",
+          "sha256": "ea6c771446e3c386de20feddd2bfad1e933902350b7af2787e71e52d72d853e1",
+          "rawWeightRatio": 0.05
+        }
+      ]
+    },
+    {
+      "entry": "data/endrem/loot_table/minecraft/entities/elder_guardian.json",
+      "item": "endrem:guardian_eye",
+      "old": 0.35,
+      "candidate": 0.55,
+      "variants": [
+        {
+          "source": "endrem-neoforge-1.21.1-6.3.0.jar",
+          "sha256": "9fedbbbf41654237222cea64b255e46007b28e0d6ab5363e436fb967a93cd301",
+          "rawWeightRatio": 0.35
+        }
+      ]
+    },
+    {
+      "entry": "data/endrem/loot_table/minecraft/entities/skeleton_horse.json",
+      "item": "endrem:undead_soul",
+      "old": 0.25,
+      "candidate": 0.5,
+      "variants": [
+        {
+          "source": "endrem-neoforge-1.21.1-6.3.0.jar",
+          "sha256": "b69de29225515aa4625586be802ead2c94c57a3bba41ebd625bd92557e55c20c",
+          "rawWeightRatio": 0.25
+        }
+      ]
+    },
+    {
+      "entry": "data/endrem/loot_table/minecraft/entities/witch.json",
+      "item": "endrem:witch_pupil",
+      "old": 0.1,
+      "candidate": 0.25,
+      "variants": [
+        {
+          "source": "endrem-neoforge-1.21.1-6.3.0.jar",
+          "sha256": "e5ea35d89bbff4fad3e5c5bde1c124688fc616305ee4d9259c3e42a36810aa28",
+          "rawWeightRatio": 0.1
+        }
+      ]
+    },
+    {
+      "entry": "data/betterdeserttemples/loot_table/chests/tomb_pharaoh.json",
+      "item": "endrem:old_eye",
+      "old": 0.15,
+      "candidate": 0.3,
+      "variants": [
+        {
+          "source": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+          "sha256": "406b7b18da9e3bd2ce28f653aa28c2d3908fa2c3462f75c19cd2da7739504cbf",
+          "rawWeightRatio": null
+        },
+        {
+          "source": "kubejs",
+          "sha256": "d3da5abedfab8811ad758e7a296d3d28cf5266480087a216c313ec44bb098936",
+          "rawWeightRatio": 0.15
+        }
+      ]
+    }
+  ],
+  "scope": "conditional independent Bernoulli attempts for 15 distinct eyes, no exotic eye; assumes all 15 sources, trade offer and craft ingredients already available, not a practical probability or route; candidate not installed; raw ratios not effective loot"
+}

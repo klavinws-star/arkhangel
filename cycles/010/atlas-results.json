@@ -1,0 +1,12 @@
+{
+  "spriteSources": {
+    "lab:dir/b": "high",
+    "lab:renamed": "high"
+  },
+  "language": {
+    "lab.a": "New",
+    "lab.b": "B"
+  },
+  "assertions": 7,
+  "scope": "native SpriteSourceList and ClientLanguage, explicit two-pack stack, no decoding/stitching/GPU"
+}

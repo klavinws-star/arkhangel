@@ -1,0 +1,2 @@
+Intent[dispatch=12345678-1234-1234-1234-123456789abc, step=2, generation=1, world=world, actor=actor, target=pos]
+Snapshot[world=world, actor=actor, target=pos, block=air, items=1, revision=1]

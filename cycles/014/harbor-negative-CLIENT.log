@@ -1,0 +1,20 @@
+DISCOVERED 19 DISABLED []
+[08:58:47] [WARN] [FabricLoader/Resolution]: Mod resolution failed
+[08:58:47] [INFO] [FabricLoader/Resolution]: Immediate reason: [HARD_DEP_NO_CANDIDATE balm 21.0.68 {depends fabric-api @ [*]}, ROOT_FORCELOAD_SINGLE balm 21.0.68]
+[08:58:47] [INFO] [FabricLoader/Resolution]: Reason: [HARD_DEP balm 21.0.68 {depends fabric-api @ [*]}, HARD_DEP farmersdelight 1.21.1-3.3.6+refabricated {depends fabric-api @ [*]}, HARD_DEP handcrafted 4.0.3 {depends fabric-api @ [*]}, HARD_DEP resourcefullib 3.0.12 {depends fabric @ [*]}, HARD_DEP waystones 21.1.48 {depends fabric-api @ [*]}, HARD_DEP kuma_api 21.0.8 {depends fabric-api @ [*]}]
+[08:58:47] [INFO] [FabricLoader/Resolution]: Fix: add [add:fabric-api 1 ([(-?,?)]), add:fabric 1 ([(-?,?)])], remove [], replace []
+
+Exception in thread "main" net.fabricmc.loader.impl.discovery.ModResolutionException: Some of your mods are incompatible with the game or each other!
+A potential solution has been determined, this may resolve your problem:
+	 - Install fabric-api, any version.
+	 - Install fabric, any version.
+More details:
+	 - Mod 'Balm' (balm) 21.0.68 requires any version of fabric-api, which is missing!
+	 - Mod 'Farmer's Delight' (farmersdelight) 1.21.1-3.3.6+refabricated requires any version of fabric-api, which is missing!
+	 - Mod 'Handcrafted' (handcrafted) 4.0.3 requires any version of fabric-api, which is missing!
+	 - Mod 'Resourceful Lib' (resourcefullib) 3.0.12 requires any version of fabric, which is missing!
+	 - Mod 'Waystones' (waystones) 21.1.48 requires any version of fabric-api, which is missing!
+	 - Mod 'KumaAPI' (kuma_api) 21.0.8 requires any version of fabric-api, which is missing!
+	at net.fabricmc.loader.impl.discovery.ModResolver.findCompatibleSet(ModResolver.java:148)
+	at net.fabricmc.loader.impl.discovery.ModResolver.resolve(ModResolver.java:45)
+	at FabricResolveProbe.main(FabricResolveProbe.java:15)

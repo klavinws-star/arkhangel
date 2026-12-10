@@ -1,0 +1,32 @@
+
+Usage: pakku [<options>] <command> [<args>]...
+
+Options:
+  --version              Get pakku version
+  --generate-completion=(bash|zsh|fish)
+                         Generate autocompletion scripts
+  --generate-docs        Generate docs for CLI commands
+  -y, --yes              Overwrite every prompt to 'yes' without asking
+  --debug                Enable additional debug logging
+  --working-path=<path>  Change the working path of Pakku
+  -h, --help             Show this message and exit
+
+Commands:
+  init         Initialize modpack
+  import       Import modpack
+  add          Add projects
+  rm           Remove projects
+  insp         Inspect projects
+  cfg          Configure properties of the config file
+  set          Set properties of the lock file
+  status       Get status of your modpack
+  update       Update projects
+  ls           List projects
+  fetch        Download project files to your modpack folder
+  sync         Sync your modpack with local project files
+  link         Link project to another project
+  fork         Manage a forked parent modpack
+  export       Export modpack
+  diff         Diff projects in modpack
+  remote       Install modpack from a Git URL
+  credentials  Manage your credentials

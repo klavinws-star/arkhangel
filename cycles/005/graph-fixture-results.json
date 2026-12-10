@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "assertions": 5,
+  "tests": [
+    "base resolved",
+    "overlay replaces edges",
+    "reverse changes effective graph",
+    "target provider resolves",
+    "unreferenced absent target does not cause error"
+  ],
+  "scope": "synthetic graph fixture, explicit last-wins order consistent with actual ResourceManager fixture; no Minecraft registry decoding"
+}

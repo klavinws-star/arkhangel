@@ -1,0 +1,120 @@
+[0.020s][info][gc,init] CardTable entry size: 512
+[0.038s][info][gc     ] Using Serial
+[0.048s][info][gc,init] Version: 21.0.7+6-LTS (release)
+[0.049s][info][gc,init] CPUs: 12 total, 12 available
+[0.049s][info][gc,init] Memory: 16308M
+[0.049s][info][gc,init] Large Page Support: Disabled
+[0.049s][info][gc,init] NUMA Support: Disabled
+[0.049s][info][gc,init] Compressed Oops: Enabled (32-bit)
+[0.049s][info][gc,init] Heap Min Capacity: 96M
+[0.049s][info][gc,init] Heap Initial Capacity: 96M
+[0.049s][info][gc,init] Heap Max Capacity: 96M
+[0.049s][info][gc,init] Pre-touch: Disabled
+[0.049s][info][gc,metaspace] CDS archive(s) not mapped
+[0.049s][info][gc,metaspace] Compressed class space mapped at: 0x0000000100000000-0x0000000140000000, reserved size: 1073741824
+[0.049s][info][gc,metaspace] Narrow klass base: 0x0000000000000000, Narrow klass shift: 3, Narrow klass range: 0x140000000
+[0.929s][info][gc,start    ] GC(0) Pause Young (Allocation Failure)
+[0.944s][info][gc,heap     ] GC(0) DefNew: 26240K(29504K)->2916K(29504K) Eden: 26240K(26240K)->0K(26240K) From: 0K(3264K)->2916K(3264K)
+[0.944s][info][gc,heap     ] GC(0) Tenured: 0K(65536K)->0K(65536K)
+[0.944s][info][gc,metaspace] GC(0) Metaspace: 11877K(12032K)->11877K(12032K) NonClass: 10850K(10880K)->10850K(10880K) Class: 1027K(1152K)->1027K(1152K)
+[0.944s][info][gc          ] GC(0) Pause Young (Allocation Failure) 25M->2M(92M) 14.916ms
+[0.944s][info][gc,cpu      ] GC(0) User=0.00s Sys=0.02s Real=0.02s
+[1.476s][info][gc,start    ] GC(1) Pause Young (Allocation Failure)
+[1.486s][info][gc,heap     ] GC(1) DefNew: 29156K(29504K)->1524K(29504K) Eden: 26240K(26240K)->0K(26240K) From: 2916K(3264K)->1524K(3264K)
+[1.486s][info][gc,heap     ] GC(1) Tenured: 0K(65536K)->2896K(65536K)
+[1.486s][info][gc,metaspace] GC(1) Metaspace: 18801K(19008K)->18801K(19008K) NonClass: 16981K(17088K)->16981K(17088K) Class: 1819K(1920K)->1819K(1920K)
+[1.486s][info][gc          ] GC(1) Pause Young (Allocation Failure) 28M->4M(92M) 10.214ms
+[1.486s][info][gc,cpu      ] GC(1) User=0.02s Sys=0.00s Real=0.01s
+[1.802s][info][gc,start    ] GC(2) Pause Full (System.gc())
+[1.802s][info][gc,phases,start] GC(2) Phase 1: Mark live objects
+[1.814s][info][gc,phases      ] GC(2) Phase 1: Mark live objects 12.035ms
+[1.814s][info][gc,phases,start] GC(2) Phase 2: Compute new object addresses
+[1.818s][info][gc,phases      ] GC(2) Phase 2: Compute new object addresses 4.040ms
+[1.819s][info][gc,phases,start] GC(2) Phase 3: Adjust pointers
+[1.826s][info][gc,phases      ] GC(2) Phase 3: Adjust pointers 6.981ms
+[1.826s][info][gc,phases,start] GC(2) Phase 4: Move objects
+[1.831s][info][gc,phases      ] GC(2) Phase 4: Move objects 5.021ms
+[1.832s][info][gc,heap        ] GC(2) DefNew: 25715K(29504K)->0K(29504K) Eden: 24190K(26240K)->0K(26240K) From: 1524K(3264K)->0K(3264K)
+[1.832s][info][gc,heap        ] GC(2) Tenured: 2896K(65536K)->10934K(65536K)
+[1.832s][info][gc,metaspace   ] GC(2) Metaspace: 20583K(20864K)->20583K(20864K) NonClass: 18535K(18688K)->18535K(18688K) Class: 2047K(2176K)->2047K(2176K)
+[1.832s][info][gc             ] GC(2) Pause Full (System.gc()) 27M->10M(92M) 29.401ms
+[1.832s][info][gc,cpu         ] GC(2) User=0.00s Sys=0.06s Real=0.03s
+[1.996s][info][gc,start       ] GC(3) Pause Full (System.gc())
+[1.996s][info][gc,phases,start] GC(3) Phase 1: Mark live objects
+[2.009s][info][gc,phases      ] GC(3) Phase 1: Mark live objects 12.979ms
+[2.009s][info][gc,phases,start] GC(3) Phase 2: Compute new object addresses
+[2.011s][info][gc,phases      ] GC(3) Phase 2: Compute new object addresses 1.895ms
+[2.011s][info][gc,phases,start] GC(3) Phase 3: Adjust pointers
+[2.015s][info][gc,phases      ] GC(3) Phase 3: Adjust pointers 3.741ms
+[2.015s][info][gc,phases,start] GC(3) Phase 4: Move objects
+[2.016s][info][gc,phases      ] GC(3) Phase 4: Move objects 1.396ms
+[2.017s][info][gc,heap        ] GC(3) DefNew: 6539K(29504K)->0K(29504K) Eden: 6539K(26240K)->0K(26240K) From: 0K(3264K)->0K(3264K)
+[2.017s][info][gc,heap        ] GC(3) Tenured: 10934K(65536K)->10934K(65536K)
+[2.017s][info][gc,metaspace   ] GC(3) Metaspace: 20583K(20864K)->20583K(20864K) NonClass: 18535K(18688K)->18535K(18688K) Class: 2047K(2176K)->2047K(2176K)
+[2.017s][info][gc             ] GC(3) Pause Full (System.gc()) 17M->10M(92M) 21.286ms
+[2.017s][info][gc,cpu         ] GC(3) User=0.03s Sys=0.03s Real=0.02s
+[2.182s][info][gc,start       ] GC(4) Pause Full (System.gc())
+[2.182s][info][gc,phases,start] GC(4) Phase 1: Mark live objects
+[2.192s][info][gc,phases      ] GC(4) Phase 1: Mark live objects 10.150ms
+[2.192s][info][gc,phases,start] GC(4) Phase 2: Compute new object addresses
+[2.194s][info][gc,phases      ] GC(4) Phase 2: Compute new object addresses 1.800ms
+[2.194s][info][gc,phases,start] GC(4) Phase 3: Adjust pointers
+[2.199s][info][gc,phases      ] GC(4) Phase 3: Adjust pointers 4.979ms
+[2.199s][info][gc,phases,start] GC(4) Phase 4: Move objects
+[2.200s][info][gc,phases      ] GC(4) Phase 4: Move objects 1.264ms
+[2.201s][info][gc,heap        ] GC(4) DefNew: 6257K(29504K)->0K(29504K) Eden: 6257K(26240K)->0K(26240K) From: 0K(3264K)->0K(3264K)
+[2.201s][info][gc,heap        ] GC(4) Tenured: 10934K(65536K)->11318K(65536K)
+[2.201s][info][gc,metaspace   ] GC(4) Metaspace: 20583K(20864K)->20583K(20864K) NonClass: 18535K(18688K)->18535K(18688K) Class: 2047K(2176K)->2047K(2176K)
+[2.201s][info][gc             ] GC(4) Pause Full (System.gc()) 16M->11M(92M) 18.851ms
+[2.201s][info][gc,cpu         ] GC(4) User=0.02s Sys=0.02s Real=0.02s
+[2.366s][info][gc,start       ] GC(5) Pause Full (System.gc())
+[2.366s][info][gc,phases,start] GC(5) Phase 1: Mark live objects
+[2.377s][info][gc,phases      ] GC(5) Phase 1: Mark live objects 10.747ms
+[2.377s][info][gc,phases,start] GC(5) Phase 2: Compute new object addresses
+[2.378s][info][gc,phases      ] GC(5) Phase 2: Compute new object addresses 1.497ms
+[2.378s][info][gc,phases,start] GC(5) Phase 3: Adjust pointers
+[2.383s][info][gc,phases      ] GC(5) Phase 3: Adjust pointers 5.052ms
+[2.383s][info][gc,phases,start] GC(5) Phase 4: Move objects
+[2.387s][info][gc,phases      ] GC(5) Phase 4: Move objects 3.032ms
+[2.387s][info][gc,heap        ] GC(5) DefNew: 6257K(29504K)->0K(29504K) Eden: 6257K(26240K)->0K(26240K) From: 0K(3264K)->0K(3264K)
+[2.387s][info][gc,heap        ] GC(5) Tenured: 11318K(65536K)->10901K(65536K)
+[2.387s][info][gc,metaspace   ] GC(5) Metaspace: 20583K(20864K)->20583K(20864K) NonClass: 18535K(18688K)->18535K(18688K) Class: 2047K(2176K)->2047K(2176K)
+[2.387s][info][gc             ] GC(5) Pause Full (System.gc()) 17M->10M(92M) 21.095ms
+[2.387s][info][gc,cpu         ] GC(5) User=0.02s Sys=0.02s Real=0.02s
+[2.551s][info][gc,start       ] GC(6) Pause Full (System.gc())
+[2.552s][info][gc,phases,start] GC(6) Phase 1: Mark live objects
+[2.563s][info][gc,phases      ] GC(6) Phase 1: Mark live objects 11.913ms
+[2.564s][info][gc,phases,start] GC(6) Phase 2: Compute new object addresses
+[2.565s][info][gc,phases      ] GC(6) Phase 2: Compute new object addresses 1.797ms
+[2.565s][info][gc,phases,start] GC(6) Phase 3: Adjust pointers
+[2.571s][info][gc,phases      ] GC(6) Phase 3: Adjust pointers 5.270ms
+[2.571s][info][gc,phases,start] GC(6) Phase 4: Move objects
+[2.572s][info][gc,phases      ] GC(6) Phase 4: Move objects 1.314ms
+[2.572s][info][gc,heap        ] GC(6) DefNew: 6257K(29504K)->0K(29504K) Eden: 6257K(26240K)->0K(26240K) From: 0K(3264K)->0K(3264K)
+[2.572s][info][gc,heap        ] GC(6) Tenured: 10901K(65536K)->10901K(65536K)
+[2.572s][info][gc,metaspace   ] GC(6) Metaspace: 20583K(20864K)->20583K(20864K) NonClass: 18535K(18688K)->18535K(18688K) Class: 2047K(2176K)->2047K(2176K)
+[2.572s][info][gc             ] GC(6) Pause Full (System.gc()) 16M->10M(92M) 21.023ms
+[2.572s][info][gc,cpu         ] GC(6) User=0.02s Sys=0.02s Real=0.02s
+[2.736s][info][gc,start       ] GC(7) Pause Full (System.gc())
+[2.736s][info][gc,phases,start] GC(7) Phase 1: Mark live objects
+[2.745s][info][gc,phases      ] GC(7) Phase 1: Mark live objects 8.768ms
+[2.745s][info][gc,phases,start] GC(7) Phase 2: Compute new object addresses
+[2.746s][info][gc,phases      ] GC(7) Phase 2: Compute new object addresses 1.528ms
+[2.747s][info][gc,phases,start] GC(7) Phase 3: Adjust pointers
+[2.751s][info][gc,phases      ] GC(7) Phase 3: Adjust pointers 4.852ms
+[2.751s][info][gc,phases,start] GC(7) Phase 4: Move objects
+[2.752s][info][gc,phases      ] GC(7) Phase 4: Move objects 1.028ms
+[2.753s][info][gc,heap        ] GC(7) DefNew: 6257K(29504K)->0K(29504K) Eden: 6257K(26240K)->0K(26240K) From: 0K(3264K)->0K(3264K)
+[2.753s][info][gc,heap        ] GC(7) Tenured: 10901K(65536K)->10901K(65536K)
+[2.753s][info][gc,metaspace   ] GC(7) Metaspace: 20583K(20864K)->20583K(20864K) NonClass: 18535K(18688K)->18535K(18688K) Class: 2047K(2176K)->2047K(2176K)
+[2.753s][info][gc             ] GC(7) Pause Full (System.gc()) 16M->10M(92M) 16.866ms
+[2.753s][info][gc,cpu         ] GC(7) User=0.03s Sys=0.00s Real=0.02s
+[3.036s][info][gc,heap,exit   ] Heap
+[3.036s][info][gc,heap,exit   ]  def new generation   total 29504K, used 1828K [0x00000000fa000000, 0x00000000fc000000, 0x00000000fc000000)
+[3.036s][info][gc,heap,exit   ]   eden space 26240K,   6% used [0x00000000fa000000, 0x00000000fa1c9058, 0x00000000fb9a0000)
+[3.036s][info][gc,heap,exit   ]   from space 3264K,   0% used [0x00000000fb9a0000, 0x00000000fb9a0000, 0x00000000fbcd0000)
+[3.036s][info][gc,heap,exit   ]   to   space 3264K,   0% used [0x00000000fbcd0000, 0x00000000fbcd0000, 0x00000000fc000000)
+[3.036s][info][gc,heap,exit   ]  tenured generation   total 65536K, used 10901K [0x00000000fc000000, 0x0000000100000000, 0x0000000100000000)
+[3.036s][info][gc,heap,exit   ]    the space 65536K,  16% used [0x00000000fc000000, 0x00000000fcaa5498, 0x00000000fcaa5600, 0x0000000100000000)
+[3.036s][info][gc,heap,exit   ]  Metaspace       used 20731K, committed 21056K, reserved 1114112K
+[3.036s][info][gc,heap,exit   ]   class space    used 2077K, committed 2240K, reserved 1048576K

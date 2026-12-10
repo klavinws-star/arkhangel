@@ -1,0 +1,103 @@
+[
+  {
+    "repo": "Maddest-Lad/Minecraft-Tools",
+    "path": ".claude/skills/minecraft-jar-inspect/scripts/inspect_jars.py",
+    "functions": [
+      "read_member",
+      "manifest_fields",
+      "records",
+      "inspect",
+      "inventory",
+      "main"
+    ]
+  },
+  {
+    "repo": "Maddest-Lad/Minecraft-Tools",
+    "path": ".claude/skills/minecraft-log-debug/scripts/parse_log.py",
+    "functions": [
+      "Entry",
+      "Signature",
+      "Session",
+      "iter_lines",
+      "iter_entries",
+      "probe_text",
+      "classify",
+      "root_cause",
+      "frames",
+      "is_engine_module",
+      "is_engine_jar",
+      "is_engine_package",
+      "resource_namespaces",
+      "attribute",
+      "normalise",
+      "update_env",
+      "starts_session",
+      "parse",
+      "scan_jar_map",
+      "duration_seconds",
+      "compare_sessions",
+      "ranked",
+      "env_line",
+      "_sig_dict",
+      "to_dict",
+      "render_markdown",
+      "render_brief",
+      "render_mods",
+      "show_window",
+      "sibling_debug",
+      "main"
+    ]
+  },
+  {
+    "repo": "Boyan253/minemind",
+    "path": "agent/planner.py",
+    "functions": [
+      "chapter_summary",
+      "extract_json",
+      "plan",
+      "main"
+    ]
+  },
+  {
+    "repo": "Boyan253/minemind",
+    "path": "tools/build_quest_graph.py",
+    "functions": [
+      "resolve_text",
+      "parse_task",
+      "parse_reward",
+      "quest_fallback_title",
+      "main"
+    ]
+  },
+  {
+    "repo": "Boyan253/minemind",
+    "path": "tools/mark_quests.py",
+    "functions": [
+      "main"
+    ]
+  },
+  {
+    "repo": "Antidqrk/AutoQuestGen",
+    "path": "mod_progression.py",
+    "functions": [
+      "chain_for"
+    ]
+  },
+  {
+    "repo": "Antidqrk/AutoQuestGen",
+    "path": "moddb/test_campaign.py",
+    "functions": [
+      "book_for",
+      "quests",
+      "CampaignTests"
+    ]
+  },
+  {
+    "repo": "Antidqrk/AutoQuestGen",
+    "path": "moddb/test_campaign_navigation.py",
+    "functions": [
+      "chapter",
+      "CampaignNavigationTests"
+    ]
+  }
+]

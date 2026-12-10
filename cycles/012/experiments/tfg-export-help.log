@@ -1,0 +1,10 @@
+
+Usage: pakku export [<options>]
+
+  Export modpack
+
+Options:
+  --no-server  Export modpack without server content. Modrinth: exclude
+               server-overrides and SERVER mods; ServerPack: skip export.
+  -h, --help   Show this message and exit
+

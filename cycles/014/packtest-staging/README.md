@@ -1,0 +1,1 @@
+Draft commands for PackTest 1.8 on Minecraft 1.21.1; must verify against exact version documentation before executing. Run positive and negative fixtures separately, on new disposable worlds, with accepted operator EULA. Expect success for positive and failure for negative. Neither has been executed. Do not copy negative fixture into release packs.

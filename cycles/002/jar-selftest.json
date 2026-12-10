@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "assertions": 10,
+  "client_findings": {
+    "unreadable_jar": 1,
+    "version_outside_range": 1,
+    "required_not_in_inventory": 1,
+    "declared_incompatible": 1,
+    "declared_discouraged": 1,
+    "nested_provider": 1,
+    "unresolved_version": 1,
+    "invalid_range": 1
+  },
+  "scope": "synthetic metadata JARs, no executable code or game"
+}

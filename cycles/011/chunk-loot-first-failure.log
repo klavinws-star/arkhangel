@@ -1,0 +1,3 @@
+
+Exception in thread "main" java.io.IOException: header
+	at ChunkLootProbe.main(ChunkLootProbe.java:8)

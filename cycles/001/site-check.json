@@ -1,0 +1,8 @@
+{
+  "siteScript": "syntax PASS",
+  "catalog": 19,
+  "competencies": 12,
+  "manifestAssets": 2,
+  "freeMemoryMiB": 5278,
+  "browserTest": "PASS; see site-browser.json"
+}

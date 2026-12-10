@@ -1,0 +1,1166 @@
+[
+  {
+    "name": "bbmodel_create",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "format": "geckolib_model",
+      "name": "Lantern Wisp",
+      "box_uv": false,
+      "resolution": {
+        "width": 32,
+        "height": 32
+      }
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp.bbmodel\",\n  \"revision\": \"d5b9ac757ca3a57a\",\n  \"format\": \"geckolib_model\",\n  \"box_uv\": false,\n  \"created_by\": \"blockbench-mcp-headless 1.10.1\",\n  \"web_app\": {\n    \"url\": \"https://web.blockbench.net/#loadtype=json&loadname=lantern_wisp.bbmodel&loaddata=%7B%22meta%22:%7B%22format_version%22:%225.0%22,%22model_format%22:%22geckolib_model%22,%22box_uv%22:false%7D,%22name%22:%22Lantern%20Wisp%22,%22model_identifier%22:%22%22,%22visible_box%22:%5B1,1,0%5D,%22resolution%22:%7B%22width%22:32,%22height%22:32%7D,%22elements%22:%5B%5D,%22groups%22:%5B%5D,%22outliner%22:%5B%5D,%22textures%22:%5B%5D,%22variable_placeholders%22:%22%22,%22variable_placeholder_buttons%22:%5B%5D,%22timeline_setups%22:%5B%5D,%22unhandled_root_fields%22:%7B%7D,%22ai_used%22:true,%22ai_agents%22:%22MasteryLab%22%7D\",\n    \"length\": 618\n  }\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_edit",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "expected_revision": "d5b9ac757ca3a57a",
+      "operations": [
+        {
+          "op": "add_texture",
+          "name": "wisp.png",
+          "source": "embedded PNG omitted",
+          "width": 32,
+          "height": 32
+        },
+        {
+          "op": "add_group",
+          "name": "root",
+          "origin": [
+            8,
+            0,
+            8
+          ]
+        },
+        {
+          "op": "add_group",
+          "name": "lantern",
+          "origin": [
+            8,
+            9,
+            8
+          ],
+          "parent": "root"
+        },
+        {
+          "op": "add_group",
+          "name": "wing_left",
+          "origin": [
+            4,
+            9,
+            8
+          ],
+          "parent": "lantern"
+        },
+        {
+          "op": "add_group",
+          "name": "wing_right",
+          "origin": [
+            12,
+            9,
+            8
+          ],
+          "parent": "lantern"
+        },
+        {
+          "op": "add_cube",
+          "name": "lower_frame",
+          "from": [
+            4,
+            5,
+            4
+          ],
+          "to": [
+            12,
+            7,
+            12
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "glass_core",
+          "from": [
+            5,
+            7,
+            5
+          ],
+          "to": [
+            11,
+            13,
+            11
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                16,
+                8,
+                24,
+                16
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                16,
+                8,
+                24,
+                16
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                16,
+                8,
+                24,
+                16
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                16,
+                8,
+                24,
+                16
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                16,
+                8,
+                24,
+                16
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                16,
+                8,
+                24,
+                16
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "upper_frame",
+          "from": [
+            4,
+            13,
+            4
+          ],
+          "to": [
+            12,
+            15,
+            12
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "cap",
+          "from": [
+            6,
+            15,
+            6
+          ],
+          "to": [
+            10,
+            17,
+            10
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                16,
+                0,
+                24,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                16,
+                0,
+                24,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                16,
+                0,
+                24,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                16,
+                0,
+                24,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                16,
+                0,
+                24,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                16,
+                0,
+                24,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "brass_post_0",
+          "from": [
+            4,
+            7,
+            4
+          ],
+          "to": [
+            5,
+            13,
+            5
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "brass_post_1",
+          "from": [
+            11,
+            7,
+            4
+          ],
+          "to": [
+            12,
+            13,
+            5
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "brass_post_2",
+          "from": [
+            4,
+            7,
+            11
+          ],
+          "to": [
+            5,
+            13,
+            12
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "brass_post_3",
+          "from": [
+            11,
+            7,
+            11
+          ],
+          "to": [
+            12,
+            13,
+            12
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "left_fin",
+          "from": [
+            0,
+            8,
+            7.5
+          ],
+          "to": [
+            4,
+            12,
+            8.5
+          ],
+          "parent": "wing_left",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "right_fin",
+          "from": [
+            12,
+            8,
+            7.5
+          ],
+          "to": [
+            16,
+            12,
+            8.5
+          ],
+          "parent": "wing_right",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                8,
+                16,
+                16
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_animation",
+          "name": "animation.lantern_wisp.idle",
+          "length": 2,
+          "loop": "loop"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "root",
+          "channel": "position",
+          "time": 0,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_left",
+          "channel": "rotation",
+          "time": 0,
+          "value": [
+            0,
+            0,
+            -12
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_right",
+          "channel": "rotation",
+          "time": 0,
+          "value": [
+            0,
+            0,
+            12
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "root",
+          "channel": "position",
+          "time": 0.5,
+          "value": [
+            0,
+            1.25,
+            0
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_left",
+          "channel": "rotation",
+          "time": 0.5,
+          "value": [
+            0,
+            0,
+            18
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_right",
+          "channel": "rotation",
+          "time": 0.5,
+          "value": [
+            0,
+            0,
+            -18
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "root",
+          "channel": "position",
+          "time": 1,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_left",
+          "channel": "rotation",
+          "time": 1,
+          "value": [
+            0,
+            0,
+            -12
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_right",
+          "channel": "rotation",
+          "time": 1,
+          "value": [
+            0,
+            0,
+            12
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "root",
+          "channel": "position",
+          "time": 1.5,
+          "value": [
+            0,
+            -0.5,
+            0
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_left",
+          "channel": "rotation",
+          "time": 1.5,
+          "value": [
+            0,
+            0,
+            -26
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_right",
+          "channel": "rotation",
+          "time": 1.5,
+          "value": [
+            0,
+            0,
+            26
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "root",
+          "channel": "position",
+          "time": 2,
+          "value": [
+            0,
+            0,
+            0
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_left",
+          "channel": "rotation",
+          "time": 2,
+          "value": [
+            0,
+            0,
+            -12
+          ],
+          "interpolation": "linear"
+        },
+        {
+          "op": "set_keyframe",
+          "animation": "animation.lantern_wisp.idle",
+          "bone": "wing_right",
+          "channel": "rotation",
+          "time": 2,
+          "value": [
+            0,
+            0,
+            12
+          ],
+          "interpolation": "linear"
+        }
+      ]
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp.bbmodel\",\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"results\": [\n    {\n      \"op\": \"add_texture\",\n      \"uuid\": \"20b0c275-ba85-435b-b6a5-59608b8e6ac3\",\n      \"name\": \"wisp.png\",\n      \"detail\": \"index 0\"\n    },\n    {\n      \"op\": \"add_group\",\n      \"uuid\": \"8f0ddd37-a591-472e-85c4-0af148e77302\",\n      \"name\": \"root\"\n    },\n    {\n      \"op\": \"add_group\",\n      \"uuid\": \"63af8890-884e-4efc-a024-cefa0f4d468d\",\n      \"name\": \"lantern\"\n    },\n    {\n      \"op\": \"add_group\",\n      \"uuid\": \"36128b29-9afe-4808-b4e0-7a1bec7b06f3\",\n      \"name\": \"wing_left\"\n    },\n    {\n      \"op\": \"add_group\",\n      \"uuid\": \"8a78a9a8-5220-4e1f-b65f-5ce26a40df7b\",\n      \"name\": \"wing_right\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"b863f6ef-06e0-43b8-b3d0-3d24e77252dd\",\n      \"name\": \"lower_frame\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"e8ced21f-cfce-4321-9047-d07c8db3cb12\",\n      \"name\": \"glass_core\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"581b120e-88b4-439e-99d0-65ea79966ea6\",\n      \"name\": \"upper_frame\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"1fdfc24c-c29c-45ce-aca8-d31a5c462b57\",\n      \"name\": \"cap\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"693a73d1-d445-4385-b4e9-77a06c907b48\",\n      \"name\": \"brass_post_0\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"44638336-622c-43b7-b651-28fb1634adf5\",\n      \"name\": \"brass_post_1\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"3f91c935-0ddd-4a8f-ae0a-8b6fc7c522ff\",\n      \"name\": \"brass_post_2\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"654e5b1e-8a1d-4214-872f-23fbca931a36\",\n      \"name\": \"brass_post_3\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"01ea7dc3-6e33-48b9-ad06-036ed7a3f410\",\n      \"name\": \"left_fin\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"fceb0b3a-8a20-44d8-a53d-1f2708ac209a\",\n      \"name\": \"right_fin\"\n    },\n    {\n      \"op\": \"add_animation\",\n      \"uuid\": \"2d56fa16-82b6-49f0-bde9-5b3068393840\",\n      \"name\": \"animation.lantern_wisp.idle\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"5694d021-7ae8-49ed-b4dc-1da7ff8585a4\",\n      \"name\": \"root\",\n      \"detail\": \"position at 0s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"3e4ba21f-7d5d-4f09-8c01-4a1cd4e928da\",\n      \"name\": \"wing_left\",\n      \"detail\": \"rotation at 0s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"955b79f1-a6c3-45a2-b3f5-8f1be3da4a9a\",\n      \"name\": \"wing_right\",\n      \"detail\": \"rotation at 0s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"40b23555-0fa0-49b9-9952-31462612ebab\",\n      \"name\": \"root\",\n      \"detail\": \"position at 0.5s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"7470431f-497e-41d5-ba34-77652874acd4\",\n      \"name\": \"wing_left\",\n      \"detail\": \"rotation at 0.5s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"1bd85695-1f21-40b0-a537-788dc4be42e0\",\n      \"name\": \"wing_right\",\n      \"detail\": \"rotation at 0.5s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"998d7f61-c14b-4b5a-bbdc-1b873e49e0fd\",\n      \"name\": \"root\",\n      \"detail\": \"position at 1s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"d1183676-65ae-45d2-b74b-24ae7648f86c\",\n      \"name\": \"wing_left\",\n      \"detail\": \"rotation at 1s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"9c0611d7-7c1d-491a-8c43-da48dacb58a2\",\n      \"name\": \"wing_right\",\n      \"detail\": \"rotation at 1s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"b9965da2-8689-4db2-9fc1-df0fdc0c03a8\",\n      \"name\": \"root\",\n      \"detail\": \"position at 1.5s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"5e8bee5a-67be-4d24-a505-28060e63025f\",\n      \"name\": \"wing_left\",\n      \"detail\": \"rotation at 1.5s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"4e458cbe-67fa-4f52-8abb-e2778c83100e\",\n      \"name\": \"wing_right\",\n      \"detail\": \"rotation at 1.5s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"c9736cc7-fc58-4bc6-a35b-ec96db9f793f\",\n      \"name\": \"root\",\n      \"detail\": \"position at 2s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"b19b607a-dc24-40c1-b759-603da1777979\",\n      \"name\": \"wing_left\",\n      \"detail\": \"rotation at 2s\"\n    },\n    {\n      \"op\": \"set_keyframe\",\n      \"uuid\": \"c23cbc33-69f4-4592-b1b0-f6597d8cc359\",\n      \"name\": \"wing_right\",\n      \"detail\": \"rotation at 2s\"\n    }\n  ],\n  \"notes\": [],\n  \"web_app\": {\n    \"geometry_length\": 14522,\n    \"launcher\": {\n      \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\bb-home\\\\blockbench-mcp-headless-20badba6-6f69-4cae-8c04-457b86b37f0f\\\\web-app\\\\lantern_wisp.bbmodel-52b61b32.html\",\n      \"file_url\": \"file:///D:/MinecraftEngineeringLab/cycles/015/bb-home/blockbench-mcp-headless-20badba6-6f69-4cae-8c04-457b86b37f0f/web-app/lantern_wisp.bbmodel-52b61b32.html\"\n    },\n    \"length\": 14846,\n    \"note\": \"The full model's URL is 14 KB, too long to paste. Open launcher.file_url in a Chromium browser to load the complete model; a geometry-only URL (no texture images) is 14522 characters, returned by bbmodel_web_url with inline_max 14522.\"\n  }\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_info",
+    "args": {
+      "file": "lantern_wisp.bbmodel"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp.bbmodel\",\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"name\": \"Lantern Wisp\",\n  \"model_identifier\": \"\",\n  \"format\": \"geckolib_model\",\n  \"format_version\": \"5.0\",\n  \"box_uv\": false,\n  \"resolution\": {\n    \"width\": 32,\n    \"height\": 32\n  },\n  \"counts\": {\n    \"groups\": 4,\n    \"cubes\": 10,\n    \"meshes\": 0,\n    \"other_elements\": 0,\n    \"textures\": 1,\n    \"animations\": 1\n  },\n  \"bounds\": {\n    \"min\": [\n      0,\n      5,\n      4\n    ],\n    \"max\": [\n      16,\n      17,\n      12\n    ],\n    \"size\": [\n      16,\n      12,\n      8\n    ]\n  },\n  \"ai_used\": true,\n  \"notes\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_validate",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "gates": [
+        "outliner",
+        "unlisted_nodes",
+        "degenerate",
+        "floating",
+        "interpenetration",
+        "mirror"
+      ]
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"format\": \"geckolib_model\",\n  \"summary\": {\n    \"errors\": 0,\n    \"warnings\": 3,\n    \"passed\": true\n  },\n  \"gates\": [\n    {\n      \"id\": \"outliner\",\n      \"label\": \"Outliner references resolve and UUIDs are unique\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"unlisted_nodes\",\n      \"label\": \"Every group and element is placed in the outliner\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"degenerate\",\n      \"label\": \"No sliver or inverted cubes\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"floating\",\n      \"label\": \"Every part touches the main body\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": [\n        {\n          \"message\": \"left_fin touches nothing in the main body. Add to free_elements if intended.\",\n          \"targets\": [\n            \"left_fin\"\n          ]\n        },\n        {\n          \"message\": \"right_fin touches nothing in the main body. Add to free_elements if intended.\",\n          \"targets\": [\n            \"right_fin\"\n          ]\n        }\n      ]\n    },\n    {\n      \"id\": \"interpenetration\",\n      \"label\": \"Parts of different groups do not pass through each other\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"mirror\",\n      \"label\": \"Left/right parts mirror each other\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": [\n        {\n          \"message\": \"root/lantern/wing_left/left_fin (x 0…4, size 4,4,1) does not mirror root/lantern/wing_right/right_fin (x 12…16, size 4,4,1) across x = 0.\",\n          \"targets\": [\n            \"left_fin\",\n            \"right_fin\"\n          ]\n        }\n      ]\n    }\n  ],\n  \"geckolib\": {\n    \"diagnostics\": [\n      {\n        \"severity\": \"warning\",\n        \"check_id\": \"geckolib_modid\",\n        \"message\": \"The project has no geckolib_modid; the GeckoLib plugin's export dialog uses it for paths, but the exported files load without it.\"\n      },\n      {\n        \"severity\": \"warning\",\n        \"check_id\": \"geckolib_identifier\",\n        \"message\": \"The project has no model identifier; the geometry would export as geometry.unknown (GeckoLib still loads it).\"\n      }\n    ],\n    \"summary\": {\n      \"valid\": true,\n      \"errors\": 0,\n      \"warnings\": 2\n    }\n  },\n  \"notes\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_validate_animations",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "ground_y": -4,
+      "sample_rate": 10
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"checked\": [\n    \"animation.lantern_wisp.idle\"\n  ],\n  \"summary\": {\n    \"errors\": 0,\n    \"warnings\": 0,\n    \"passed\": true\n  },\n  \"gates\": [\n    {\n      \"id\": \"animated_bones_exist\",\n      \"label\": \"Animators target groups that exist\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"keyframe_timing\",\n      \"label\": \"Keyframes lie inside the clip and do not collide\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"ground_sink\",\n      \"label\": \"No part sinks below the ground during a clip\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"detachment\",\n      \"label\": \"Attached groups stay attached to their parent during a clip\",\n      \"severity\": \"warning\",\n      \"ran\": false,\n      \"skipped_reason\": \"No group touches geometry of its parent group at rest.\",\n      \"violations\": []\n    }\n  ],\n  \"skipped_channels\": [],\n  \"approximated_bezier\": [],\n  \"capped_clips\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_sample_pose",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "animation": "animation.lantern_wisp.idle",
+      "time": 0
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"animation\": \"animation.lantern_wisp.idle\",\n  \"time\": 0,\n  \"bones\": [\n    {\n      \"bone\": \"root\",\n      \"world_pivot\": [\n        8,\n        0,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        0\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    },\n    {\n      \"bone\": \"wing_left\",\n      \"world_pivot\": [\n        4,\n        9,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        -12\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    },\n    {\n      \"bone\": \"wing_right\",\n      \"world_pivot\": [\n        12,\n        9,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        12\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    }\n  ],\n  \"bounds\": {\n    \"min\": [\n      -0.121,\n      5,\n      4\n    ],\n    \"max\": [\n      16.121,\n      17,\n      12\n    ]\n  },\n  \"skipped_channels\": [],\n  \"approximated_bezier\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_sample_pose",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "animation": "animation.lantern_wisp.idle",
+      "time": 0.5
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"animation\": \"animation.lantern_wisp.idle\",\n  \"time\": 0.5,\n  \"bones\": [\n    {\n      \"bone\": \"root\",\n      \"world_pivot\": [\n        8,\n        1.25,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        0\n      ],\n      \"position\": [\n        0,\n        1.25,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    },\n    {\n      \"bone\": \"wing_left\",\n      \"world_pivot\": [\n        4,\n        10.25,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        18\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    },\n    {\n      \"bone\": \"wing_right\",\n      \"world_pivot\": [\n        12,\n        10.25,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        -18\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    }\n  ],\n  \"bounds\": {\n    \"min\": [\n      -0.731,\n      6.25,\n      4\n    ],\n    \"max\": [\n      16.731,\n      18.25,\n      12\n    ]\n  },\n  \"skipped_channels\": [],\n  \"approximated_bezier\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_sample_pose",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "animation": "animation.lantern_wisp.idle",
+      "time": 2
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"animation\": \"animation.lantern_wisp.idle\",\n  \"time\": 2,\n  \"bones\": [\n    {\n      \"bone\": \"root\",\n      \"world_pivot\": [\n        8,\n        0,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        0\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    },\n    {\n      \"bone\": \"wing_left\",\n      \"world_pivot\": [\n        4,\n        9,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        -12\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    },\n    {\n      \"bone\": \"wing_right\",\n      \"world_pivot\": [\n        12,\n        9,\n        8\n      ],\n      \"rotation\": [\n        0,\n        0,\n        12\n      ],\n      \"position\": [\n        0,\n        0,\n        0\n      ],\n      \"scale\": [\n        1,\n        1,\n        1\n      ]\n    }\n  ],\n  \"bounds\": {\n    \"min\": [\n      -0.121,\n      5,\n      4\n    ],\n    \"max\": [\n      16.121,\n      17,\n      12\n    ]\n  },\n  \"skipped_channels\": [],\n  \"approximated_bezier\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_export_bedrock_geometry",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "output": "lantern_wisp.geo.json",
+      "identifier": "geometry.lantern_wisp"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp.geo.json\",\n  \"skipped\": [],\n  \"web_app\": {\n    \"url\": \"https://web.blockbench.net/#loadtype=json&loadname=lantern_wisp.geo.json&loaddata=%7B%22format_version%22:%221.12.0%22,%22minecraft:geometry%22:%5B%7B%22description%22:%7B%22identifier%22:%22geometry.lantern_wisp%22,%22texture_width%22:32,%22texture_height%22:32,%22visible_bounds_width%22:3,%22visible_bounds_height%22:2.5,%22visible_bounds_offset%22:%5B0,0.75,0%5D%7D,%22bones%22:%5B%7B%22name%22:%22root%22,%22pivot%22:%5B-8,0,8%5D%7D,%7B%22name%22:%22lantern%22,%22parent%22:%22root%22,%22pivot%22:%5B-8,9,8%5D,%22cubes%22:%5B%7B%22origin%22:%5B-12,5,4%5D,%22size%22:%5B8,2,8%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-11,7,5%5D,%22size%22:%5B6,6,6%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B24,16%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B24,16%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-12,13,4%5D,%22size%22:%5B8,2,8%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-10,15,6%5D,%22size%22:%5B4,2,4%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B24,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B24,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-5,7,4%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-12,7,4%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-5,7,11%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-12,7,11%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D%5D%7D,%7B%22name%22:%22wing_left%22,%22parent%22:%22lantern%22,%22pivot%22:%5B-4,9,8%5D,%22cubes%22:%5B%7B%22origin%22:%5B-4,8,7.5%5D,%22size%22:%5B4,4,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D%5D%7D,%7B%22name%22:%22wing_right%22,%22parent%22:%22lantern%22,%22pivot%22:%5B-12,9,8%5D,%22cubes%22:%5B%7B%22origin%22:%5B-16,8,7.5%5D,%22size%22:%5B4,4,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D%5D%7D%5D%7D%5D%7D\",\n    \"length\": 5142\n  }\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_export_bedrock_animation",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "output": "lantern_wisp.animation.json"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp.animation.json\",\n  \"animations\": [\n    \"animation.lantern_wisp.idle\"\n  ]\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_render",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "view": "three-quarter",
+      "width": 320,
+      "height": 320,
+      "transparent": true,
+      "clip": "animation.lantern_wisp.idle",
+      "time": 0,
+      "output": "wisp-pose-0.png"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\"path\":\"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\wisp-pose-0.png\",\"view\":\"three-quarter\",\"milliseconds\":2333}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_render",
+    "args": {
+      "file": "lantern_wisp.bbmodel",
+      "view": "three-quarter",
+      "width": 320,
+      "height": 320,
+      "transparent": true,
+      "clip": "animation.lantern_wisp.idle",
+      "time": 0.5,
+      "output": "wisp-pose-1.png"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\"path\":\"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\wisp-pose-1.png\",\"view\":\"three-quarter\",\"milliseconds\":3951}"
+      }
+    ]
+  }
+]

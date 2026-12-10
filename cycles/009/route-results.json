@@ -1,0 +1,190 @@
+{
+  "assertions": 12,
+  "status": "PASS",
+  "exotic": {
+    "status": "reachable",
+    "steps": [
+      {
+        "rule": "minecraft:conduit",
+        "consumed": {
+          "minecraft:heart_of_the_sea": 1,
+          "minecraft:nautilus_shell": 8
+        },
+        "output": "minecraft:conduit",
+        "count": 1
+      },
+      {
+        "rule": "minecraft:conduit",
+        "consumed": {
+          "minecraft:heart_of_the_sea": 1,
+          "minecraft:nautilus_shell": 8
+        },
+        "output": "minecraft:conduit",
+        "count": 1
+      },
+      {
+        "rule": "minecraft:ender_eye",
+        "consumed": {
+          "minecraft:blaze_powder": 1,
+          "minecraft:ender_pearl": 1
+        },
+        "output": "minecraft:ender_eye",
+        "count": 1
+      },
+      {
+        "rule": "endrem:exotic_eye",
+        "consumed": {
+          "minecraft:bubble_coral": 1,
+          "minecraft:conduit": 2,
+          "minecraft:ender_eye": 1,
+          "minecraft:fire_coral": 1,
+          "minecraft:glow_ink_sac": 2,
+          "minecraft:horn_coral": 1,
+          "minecraft:tube_coral": 1
+        },
+        "output": "endrem:exotic_eye",
+        "count": 1
+      }
+    ],
+    "final": {
+      "endrem:exotic_eye": 1
+    },
+    "visited": 7
+  },
+  "vanilla": {
+    "status": "reachable",
+    "steps": [
+      {
+        "rule": "oak_planks",
+        "consumed": {
+          "minecraft:oak_log": 1
+        },
+        "output": "minecraft:oak_planks",
+        "count": 4
+      },
+      {
+        "rule": "oak_planks",
+        "consumed": {
+          "minecraft:oak_log": 1
+        },
+        "output": "minecraft:oak_planks",
+        "count": 4
+      },
+      {
+        "rule": "oak_planks",
+        "consumed": {
+          "minecraft:oak_log": 1
+        },
+        "output": "minecraft:oak_planks",
+        "count": 4
+      },
+      {
+        "rule": "stick",
+        "consumed": {
+          "minecraft:oak_planks": 2
+        },
+        "output": "minecraft:stick",
+        "count": 4
+      },
+      {
+        "rule": "crafting_table",
+        "consumed": {
+          "minecraft:oak_planks": 4
+        },
+        "output": "minecraft:crafting_table",
+        "count": 1
+      },
+      {
+        "rule": "wooden_pickaxe",
+        "consumed": {
+          "minecraft:oak_planks": 3,
+          "minecraft:stick": 2
+        },
+        "output": "minecraft:wooden_pickaxe",
+        "count": 1
+      }
+    ],
+    "final": {
+      "minecraft:crafting_table": 1,
+      "minecraft:oak_planks": 3,
+      "minecraft:stick": 2,
+      "minecraft:wooden_pickaxe": 1
+    },
+    "visited": 37
+  },
+  "vanillaRecipeSources": [
+    {
+      "out": "minecraft:oak_planks",
+      "groups": [
+        [
+          "minecraft:oak_log"
+        ]
+      ],
+      "count": 4,
+      "requires": [],
+      "id": "oak_planks",
+      "sha256": "ac38d8fa60ecb5be436b85489fdbd8b39da5d21c1c97771d33277093bc613a2f"
+    },
+    {
+      "out": "minecraft:stick",
+      "groups": [
+        [
+          "minecraft:oak_planks"
+        ],
+        [
+          "minecraft:oak_planks"
+        ]
+      ],
+      "count": 4,
+      "requires": [],
+      "id": "stick",
+      "sha256": "66eefc0e1e1ff5440e874c7497810324e3c5e619675c6bb6b84ce3383eb4195d"
+    },
+    {
+      "out": "minecraft:crafting_table",
+      "groups": [
+        [
+          "minecraft:oak_planks"
+        ],
+        [
+          "minecraft:oak_planks"
+        ],
+        [
+          "minecraft:oak_planks"
+        ],
+        [
+          "minecraft:oak_planks"
+        ]
+      ],
+      "count": 1,
+      "requires": [],
+      "id": "crafting_table",
+      "sha256": "f008178ddaa9bb364c58ec2f9ace6ebc036c85e2a979bac0635d6d2d8aeb777d"
+    },
+    {
+      "out": "minecraft:wooden_pickaxe",
+      "groups": [
+        [
+          "minecraft:oak_planks"
+        ],
+        [
+          "minecraft:oak_planks"
+        ],
+        [
+          "minecraft:oak_planks"
+        ],
+        [
+          "minecraft:stick"
+        ],
+        [
+          "minecraft:stick"
+        ]
+      ],
+      "count": 1,
+      "requires": [],
+      "id": "wooden_pickaxe",
+      "sha256": "a61857719e04896012b11c1ab633e43bec8e94e71236af56f00eb5ace8ae731c"
+    }
+  ],
+  "scope": "bounded candidate inventory search, explicit stock and gates; vanilla tag sample explicitly restricted to oak, crafting station capability assumed; no effective registry or real acquisition"
+}

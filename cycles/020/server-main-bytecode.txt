@@ -1,0 +1,888 @@
+Compiled from "Main.java"
+public class net.minecraft.server.Main {
+  private static final org.slf4j.Logger LOGGER;
+
+  public net.minecraft.server.Main();
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  public static void main(java.lang.String[]) throws java.lang.Exception;
+    Code:
+       0: invokestatic  #7                  // Method net/minecraft/SharedConstants.tryDetectVersion:()V
+       3: new           #12                 // class joptsimple/OptionParser
+       6: dup
+       7: invokespecial #14                 // Method joptsimple/OptionParser."<init>":()V
+      10: astore_1
+      11: aload_1
+      12: ldc           #15                 // String nogui
+      14: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      17: astore_2
+      18: aload_1
+      19: ldc           #21                 // String initSettings
+      21: ldc           #23                 // String Initializes \'server.properties\' and \'eula.txt\', then quits
+      23: invokevirtual #25                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      26: astore_3
+      27: aload_1
+      28: ldc           #28                 // String demo
+      30: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      33: astore        4
+      35: aload_1
+      36: ldc           #30                 // String bonusChest
+      38: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      41: astore        5
+      43: aload_1
+      44: ldc           #32                 // String forceUpgrade
+      46: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      49: astore        6
+      51: aload_1
+      52: ldc           #34                 // String eraseCache
+      54: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      57: astore        7
+      59: aload_1
+      60: ldc           #36                 // String recreateRegionFiles
+      62: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      65: astore        8
+      67: aload_1
+      68: ldc           #38                 // String safeMode
+      70: ldc           #40                 // String Loads level with vanilla datapack only
+      72: invokevirtual #25                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      75: astore        9
+      77: aload_1
+      78: ldc           #42                 // String help
+      80: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      83: invokevirtual #44                 // Method joptsimple/OptionSpecBuilder.forHelp:()Ljoptsimple/AbstractOptionSpec;
+      86: astore        10
+      88: aload_1
+      89: ldc           #50                 // String universe
+      91: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+      94: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+      97: ldc           #56                 // String .
+      99: iconst_0
+     100: anewarray     #58                 // class java/lang/String
+     103: invokevirtual #60                 // Method joptsimple/ArgumentAcceptingOptionSpec.defaultsTo:(Ljava/lang/Object;[Ljava/lang/Object;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     106: astore        11
+     108: aload_1
+     109: ldc           #66                 // String world
+     111: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     114: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+     117: astore        12
+     119: aload_1
+     120: ldc           #68                 // String port
+     122: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     125: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+     128: ldc           #70                 // class java/lang/Integer
+     130: invokevirtual #72                 // Method joptsimple/ArgumentAcceptingOptionSpec.ofType:(Ljava/lang/Class;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     133: iconst_m1
+     134: invokestatic  #76                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     137: iconst_0
+     138: anewarray     #70                 // class java/lang/Integer
+     141: invokevirtual #60                 // Method joptsimple/ArgumentAcceptingOptionSpec.defaultsTo:(Ljava/lang/Object;[Ljava/lang/Object;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     144: astore        13
+     146: aload_1
+     147: ldc           #80                 // String serverId
+     149: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     152: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+     155: astore        14
+     157: aload_1
+     158: ldc           #82                 // String jfrProfile
+     160: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     163: astore        15
+     165: aload_1
+     166: ldc           #84                 // String pidFile
+     168: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     171: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+     174: new           #86                 // class joptsimple/util/PathConverter
+     177: dup
+     178: iconst_0
+     179: anewarray     #88                 // class joptsimple/util/PathProperties
+     182: invokespecial #90                 // Method joptsimple/util/PathConverter."<init>":([Ljoptsimple/util/PathProperties;)V
+     185: invokevirtual #93                 // Method joptsimple/ArgumentAcceptingOptionSpec.withValuesConvertedBy:(Ljoptsimple/ValueConverter;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     188: astore        16
+     190: aload_1
+     191: invokevirtual #97                 // Method joptsimple/OptionParser.nonOptions:()Ljoptsimple/NonOptionArgumentSpec;
+     194: astore        17
+     196: aload_1
+     197: ldc           #101                // String allowUpdates
+     199: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     202: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+     205: ldc           #103                // class java/lang/Boolean
+     207: invokevirtual #72                 // Method joptsimple/ArgumentAcceptingOptionSpec.ofType:(Ljava/lang/Class;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     210: getstatic     #105                // Field java/lang/Boolean.TRUE:Ljava/lang/Boolean;
+     213: iconst_0
+     214: anewarray     #103                // class java/lang/Boolean
+     217: invokevirtual #60                 // Method joptsimple/ArgumentAcceptingOptionSpec.defaultsTo:(Ljava/lang/Object;[Ljava/lang/Object;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     220: pop
+     221: aload_1
+     222: ldc           #109                // String gameDir
+     224: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     227: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+     230: ldc           #111                // class java/io/File
+     232: invokevirtual #72                 // Method joptsimple/ArgumentAcceptingOptionSpec.ofType:(Ljava/lang/Class;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     235: new           #111                // class java/io/File
+     238: dup
+     239: ldc           #56                 // String .
+     241: invokespecial #113                // Method java/io/File."<init>":(Ljava/lang/String;)V
+     244: iconst_0
+     245: anewarray     #111                // class java/io/File
+     248: invokevirtual #60                 // Method joptsimple/ArgumentAcceptingOptionSpec.defaultsTo:(Ljava/lang/Object;[Ljava/lang/Object;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     251: pop
+     252: ldc           #116                // String neoforge.gameTestServer
+     254: invokestatic  #118                // Method java/lang/Boolean.getBoolean:(Ljava/lang/String;)Z
+     257: istore        19
+     259: iload         19
+     261: ifeq          306
+     264: aload_1
+     265: ldc           #122                // String spawnPos
+     267: invokevirtual #17                 // Method joptsimple/OptionParser.accepts:(Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+     270: invokevirtual #52                 // Method joptsimple/OptionSpecBuilder.withRequiredArg:()Ljoptsimple/ArgumentAcceptingOptionSpec;
+     273: new           #124                // class net/neoforged/neoforge/gametest/BlockPosValueConverter
+     276: dup
+     277: invokespecial #126                // Method net/neoforged/neoforge/gametest/BlockPosValueConverter."<init>":()V
+     280: invokevirtual #93                 // Method joptsimple/ArgumentAcceptingOptionSpec.withValuesConvertedBy:(Ljoptsimple/ValueConverter;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     283: new           #127                // class net/minecraft/core/BlockPos
+     286: dup
+     287: iconst_0
+     288: bipush        60
+     290: iconst_0
+     291: invokespecial #129                // Method net/minecraft/core/BlockPos."<init>":(III)V
+     294: iconst_0
+     295: anewarray     #127                // class net/minecraft/core/BlockPos
+     298: invokevirtual #60                 // Method joptsimple/ArgumentAcceptingOptionSpec.defaultsTo:(Ljava/lang/Object;[Ljava/lang/Object;)Ljoptsimple/ArgumentAcceptingOptionSpec;
+     301: astore        18
+     303: goto          309
+     306: aconst_null
+     307: astore        18
+     309: aload_1
+     310: aload_0
+     311: invokevirtual #132                // Method joptsimple/OptionParser.parse:([Ljava/lang/String;)Ljoptsimple/OptionSet;
+     314: astore        20
+     316: aload         20
+     318: aload         10
+     320: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+     323: ifeq          334
+     326: aload_1
+     327: getstatic     #142                // Field java/lang/System.err:Ljava/io/PrintStream;
+     330: invokevirtual #148                // Method joptsimple/OptionParser.printHelpOn:(Ljava/io/OutputStream;)V
+     333: return
+     334: ldc           #152                // String eula.txt
+     336: iconst_0
+     337: anewarray     #58                 // class java/lang/String
+     340: invokestatic  #154                // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+     343: astore        21
+     345: new           #160                // class net/minecraft/server/Eula
+     348: dup
+     349: aload         21
+     351: invokespecial #162                // Method net/minecraft/server/Eula."<init>":(Ljava/nio/file/Path;)V
+     354: astore        22
+     356: aload         22
+     358: invokevirtual #165                // Method net/minecraft/server/Eula.hasAgreedToEULA:()Z
+     361: ifne          375
+     364: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     367: ldc           #175                // String You need to agree to the EULA in order to run the server. Go to eula.txt for more info.
+     369: invokeinterface #177,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+     374: return
+     375: aload         20
+     377: aload         16
+     379: invokevirtual #182                // Method joptsimple/OptionSet.valueOf:(Ljoptsimple/OptionSpec;)Ljava/lang/Object;
+     382: checkcast     #185                // class java/nio/file/Path
+     385: astore        23
+     387: aload         23
+     389: ifnull        397
+     392: aload         23
+     394: invokestatic  #187                // Method writePidFile:(Ljava/nio/file/Path;)V
+     397: invokestatic  #190                // Method net/minecraft/CrashReport.preload:()V
+     400: aload         20
+     402: aload         15
+     404: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+     407: ifeq          422
+     410: getstatic     #195                // Field net/minecraft/util/profiling/jfr/JvmProfiler.INSTANCE:Lnet/minecraft/util/profiling/jfr/JvmProfiler;
+     413: getstatic     #201                // Field net/minecraft/util/profiling/jfr/Environment.SERVER:Lnet/minecraft/util/profiling/jfr/Environment;
+     416: invokeinterface #207,  2          // InterfaceMethod net/minecraft/util/profiling/jfr/JvmProfiler.start:(Lnet/minecraft/util/profiling/jfr/Environment;)Z
+     421: pop
+     422: invokestatic  #211                // Method net/minecraft/server/Bootstrap.bootStrap:()V
+     425: invokestatic  #216                // Method net/minecraft/server/Bootstrap.validate:()V
+     428: invokestatic  #219                // Method net/minecraft/Util.startTimerHackThread:()V
+     431: ldc           #224                // String server.properties
+     433: iconst_0
+     434: anewarray     #58                 // class java/lang/String
+     437: invokestatic  #154                // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+     440: astore        24
+     442: aload         20
+     444: aload_3
+     445: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+     448: ifne          454
+     451: invokestatic  #226                // Method net/neoforged/neoforge/server/loading/ServerModLoader.load:()V
+     454: new           #231                // class net/minecraft/server/dedicated/DedicatedServerSettings
+     457: dup
+     458: aload         24
+     460: invokespecial #233                // Method net/minecraft/server/dedicated/DedicatedServerSettings."<init>":(Ljava/nio/file/Path;)V
+     463: astore        25
+     465: aload         25
+     467: invokevirtual #234                // Method net/minecraft/server/dedicated/DedicatedServerSettings.forceSave:()V
+     470: aload         25
+     472: invokevirtual #237                // Method net/minecraft/server/dedicated/DedicatedServerSettings.getProperties:()Lnet/minecraft/server/dedicated/DedicatedServerProperties;
+     475: getfield      #241                // Field net/minecraft/server/dedicated/DedicatedServerProperties.regionFileComression:Ljava/lang/String;
+     478: invokestatic  #247                // Method net/minecraft/world/level/chunk/storage/RegionFileVersion.configure:(Ljava/lang/String;)V
+     481: aload         20
+     483: aload_3
+     484: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+     487: ifeq          515
+     490: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     493: ldc           #252                // String Initialized \'{}\' and \'{}\'
+     495: aload         24
+     497: invokeinterface #254,  1          // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+     502: aload         21
+     504: invokeinterface #254,  1          // InterfaceMethod java/nio/file/Path.toAbsolutePath:()Ljava/nio/file/Path;
+     509: invokeinterface #258,  4          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+     514: return
+     515: new           #111                // class java/io/File
+     518: dup
+     519: aload         20
+     521: aload         11
+     523: invokevirtual #182                // Method joptsimple/OptionSet.valueOf:(Ljoptsimple/OptionSpec;)Ljava/lang/Object;
+     526: checkcast     #58                 // class java/lang/String
+     529: invokespecial #113                // Method java/io/File."<init>":(Ljava/lang/String;)V
+     532: astore        26
+     534: new           #261                // class com/mojang/authlib/yggdrasil/YggdrasilAuthenticationService
+     537: dup
+     538: getstatic     #263                // Field java/net/Proxy.NO_PROXY:Ljava/net/Proxy;
+     541: invokespecial #269                // Method com/mojang/authlib/yggdrasil/YggdrasilAuthenticationService."<init>":(Ljava/net/Proxy;)V
+     544: aload         26
+     546: invokestatic  #272                // Method net/minecraft/server/Services.create:(Lcom/mojang/authlib/yggdrasil/YggdrasilAuthenticationService;Ljava/io/File;)Lnet/minecraft/server/Services;
+     549: astore        27
+     551: aload         20
+     553: aload         12
+     555: invokevirtual #182                // Method joptsimple/OptionSet.valueOf:(Ljoptsimple/OptionSpec;)Ljava/lang/Object;
+     558: checkcast     #58                 // class java/lang/String
+     561: invokestatic  #278                // Method java/util/Optional.ofNullable:(Ljava/lang/Object;)Ljava/util/Optional;
+     564: aload         25
+     566: invokevirtual #237                // Method net/minecraft/server/dedicated/DedicatedServerSettings.getProperties:()Lnet/minecraft/server/dedicated/DedicatedServerProperties;
+     569: getfield      #284                // Field net/minecraft/server/dedicated/DedicatedServerProperties.levelName:Ljava/lang/String;
+     572: invokevirtual #287                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+     575: checkcast     #58                 // class java/lang/String
+     578: astore        28
+     580: aload         28
+     582: ifnull        625
+     585: aload         28
+     587: invokevirtual #291                // Method java/lang/String.isEmpty:()Z
+     590: ifne          625
+     593: new           #111                // class java/io/File
+     596: dup
+     597: aload         26
+     599: aload         28
+     601: invokespecial #294                // Method java/io/File."<init>":(Ljava/io/File;Ljava/lang/String;)V
+     604: invokevirtual #297                // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+     607: new           #111                // class java/io/File
+     610: dup
+     611: aload         28
+     613: invokespecial #113                // Method java/io/File."<init>":(Ljava/lang/String;)V
+     616: invokevirtual #297                // Method java/io/File.getAbsolutePath:()Ljava/lang/String;
+     619: invokevirtual #301                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+     622: ifeq          641
+     625: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     628: aload         28
+     630: invokedynamic #305,  0            // InvokeDynamic #0:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+     635: invokeinterface #309,  2          // InterfaceMethod org/slf4j/Logger.error:(Ljava/lang/String;)V
+     640: return
+     641: aload         26
+     643: invokevirtual #312                // Method java/io/File.toPath:()Ljava/nio/file/Path;
+     646: invokestatic  #315                // Method net/minecraft/world/level/storage/LevelStorageSource.createDefault:(Ljava/nio/file/Path;)Lnet/minecraft/world/level/storage/LevelStorageSource;
+     649: astore        29
+     651: aload         29
+     653: aload         28
+     655: invokevirtual #321                // Method net/minecraft/world/level/storage/LevelStorageSource.validateAndCreateAccess:(Ljava/lang/String;)Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;
+     658: astore        30
+     660: aload         30
+     662: invokevirtual #325                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.hasWorldData:()Z
+     665: ifeq          847
+     668: aload         30
+     670: invokevirtual #330                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.getDataTag:()Lcom/mojang/serialization/Dynamic;
+     673: astore        31
+     675: aload         30
+     677: aload         31
+     679: invokevirtual #334                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.getSummary:(Lcom/mojang/serialization/Dynamic;)Lnet/minecraft/world/level/storage/LevelSummary;
+     682: astore        32
+     684: aload         30
+     686: iconst_0
+     687: invokevirtual #338                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.readAdditionalLevelSaveData:(Z)V
+     690: goto          804
+     693: astore        33
+     695: aload         30
+     697: invokevirtual #348                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.getLevelDirectory:()Lnet/minecraft/world/level/storage/LevelStorageSource$LevelDirectory;
+     700: astore        34
+     702: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     705: ldc_w         #352                // String Failed to load world data from {}
+     708: aload         34
+     710: invokevirtual #354                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelDirectory.dataFile:()Ljava/nio/file/Path;
+     713: aload         33
+     715: invokeinterface #359,  4          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+     720: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     723: ldc_w         #362                // String Attempting to use fallback
+     726: invokeinterface #177,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+     731: aload         30
+     733: invokevirtual #364                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.getDataTagFallback:()Lcom/mojang/serialization/Dynamic;
+     736: astore        31
+     738: aload         30
+     740: aload         31
+     742: invokevirtual #334                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.getSummary:(Lcom/mojang/serialization/Dynamic;)Lnet/minecraft/world/level/storage/LevelSummary;
+     745: astore        32
+     747: aload         30
+     749: iconst_1
+     750: invokevirtual #338                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.readAdditionalLevelSaveData:(Z)V
+     753: goto          798
+     756: astore        35
+     758: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     761: ldc_w         #352                // String Failed to load world data from {}
+     764: aload         34
+     766: invokevirtual #367                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelDirectory.oldDataFile:()Ljava/nio/file/Path;
+     769: aload         35
+     771: invokeinterface #370,  4          // InterfaceMethod org/slf4j/Logger.error:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+     776: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     779: ldc_w         #372                // String Failed to load world data from {} and {}. World files may be corrupted. Shutting down.
+     782: aload         34
+     784: invokevirtual #354                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelDirectory.dataFile:()Ljava/nio/file/Path;
+     787: aload         34
+     789: invokevirtual #367                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelDirectory.oldDataFile:()Ljava/nio/file/Path;
+     792: invokeinterface #370,  4          // InterfaceMethod org/slf4j/Logger.error:(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+     797: return
+     798: aload         30
+     800: invokevirtual #374                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.restoreLevelDataFromOld:()Z
+     803: pop
+     804: aload         32
+     806: invokevirtual #377                // Method net/minecraft/world/level/storage/LevelSummary.requiresManualConversion:()Z
+     809: ifeq          824
+     812: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     815: ldc_w         #382                // String This world must be opened in an older version (like 1.6.4) to be safely converted
+     818: invokeinterface #177,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+     823: return
+     824: aload         32
+     826: invokevirtual #384                // Method net/minecraft/world/level/storage/LevelSummary.isCompatible:()Z
+     829: ifne          844
+     832: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     835: ldc_w         #387                // String This world was created by an incompatible version.
+     838: invokeinterface #177,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+     843: return
+     844: goto          850
+     847: aconst_null
+     848: astore        31
+     850: aload         31
+     852: astore        32
+     854: aload         20
+     856: aload         9
+     858: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+     861: istore        33
+     863: iload         33
+     865: ifeq          879
+     868: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     871: ldc_w         #389                // String Safe mode active, only vanilla datapack will be loaded
+     874: invokeinterface #391,  2          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;)V
+     879: aload         30
+     881: invokestatic  #393                // Method net/minecraft/server/packs/repository/ServerPacksSource.createPackRepository:(Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;)Lnet/minecraft/server/packs/repository/PackRepository;
+     884: astore        34
+     886: iload         19
+     888: ifeq          922
+     891: invokestatic  #399                // Method net/neoforged/neoforge/gametest/GameTestHooks.registerGametests:()V
+     894: aload         20
+     896: aload         18
+     898: invokevirtual #182                // Method joptsimple/OptionSet.valueOf:(Ljoptsimple/OptionSpec;)Ljava/lang/Object;
+     901: checkcast     #127                // class net/minecraft/core/BlockPos
+     904: astore        35
+     906: aload         30
+     908: aload         34
+     910: aload         35
+     912: invokedynamic #404,  0            // InvokeDynamic #1:apply:(Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lnet/minecraft/server/packs/repository/PackRepository;Lnet/minecraft/core/BlockPos;)Ljava/util/function/Function;
+     917: invokestatic  #408                // Method net/minecraft/server/MinecraftServer.spin:(Ljava/util/function/Function;)Lnet/minecraft/server/MinecraftServer;
+     920: pop
+     921: return
+     922: aload         25
+     924: invokevirtual #237                // Method net/minecraft/server/dedicated/DedicatedServerSettings.getProperties:()Lnet/minecraft/server/dedicated/DedicatedServerProperties;
+     927: aload         32
+     929: iload         33
+     931: aload         34
+     933: invokestatic  #414                // Method loadOrCreateConfig:(Lnet/minecraft/server/dedicated/DedicatedServerProperties;Lcom/mojang/serialization/Dynamic;ZLnet/minecraft/server/packs/repository/PackRepository;)Lnet/minecraft/server/WorldLoader$InitConfig;
+     936: astore        36
+     938: aload         36
+     940: aload         32
+     942: aload         20
+     944: aload         4
+     946: aload         25
+     948: aload         5
+     950: invokedynamic #418,  0            // InvokeDynamic #2:apply:(Lnet/minecraft/server/WorldLoader$InitConfig;Lcom/mojang/serialization/Dynamic;Ljoptsimple/OptionSet;Ljoptsimple/OptionSpec;Lnet/minecraft/server/dedicated/DedicatedServerSettings;Ljoptsimple/OptionSpec;)Ljava/util/function/Function;
+     955: invokestatic  #421                // Method net/minecraft/Util.blockUntilDone:(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
+     958: invokevirtual #425                // Method java/util/concurrent/CompletableFuture.get:()Ljava/lang/Object;
+     961: checkcast     #430                // class net/minecraft/server/WorldStem
+     964: astore        35
+     966: goto          985
+     969: astore        36
+     971: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     974: ldc_w         #434                // String Failed to load datapacks, can\'t proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode
+     977: aload         36
+     979: invokeinterface #436,  3          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Throwable;)V
+     984: return
+     985: aload         35
+     987: invokevirtual #439                // Method net/minecraft/server/WorldStem.registries:()Lnet/minecraft/core/LayeredRegistryAccess;
+     990: invokevirtual #443                // Method net/minecraft/core/LayeredRegistryAccess.compositeAccess:()Lnet/minecraft/core/RegistryAccess$Frozen;
+     993: astore        36
+     995: aload         20
+     997: aload         8
+     999: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+    1002: istore        37
+    1004: aload         20
+    1006: aload         6
+    1008: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+    1011: ifne          1019
+    1014: iload         37
+    1016: ifeq          1043
+    1019: aload         30
+    1021: invokestatic  #449                // Method net/minecraft/util/datafix/DataFixers.getDataFixer:()Lcom/mojang/datafixers/DataFixer;
+    1024: aload         20
+    1026: aload         7
+    1028: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+    1031: invokedynamic #455,  0            // InvokeDynamic #3:getAsBoolean:()Ljava/util/function/BooleanSupplier;
+    1036: aload         36
+    1038: iload         37
+    1040: invokestatic  #459                // Method forceUpgrade:(Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lcom/mojang/datafixers/DataFixer;ZLjava/util/function/BooleanSupplier;Lnet/minecraft/core/RegistryAccess;Z)V
+    1043: aload         35
+    1045: invokevirtual #462                // Method net/minecraft/server/WorldStem.worldData:()Lnet/minecraft/world/level/storage/WorldData;
+    1048: astore        38
+    1050: aload         30
+    1052: aload         36
+    1054: aload         38
+    1056: invokevirtual #466                // Method net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess.saveDataTag:(Lnet/minecraft/core/RegistryAccess;Lnet/minecraft/world/level/storage/WorldData;)V
+    1059: aload         30
+    1061: aload         34
+    1063: aload         35
+    1065: aload         25
+    1067: aload         27
+    1069: aload         20
+    1071: aload         13
+    1073: aload         4
+    1075: aload         14
+    1077: aload_2
+    1078: aload         17
+    1080: invokedynamic #470,  0            // InvokeDynamic #4:apply:(Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lnet/minecraft/server/packs/repository/PackRepository;Lnet/minecraft/server/WorldStem;Lnet/minecraft/server/dedicated/DedicatedServerSettings;Lnet/minecraft/server/Services;Ljoptsimple/OptionSet;Ljoptsimple/OptionSpec;Ljoptsimple/OptionSpec;Ljoptsimple/OptionSpec;Ljoptsimple/OptionSpec;Ljoptsimple/OptionSpec;)Ljava/util/function/Function;
+    1085: invokestatic  #408                // Method net/minecraft/server/MinecraftServer.spin:(Ljava/util/function/Function;)Lnet/minecraft/server/MinecraftServer;
+    1088: checkcast     #473                // class net/minecraft/server/dedicated/DedicatedServer
+    1091: astore        39
+    1093: new           #475                // class net/minecraft/server/Main$1
+    1096: dup
+    1097: ldc_w         #477                // String Server Shutdown Thread
+    1100: aload         39
+    1102: invokespecial #479                // Method net/minecraft/server/Main$1."<init>":(Ljava/lang/String;Lnet/minecraft/server/dedicated/DedicatedServer;)V
+    1105: astore        40
+    1107: aload         40
+    1109: new           #482                // class net/minecraft/DefaultUncaughtExceptionHandler
+    1112: dup
+    1113: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+    1116: invokespecial #484                // Method net/minecraft/DefaultUncaughtExceptionHandler."<init>":(Lorg/slf4j/Logger;)V
+    1119: invokevirtual #487                // Method java/lang/Thread.setUncaughtExceptionHandler:(Ljava/lang/Thread$UncaughtExceptionHandler;)V
+    1122: invokestatic  #493                // Method java/lang/Runtime.getRuntime:()Ljava/lang/Runtime;
+    1125: aload         40
+    1127: invokevirtual #499                // Method java/lang/Runtime.addShutdownHook:(Ljava/lang/Thread;)V
+    1130: goto          1151
+    1133: astore        20
+    1135: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+    1138: getstatic     #503                // Field com/mojang/logging/LogUtils.FATAL_MARKER:Lorg/slf4j/Marker;
+    1141: ldc_w         #509                // String Failed to start the minecraft server
+    1144: aload         20
+    1146: invokeinterface #511,  4          // InterfaceMethod org/slf4j/Logger.error:(Lorg/slf4j/Marker;Ljava/lang/String;Ljava/lang/Throwable;)V
+    1151: return
+    Exception table:
+       from    to  target type
+         668   690   693   Class net/minecraft/nbt/NbtException
+         668   690   693   Class net/minecraft/nbt/ReportedNbtException
+         668   690   693   Class java/io/IOException
+         731   753   756   Class net/minecraft/nbt/NbtException
+         731   753   756   Class net/minecraft/nbt/ReportedNbtException
+         731   753   756   Class java/io/IOException
+         922   966   969   Class java/lang/Exception
+         309   333  1133   Class java/lang/Exception
+         334   374  1133   Class java/lang/Exception
+         375   514  1133   Class java/lang/Exception
+         515   640  1133   Class java/lang/Exception
+         641   797  1133   Class java/lang/Exception
+         798   823  1133   Class java/lang/Exception
+         824   843  1133   Class java/lang/Exception
+         844   921  1133   Class java/lang/Exception
+         922   984  1133   Class java/lang/Exception
+         985  1130  1133   Class java/lang/Exception
+
+  private static void writePidFile(java.nio.file.Path);
+    Code:
+       0: invokestatic  #514                // InterfaceMethod java/lang/ProcessHandle.current:()Ljava/lang/ProcessHandle;
+       3: invokeinterface #520,  1          // InterfaceMethod java/lang/ProcessHandle.pid:()J
+       8: lstore_1
+       9: aload_0
+      10: lload_1
+      11: invokestatic  #524                // Method java/lang/Long.toString:(J)Ljava/lang/String;
+      14: iconst_0
+      15: anewarray     #530                // class java/nio/file/OpenOption
+      18: invokestatic  #532                // Method java/nio/file/Files.writeString:(Ljava/nio/file/Path;Ljava/lang/CharSequence;[Ljava/nio/file/OpenOption;)Ljava/nio/file/Path;
+      21: pop
+      22: goto          35
+      25: astore_1
+      26: new           #538                // class java/io/UncheckedIOException
+      29: dup
+      30: aload_1
+      31: invokespecial #540                // Method java/io/UncheckedIOException."<init>":(Ljava/io/IOException;)V
+      34: athrow
+      35: return
+    Exception table:
+       from    to  target type
+           0    22    25   Class java/io/IOException
+
+  private static net.minecraft.server.WorldLoader$InitConfig loadOrCreateConfig(net.minecraft.server.dedicated.DedicatedServerProperties, com.mojang.serialization.Dynamic<?>, boolean, net.minecraft.server.packs.repository.PackRepository);
+    Code:
+       0: aload_1
+       1: ifnull        20
+       4: aload_1
+       5: invokestatic  #543                // Method net/minecraft/world/level/storage/LevelStorageSource.readDataConfig:(Lcom/mojang/serialization/Dynamic;)Lnet/minecraft/world/level/WorldDataConfiguration;
+       8: astore        6
+      10: iconst_0
+      11: istore        4
+      13: aload         6
+      15: astore        5
+      17: goto          39
+      20: iconst_1
+      21: istore        4
+      23: new           #547                // class net/minecraft/world/level/WorldDataConfiguration
+      26: dup
+      27: aload_0
+      28: getfield      #549                // Field net/minecraft/server/dedicated/DedicatedServerProperties.initialDataPackConfiguration:Lnet/minecraft/world/level/DataPackConfig;
+      31: getstatic     #553                // Field net/minecraft/world/flag/FeatureFlags.DEFAULT_FLAGS:Lnet/minecraft/world/flag/FeatureFlagSet;
+      34: invokespecial #559                // Method net/minecraft/world/level/WorldDataConfiguration."<init>":(Lnet/minecraft/world/level/DataPackConfig;Lnet/minecraft/world/flag/FeatureFlagSet;)V
+      37: astore        5
+      39: new           #562                // class net/minecraft/server/WorldLoader$PackConfig
+      42: dup
+      43: aload_3
+      44: aload         5
+      46: iload_2
+      47: iload         4
+      49: invokespecial #564                // Method net/minecraft/server/WorldLoader$PackConfig."<init>":(Lnet/minecraft/server/packs/repository/PackRepository;Lnet/minecraft/world/level/WorldDataConfiguration;ZZ)V
+      52: astore        6
+      54: new           #567                // class net/minecraft/server/WorldLoader$InitConfig
+      57: dup
+      58: aload         6
+      60: getstatic     #569                // Field net/minecraft/commands/Commands$CommandSelection.DEDICATED:Lnet/minecraft/commands/Commands$CommandSelection;
+      63: aload_0
+      64: getfield      #575                // Field net/minecraft/server/dedicated/DedicatedServerProperties.functionPermissionLevel:I
+      67: invokespecial #579                // Method net/minecraft/server/WorldLoader$InitConfig."<init>":(Lnet/minecraft/server/WorldLoader$PackConfig;Lnet/minecraft/commands/Commands$CommandSelection;I)V
+      70: areturn
+
+  private static void forceUpgrade(net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess, com.mojang.datafixers.DataFixer, boolean, java.util.function.BooleanSupplier, net.minecraft.core.RegistryAccess, boolean);
+    Code:
+       0: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+       3: ldc_w         #582                // String Forcing world upgrade!
+       6: invokeinterface #177,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+      11: new           #584                // class net/minecraft/util/worldupdate/WorldUpgrader
+      14: dup
+      15: aload_0
+      16: aload_1
+      17: aload         4
+      19: iload_2
+      20: iload         5
+      22: invokespecial #586                // Method net/minecraft/util/worldupdate/WorldUpgrader."<init>":(Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lcom/mojang/datafixers/DataFixer;Lnet/minecraft/core/RegistryAccess;ZZ)V
+      25: astore        6
+      27: aconst_null
+      28: astore        7
+      30: aload         6
+      32: invokevirtual #589                // Method net/minecraft/util/worldupdate/WorldUpgrader.isFinished:()Z
+      35: ifne          181
+      38: aload         6
+      40: invokevirtual #592                // Method net/minecraft/util/worldupdate/WorldUpgrader.getStatus:()Lnet/minecraft/network/chat/Component;
+      43: astore        8
+      45: aload         7
+      47: aload         8
+      49: if_acmpeq     74
+      52: aload         8
+      54: astore        7
+      56: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+      59: aload         6
+      61: invokevirtual #592                // Method net/minecraft/util/worldupdate/WorldUpgrader.getStatus:()Lnet/minecraft/network/chat/Component;
+      64: invokeinterface #596,  1          // InterfaceMethod net/minecraft/network/chat/Component.getString:()Ljava/lang/String;
+      69: invokeinterface #177,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+      74: aload         6
+      76: invokevirtual #601                // Method net/minecraft/util/worldupdate/WorldUpgrader.getTotalChunks:()I
+      79: istore        9
+      81: iload         9
+      83: ifle          150
+      86: aload         6
+      88: invokevirtual #605                // Method net/minecraft/util/worldupdate/WorldUpgrader.getConverted:()I
+      91: aload         6
+      93: invokevirtual #608                // Method net/minecraft/util/worldupdate/WorldUpgrader.getSkipped:()I
+      96: iadd
+      97: istore        10
+      99: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     102: ldc_w         #611                // String {}% completed ({} / {} chunks)...
+     105: iconst_3
+     106: anewarray     #2                  // class java/lang/Object
+     109: dup
+     110: iconst_0
+     111: iload         10
+     113: i2f
+     114: iload         9
+     116: i2f
+     117: fdiv
+     118: ldc_w         #613                // float 100.0f
+     121: fmul
+     122: invokestatic  #614                // Method net/minecraft/util/Mth.floor:(F)I
+     125: invokestatic  #76                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     128: aastore
+     129: dup
+     130: iconst_1
+     131: iload         10
+     133: invokestatic  #76                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     136: aastore
+     137: dup
+     138: iconst_2
+     139: iload         9
+     141: invokestatic  #76                 // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     144: aastore
+     145: invokeinterface #620,  3          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;[Ljava/lang/Object;)V
+     150: aload_3
+     151: invokeinterface #623,  1          // InterfaceMethod java/util/function/BooleanSupplier.getAsBoolean:()Z
+     156: ifne          167
+     159: aload         6
+     161: invokevirtual #627                // Method net/minecraft/util/worldupdate/WorldUpgrader.cancel:()V
+     164: goto          178
+     167: ldc2_w        #630                // long 1000l
+     170: invokestatic  #632                // Method java/lang/Thread.sleep:(J)V
+     173: goto          178
+     176: astore        10
+     178: goto          30
+     181: return
+    Exception table:
+       from    to  target type
+         167   173   176   Class java/lang/InterruptedException
+
+  private static net.minecraft.server.dedicated.DedicatedServer lambda$main$5(net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess, net.minecraft.server.packs.repository.PackRepository, net.minecraft.server.WorldStem, net.minecraft.server.dedicated.DedicatedServerSettings, net.minecraft.server.Services, joptsimple.OptionSet, joptsimple.OptionSpec, joptsimple.OptionSpec, joptsimple.OptionSpec, joptsimple.OptionSpec, joptsimple.OptionSpec, java.lang.Thread);
+    Code:
+       0: new           #473                // class net/minecraft/server/dedicated/DedicatedServer
+       3: dup
+       4: aload         11
+       6: aload_0
+       7: aload_1
+       8: aload_2
+       9: aload_3
+      10: invokestatic  #449                // Method net/minecraft/util/datafix/DataFixers.getDataFixer:()Lcom/mojang/datafixers/DataFixer;
+      13: aload         4
+      15: invokedynamic #638,  0            // InvokeDynamic #5:create:()Lnet/minecraft/server/level/progress/ChunkProgressListenerFactory;
+      20: invokespecial #641                // Method net/minecraft/server/dedicated/DedicatedServer."<init>":(Ljava/lang/Thread;Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lnet/minecraft/server/packs/repository/PackRepository;Lnet/minecraft/server/WorldStem;Lnet/minecraft/server/dedicated/DedicatedServerSettings;Lcom/mojang/datafixers/DataFixer;Lnet/minecraft/server/Services;Lnet/minecraft/server/level/progress/ChunkProgressListenerFactory;)V
+      23: astore        12
+      25: aload         12
+      27: aload         5
+      29: aload         6
+      31: invokevirtual #182                // Method joptsimple/OptionSet.valueOf:(Ljoptsimple/OptionSpec;)Ljava/lang/Object;
+      34: checkcast     #70                 // class java/lang/Integer
+      37: invokevirtual #644                // Method java/lang/Integer.intValue:()I
+      40: invokevirtual #647                // Method net/minecraft/server/dedicated/DedicatedServer.setPort:(I)V
+      43: aload         12
+      45: aload         5
+      47: aload         7
+      49: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+      52: invokevirtual #651                // Method net/minecraft/server/dedicated/DedicatedServer.setDemo:(Z)V
+      55: aload         12
+      57: aload         5
+      59: aload         8
+      61: invokevirtual #182                // Method joptsimple/OptionSet.valueOf:(Ljoptsimple/OptionSpec;)Ljava/lang/Object;
+      64: checkcast     #58                 // class java/lang/String
+      67: invokevirtual #654                // Method net/minecraft/server/dedicated/DedicatedServer.setId:(Ljava/lang/String;)V
+      70: aload         5
+      72: aload         9
+      74: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+      77: ifne          101
+      80: aload         5
+      82: aload         10
+      84: invokevirtual #657                // Method joptsimple/OptionSet.valuesOf:(Ljoptsimple/OptionSpec;)Ljava/util/List;
+      87: ldc           #15                 // String nogui
+      89: invokeinterface #661,  2          // InterfaceMethod java/util/List.contains:(Ljava/lang/Object;)Z
+      94: ifne          101
+      97: iconst_1
+      98: goto          102
+     101: iconst_0
+     102: istore        13
+     104: iload         13
+     106: ifeq          120
+     109: invokestatic  #666                // Method java/awt/GraphicsEnvironment.isHeadless:()Z
+     112: ifne          120
+     115: aload         12
+     117: invokevirtual #671                // Method net/minecraft/server/dedicated/DedicatedServer.showGui:()V
+     120: aload         12
+     122: areturn
+
+  private static boolean lambda$main$4();
+    Code:
+       0: iconst_1
+       1: ireturn
+
+  private static java.util.concurrent.CompletableFuture lambda$main$3(net.minecraft.server.WorldLoader$InitConfig, com.mojang.serialization.Dynamic, joptsimple.OptionSet, joptsimple.OptionSpec, net.minecraft.server.dedicated.DedicatedServerSettings, joptsimple.OptionSpec, java.util.concurrent.Executor);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: aload_3
+       4: aload         4
+       6: aload         5
+       8: invokedynamic #674,  0            // InvokeDynamic #6:get:(Lcom/mojang/serialization/Dynamic;Ljoptsimple/OptionSet;Ljoptsimple/OptionSpec;Lnet/minecraft/server/dedicated/DedicatedServerSettings;Ljoptsimple/OptionSpec;)Lnet/minecraft/server/WorldLoader$WorldDataSupplier;
+      13: invokedynamic #677,  0            // InvokeDynamic #7:create:()Lnet/minecraft/server/WorldLoader$ResultFactory;
+      18: invokestatic  #680                // Method net/minecraft/Util.backgroundExecutor:()Ljava/util/concurrent/ExecutorService;
+      21: aload         6
+      23: invokestatic  #684                // Method net/minecraft/server/WorldLoader.load:(Lnet/minecraft/server/WorldLoader$InitConfig;Lnet/minecraft/server/WorldLoader$WorldDataSupplier;Lnet/minecraft/server/WorldLoader$ResultFactory;Ljava/util/concurrent/Executor;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
+      26: areturn
+
+  private static net.minecraft.server.WorldLoader$DataLoadOutput lambda$main$2(com.mojang.serialization.Dynamic, joptsimple.OptionSet, joptsimple.OptionSpec, net.minecraft.server.dedicated.DedicatedServerSettings, joptsimple.OptionSpec, net.minecraft.server.WorldLoader$DataLoadContext);
+    Code:
+       0: aload         5
+       2: invokevirtual #689                // Method net/minecraft/server/WorldLoader$DataLoadContext.datapackDimensions:()Lnet/minecraft/core/RegistryAccess$Frozen;
+       5: getstatic     #694                // Field net/minecraft/core/registries/Registries.LEVEL_STEM:Lnet/minecraft/resources/ResourceKey;
+       8: invokeinterface #700,  2          // InterfaceMethod net/minecraft/core/RegistryAccess$Frozen.registryOrThrow:(Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/core/Registry;
+      13: astore        6
+      15: aload_0
+      16: ifnull        58
+      19: aload_0
+      20: aload         5
+      22: invokevirtual #706                // Method net/minecraft/server/WorldLoader$DataLoadContext.dataConfiguration:()Lnet/minecraft/world/level/WorldDataConfiguration;
+      25: aload         6
+      27: aload         5
+      29: invokevirtual #710                // Method net/minecraft/server/WorldLoader$DataLoadContext.datapackWorldgen:()Lnet/minecraft/core/RegistryAccess$Frozen;
+      32: invokestatic  #713                // Method net/minecraft/world/level/storage/LevelStorageSource.getLevelDataAndDimensions:(Lcom/mojang/serialization/Dynamic;Lnet/minecraft/world/level/WorldDataConfiguration;Lnet/minecraft/core/Registry;Lnet/minecraft/core/RegistryAccess$Frozen;)Lnet/minecraft/world/level/storage/LevelDataAndDimensions;
+      35: astore        7
+      37: new           #717                // class net/minecraft/server/WorldLoader$DataLoadOutput
+      40: dup
+      41: aload         7
+      43: invokevirtual #719                // Method net/minecraft/world/level/storage/LevelDataAndDimensions.worldData:()Lnet/minecraft/world/level/storage/WorldData;
+      46: aload         7
+      48: invokevirtual #722                // Method net/minecraft/world/level/storage/LevelDataAndDimensions.dimensions:()Lnet/minecraft/world/level/levelgen/WorldDimensions$Complete;
+      51: invokevirtual #726                // Method net/minecraft/world/level/levelgen/WorldDimensions$Complete.dimensionsRegistryAccess:()Lnet/minecraft/core/RegistryAccess$Frozen;
+      54: invokespecial #731                // Method net/minecraft/server/WorldLoader$DataLoadOutput."<init>":(Ljava/lang/Object;Lnet/minecraft/core/RegistryAccess$Frozen;)V
+      57: areturn
+      58: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+      61: ldc_w         #734                // String No existing world data, creating new world
+      64: invokeinterface #177,  2          // InterfaceMethod org/slf4j/Logger.info:(Ljava/lang/String;)V
+      69: aload_1
+      70: aload_2
+      71: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+      74: ifeq          100
+      77: getstatic     #736                // Field net/minecraft/server/MinecraftServer.DEMO_SETTINGS:Lnet/minecraft/world/level/LevelSettings;
+      80: astore        7
+      82: getstatic     #740                // Field net/minecraft/world/level/levelgen/WorldOptions.DEMO_OPTIONS:Lnet/minecraft/world/level/levelgen/WorldOptions;
+      85: astore        8
+      87: aload         5
+      89: invokevirtual #710                // Method net/minecraft/server/WorldLoader$DataLoadContext.datapackWorldgen:()Lnet/minecraft/core/RegistryAccess$Frozen;
+      92: invokestatic  #746                // Method net/minecraft/world/level/levelgen/presets/WorldPresets.createNormalWorldDimensions:(Lnet/minecraft/core/RegistryAccess;)Lnet/minecraft/world/level/levelgen/WorldDimensions;
+      95: astore        9
+      97: goto          188
+     100: aload_3
+     101: invokevirtual #237                // Method net/minecraft/server/dedicated/DedicatedServerSettings.getProperties:()Lnet/minecraft/server/dedicated/DedicatedServerProperties;
+     104: astore        10
+     106: new           #752                // class net/minecraft/world/level/LevelSettings
+     109: dup
+     110: aload         10
+     112: getfield      #284                // Field net/minecraft/server/dedicated/DedicatedServerProperties.levelName:Ljava/lang/String;
+     115: aload         10
+     117: getfield      #754                // Field net/minecraft/server/dedicated/DedicatedServerProperties.gamemode:Lnet/minecraft/world/level/GameType;
+     120: aload         10
+     122: getfield      #758                // Field net/minecraft/server/dedicated/DedicatedServerProperties.hardcore:Z
+     125: aload         10
+     127: getfield      #762                // Field net/minecraft/server/dedicated/DedicatedServerProperties.difficulty:Lnet/minecraft/world/Difficulty;
+     130: iconst_0
+     131: new           #766                // class net/minecraft/world/level/GameRules
+     134: dup
+     135: invokespecial #768                // Method net/minecraft/world/level/GameRules."<init>":()V
+     138: aload         5
+     140: invokevirtual #706                // Method net/minecraft/server/WorldLoader$DataLoadContext.dataConfiguration:()Lnet/minecraft/world/level/WorldDataConfiguration;
+     143: invokespecial #769                // Method net/minecraft/world/level/LevelSettings."<init>":(Ljava/lang/String;Lnet/minecraft/world/level/GameType;ZLnet/minecraft/world/Difficulty;ZLnet/minecraft/world/level/GameRules;Lnet/minecraft/world/level/WorldDataConfiguration;)V
+     146: astore        7
+     148: aload_1
+     149: aload         4
+     151: invokevirtual #136                // Method joptsimple/OptionSet.has:(Ljoptsimple/OptionSpec;)Z
+     154: ifeq          169
+     157: aload         10
+     159: getfield      #772                // Field net/minecraft/server/dedicated/DedicatedServerProperties.worldOptions:Lnet/minecraft/world/level/levelgen/WorldOptions;
+     162: iconst_1
+     163: invokevirtual #775                // Method net/minecraft/world/level/levelgen/WorldOptions.withBonusChest:(Z)Lnet/minecraft/world/level/levelgen/WorldOptions;
+     166: goto          174
+     169: aload         10
+     171: getfield      #772                // Field net/minecraft/server/dedicated/DedicatedServerProperties.worldOptions:Lnet/minecraft/world/level/levelgen/WorldOptions;
+     174: astore        8
+     176: aload         10
+     178: aload         5
+     180: invokevirtual #710                // Method net/minecraft/server/WorldLoader$DataLoadContext.datapackWorldgen:()Lnet/minecraft/core/RegistryAccess$Frozen;
+     183: invokevirtual #779                // Method net/minecraft/server/dedicated/DedicatedServerProperties.createDimensions:(Lnet/minecraft/core/RegistryAccess;)Lnet/minecraft/world/level/levelgen/WorldDimensions;
+     186: astore        9
+     188: getstatic     #782                // Field net/minecraft/nbt/NbtOps.INSTANCE:Lnet/minecraft/nbt/NbtOps;
+     191: aload         5
+     193: invokevirtual #710                // Method net/minecraft/server/WorldLoader$DataLoadContext.datapackWorldgen:()Lnet/minecraft/core/RegistryAccess$Frozen;
+     196: invokestatic  #787                // Method net/minecraft/resources/RegistryOps.create:(Lcom/mojang/serialization/DynamicOps;Lnet/minecraft/core/HolderLookup$Provider;)Lnet/minecraft/resources/RegistryOps;
+     199: astore        10
+     201: getstatic     #792                // Field net/minecraft/world/level/levelgen/WorldDimensions.CODEC:Lcom/mojang/serialization/MapCodec;
+     204: invokevirtual #798                // Method com/mojang/serialization/MapCodec.encoder:()Lcom/mojang/serialization/Encoder;
+     207: aload         10
+     209: aload         9
+     211: invokeinterface #804,  3          // InterfaceMethod com/mojang/serialization/Encoder.encodeStart:(Lcom/mojang/serialization/DynamicOps;Ljava/lang/Object;)Lcom/mojang/serialization/DataResult;
+     216: aload         10
+     218: invokedynamic #810,  0            // InvokeDynamic #8:apply:(Lnet/minecraft/resources/RegistryOps;)Ljava/util/function/Function;
+     223: invokeinterface #813,  2          // InterfaceMethod com/mojang/serialization/DataResult.flatMap:(Ljava/util/function/Function;)Lcom/mojang/serialization/DataResult;
+     228: getstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+     231: dup
+     232: invokestatic  #819                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+     235: pop
+     236: invokedynamic #824,  0            // InvokeDynamic #9:accept:(Lorg/slf4j/Logger;)Ljava/util/function/Consumer;
+     241: invokeinterface #828,  2          // InterfaceMethod com/mojang/serialization/DataResult.resultOrPartial:(Ljava/util/function/Consumer;)Ljava/util/Optional;
+     246: aload         9
+     248: invokevirtual #287                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+     251: checkcast     #793                // class net/minecraft/world/level/levelgen/WorldDimensions
+     254: astore        9
+     256: aload         9
+     258: aload         6
+     260: invokevirtual #832                // Method net/minecraft/world/level/levelgen/WorldDimensions.bake:(Lnet/minecraft/core/Registry;)Lnet/minecraft/world/level/levelgen/WorldDimensions$Complete;
+     263: astore        11
+     265: aload         11
+     267: invokevirtual #836                // Method net/minecraft/world/level/levelgen/WorldDimensions$Complete.lifecycle:()Lcom/mojang/serialization/Lifecycle;
+     270: aload         5
+     272: invokevirtual #710                // Method net/minecraft/server/WorldLoader$DataLoadContext.datapackWorldgen:()Lnet/minecraft/core/RegistryAccess$Frozen;
+     275: invokeinterface #840,  1          // InterfaceMethod net/minecraft/core/RegistryAccess$Frozen.allRegistriesLifecycle:()Lcom/mojang/serialization/Lifecycle;
+     280: invokevirtual #843                // Method com/mojang/serialization/Lifecycle.add:(Lcom/mojang/serialization/Lifecycle;)Lcom/mojang/serialization/Lifecycle;
+     283: astore        12
+     285: new           #717                // class net/minecraft/server/WorldLoader$DataLoadOutput
+     288: dup
+     289: new           #849                // class net/minecraft/world/level/storage/PrimaryLevelData
+     292: dup
+     293: aload         7
+     295: aload         8
+     297: aload         11
+     299: invokevirtual #851                // Method net/minecraft/world/level/levelgen/WorldDimensions$Complete.specialWorldProperty:()Lnet/minecraft/world/level/storage/PrimaryLevelData$SpecialWorldProperty;
+     302: aload         12
+     304: invokespecial #855                // Method net/minecraft/world/level/storage/PrimaryLevelData."<init>":(Lnet/minecraft/world/level/LevelSettings;Lnet/minecraft/world/level/levelgen/WorldOptions;Lnet/minecraft/world/level/storage/PrimaryLevelData$SpecialWorldProperty;Lcom/mojang/serialization/Lifecycle;)V
+     307: aload         11
+     309: invokevirtual #726                // Method net/minecraft/world/level/levelgen/WorldDimensions$Complete.dimensionsRegistryAccess:()Lnet/minecraft/core/RegistryAccess$Frozen;
+     312: invokespecial #731                // Method net/minecraft/server/WorldLoader$DataLoadOutput."<init>":(Ljava/lang/Object;Lnet/minecraft/core/RegistryAccess$Frozen;)V
+     315: areturn
+
+  private static com.mojang.serialization.DataResult lambda$main$1(net.minecraft.resources.RegistryOps, net.minecraft.nbt.Tag);
+    Code:
+       0: getstatic     #792                // Field net/minecraft/world/level/levelgen/WorldDimensions.CODEC:Lcom/mojang/serialization/MapCodec;
+       3: invokevirtual #858                // Method com/mojang/serialization/MapCodec.decoder:()Lcom/mojang/serialization/Decoder;
+       6: aload_0
+       7: aload_1
+       8: invokeinterface #862,  3          // InterfaceMethod com/mojang/serialization/Decoder.parse:(Lcom/mojang/serialization/DynamicOps;Ljava/lang/Object;)Lcom/mojang/serialization/DataResult;
+      13: areturn
+
+  private static net.minecraft.gametest.framework.GameTestServer lambda$main$0(net.minecraft.world.level.storage.LevelStorageSource$LevelStorageAccess, net.minecraft.server.packs.repository.PackRepository, net.minecraft.core.BlockPos, java.lang.Thread);
+    Code:
+       0: aload_3
+       1: aload_0
+       2: aload_1
+       3: invokestatic  #866                // Method net/minecraft/gametest/framework/GameTestRegistry.getAllTestFunctions:()Ljava/util/Collection;
+       6: aload_2
+       7: invokestatic  #872                // Method net/minecraft/gametest/framework/GameTestServer.create:(Ljava/lang/Thread;Lnet/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess;Lnet/minecraft/server/packs/repository/PackRepository;Ljava/util/Collection;Lnet/minecraft/core/BlockPos;)Lnet/minecraft/gametest/framework/GameTestServer;
+      10: areturn
+
+  static {};
+    Code:
+       0: invokestatic  #877                // Method com/mojang/logging/LogUtils.getLogger:()Lorg/slf4j/Logger;
+       3: putstatic     #169                // Field LOGGER:Lorg/slf4j/Logger;
+       6: return
+}

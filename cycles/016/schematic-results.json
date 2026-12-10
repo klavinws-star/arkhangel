@@ -1,0 +1,15 @@
+{
+  "format": "Sponge v2 (not v3)",
+  "sourceSHA256": "6b266d2475ecce5fcb6a8efc96eb9b970a642b2512866908e4d880f8eb9f2d07",
+  "sha256": "49ef37e438f58531f89df9ce6229b8078601f0d91fe786d87e51e68c459691a3",
+  "size": [
+    9,
+    7,
+    7
+  ],
+  "volume": 441,
+  "nonAir": 161,
+  "explicitAir": 280,
+  "mismatches": 0,
+  "scope": "actual prismarine-schematic write/read and per-voxel verification; sparse NBT absent positions intentionally materialized as air; no block entity/biome payload, no paste in Minecraft or WorldEdit"
+}

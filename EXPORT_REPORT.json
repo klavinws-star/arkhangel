@@ -1,0 +1,372 @@
+{
+  "sourceArchiveSHA256": "649a9ca62f97e6b4b7f258fa5f066b710744b9de6d71e71b18ff6ca0afe79e8f",
+  "sourceEntries": 1240,
+  "included": 1181,
+  "excluded": [
+    {
+      "path": "cycles/006/fixture.jfr",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/006/fixture.sparkprofile",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/011/portable-core.b64",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/011/portable-core.tar.xz",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/011/vanilla-bootstrap-resources.zip",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/012/upstream-index.json",
+      "reason": "credential-like pattern"
+    },
+    {
+      "path": "cycles/013/index.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/mastery.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/index.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/mastery.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/015/index.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/015/mastery.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/016/index.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/016/mastery.html.before",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/workshop/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/workshop/build/.cache/modrinth/overrides/lab-content/DESIGN.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/workshop/build/.cache/modrinth/overrides/lab-content/FIRST_SESSION_RU.md",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/workshop/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/workshop/build/.cache/modrinth/overrides/lab-content/workshop-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/harbor/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/harbor/build/.cache/modrinth/overrides/lab-content/DESIGN.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/harbor/build/.cache/modrinth/overrides/lab-content/FIRST_SESSION_RU.md",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/harbor/build/.cache/modrinth/overrides/lab-content/harbor-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/harbor/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/emberwatch/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/emberwatch/build/.cache/modrinth/overrides/lab-content/emberwatch-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/emberwatch/build/.cache/modrinth/overrides/lab-content/FIRST_SESSION_RU.md",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/emberwatch/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/014/experiments/emberwatch/build/.cache/modrinth/overrides/resourcepacks/emberwatch-brass-ember.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/workshop/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/workshop/build/.cache/modrinth/overrides/lab-content/DESIGN.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/workshop/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/workshop/build/.cache/modrinth/overrides/lab-content/workshop-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/harbor/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/harbor/build/.cache/modrinth/overrides/lab-content/DESIGN.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/harbor/build/.cache/modrinth/overrides/lab-content/harbor-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/harbor/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/emberwatch/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/emberwatch/build/.cache/modrinth/overrides/lab-content/emberwatch-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/emberwatch/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/013/experiments/emberwatch/build/.cache/modrinth/overrides/resourcepacks/emberwatch-brass-ember.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/workshop/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/workshop/build/.cache/modrinth/overrides/lab-content/DESIGN.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/workshop/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/workshop/build/.cache/modrinth/overrides/lab-content/workshop-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/harbor/build/.cache/modrinth/modrinth.index.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/harbor/build/.cache/modrinth/overrides/lab-content/DESIGN.json",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/harbor/build/.cache/modrinth/overrides/lab-content/harbor-milestones.zip",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/012/experiments/harbor/build/.cache/modrinth/overrides/lab-content/README_RU.txt",
+      "reason": "duplicated build cache or previous HTML snapshot"
+    },
+    {
+      "path": "cycles/007/perf-ab/trial-1-G1.jfr",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/007/perf-ab/trial-2-Serial.jfr",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/007/perf-ab/trial-3-Serial.jfr",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/007/perf-ab/trial-4-G1.jfr",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/005/durable-VdmskA/after.sqlite",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/005/durable-VdmskA/before.sqlite",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/005/durable-VdmskA/normal.sqlite",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/005/durable-VdmskA/state.sqlite",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/004/journal-test-7iAwSY/tasks.sqlite",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    },
+    {
+      "path": "cycles/004/journal-test-A0yBC8/tasks.sqlite",
+      "reason": "raw binary capture, opaque archive or copyrighted game resources; original retained locally"
+    }
+  ],
+  "redacted": [
+    {
+      "path": "cycles/007/perf-ab.cjs",
+      "originalSHA256": "5099abc18ccd64d62a5eb4c169f529bd81785d61738bdc661851afdaba8b6c58",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/011/archive.cjs",
+      "originalSHA256": "4d90ed33d91d4ea0502ad9d3ad7a9331ec303f184cc161f813ac7f6a82cb0a4c",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/011/run-processor.cjs",
+      "originalSHA256": "70527655ca0dc86e2ee3999331e35553781267b0d10a028e56fa6d43581c0405",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/012/final-export.cjs",
+      "originalSHA256": "872b7b99dd724e2b039dadf6408606987cdbb296a48f051ec58b8bbeade54cb8",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/013/blockbench-prepare.cjs",
+      "originalSHA256": "1f14d342ca36392c0f6a559c04f5c1464fe93a70fb36153759ff84688ccd26c2",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/013/export-audit.cjs",
+      "originalSHA256": "79987535e87bda6ce723c8763c828af53f8f4fb78b0270de20aadfec766838cc",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/014/source-index.mjs",
+      "originalSHA256": "07dcc5f7934e4b2733266f11eca06d97dd4f143ecbe3a9c827bc159f0dfdcc6b",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/014/sqlite-native.cjs",
+      "originalSHA256": "33f3200f3b2d80c6e6badaa87293711275591a4ef11ac876dc87340dddccecf3",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/015/skills-benchmark.cjs",
+      "originalSHA256": "3d4c73288be530a938e40d44bcd37f7529c1d66f454db994cfc4d0d156847b51",
+      "reason": "local account path anonymized"
+    },
+    {
+      "path": "cycles/003/fml-bytecode.txt",
+      "originalSHA256": "e5d14f52c7ffe0f0a1e2971ed68ea61835ea6b2681b9f7c287259bc538bbe4b0",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/004/unique-bytecode.txt",
+      "originalSHA256": "d9ff968da99b8c1dc84358b73d5c0dfe9a3528a0a3782d68da85252b6eaca388",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/005/yung-weight-mixin-bytecode.txt",
+      "originalSHA256": "231c9d02b6d1fd083874da18e7779d4a282f270f52d2c88077762d341aaee3ef",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/006/resource-loader-bytecode.txt",
+      "originalSHA256": "b8aee9c03f78f86fa743e633f2528e6a5092be100e8d45448948952dcaf22075",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/009/fence-test.log",
+      "originalSHA256": "f236d7b6740711f3ac70f67ceeec4c8a42142807f0e55d61d1011efe6266dd3a",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/010/async-fence.log",
+      "originalSHA256": "f236d7b6740711f3ac70f67ceeec4c8a42142807f0e55d61d1011efe6266dd3a",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-add-debug.log",
+      "originalSHA256": "01aa4c52d41cd4617378c9b350c3a31e3ace68fc6d58c8a99ad9e6766e5e4629",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-add-help.log",
+      "originalSHA256": "62be996e290be46bdf47fa43a569d66479e8ff2711131636b8fd636aa59e1175",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-add.log",
+      "originalSHA256": "8bb2c3abfc72431d10beb33d4c7938d38eb9e5412435130f3d13b0b67dbf12e2",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-cfg-help.log",
+      "originalSHA256": "51f77ccd105e3aa0f14efdc77f04ed4a5e3a1b426138e1f3f0b5f174d6987364",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-help.log",
+      "originalSHA256": "d61bf6f76ef8f046d947848407825704b033846e77bf2c9098592a55b9c257f5",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-init-help.log",
+      "originalSHA256": "2b71898ab72abb20a44d35c3eda3782c5d513a89b815bdb20fbaa4f648102e98",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-init.log",
+      "originalSHA256": "af6d415d1de9c93e96e3446a555ec0da81244bf053c1f437e510aa2acf210804",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/012/experiments/pakku-set-help.log",
+      "originalSHA256": "0c17f9c0691ecdc174fd9a42f27df17e73f2eab36f1699bdf4a8c4cfff622a37",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    },
+    {
+      "path": "cycles/011/portable-executor/windows-test.log",
+      "originalSHA256": "99c6775def5bcccceef876201033cc0b5ff9a4f64e8efea1c22260d1b66e7b80",
+      "reason": "UTF-16 to UTF-8 conversion and local account path anonymization if present"
+    }
+  ],
+  "credentialLikeReview": [
+    {
+      "path": "cycles/012/upstream-index.json",
+      "reason": "credential-like pattern, withheld for manual review"
+    }
+  ],
+  "scope": "public teaching export, not original full backup. No third-party cache, no raw JFR/sqlite or vanilla resource archive. Some historical scripts refer to local paths and excluded inputs. Original archive remains on Windows."
+}

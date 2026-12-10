@@ -1,0 +1,74 @@
+{
+  "scope": "actual upstream qid, SNBT and selected validator functions on own chapter; QuestGen actual obtainable/name functions with explicitly synthetic evidence and no pickle; no runtime/whole-library suite",
+  "cleanFindings": [],
+  "negativeCases": [
+    {
+      "name": "missing_dependency",
+      "findings": [
+        {
+          "level": "error",
+          "where": "quest-fixtures\\harbor_test.snbt :: quests[1] (7B71010300020000)",
+          "message": "depends on DEADBEEFDEADBEEF, which is not in this chapter. Cross-chapter dependencies break drop-in installation -- if this is deliberate, list it in module.json under \"allowed_external_dependencies\"."
+        }
+      ]
+    },
+    {
+      "name": "overlap",
+      "findings": [
+        {
+          "level": "warning",
+          "where": "quest-fixtures\\harbor_test.snbt :: quest 7B71010300030000",
+          "message": "sits at the same position (3.0, -2.0) as quest 7B71010300020000 -- they will overlap in the book"
+        }
+      ]
+    },
+    {
+      "name": "unsupported_stage",
+      "findings": [
+        {
+          "level": "error",
+          "where": "quest-fixtures\\harbor_test.snbt :: quests[0] task 7B71010400010001",
+          "message": "task type 'stage' is not usable here: FTB rewrites this to type \"custom\" and the quest can never be completed; it needs a game-stage mod or KubeJS"
+        }
+      ]
+    },
+    {
+      "name": "invalid_ampersand",
+      "findings": [
+        {
+          "level": "error",
+          "where": "quest-fixtures\\harbor_test.snbt :: quests[0].title",
+          "message": "'&' followed by whitespace -- FTB Library reads '&' as a formatting code and will print an error over this text. For a literal ampersand write '\\\\&' (which is \"\\\\\\\\&\" inside an SNBT string)."
+        }
+      ]
+    }
+  ],
+  "ids": [
+    "7B71010300010000",
+    "7B71010300020000",
+    "7B71010300030000",
+    "7B71010400010001",
+    "7B71010400020001",
+    "7B71010400030001"
+  ],
+  "questGenCases": [
+    {
+      "item": "lab:debug_card",
+      "accepted": false
+    },
+    {
+      "item": "lab:test_sword",
+      "accepted": true
+    },
+    {
+      "item": "lab:blood_test_tube",
+      "accepted": true
+    },
+    {
+      "item": "lab:ordinary_nonexistent_item",
+      "accepted": true
+    }
+  ],
+  "importantLimit": "ordinary nonexistent ID passes name-based obtainable filter alone; must separately establish registry and reachability",
+  "chapterSHA256": "14270cdfd9ea3e28d5df056b6829d647d5efeb806c93d91db1a7c397c00ded67"
+}

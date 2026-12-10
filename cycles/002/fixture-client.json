@@ -1,0 +1,250 @@
+{
+  "scope": "static metadata only; target versions supplied; JarJar selection and loader/runtime not modeled",
+  "side": "CLIENT",
+  "inventory": [
+    {
+      "jar": "alpha.jar",
+      "sha256": "ac5691d898b6507854051838dd617e78be99d12e66a024ddd23d3c4956f7da3d",
+      "kind": "neoforge"
+    },
+    {
+      "jar": "bad.jar",
+      "sha256": "2f731b9f3ff1090a9ef7daf6b202c40f0cafbfed94084a34ae2b391bb7d24bc1",
+      "kind": "neoforge",
+      "error": "com.electronwill.nightconfig.core.io.ParsingException: Invalid declaration of an element of an array of tables: it ends by ]\n but should end by ]]"
+    },
+    {
+      "jar": "beta.jar",
+      "sha256": "7a589246be0b4f774aa83bb0e6aab65852c8483623fb98eaac970e7c95ee0b56",
+      "kind": "neoforge"
+    },
+    {
+      "jar": "parent.jar",
+      "sha256": "76b7083fc26f856476a1322455ca01dfc6ef6115dd47f9d7a7934d8ae12457bb",
+      "kind": "neoforge"
+    }
+  ],
+  "mods": [
+    {
+      "id": "minecraft",
+      "version": "1.21.1",
+      "jar": "target argument",
+      "nested": false
+    },
+    {
+      "id": "neoforge",
+      "version": "21.1.266",
+      "jar": "target argument",
+      "nested": false
+    },
+    {
+      "id": "alpha",
+      "version": "1.0",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "id": "beta",
+      "version": "2.0",
+      "jar": "beta.jar",
+      "nested": false
+    },
+    {
+      "id": "parent",
+      "version": "1",
+      "jar": "parent.jar",
+      "nested": false
+    },
+    {
+      "id": "nestedmod",
+      "version": "1.2",
+      "jar": "parent.jar!META-INF/jarjar/nested.jar",
+      "nested": true
+    }
+  ],
+  "dependencies": [
+    {
+      "owner": "alpha",
+      "id": "beta",
+      "type": "required",
+      "range": "[2,3)",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "beta",
+      "type": "required",
+      "range": "[3,4)",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "missing",
+      "type": "required",
+      "range": "[1,)",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "absent_optional",
+      "type": "optional",
+      "range": "[1,)",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "server_only",
+      "type": "required",
+      "range": "[1,)",
+      "side": "SERVER",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "beta",
+      "type": "incompatible",
+      "range": "[2.0]",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "beta",
+      "type": "discouraged",
+      "range": "[2,3)",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "nestedmod",
+      "type": "required",
+      "range": "[1,)",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "beta",
+      "type": "required",
+      "range": "2.0",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "beta",
+      "type": "required",
+      "range": "[bogus",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "beta",
+      "type": "required",
+      "range": "*",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "minecraft",
+      "type": "required",
+      "range": "[1.21.1]",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    },
+    {
+      "owner": "alpha",
+      "id": "neoforge",
+      "type": "required",
+      "range": "[21.1,22)",
+      "side": "BOTH",
+      "jar": "alpha.jar",
+      "nested": false
+    }
+  ],
+  "findings": [
+    {
+      "level": "review",
+      "code": "unreadable_jar",
+      "owner": "bad.jar",
+      "target": "",
+      "range": "",
+      "detail": "com.electronwill.nightconfig.core.io.ParsingException: Invalid declaration of an element of an array of tables: it ends by ]\n but should end by ]]"
+    },
+    {
+      "level": "review",
+      "code": "version_outside_range",
+      "owner": "alpha",
+      "target": "beta",
+      "range": "[3,4)",
+      "detail": "2.0"
+    },
+    {
+      "level": "review",
+      "code": "required_not_in_inventory",
+      "owner": "alpha",
+      "target": "missing",
+      "range": "[1,)",
+      "detail": "not present in scanned metadata; not proof of loader failure"
+    },
+    {
+      "level": "review",
+      "code": "declared_incompatible",
+      "owner": "alpha",
+      "target": "beta",
+      "range": "[2.0]",
+      "detail": "2.0"
+    },
+    {
+      "level": "warning",
+      "code": "declared_discouraged",
+      "owner": "alpha",
+      "target": "beta",
+      "range": "[2,3)",
+      "detail": "2.0"
+    },
+    {
+      "level": "review",
+      "code": "nested_provider",
+      "owner": "alpha",
+      "target": "nestedmod",
+      "range": "[1,)",
+      "detail": "JarJar candidate; loader selection not modeled"
+    },
+    {
+      "level": "review",
+      "code": "unresolved_version",
+      "owner": "alpha",
+      "target": "beta",
+      "range": "2.0",
+      "detail": "2.0"
+    },
+    {
+      "level": "review",
+      "code": "invalid_range",
+      "owner": "alpha",
+      "target": "beta",
+      "range": "[bogus",
+      "detail": "org.apache.maven.artifact.versioning.InvalidVersionSpecificationException: Unbounded range: [bogus"
+    }
+  ]
+}

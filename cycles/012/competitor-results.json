@@ -1,0 +1,17 @@
+[
+  {
+    "name": "install",
+    "exit": 0,
+    "tail": "\nadded 97 packages in 23s\n"
+  },
+  {
+    "name": "build",
+    "exit": 0,
+    "tail": ""
+  },
+  {
+    "name": "unit",
+    "exit": 0,
+    "tail": "r missing mods dir (1.281ms)\n✔ scanCleanliness (34.4691ms)\n▶ resolveJavaForMC\n  ✔ returns correct Java for MC 1.20.1 (0.4194ms)\n  ✔ returns correct Java for MC 1.21 (0.1401ms)\n  ✔ returns null for unknown version (0.1515ms)\n✔ resolveJavaForMC (0.9292ms)\n▶ generateSummary\n  ✔ identifies NoSuchMethodError (0.3759ms)\n  ✔ identifies ClassNotFoundException (0.1417ms)\n  ✔ identifies OutOfMemoryError (0.1327ms)\n  ✔ handles exit code 1 without exception (0.1452ms)\n  ✔ returns default message for unknown exception (0.1823ms)\n✔ generateSummary (1.2817ms)\nℹ tests 23\nℹ suites 5\nℹ pass 23\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 950.6529\n"
+  }
+]

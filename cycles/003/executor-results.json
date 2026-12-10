@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "assertions": 20,
+  "tests": [
+    "complete from observed delta",
+    "delta",
+    "partial not complete",
+    "false success ignored",
+    "same promise for duplicate",
+    "conflicting duplicate rejected",
+    "busy rejected",
+    "cancel terminal",
+    "cancel settles even before old promise",
+    "late callback ignored",
+    "no old mutation",
+    "new remains active",
+    "new completes",
+    "invalid observation unknown",
+    "failed await unknown",
+    "cancel preserves prior real effect",
+    "no rollback invented",
+    "deadline cancels receipt",
+    "deadline settles uncooperative wait",
+    "deadline late mutation blocked"
+  ],
+  "mutations": [
+    {
+      "id": "complete",
+      "generation": 1,
+      "units": 1
+    },
+    {
+      "id": "complete",
+      "generation": 1,
+      "units": 2
+    },
+    {
+      "id": "partial",
+      "generation": 2,
+      "units": 2
+    },
+    {
+      "id": "new",
+      "generation": 6,
+      "units": 1
+    },
+    {
+      "id": "cancel-after-effect",
+      "generation": 9,
+      "units": 2
+    }
+  ],
+  "scope": "in-memory host-owned fixture; not Minecraft, no persistence, untrusted prepare not sandboxed; deadline settles executor receipt; underlying prepare can continue, cannot mutate fixture directly"
+}

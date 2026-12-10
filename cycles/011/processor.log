@@ -1,0 +1,36 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+
+D:\MinecraftEngineeringLab\cycles\011\ProcessorProbe.java:11: warning: [deprecation] processBlock(LevelReader,BlockPos,BlockPos,StructureBlockInfo,StructureBlockInfo,StructurePlaceSettings) in StructureProcessor has been deprecated
+ var wet=rp.processBlock(world(Blocks.WATER.defaultBlockState(),70),BlockPos.ZERO,BlockPos.ZERO,original,transformed,settings);check(wet.state().is(Blocks.OAK_PLANKS));
+           ^
+D:\MinecraftEngineeringLab\cycles\011\ProcessorProbe.java:12: warning: [deprecation] processBlock(LevelReader,BlockPos,BlockPos,StructureBlockInfo,StructureBlockInfo,StructurePlaceSettings) in StructureProcessor has been deprecated
+ var path=new StructureBlockInfo(pos,Blocks.DIRT_PATH.defaultBlockState(),null);check(rp.processBlock(world(Blocks.WATER.defaultBlockState(),70),BlockPos.ZERO,BlockPos.ZERO,path,path,settings).state().is(Blocks.OAK_PLANKS));
+                                                                                        ^
+D:\MinecraftEngineeringLab\cycles\011\ProcessorProbe.java:14: warning: [deprecation] processBlock(LevelReader,BlockPos,BlockPos,StructureBlockInfo,StructureBlockInfo,StructurePlaceSettings) in StructureProcessor has been deprecated
+ var g=projection.get(0);var lo=g.processBlock(world(Blocks.STONE.defaultBlockState(),60),BlockPos.ZERO,BlockPos.ZERO,original,transformed,settings);var hi=g.processBlock(world(Blocks.STONE.defaultBlockState(),75),BlockPos.ZERO,BlockPos.ZERO,original,transformed,settings);check(hi.pos().getY()-lo.pos().getY()==15);check(lo.pos().getX()==pos.getX()&&lo.pos().getZ()==pos.getZ());
+                                 ^
+D:\MinecraftEngineeringLab\cycles\011\ProcessorProbe.java:14: warning: [deprecation] processBlock(LevelReader,BlockPos,BlockPos,StructureBlockInfo,StructureBlockInfo,StructurePlaceSettings) in StructureProcessor has been deprecated
+ var g=projection.get(0);var lo=g.processBlock(world(Blocks.STONE.defaultBlockState(),60),BlockPos.ZERO,BlockPos.ZERO,original,transformed,settings);var hi=g.processBlock(world(Blocks.STONE.defaultBlockState(),75),BlockPos.ZERO,BlockPos.ZERO,original,transformed,settings);check(hi.pos().getY()-lo.pos().getY()==15);check(lo.pos().getX()==pos.getX()&&lo.pos().getZ()==pos.getZ());
+                                                                                                                                                             ^
+4 warnings
+Exception in thread "main" java.lang.ExceptionInInitializerError
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.<init>(BlockBehaviour.java:1089)
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.of(BlockBehaviour.java:1097)
+	at net.minecraft.world.level.block.Blocks.<clinit>(Blocks.java:46)
+	at net.minecraft.world.level.block.FireBlock.bootStrap(FireBlock.java:350)
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:48)
+	at ProcessorProbe.main(ProcessorProbe.java:7)
+Caused by: java.lang.NullPointerException: Cannot invoke "net.neoforged.fml.loading.LoadingModList.getModFiles()" because the return value of "net.neoforged.fml.loading.LoadingModList.get()" is null
+	at net.neoforged.neoforge.common.util.flag.FeatureFlagLoader.loadModdedFlags(FeatureFlagLoader.java:38)
+	at net.minecraft.world.flag.FeatureFlags.<clinit>(FeatureFlags.java:36)
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.<init>(BlockBehaviour.java:1089)
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.of(BlockBehaviour.java:1097)
+	at net.minecraft.world.level.block.Blocks.<clinit>(Blocks.java:46)
+	at net.minecraft.world.level.block.FireBlock.bootStrap(FireBlock.java:350)
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:48)
+	at ProcessorProbe.main(ProcessorProbe.java:7)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.execute(Main.java:484)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.run(Main.java:208)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.main(Main.java:135)

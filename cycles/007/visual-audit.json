@@ -1,0 +1,2162 @@
+{
+  "scope": "candidate union of top-level jars and all installed resourcepacks; not selected effective stack, no atlas/custom loader/OptiFine/EMF resolution; PNG headers only",
+  "packs": [
+    {
+      "name": "Airi-Companion",
+      "png": 6
+    },
+    {
+      "name": "FreshAnimations_v1.11.2_1.20+.zip",
+      "png": 182
+    },
+    {
+      "name": "Kingdoms-Adaptive-Music.zip"
+    },
+    {
+      "name": "Kingdoms-Identity",
+      "png": 3
+    },
+    {
+      "name": "Kingdoms-Medieval-UI.zip",
+      "png": 49,
+      "animationMetadata": 16
+    },
+    {
+      "name": "Kingdoms-Panorama-QA",
+      "png": 6
+    },
+    {
+      "name": "Kingdoms-Vindsvept-Music.zip"
+    },
+    {
+      "name": "Kingdoms-Visual-V11",
+      "png": 12,
+      "animationMetadata": 9
+    },
+    {
+      "name": "Kingdoms_AnimationRepair"
+    },
+    {
+      "name": "Stay_True_1.21.zip",
+      "models": 1201,
+      "png": 2396,
+      "animationMetadata": 39
+    }
+  ],
+  "assetsUnion": 68354,
+  "findings": [
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/blast_furnace_front_on.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 3
+          },
+          {
+            "index": 3,
+            "time": 3
+          },
+          {
+            "index": 4,
+            "time": 6
+          },
+          {
+            "index": 5,
+            "time": 3
+          },
+          {
+            "index": 6,
+            "time": 3
+          },
+          {
+            "index": 7,
+            "time": 6
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 3
+          },
+          {
+            "index": 7,
+            "time": 2
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 6
+          },
+          {
+            "index": 3,
+            "time": 3
+          },
+          {
+            "index": 4,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 6
+          },
+          {
+            "index": 2,
+            "time": 3
+          },
+          {
+            "index": 3,
+            "time": 3
+          },
+          {
+            "index": 4,
+            "time": 4
+          },
+          {
+            "index": 5,
+            "time": 8
+          },
+          {
+            "index": 6,
+            "time": 2
+          },
+          {
+            "index": 5,
+            "time": 6
+          },
+          {
+            "index": 4,
+            "time": 4
+          },
+          {
+            "index": 3,
+            "time": 3
+          },
+          {
+            "index": 2,
+            "time": 3
+          },
+          {
+            "index": 3,
+            "time": 3
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        128
+      ],
+      "simpleGridValid": true,
+      "frameCount": 8,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/campfire_fire.png.mcmeta",
+      "animation": {
+        "frametime": 2
+      },
+      "dimensions": [
+        16,
+        128
+      ],
+      "simpleGridValid": true,
+      "frameCount": 8,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/campfire_log_lit.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frametime": 20
+      },
+      "dimensions": [
+        16,
+        64
+      ],
+      "simpleGridValid": true,
+      "frameCount": 4,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/cartography_table_side1.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 6
+          },
+          {
+            "index": 1,
+            "time": 6
+          },
+          {
+            "index": 2,
+            "time": 6
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/cartography_table_side2.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 6
+          },
+          {
+            "index": 1,
+            "time": 6
+          },
+          {
+            "index": 2,
+            "time": 6
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/cartography_table_top.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 6
+          },
+          {
+            "index": 1,
+            "time": 6
+          },
+          {
+            "index": 2,
+            "time": 6
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/crimson_stem.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      },
+      "dimensions": [
+        16,
+        80
+      ],
+      "simpleGridValid": true,
+      "frameCount": 5,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/diamond_block.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 200
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        128
+      ],
+      "simpleGridValid": true,
+      "frameCount": 8,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/diamond_ore.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 100
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 0,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/diamond_ore1.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 110
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          },
+          {
+            "index": 0,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/diamond_ore2.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 75
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/diamond_ore3.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 85
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/dispenser_front.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 600
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 60
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 60
+          },
+          {
+            "index": 1,
+            "time": 2
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        64
+      ],
+      "simpleGridValid": true,
+      "frameCount": 4,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/dropper_front.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 800
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 70
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        80
+      ],
+      "simpleGridValid": true,
+      "frameCount": 5,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/emerald_block.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 230
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          },
+          {
+            "index": 9,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        160
+      ],
+      "simpleGridValid": true,
+      "frameCount": 10,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/end_rod.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 3
+          },
+          {
+            "index": 1,
+            "time": 3
+          },
+          {
+            "index": 2,
+            "time": 3
+          },
+          {
+            "index": 3,
+            "time": 3
+          },
+          {
+            "index": 4,
+            "time": 3
+          },
+          {
+            "index": 5,
+            "time": 3
+          },
+          {
+            "index": 6,
+            "time": 3
+          },
+          {
+            "index": 7,
+            "time": 3
+          },
+          {
+            "index": 8,
+            "time": 3
+          },
+          {
+            "index": 9,
+            "time": 3
+          },
+          {
+            "index": 10,
+            "time": 3
+          },
+          {
+            "index": 11,
+            "time": 3
+          },
+          {
+            "index": 12,
+            "time": 3
+          },
+          {
+            "index": 13,
+            "time": 3
+          },
+          {
+            "index": 14,
+            "time": 3
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        240
+      ],
+      "simpleGridValid": true,
+      "frameCount": 15,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/furnace_front_on.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frametime": 4
+      },
+      "dimensions": [
+        16,
+        64
+      ],
+      "simpleGridValid": true,
+      "frameCount": 4,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/gold_block.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 200
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        128
+      ],
+      "simpleGridValid": true,
+      "frameCount": 8,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/gold_ore.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 100
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 0,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/gold_ore1.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 110
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          },
+          {
+            "index": 0,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/gold_ore2.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 75
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/gold_ore3.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 85
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 8,
+            "time": 1
+          },
+          {
+            "index": 7,
+            "time": 1
+          },
+          {
+            "index": 6,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        144
+      ],
+      "simpleGridValid": true,
+      "frameCount": 9,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/jack_o_lantern.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 0,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 4,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 4,
+            "time": 6
+          },
+          {
+            "index": 0,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 0,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 0,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 4,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 4,
+            "time": 6
+          },
+          {
+            "index": 0,
+            "time": 5
+          },
+          {
+            "index": 5,
+            "time": 6
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 3,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          },
+          {
+            "index": 1,
+            "time": 5
+          },
+          {
+            "index": 0,
+            "time": 5
+          },
+          {
+            "index": 2,
+            "time": 5
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        96
+      ],
+      "simpleGridValid": true,
+      "frameCount": 6,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/lantern.png.mcmeta",
+      "animation": {
+        "frametime": 8
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/observer_front.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 1000
+          },
+          {
+            "index": 1,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 4,
+            "time": 70
+          },
+          {
+            "index": 3,
+            "time": 2
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 1,
+            "time": 2
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        80
+      ],
+      "simpleGridValid": true,
+      "frameCount": 5,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/redstone_block.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frames": [
+          {
+            "index": 0,
+            "time": 6
+          },
+          {
+            "index": 1,
+            "time": 6
+          },
+          {
+            "index": 2,
+            "time": 6
+          },
+          {
+            "index": 3,
+            "time": 6
+          },
+          {
+            "index": 4,
+            "time": 14
+          },
+          {
+            "index": 3,
+            "time": 7
+          },
+          {
+            "index": 2,
+            "time": 7
+          },
+          {
+            "index": 1,
+            "time": 7
+          },
+          {
+            "index": 0,
+            "time": 7
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        80
+      ],
+      "simpleGridValid": true,
+      "frameCount": 5,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/redstone_torch.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frametime": 16
+      },
+      "dimensions": [
+        16,
+        64
+      ],
+      "simpleGridValid": true,
+      "frameCount": 4,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/smoker_front_on.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frametime": 4
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/smoker_top_on.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frametime": 6
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/soul_lantern.png.mcmeta",
+      "animation": {
+        "frametime": 8
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/soul_torch.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frametime": 15
+      },
+      "dimensions": [
+        16,
+        64
+      ],
+      "simpleGridValid": true,
+      "frameCount": 4,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/torch.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frametime": 15
+      },
+      "dimensions": [
+        16,
+        64
+      ],
+      "simpleGridValid": true,
+      "frameCount": 4,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/block/warped_stem.png.mcmeta",
+      "animation": {
+        "interpolate": true,
+        "frametime": 10
+      },
+      "dimensions": [
+        16,
+        80
+      ],
+      "simpleGridValid": true,
+      "frameCount": 5,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/entity/chest/ender.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 200
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 0,
+            "time": 200
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 0,
+            "time": 10
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 5,
+            "time": 1
+          },
+          {
+            "index": 4,
+            "time": 1
+          },
+          {
+            "index": 3,
+            "time": 1
+          },
+          {
+            "index": 2,
+            "time": 1
+          },
+          {
+            "index": 1,
+            "time": 1
+          }
+        ]
+      },
+      "dimensions": [
+        64,
+        384
+      ],
+      "simpleGridValid": true,
+      "frameCount": 6,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/item/fishing_rod.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 9
+          },
+          {
+            "index": 1,
+            "time": 9
+          },
+          {
+            "index": 2,
+            "time": 9
+          },
+          {
+            "index": 1,
+            "time": 9
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "animation_review",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/textures/item/turtle_egg.png.mcmeta",
+      "animation": {
+        "interpolate": false,
+        "frames": [
+          {
+            "index": 0,
+            "time": 300
+          },
+          {
+            "index": 1,
+            "time": 1
+          },
+          {
+            "index": 0,
+            "time": 6
+          },
+          {
+            "index": 2,
+            "time": 2
+          },
+          {
+            "index": 0,
+            "time": 4
+          }
+        ]
+      },
+      "dimensions": [
+        16,
+        48
+      ],
+      "simpleGridValid": true,
+      "frameCount": 3,
+      "outOfRangeFrames": []
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/azalea_leaves_inventory.json",
+      "ref": "azalea_leaves_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/azalea_leaves_inventory.json",
+      "ref": "block/azalea_leaves_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/azalea_leaves_inventory.json",
+      "ref": "block/azalea_leaves_bushy_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/bookshelf4.json",
+      "ref": "block/booktop4"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/cherry_leaves_inventory.json",
+      "ref": "block/cherry_leaves_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/cherry_leaves_inventory.json",
+      "ref": "block/cherry_leaves_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/cherry_leaves_inventory.json",
+      "ref": "block/cherry_leaves_bushy_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/flowering_azalea_leaves_inventory.json",
+      "ref": "flowering_azalea_leaves_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/flowering_azalea_leaves_inventory.json",
+      "ref": "block/flowering_azalea_leaves_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/flowering_azalea_leaves_inventory.json",
+      "ref": "block/flowering_azalea_leaves_bushy_inventory"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/grass.json",
+      "ref": "block/grass"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/lapis_ore4.json",
+      "ref": "block/lapis_ore4"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_cross.json",
+      "ref": "block/leaves_big_oak_bl"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_cross1.json",
+      "ref": "block/leaves_big_oak_bl"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce1.json",
+      "ref": "block/leaves_spruce1"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce1.json",
+      "ref": "block/leaves_spruce_top1"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce1.json",
+      "ref": "block/leaves_spruce_bottom1"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce1.json",
+      "ref": "block/leaves_spruce_bl1"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce2.json",
+      "ref": "block/leaves_spruce2"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce2.json",
+      "ref": "block/leaves_spruce_top2"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce2.json",
+      "ref": "block/leaves_spruce_bottom2"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/leaves_spruce2.json",
+      "ref": "block/leaves_spruce_bl2"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/pitcher_crop_bottom_stage_4_1.json",
+      "ref": "block/pitcher_crop_top1"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/pitcher_crop_top_stage_4_1.json",
+      "ref": "block/pitcher_crop_top1"
+    },
+    {
+      "kind": "missing_texture_candidate",
+      "pack": "Stay_True_1.21.zip",
+      "file": "assets/minecraft/models/block/warped_fence_side1.json",
+      "ref": "block/warped_side1"
+    }
+  ],
+  "findingCounts": {
+    "animation_review": 36,
+    "missing_texture_candidate": 25
+  },
+  "savedResourcePacks": "resourcePacks:[\"serilum_mod_translations\",\"vanilla\",\"mod_resources\",\"moonlight:merged_pack\",\"file/Stay_True_1.21.zip\",\"file/Kingdoms-Vindsvept-Music.zip\",\"file/FreshAnimations_v1.11.2_1.20+.zip\",\"file/Kingdoms-Adaptive-Music.zip\",\"file/Kingdoms-Medieval-UI.zip\",\"file/Kingdoms_AnimationRepair\",\"file/Airi-Companion\",\"file/Kingdoms-Identity\",\"file/Kingdoms-Visual-V11\",\"file/Kingdoms-Panorama-QA\"]",
+  "fancyMenuTextFiles": 13,
+  "fancyMenuFileList": [
+    "customizablemenus.txt",
+    "custom_gui_screens.txt",
+    "legacy_checklist.txt",
+    "options.txt",
+    "ui_themes/cherry_blossom.json",
+    "ui_themes/cozy_campfire.json",
+    "ui_themes/dark.json",
+    "ui_themes/dark_high_contrast.json",
+    "ui_themes/light.json",
+    "ui_themes/light_high_contrast.json",
+    "ui_themes/pumpkin_soup.json",
+    "ui_themes/purple_void.json",
+    "ui_themes/spooky_season.json"
+  ],
+  "langFiles": []
+}

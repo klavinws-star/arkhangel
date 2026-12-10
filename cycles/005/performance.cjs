@@ -1,0 +1,8 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const q=(xs,p)=>{if(!xs.length||xs.some(x=>!Number.isFinite(x)||x<=0))throw Error('invalid duration');let a=[...xs].sort((a,b)=>a-b);return a[Math.ceil(a.length*p)-1]};
+function summarize(xs){let mean=xs.reduce((a,b)=>a+b,0)/xs.length;return {count:xs.length,mean,median:q(xs,.5),p95:q(xs,.95),p99:q(xs,.99),max:Math.max(...xs),framesPerSecond:1000/mean,onePercentLow:1000/(xs.slice().sort((a,b)=>b-a).slice(0,Math.ceil(xs.length*.01)).reduce((a,b)=>a+b,0)/Math.ceil(xs.length*.01))}}
+assert.equal(q([1,2,3,4],.95),4);assert.equal(summarize(Array(100).fill(20)).framesPerSecond,50);assert.equal(summarize([...Array(99).fill(10),100]).onePercentLow,10);assert.throws(()=>q([0],.95));assert.throws(()=>q([],.95));
+const base='D:/MinecraftColony_1211/development/Kingdoms-Git/v11/rc5_qa_20261209_234358/gameplay_baseline_A/observed_runtime.txt',raw=fs.readFileSync(base),s=raw.toString('utf8');
+const number=re=>Number(s.match(re)?.[1])||null;
+const result={source:path.basename(base),sourceSHA256:crypto.createHash('sha256').update(raw).digest('hex'),historical:{startupSeconds:number(/Game took ([\d.]+) seconds to start/),menuToGameSeconds:number(/Time from main menu to in-game was ([\d.]+) seconds/),aquiferWarnings:(s.match(/AquiferContext is null/g)||[]).length,mspt:null,tps:null,fps:null,onePercentLow:null,heap:null,gc:null},assertions:5,scope:'historical log startup evidence only; no new gameplay benchmark; synthetic metric unit tests'};
+fs.writeFileSync(__dirname+'/performance-results.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));

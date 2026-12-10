@@ -1,0 +1,83 @@
+[
+  {
+    "name": "mod",
+    "args": {
+      "action": "stats"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"total\": 0,\n  \"decompiled\": 0,\n  \"notDecompiled\": 0,\n  \"hasMixins\": 0,\n  \"hasAt\": 0,\n  \"hasAw\": 0,\n  \"indexedClasses\": 0,\n  \"loaderBreakdown\": {}\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "mod",
+    "args": {
+      "action": "ingest",
+      "jarPath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "skipSource": true,
+      "indexClasses": false,
+      "autoEmbed": false,
+      "autoGraph": false
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"status\": \"ingested\",\n  \"mod\": {\n    \"id\": 1,\n    \"modId\": \"farmersdelight\",\n    \"displayName\": \"Farmer's Delight\",\n    \"version\": \"1.21.1-3.3.6+refabricated\",\n    \"mcVersion\": \">=1.21 <=1.21.1\",\n    \"loader\": \"fabric\",\n    \"jarPath\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\fixture\\\\mods\\\\FarmersDelight-1.21.1-3.3.6+refabricated.jar\",\n    \"sha256\": \"c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc\",\n    \"sha1\": \"6d75a472d56c7cf0e9abc7e654861076e8eff389\",\n    \"murmur2\": \"1421666628\",\n    \"sha512\": \"2667773f31494a1f3e8f6adf2308406fd35f5f05572ef23709fd5450489ff85f789a57b036c1650d1b4b292b9b5ca5c93d2d5d8dc0cb686a6c5831ef872b1f5b\",\n    \"sourcePath\": null,\n    \"decompPath\": null,\n    \"decompiled\": false,\n    \"graphPath\": null,\n    \"modrinthId\": null,\n    \"curseforgeId\": null,\n    \"hasMixins\": true,\n    \"hasAt\": false,\n    \"hasAw\": false,\n    \"mixinConfigs\": [\n      \"farmersdelight.mixins.json\"\n    ],\n    \"mixinTargets\": [\n      \"vectorwing.farmersdelight.common.mixin.CampfireBaleMixin\",\n      \"vectorwing.farmersdelight.common.mixin.CuttingBoardDispenserMixin\",\n      \"vectorwing.farmersdelight.common.mixin.KeepRichSoilGiantTreeMixin\",\n      \"vectorwing.farmersdelight.common.mixin.KeepRichSoilTreeMixin\",\n      \"vectorwing.farmersdelight.common.mixin.KeepRichSoilUntrampledMixin\",\n      \"vectorwing.farmersdelight.common.mixin.NourishmentAlwaysEatMixin\",\n      \"vectorwing.farmersdelight.common.mixin.PlacePumpkinPieMixin\",\n      \"vectorwing.farmersdelight.common.mixin.RopeFenceConnectionMixin\",\n      \"vectorwing.farmersdelight.common.mixin.VillagersTargetRichSoilMixin\",\n      \"vectorwing.farmersdelight.common.mixin.datafix.ItemStackComponentizationFixMixin\",\n      \"vectorwing.farmersdelight.common.mixin.datafix.V1460Mixin\",\n      \"vectorwing.farmersdelight.common.mixin.datafix.V3818_3Mixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.BushBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.CactusBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.CropBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.DoublePlantBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.FenceGateBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.ItemStackMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.LivingEntityMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.MushroomBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.PlayerMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.RecipeBookSettingsMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.RecipeBookTypeMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.ReloadableServerRegistriesMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.ServerRecipeBookMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.StemBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.SugarCaneBlockMixin\",\n      \"vectorwing.farmersdelight.common.mixin.CanvasSignEditScreenMixin\",\n      \"vectorwing.farmersdelight.common.mixin.HideBlockBreakProgressMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.ClientRecipeBookMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.GuiMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.HumanoidModelMixin\",\n      \"vectorwing.farmersdelight.common.mixin.refabricated.RecipeBookCategoriesMixin\"\n    ],\n    \"atEntries\": [],\n    \"awEntries\": [],\n    \"dependencies\": [\n      {\n        \"id\": \"fabricloader\",\n        \"version\": \">=0.19\",\n        \"required\": true\n      },\n      {\n        \"id\": \"fabric-api\",\n        \"version\": \"*\",\n        \"required\": true\n      },\n      {\n        \"id\": \"minecraft\",\n        \"version\": \">=1.21 <=1.21.1\",\n        \"required\": true\n      }\n    ],\n    \"metadata\": {\n      \"description\": \"A cozy expansion to farming and cooking!\",\n      \"sourceUrl\": \"https://github.com/MehVahdJukaar/FarmersDelightRefabricated\"\n    },\n    \"metadataSource\": \"fabric.mod.json\",\n    \"tags\": [],\n    \"ingestedAt\": \"2026-12-10T06:02:21.181Z\",\n    \"updatedAt\": \"2026-12-10T06:02:21.181Z\"\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "mod_jar",
+    "args": {
+      "action": "get_file",
+      "modId": "farmersdelight",
+      "path": "fabric.mod.json"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"mod\": \"farmersdelight\",\n  \"path\": \"fabric.mod.json\",\n  \"data\": {\n    \"schemaVersion\": 1,\n    \"id\": \"farmersdelight\",\n    \"version\": \"1.21.1-3.3.6+refabricated\",\n    \"name\": \"Farmer's Delight\",\n    \"description\": \"A cozy expansion to farming and cooking!\",\n    \"authors\": [\n      \"Vectorwing, ChrysanthCow, MehVahdJukaar, cassiancc\"\n    ],\n    \"contributors\": [\n      \"vectorwing\"\n    ],\n    \"contact\": {\n      \"homepage\": \"https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated\",\n      \"sources\": \"https://github.com/MehVahdJukaar/FarmersDelightRefabricated\"\n    },\n    \"license\": \"MIT License\",\n    \"icon\": \"icon.png\",\n    \"environment\": \"*\",\n    \"entrypoints\": {\n      \"main\": [\n        \"vectorwing.farmersdelight.FarmersDelight\"\n      ],\n      \"client\": [\n        \"vectorwing.farmersdelight.client.FarmersDelightClient\"\n      ],\n      \"fabric-datagen\": [\n        \"vectorwing.farmersdelight.data.DataGenerators\"\n      ],\n      \"jei_mod_plugin\": [\n        \"vectorwing.farmersdelight.integration.jei.JEIPlugin\"\n      ],\n      \"rei_client\": [\n        \"vectorwing.farmersdelight.integration.rei.ClientREIPlugin\"\n      ],\n      \"rei_server\": [\n        \"vectorwing.farmersdelight.integration.rei.ServerREIPlugin\"\n      ],\n      \"emi\": [\n        \"vectorwing.farmersdelight.integration.emi.EMIPlugin\"\n      ],\n      \"modmenu\": [\n        \"vectorwing.farmersdelight.integration.modmenu.ModMenuCompat\"\n      ]\n    },\n    \"mixins\": [\n      \"farmersdelight.mixins.json\"\n    ],\n    \"accessWidener\": \"farmersdelight.classtweaker\",\n    \"depends\": {\n      \"fabricloader\": \">=0.19\",\n      \"fabric-api\": \"*\",\n      \"minecraft\": \">=1.21 <=1.21.1\"\n    }\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "kubejs",
+    "args": {
+      "action": "index",
+      "scriptsDir": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\kubejs"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"scriptsDir\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\fixture\\\\kubejs\",\n  \"fileCount\": 1,\n  \"activeScripts\": 1,\n  \"totalLines\": 2,\n  \"categorySummary\": {\n    \"recipe_add\": 1\n  },\n  \"scripts\": [\n    {\n      \"path\": \"server_scripts/test.js\",\n      \"lineCount\": 2,\n      \"byteSize\": 111,\n      \"categories\": [\n        \"recipe_add\"\n      ],\n      \"snippets\": {\n        \"recipe_add\": [\n          \"ServerEvents.recipes(event => { event.shapeless('minecraft:stick',['minecraft:oak_planks']).id('lab:stick') })\"\n        ]\n      }\n    }\n  ],\n  \"inertScripts\": []\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "kubejs",
+    "args": {
+      "action": "search",
+      "scriptsDir": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\kubejs",
+      "query": "stick",
+      "limit": 5
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"scriptsDir\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\fixture\\\\kubejs\",\n  \"query\": \"stick\",\n  \"totalMatches\": 1,\n  \"capped\": false,\n  \"results\": [\n    {\n      \"file\": \"server_scripts/test.js\",\n      \"line\": 1,\n      \"content\": \"ServerEvents.recipes(event => { event.shapeless('minecraft:stick',['minecraft:oak_planks']).id('lab:stick') })\"\n    }\n  ]\n}"
+        }
+      ]
+    }
+  }
+]

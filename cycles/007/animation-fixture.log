@@ -1,0 +1,2 @@
+RESULT [{"pack":"visual-fixture","metadata":"good.png.mcmeta","size":[2,4],"frameSize":[2,2],"gridValid":true,"badFrames":[]},{"pack":"visual-fixture","metadata":"bad-index.png.mcmeta","size":[2,4],"frameSize":[2,2],"gridValid":true,"badFrames":[2]},{"pack":"visual-fixture","metadata":"bad-grid.png.mcmeta","size":[2,4],"frameSize":[3,2],"gridValid":false,"badFrames":[]},{"pack":"visual-fixture","metadata":"bad-time.png.mcmeta","error":"java.lang.IllegalArgumentException: Invalid default frame time"}]
+

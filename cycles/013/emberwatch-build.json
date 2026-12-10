@@ -1,0 +1,17 @@
+[
+  {
+    "stage": "init",
+    "exit": 0,
+    "tail": "\r\n'name' set to 'Emberwatch - Arcane Frontier'\r\n'mc_version' set to [1.21.1]\r\n'target' set to 'modrinth'\r\n\r\n??? Modpack successfully initialized\r\n\r\n"
+  },
+  {
+    "stage": "add",
+    "exit": 0,
+    "tail": "\r\n??? Resolving dependencies...\r\n??? Resolving dependencies...\r\n??? {mr=fabric-api} added\r\n??? {mr=armor-model-api} added\r\n??? Resolving dependencies...\r\n??? {mr=cloth-config} added\r\n??? {mr=trinkets} added\r\n??? Resolving dependencies...\r\n??? {mr=spell-power} added\r\n??? {mr=playeranimator} added\r\n??? {mr=spell-engine} added\r\n??? Resolving dependencies...\r\n??? {mr=structure-pool-api} added\r\n??? Resolving dependencies...\r\n??? {mr=bundle-api} added\r\n??? {mr=runes} added\r\n??? MOD {mr=wizards} added\r\n\r\n??? Resolving dependencies...\r\n??? MOD {mr=better-combat} added\r\n\r\n??? MOD {mr=sodium} added\r\n\r\n??? MOD {mr=lithium} added\r\n\r\n"
+  },
+  {
+    "stage": "ls",
+    "exit": 0,
+    "tail": "\r\n1 dep   {mr=armor-model-api}    Armor Model API                      MOD BOTH  \n3 deps  {mr=better-combat}      Better Combat                        MOD BOTH  \n        {mr=bundle-api}         Bundle API                           MOD BOTH  \n        {mr=cloth-config}       Cloth Config API                     MOD BOTH  \n        {mr=fabric-api}         Fabric API                           MOD BOTH  \n        {mr=lithium}            Lithium                              MOD BOTH  \n2 deps  {mr=runes}              Runes                                MOD BOTH  \n        {mr=sodium}             Sodium                               MOD CLIENT\n5 deps  {mr=spell-engine}       Spell Engine                         MOD BOTH  \n1 dep   {mr=spell-power}        Spell Power Attributes               MOD BOTH  \n1 dep   {mr=structure-pool-api} Structure Pool API                   MOD BOTH  \n        {mr=trinkets}           Trinkets                             MOD BOTH  \n5 deps  {mr=wizards}            Wizards (RPG Series)                 MOD BOTH  \n        {mr=playeranimator}     playerAnimator                       MOD BOTH  \r\n\r\nProjects total: 14\r\n\r\n"
+  }
+]

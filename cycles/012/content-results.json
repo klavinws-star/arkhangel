@@ -1,0 +1,31 @@
+[
+  {
+    "name": "harbor",
+    "advancements": 6,
+    "verifiedModelCandidates": [
+      "farmersdelight:vegetable_soup",
+      "handcrafted:oak_chair",
+      "handcrafted:oak_table",
+      "minecraft:campfire",
+      "minecraft:compass",
+      "minecraft:crafting_table",
+      "waystones:waystone"
+    ],
+    "datapackSHA256": "a398ac16cb6b5ee4412f2017984010eb05c5ffc8e327f0ba116e6042867cc393",
+    "scope": "asset-backed IDs and static JSON validation; not effective item registry or advancement codec/runtime. Vanilla common item candidate from local 1.21.1, Workshop version-specific format chosen separately."
+  },
+  {
+    "name": "workshop",
+    "advancements": 6,
+    "verifiedModelCandidates": [
+      "create:belt_connector",
+      "create:mechanical_crafter",
+      "create:mechanical_press",
+      "create:precision_mechanism",
+      "create:water_wheel",
+      "minecraft:crafting_table"
+    ],
+    "datapackSHA256": "caae8c56c25428fd5ee3abe540b7d850ed96174abf34ddc1445d52e108b26037",
+    "scope": "asset-backed IDs and static JSON validation; not effective item registry or advancement codec/runtime. Vanilla common item candidate from local 1.21.1, Workshop version-specific format chosen separately."
+  }
+]

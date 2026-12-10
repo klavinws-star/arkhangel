@@ -1,0 +1,147 @@
+{
+  "questCount": 7,
+  "rootCount": 6,
+  "automaticAdvancementTasks": 7,
+  "scope": "actual vanilla advancement JSON definitions, upstream Questbook SNBT writer/parser and four selected checks; no FTB runtime, source availability not event proof",
+  "sourceSHA256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+  "chapterSHA256": "35d8c696da2121448488f07474fcf01108d9d14022888700d2e1da3daa56522e",
+  "evidence": [
+    {
+      "key": "home",
+      "id": "minecraft:adventure/sleep_in_bed",
+      "sha256": "28810a2c006e306444967de02ab8f345c161bf2603bb680f325cc84988cf2366",
+      "triggers": [
+        "minecraft:slept_in_bed"
+      ],
+      "requirements": [
+        [
+          "slept_in_bed"
+        ]
+      ]
+    },
+    {
+      "key": "fish",
+      "id": "minecraft:husbandry/fishy_business",
+      "sha256": "6c6746ae27ecf79f82e71d5d188b63f511c17842cbab6e1ce4b0a84fbbd276d4",
+      "triggers": [
+        "minecraft:fishing_rod_hooked"
+      ],
+      "requirements": [
+        [
+          "cod",
+          "tropical_fish",
+          "pufferfish",
+          "salmon"
+        ]
+      ]
+    },
+    {
+      "key": "pond",
+      "id": "minecraft:husbandry/tactical_fishing",
+      "sha256": "fecc054c047cc3696d6a37985ec0b56c11ca8367f878bbe059e7b42c8d110dd9",
+      "triggers": [
+        "minecraft:filled_bucket"
+      ],
+      "requirements": [
+        [
+          "cod_bucket",
+          "tropical_fish_bucket",
+          "pufferfish_bucket",
+          "salmon_bucket"
+        ]
+      ]
+    },
+    {
+      "key": "garden",
+      "id": "minecraft:husbandry/plant_seed",
+      "sha256": "7c30f50273226027201498d0c2b98ed8696e6c136f378e923544fb4d20de301a",
+      "triggers": [
+        "minecraft:placed_block"
+      ],
+      "requirements": [
+        [
+          "wheat",
+          "pumpkin_stem",
+          "melon_stem",
+          "beetroots",
+          "nether_wart",
+          "torchflower",
+          "pitcher_pod"
+        ]
+      ]
+    },
+    {
+      "key": "animals",
+      "id": "minecraft:husbandry/breed_an_animal",
+      "sha256": "a40b5013d8d51e6d6adec789b359ef6defd18a153db70258bfb98ad8db7ff96f",
+      "triggers": [
+        "minecraft:bred_animals"
+      ],
+      "requirements": [
+        [
+          "bred"
+        ]
+      ]
+    },
+    {
+      "key": "trade",
+      "id": "minecraft:adventure/trade",
+      "sha256": "e135694759cc4bc85c351510502c1d316c66d292a72b8d61b35a3cf4741c051f",
+      "triggers": [
+        "minecraft:villager_trade"
+      ],
+      "requirements": [
+        [
+          "traded"
+        ]
+      ]
+    },
+    {
+      "key": "honey",
+      "id": "minecraft:husbandry/safely_harvest_honey",
+      "sha256": "2c1cf869e95ee02e88afbd02b4651c6812906028556a3c6cdd6a8c37553b3a2b",
+      "triggers": [
+        "minecraft:item_used_on_block"
+      ],
+      "requirements": [
+        [
+          "safely_harvest_honey"
+        ]
+      ]
+    }
+  ],
+  "cleanFindings": [],
+  "negativeCases": [
+    {
+      "name": "missing prerequisite",
+      "findings": [
+        {
+          "level": "error",
+          "where": "cycles\\019\\harbor-chapter\\harbor_life.snbt :: quests[2] (7B71020300030000)",
+          "message": "depends on DEADBEEFDEADBEEF, which is not in this chapter. Cross-chapter dependencies break drop-in installation -- if this is deliberate, list it in module.json under \"allowed_external_dependencies\"."
+        }
+      ]
+    },
+    {
+      "name": "overlap",
+      "findings": [
+        {
+          "level": "warning",
+          "where": "cycles\\019\\harbor-chapter\\harbor_life.snbt :: quest 7B71020300030000",
+          "message": "sits at the same position (0.0, 3.0) as quest 7B71020300020000 -- they will overlap in the book"
+        }
+      ]
+    }
+  ],
+  "missingAdvancementRejectedBySourceGate": true,
+  "existingFTBAdvancementFieldSamples": [
+    "kingdoms:v57/workbench",
+    "minecraft:adventure/sleep_in_bed",
+    "minecraft:husbandry/plant_seed",
+    "kingdoms:v57/apple_orchard",
+    "minecraft:husbandry/fishy_business"
+  ],
+  "previousChapterSHA256": "e039d03de8be4bb6a70a828376efda61c9066852ed630e4774e8943bbebc60a8",
+  "explicitOptional": 4,
+  "refinedCleanFindings": []
+}

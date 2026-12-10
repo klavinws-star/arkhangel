@@ -1,0 +1,414 @@
+
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/IRegistryExtension.java):17: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/datamaps/DataMapType.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/datamaps/AdvancedDataMapType.java):14: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/world/ModifiableStructureInfo.java):12: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/world/ModifiableStructureInfo.java):13: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/fluids/FluidType.java):51: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/crafting/ICustomIngredient.java):13: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/fluids/crafting/FluidIngredient.java):30: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/fluids/FluidStack.java):42: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/MutableDataComponentHolder.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/extensions/IDataComponentHolderExtension.java):16: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/attachment/AttachmentType.java):30: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/attachment/IAttachmentHolder.java):10: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/attachment/IAttachmentSerializer.java):10: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/attachment/IAttachmentCopyHandler.java):9: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/attachment/AttachmentSyncHandler.java):10: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/util/INBTSerializable.java):10: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.UnknownNullability;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/util/Lazy.java):9: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/client/extensions/common/IClientFluidTypeExtensions.java):27: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/world/StructureSettingsBuilder.java):23: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/world/ModifiableBiomeInfo.java):21: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/world/ModifiableBiomeInfo.java):22: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/world/MobSpawnSettingsBuilder.java):14: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/internal/versions/neoforge/NeoForgeVersion.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/NeoForgeMod.java):177: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/DeferredRegister.java):33: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/DeferredHolder.java):23: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/extensions/IHolderExtension.java):13: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/datamaps/IWithData.java):8: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/loot/AddTableLootModifier.java):18: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/crafting/BlockTagIngredient.java):23: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/advancements/critereon/PiglinNeutralArmorEntityPredicate.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/advancements/critereon/SnowBootsEntityPredicate.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/data/event/GatherDataEvent.java):58: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/data/event/GatherDataEvent.java):59: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/RegisterEvent.java):16: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/server/permission/nodes/PermissionNode.java):17: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/data/event/GatherDataEvent.java):131: error: package ApiStatus does not exist
+    @ApiStatus.Internal
+              ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/ExistingFileHelper.java):39: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/ExistingFileHelper.java):40: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.VisibleForTesting;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/RegistryBuilder.java):21: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/fluids/FluidStackLinkedSet.java):11: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/util/DataComponentUtil.java):16: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/CapabilityHooks.java):36: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/CapabilityHooks.java):38: error: package ApiStatus does not exist
+@ApiStatus.Internal
+          ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/RegisterCapabilitiesEvent.java):23: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/event/level/ChunkEvent.java):14: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/event/level/LevelEvent.java):23: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/RegisterCapabilitiesEvent.java):40: error: cannot find symbol
+    public <T, C extends @Nullable Object> void registerBlock(BlockCapability<T, C> capability, IBlockCapabilityProvider<T, C> provider, Block... blocks) {
+                          ^
+  symbol:   class Nullable
+  location: class RegisterCapabilitiesEvent
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BlockCapability.java):20: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BlockCapability.java):21: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BaseCapability.java):9: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BlockCapability.java):94: error: cannot find symbol
+public final class BlockCapability<T, C extends @Nullable Object> extends BaseCapability<T, C> {
+                                                 ^
+  symbol: class Nullable
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BaseCapability.java):22: error: cannot find symbol
+public abstract class BaseCapability<T, C extends @Nullable Object> {
+                                                   ^
+  symbol: class Nullable
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/IBlockCapabilityProvider.java):13: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/IBlockCapabilityProvider.java):16: error: cannot find symbol
+public interface IBlockCapabilityProvider<T, C extends @Nullable Object> {
+                                                        ^
+  symbol: class Nullable
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/RegisterCapabilitiesEvent.java):59: error: cannot find symbol
+    public <T, C extends @Nullable Object, BE extends BlockEntity> void registerBlockEntity(BlockCapability<T, C> capability, BlockEntityType<BE> blockEntityType, ICapabilityProvider<? super BE, C, T> provider) {
+                          ^
+  symbol:   class Nullable
+  location: class RegisterCapabilitiesEvent
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/ICapabilityProvider.java):10: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/ICapabilityProvider.java):13: error: cannot find symbol
+public interface ICapabilityProvider<O, C extends @Nullable Object, T> {
+                                                   ^
+  symbol: class Nullable
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/RegisterCapabilitiesEvent.java):118: error: cannot find symbol
+    public <T, C extends @Nullable Object, E extends Entity> void registerEntity(EntityCapability<T, C> capability, EntityType<E> entityType, ICapabilityProvider<? super E, C, T> provider) {
+                          ^
+  symbol:   class Nullable
+  location: class RegisterCapabilitiesEvent
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/EntityCapability.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/EntityCapability.java):16: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/EntityCapability.java):49: error: cannot find symbol
+public final class EntityCapability<T, C extends @Nullable Object> extends BaseCapability<T, C> {
+                                                  ^
+  symbol: class Nullable
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/RegisterCapabilitiesEvent.java):136: error: cannot find symbol
+    public <T, C extends @Nullable Object> void registerItem(ItemCapability<T, C> capability, ICapabilityProvider<ItemStack, C, T> provider, ItemLike... items) {
+                          ^
+  symbol:   class Nullable
+  location: class RegisterCapabilitiesEvent
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/ItemCapability.java):14: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/ItemCapability.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/ItemCapability.java):48: error: cannot find symbol
+public final class ItemCapability<T, C extends @Nullable Object> extends BaseCapability<T, C> {
+                                                ^
+  symbol: class Nullable
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/ItemCapability.java):56: error: cannot find symbol
+    public static <T, C extends @Nullable Object> ItemCapability<T, C> create(ResourceLocation name, Class<T> typeClass, Class<C> contextClass) {
+                                 ^
+  symbol:   class Nullable
+  location: class ItemCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class ItemCapability
+    C extends Object declared in class ItemCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/ItemCapability.java):66: error: cannot find symbol
+    public static <T> ItemCapability<T, @Nullable Void> createVoid(ResourceLocation name, Class<T> typeClass) {
+                                         ^
+  symbol:   class Nullable
+  location: class ItemCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class ItemCapability
+    C extends Object declared in class ItemCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/EntityCapability.java):57: error: cannot find symbol
+    public static <T, C extends @Nullable Object> EntityCapability<T, C> create(ResourceLocation name, Class<T> typeClass, Class<C> contextClass) {
+                                 ^
+  symbol:   class Nullable
+  location: class EntityCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class EntityCapability
+    C extends Object declared in class EntityCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/EntityCapability.java):67: error: cannot find symbol
+    public static <T> EntityCapability<T, @Nullable Void> createVoid(ResourceLocation name, Class<T> typeClass) {
+                                           ^
+  symbol:   class Nullable
+  location: class EntityCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class EntityCapability
+    C extends Object declared in class EntityCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/EntityCapability.java):75: error: cannot find symbol
+    public static <T> EntityCapability<T, @Nullable Direction> createSided(ResourceLocation name, Class<T> typeClass) {
+                                           ^
+  symbol:   class Nullable
+  location: class EntityCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class EntityCapability
+    C extends Object declared in class EntityCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BlockCapability.java):102: error: cannot find symbol
+    public static <T, C extends @Nullable Object> BlockCapability<T, C> create(ResourceLocation name, Class<T> typeClass, Class<C> contextClass) {
+                                 ^
+  symbol:   class Nullable
+  location: class BlockCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class BlockCapability
+    C extends Object declared in class BlockCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BlockCapability.java):112: error: cannot find symbol
+    public static <T> BlockCapability<T, @Nullable Void> createVoid(ResourceLocation name, Class<T> typeClass) {
+                                          ^
+  symbol:   class Nullable
+  location: class BlockCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class BlockCapability
+    C extends Object declared in class BlockCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/capabilities/BlockCapability.java):119: error: cannot find symbol
+    public static <T> BlockCapability<T, @Nullable Direction> createSided(ResourceLocation name, Class<T> typeClass) {
+                                          ^
+  symbol:   class Nullable
+  location: class BlockCapability<T,C>
+  where T,C are type-variables:
+    T extends Object declared in class BlockCapability
+    C extends Object declared in class BlockCapability
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeAdvancementProvider.java):56: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeBlockTagsProvider.java):24: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/BlockTagsProvider.java):14: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/extensions/IItemExtension.java):62: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/extensions/IItemExtension.java):63: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeLootTableProvider.java):55: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeRecipeProvider.java):43: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/SoundDefinition.java):16: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/util/SelfTest.java):15: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/util/SelfTest.java):26: error: package ApiStatus does not exist
+@ApiStatus.Internal
+          ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/fluids/BaseFlowingFluid.java):29: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/extensions/IFluidExtension.java):21: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/fluids/CauldronFluidContent.java):22: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/fluids/CauldronFluidContent.java):23: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/network/DualStackUtils.java):22: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/network/DualStackUtils.java):23: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/DataPackRegistryEvent.java):20: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/DataPackRegistryEvent.java):21: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/NeoForgeRegistriesSetup.java):13: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/NeoForgeRegistriesSetup.java):15: error: package ApiStatus does not exist
+@ApiStatus.Internal
+          ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/datamaps/RegisterDataMapTypesEvent.java):16: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/holdersets/CompositeHolderSet.java):20: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/holdersets/NotHolderSet.java):31: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/server/permission/nodes/PermissionTypes.java):9: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.Nullable;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/resource/ResourcePackLoader.java):56: error: package org.jetbrains.annotations does not exist
+import org.jetbrains.annotations.ApiStatus;
+                                ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeAdvancementProvider.java):267: warning: [removal] parent(ResourceLocation) in Builder has been deprecated and marked for removal
+            advancement.parent().ifPresent(builder::parent);
+                                           ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeBiomeTagsProvider.java):261: warning: [removal] IS_MODIFIED in Biomes has been deprecated and marked for removal
+        tagWithOptionalLegacy(Tags.Biomes.IS_MODIFIED);
+                                         ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeDamageTypeTagsProvider.java):38: warning: [removal] <T>TagAppender(TagBuilder,String) in TagAppender has been deprecated and marked for removal
+            return new TagAppender<>(this.vanillaBuilders.computeIfAbsent(tag.location(), location -> TagBuilder.create()), "minecraft") {};
+                   ^
+  where T is a type-variable:
+    T extends Object declared in class TagAppender
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeDamageTypeTagsProvider.java):38: warning: [removal] TagAppender(TagBuilder,String) in TagAppender has been deprecated and marked for removal
+            return new TagAppender<>(this.vanillaBuilders.computeIfAbsent(tag.location(), location -> TagBuilder.create()), "minecraft") {};
+                                                                                                                                         ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeDamageTypeTagsProvider.java):129: warning: [removal] <T>TagAppender(TagBuilder,String) in TagAppender has been deprecated and marked for removal
+        return new TagAppender<>(new TagBuilder() {
+               ^
+  where T is a type-variable:
+    T extends Object declared in class TagAppender
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeDamageTypeTagsProvider.java):135: warning: [removal] TagAppender(TagBuilder,String) in TagAppender has been deprecated and marked for removal
+        }, modId) {};
+                  ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeDataMapsProvider.java):61: warning: [removal] gather() in DataMapProvider has been deprecated and marked for removal
+    protected void gather() {
+                   ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/data/internal/NeoForgeLanguageProvider.java):473: warning: [removal] IS_MODIFIED in Biomes has been deprecated and marked for removal
+        add(Tags.Biomes.IS_MODIFIED, "Modified");
+                       ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/GameData.java):108: warning: [removal] earlyInit() in ClientExtensionsManager has been deprecated and marked for removal
+                ClientExtensionsManager.earlyInit();
+                                       ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/GameData.java):113: warning: [removal] IdMappingEvent in net.neoforged.neoforge.registries has been deprecated and marked for removal
+    static void fireRemapEvent(final Map<ResourceLocation, Map<ResourceLocation, IdMappingEvent.IdRemapping>> remaps, final boolean isFreezing) {
+                                                                                 ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/registries/GameData.java):114: warning: [removal] IdMappingEvent in net.neoforged.neoforge.registries has been deprecated and marked for removal
+        NeoForge.EVENT_BUS.post(new IdMappingEvent(remaps, isFreezing));
+                                    ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/common/TagConventionLogWarning.java):467: warning: [removal] IS_MODIFIED in Biomes has been deprecated and marked for removal
+            createForgeMapEntry(Registries.BIOME, "is_modified", Tags.Biomes.IS_MODIFIED),
+                                                                            ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/client/extensions/common/ClientExtensionsManager.java):64: warning: [removal] initializeClient(Consumer<IClientBlockExtensions>) in Block has been deprecated and marked for removal
+        BuiltInRegistries.BLOCK.forEach(block -> block.initializeClient(ext -> register(ext, BLOCK_EXTENSIONS, block)));
+                                                      ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/client/extensions/common/ClientExtensionsManager.java):65: warning: [removal] initializeClient(Consumer<IClientItemExtensions>) in Item has been deprecated and marked for removal
+        BuiltInRegistries.ITEM.forEach(item -> item.initializeClient(ext -> register(ext, ITEM_EXTENSIONS, item)));
+                                                   ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/client/extensions/common/ClientExtensionsManager.java):66: warning: [removal] initializeClient(Consumer<IClientMobEffectExtensions>) in MobEffect has been deprecated and marked for removal
+        BuiltInRegistries.MOB_EFFECT.forEach(mobEffect -> mobEffect.initializeClient(ext -> register(ext, MOB_EFFECT_EXTENSIONS, mobEffect)));
+                                                                   ^
+D:\MinecraftColony_1211\AI_Companion\jarvis-source\build\moddev\artifacts\neoforge-21.1.251-merged.jar(/net/neoforged/neoforge/client/extensions/common/ClientExtensionsManager.java):67: warning: [removal] initializeClient(Consumer<IClientFluidTypeExtensions>) in FluidType has been deprecated and marked for removal
+        NeoForgeRegistries.FLUID_TYPES.forEach(fluidType -> fluidType.initializeClient(ext -> register(ext, FLUID_TYPE_EXTENSIONS, fluidType)));
+                                                                     ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+100 errors
+16 warnings
+only showing the first 100 errors, of 1245 total; use -Xmaxerrs if you would like to see more

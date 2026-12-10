@@ -1,0 +1,122 @@
+[
+  {
+    "repo": "misode/packtest",
+    "commit": "1fdf05ef00ba0bb7be63a6918c40f2d448bc47f9",
+    "license": "MIT",
+    "truncated": false,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "1c6ff5e0012123666a98c66c872081beeea68d771f891c8f163b0c2c107679b3"
+      },
+      {
+        "path": "src/main/java/io/github/misode/packtest/commands/AssertCommand.java",
+        "sha256": "728f3c56b6edc62c06db624b24661410b9914b91edcdca3dd14da826dd1c08b9"
+      },
+      {
+        "path": "src/main/java/io/github/misode/packtest/mixin/TestCommandMixin.java",
+        "sha256": "1324528f610e543be98f3c910cefd9f996aabaf04f9501cc2b9be6d2d326406b"
+      },
+      {
+        "path": "src/main/java/io/github/misode/packtest/PackTest.java",
+        "sha256": "560b2b80d7e64e172c235aec3bcce287323c512fe371df6c77ea5bfd30dbddc9"
+      },
+      {
+        "path": "src/main/java/io/github/misode/packtest/PackTestArgumentSource.java",
+        "sha256": "9242ce60d6447d4d68e077cf8076aa11e21fd556d387ac03f00ff1ea21204a3c"
+      },
+      {
+        "path": "src/main/java/io/github/misode/packtest/PackTestFunction.java",
+        "sha256": "f48fab305f6e87c527203f906e60c645fee1409e4a53c81e806ea65e986fb7ea"
+      },
+      {
+        "path": "src/main/java/io/github/misode/packtest/PackTestHelper.java",
+        "sha256": "0f68cd8def953132e0ddd5c1a566b1f67665c40738df41d96ba10778f952f5bd"
+      },
+      {
+        "path": "src/main/java/io/github/misode/packtest/PackTestInfo.java",
+        "sha256": "bf627c046f175194875d03504ee402de20560352c060de598bad2b09e32ad800"
+      }
+    ]
+  },
+  {
+    "repo": "Jahrome907/minecraft-agent-skills",
+    "commit": "22fce5ac4bb0fd5b4bbe653848350558f7e6349a",
+    "license": "MIT",
+    "truncated": false,
+    "files": [
+      {
+        "path": ".agents/skills/minecraft-modding/SKILL.md",
+        "sha256": "e188e48d1989d7984a31a4ea5cd54cee3510b424e54198543c8d194c5cf2c421"
+      },
+      {
+        "path": ".agents/skills/minecraft-resource-pack/SKILL.md",
+        "sha256": "f7ae37bd581ef6447bf321a885c05be3387bdb7df9755bc662f579a882e7ba84"
+      },
+      {
+        "path": ".agents/skills/minecraft-testing/SKILL.md",
+        "sha256": "5c6b2cc3e0e02daff9adaa5afaa00ea133eef0f53dfc1dc7988039704b4c18ed"
+      },
+      {
+        "path": ".agents/skills/minecraft-world-generation/SKILL.md",
+        "sha256": "df0dbe4a0e15f77907d291edc1007b6bf1d3722c6c131039c24bdcaa4ad310d8"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "a3d882344aa13bbf86a808766fd4d015c09aaa8949f1bf1cec1d0f3595d3cee6"
+      }
+    ]
+  },
+  {
+    "repo": "sya-ri/minecraft-skills",
+    "commit": "3ff9cfefb3b7fc63cb7f4871e35ddfd70025fc2e",
+    "license": "MIT",
+    "truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "f6baf618474857dadc6f2b3d9ec8039ef1c9754b4fe73f0b9c5d0e45ab41301f"
+      }
+    ]
+  },
+  {
+    "repo": "BriderMC/CASE",
+    "commit": "f42900cfd1ad73fce2b478c101b129ef5ad8aab9",
+    "license": "MIT",
+    "truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "8d2840923ce4865212544809c44b111c14940f5b4c702001cdece063c4ea76e2"
+      },
+      {
+        "path": "README.md",
+        "sha256": "ce32cf6965da92a71d1d3dde768b19dc9e6fceffcf4d7a857be61fa49a4b8d12"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/aeronautics.snbt",
+        "sha256": "d739d7cc41a4b5d38e9c999e0328fc6eb4ae9dda47138efffaade045482a341e"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/chapter__0.snbt",
+        "sha256": "c39beedba9608d89c400846976c330075772786c85ddaa6be7a6a3a04e5d8af9"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/chapter__1.snbt",
+        "sha256": "4eeef2e812bd5de535cd1f725693d7b69b575bd9f3e32ac5d223540c1bcd2e02"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/chapter__chemistry.snbt",
+        "sha256": "0308874c9eabe6c8a392d70c7cbc48a560bc693e77814a991989465e284a5bb2"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/chapter_2__brass.snbt",
+        "sha256": "c7dabeb4b3b2a995668163b998d8962ab6c10fa81ef3b7fbfa7f176e8a82de52"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/chapter_4__oil.snbt",
+        "sha256": "6df5e95a1df6b749ea0fcf66e18d43545592d4974fc9dc14862293268b12f3f9"
+      }
+    ]
+  }
+]

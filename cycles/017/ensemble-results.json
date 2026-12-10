@@ -1,0 +1,67 @@
+{
+  "size": [
+    29,
+    8,
+    26
+  ],
+  "placements": [
+    {
+      "name": "net_menders",
+      "origin": [
+        1,
+        1,
+        3
+      ],
+      "rotation": "clockwise_90",
+      "entry": [
+        6,
+        2,
+        7
+      ],
+      "blocks": 161
+    },
+    {
+      "name": "boatwright",
+      "origin": [
+        21,
+        1,
+        3
+      ],
+      "rotation": "counterclockwise_90",
+      "entry": [
+        22,
+        2,
+        7
+      ],
+      "blocks": 161
+    },
+    {
+      "name": "common_house",
+      "origin": [
+        10,
+        1,
+        17
+      ],
+      "rotation": "none",
+      "entry": [
+        14,
+        2,
+        18
+      ],
+      "blocks": 161
+    }
+  ],
+  "blocks": 582,
+  "palette": 6,
+  "materials": {
+    "minecraft:spruce_planks": 414,
+    "minecraft:spruce_log": 54,
+    "minecraft:oak_planks": 105,
+    "minecraft:barrel": 3,
+    "minecraft:crafting_table": 3,
+    "minecraft:lantern": 3
+  },
+  "walkableFloorCells": 219,
+  "sha256": "bc9e589bd5587a5ddbf981f992bb550aa99b78c1e83e9bccb2449f22f62723f4",
+  "scope": "actual Deepslate transforms and NBT write/read; original modular flat terrain concept, static collision and two-block headroom path, no game placement or AI pathfinding; omitted cells not explicitly cleared"
+}

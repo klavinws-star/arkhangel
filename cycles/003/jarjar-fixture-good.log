@@ -1,0 +1,8 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+{
+  "scope": "actual FML version adapter/matrix and JarJarSelector; simulated loader versionInfo, no game launch or top-level loader resolution",
+  "selected": [
+    "b.jar!META-INF/jarjar/lib-2.0.jar"
+  ]
+}
+

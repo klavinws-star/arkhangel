@@ -1,0 +1,267 @@
+{
+  "assertions": 5,
+  "panorama": [
+    {
+      "name": "panorama_0.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "896032f40db828141e6e5e33934544390b30b1eff4cee5f9656e104135a13ec5"
+    },
+    {
+      "name": "panorama_1.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "9f985ba2b08a9b20f75ae144caf9ef9443dba08ee8e25b855dc8a172f5d4e3c1"
+    },
+    {
+      "name": "panorama_2.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "6f2b5bf2b6188114034b4a254b42438fe3b5af6df3e24e6d72a44bc618ab8b84"
+    },
+    {
+      "name": "panorama_3.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "e9236744b033d9627eda4ad10ac1cf5d684e63e400d95d1edd1840907102a034"
+    },
+    {
+      "name": "panorama_4.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "5d666ed5b7772fc288981f54f250a2977bd02fbae3c499311e07058b1aadeea8"
+    },
+    {
+      "name": "panorama_5.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "155496dc4910be302a00245170fd88a19d185dca6954753fd8928c1c36c45589"
+    }
+  ],
+  "cemPacks": [
+    {
+      "pack": "FreshAnimations_v1.11.2_1.20+.zip",
+      "counts": {
+        "jem": 191,
+        "jpm": 77,
+        "optifineProperties": 16
+      }
+    },
+    {
+      "pack": "Stay_True_1.21.zip",
+      "counts": {
+        "optifineProperties": 94
+      }
+    }
+  ],
+  "cemJsonIssues": [],
+  "installedMods": [
+    {
+      "jar": "entity_model_features-3.3.15-1.21-neoforge.jar",
+      "sha256": "ca2f7f8d4f0f3a7a7c375451ea94a64beca9132982ecaa0fde93567ef09da16f",
+      "mods": [
+        {
+          "modId": "entity_model_features",
+          "version": "3.3.15",
+          "displayName": "Entity Model Features",
+          "authors": "Traben",
+          "description": "This is an expansion of the ETF mod, it adds support for OptiFine format Custom Entity Model (CEM) resource packs.\nWhile still allowing to you disable this to use a different model mod :)\n",
+          "logoFile": "icon.png"
+        }
+      ],
+      "dependencies": {
+        "entity_model_features": [
+          {
+            "modId": "neoforge",
+            "mandatory": true,
+            "versionRange": "[1,)",
+            "ordering": "NONE",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1,)",
+            "ordering": "NONE",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "entity_texture_features",
+            "mandatory": true,
+            "versionRange": "[7.2.0,)",
+            "ordering": "NONE",
+            "side": "CLIENT"
+          }
+        ]
+      }
+    },
+    {
+      "jar": "entity_texture_features-7.2.8-1.21-neoforge.jar",
+      "sha256": "58992c1165c78bc611e1e1d4d2a38e8f54dd628d2c4dcdedbdab98668476568d",
+      "mods": [
+        {
+          "modId": "entity_texture_features",
+          "version": "7.2.8",
+          "displayName": "Entity Texture Features",
+          "authors": "Traben",
+          "description": "Adds support for resource-pack driven features for entity textures including some OptiFine features\nSupports OptiFine:\n - Random & Custom textures\n - Emissive textures\nWith more features such as:\n - Blinking textures\n - Player Skin support\n ",
+          "logoFile": "icon.png"
+        }
+      ],
+      "dependencies": {
+        "entity_texture_features": [
+          {
+            "modId": "minecraft",
+            "mandatory": true,
+            "versionRange": "[1,)",
+            "ordering": "NONE",
+            "side": "CLIENT"
+          }
+        ]
+      }
+    },
+    {
+      "jar": "fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
+      "sha256": "f17e251ad5eeeb67daf7e0da9b4ceaaf350b768d9b54f342baa8087e7ccddbd4",
+      "mods": [
+        {
+          "modId": "fancymenu",
+          "version": "3.11.0",
+          "displayName": "FancyMenu",
+          "authors": "Keksuccino",
+          "logoFile": "fancymenu_logo_128x128.png",
+          "description": "Customize Minecraft's menus with ease!"
+        }
+      ],
+      "dependencies": {
+        "fancymenu": [
+          {
+            "modId": "konkrete",
+            "type": "required",
+            "ordering": "NONE",
+            "versionRange": "[1.9.4,)",
+            "side": "BOTH"
+          },
+          {
+            "modId": "melody",
+            "type": "required",
+            "ordering": "NONE",
+            "versionRange": "[1.0.6,)",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "findme",
+            "type": "optional",
+            "ordering": "AFTER",
+            "versionRange": "[1.0.0,)",
+            "side": "BOTH"
+          },
+          {
+            "modId": "rinku",
+            "type": "optional",
+            "ordering": "NONE",
+            "versionRange": "[3.0.4,)",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "drippyloadingscreen",
+            "type": "optional",
+            "ordering": "NONE",
+            "versionRange": "[3.0.0,)",
+            "side": "BOTH"
+          },
+          {
+            "modId": "fancy_entity_renderer",
+            "type": "optional",
+            "versionRange": "[0.4.1,)",
+            "ordering": "AFTER",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "watermedia",
+            "type": "optional",
+            "ordering": "NONE",
+            "versionRange": "[3.0.1,)",
+            "side": "CLIENT"
+          },
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.1.47,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21.1,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      }
+    },
+    {
+      "jar": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+      "mods": [
+        {
+          "modId": "konkrete",
+          "version": "1.9.9",
+          "displayName": "Konkrete",
+          "logoFile": "konkrete_logo_128x128.png",
+          "authors": "Keksuccino",
+          "description": "Library for Keksuccino's mods."
+        }
+      ],
+      "dependencies": {
+        "konkrete": [
+          {
+            "modId": "neoforge",
+            "type": "required",
+            "versionRange": "[21.0.20-beta,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          },
+          {
+            "modId": "minecraft",
+            "type": "required",
+            "versionRange": "[1.21,)",
+            "ordering": "NONE",
+            "side": "BOTH"
+          }
+        ]
+      }
+    }
+  ],
+  "fancyMenu": {
+    "layoutFiles": 0,
+    "customPanoramaFolders": 0,
+    "localAssets": 0
+  },
+  "selectedConfigFields": {
+    "entity_model_features.json": {
+      "allowedCEM": "ALL",
+      "modelUpdateFrequency": "Average",
+      "animationLODDistance": 20
+    },
+    "entity_texture_features.json": {
+      "enableCustomTextures": true,
+      "textureUpdateFrequency_V2": "Fast",
+      "enableEmissiveTextures": true
+    }
+  },
+  "scope": "PNG chunks CRC/header only, CEM JSON syntax and mod metadata only; no texture path evaluation, face orientation, shader or rendering test"
+}

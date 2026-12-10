@@ -1,0 +1,95 @@
+{
+  "version": "0.20.0",
+  "start": [
+    "AGENTS.md",
+    "START_HERE_RU.md",
+    "CURRENT_STATE.md",
+    "skill/SKILL.md"
+  ],
+  "routes": [
+    {
+      "id": "product",
+      "read": "skill/MASTERY_RU.md",
+      "evidence": [
+        "cycles/012/RESEARCH.md"
+      ]
+    },
+    {
+      "id": "dependencies",
+      "read": "skill/QUALIFICATION_RU.md",
+      "evidence": [
+        "cycles/014/packtest-resolve-config.json"
+      ]
+    },
+    {
+      "id": "mod",
+      "read": "skill/MOD_PRODUCTION_RU.md",
+      "evidence": [
+        "cycles/020/mdg-build.json"
+      ]
+    },
+    {
+      "id": "scripts",
+      "read": "skill/PLAYABLE_QUALIFICATION_RU.md",
+      "evidence": [
+        "cycles/019/api-evidence.json",
+        "cycles/018/mappingio-results.json"
+      ]
+    },
+    {
+      "id": "quests",
+      "read": "skill/MASTERY_RU.md",
+      "evidence": [
+        "cycles/019/harbor-quest-results.json",
+        "cycles/020/minemind-results.json"
+      ]
+    },
+    {
+      "id": "world",
+      "read": "skill/WORLD_ART_RU.md",
+      "evidence": [
+        "cycles/018/hamlet-refined.json"
+      ]
+    },
+    {
+      "id": "art",
+      "read": "skill/CREATIVE_RU.md",
+      "evidence": [
+        "cycles/016/geo-native.json",
+        "cycles/017/pbr-results.json"
+      ]
+    },
+    {
+      "id": "agents",
+      "read": "cycles/011/PROCEDURE_RU.md",
+      "evidence": [
+        "skill/scripts/AsyncFence.java",
+        "skill/scripts/AsyncFenceTest.java"
+      ]
+    },
+    {
+      "id": "performance",
+      "read": "cycles/005/PERFORMANCE_RU.md",
+      "evidence": [
+        "skill/scripts/perf-readback.py"
+      ]
+    },
+    {
+      "id": "runtime",
+      "read": "skill/RUNTIME_QUALIFICATION_RU.md",
+      "evidence": [
+        "cycles/020/mdg-qa-build.json",
+        "cycles/020/fabric-stage.json"
+      ]
+    }
+  ],
+  "levels": [
+    "source review",
+    "static check",
+    "native library",
+    "compiled",
+    "game runtime verified",
+    "player experience verified",
+    "unknown"
+  ]
+}

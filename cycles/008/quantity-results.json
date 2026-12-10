@@ -1,0 +1,285 @@
+{
+  "status": "PASS",
+  "assertions": 14,
+  "recipes": {
+    "endrem:exotic_eye": {
+      "out": "endrem:exotic_eye",
+      "groups": [
+        [
+          "minecraft:bubble_coral"
+        ],
+        [
+          "minecraft:conduit"
+        ],
+        [
+          "minecraft:fire_coral"
+        ],
+        [
+          "minecraft:glow_ink_sac"
+        ],
+        [
+          "minecraft:ender_eye"
+        ],
+        [
+          "minecraft:glow_ink_sac"
+        ],
+        [
+          "minecraft:horn_coral"
+        ],
+        [
+          "minecraft:conduit"
+        ],
+        [
+          "minecraft:tube_coral"
+        ]
+      ],
+      "count": 1,
+      "requires": [
+        "station:crafting"
+      ],
+      "source": "endrem-neoforge-1.21.1-6.3.0.jar!data/endrem/recipe/exotic_eye.json",
+      "sha256": "c30a4c3da1381c0ea21cc22d381bd96effbc9de310de6f06b71d8e8c7e7c1dc0"
+    },
+    "endrem:undead_eye": {
+      "out": "endrem:undead_eye",
+      "groups": [
+        [
+          "minecraft:phantom_membrane"
+        ],
+        [
+          "minecraft:bone"
+        ],
+        [
+          "endrem:undead_soul"
+        ],
+        [
+          "minecraft:rotten_flesh"
+        ],
+        [
+          "minecraft:ghast_tear"
+        ]
+      ],
+      "count": 1,
+      "requires": [
+        "station:crafting"
+      ],
+      "source": "endrem-neoforge-1.21.1-6.3.0.jar!data/endrem/recipe/undead_eye.json",
+      "sha256": "a8c5c4c8bb8b897e9462ac5fdaa6b98437abeb15f64282a22c5878328a95a368"
+    },
+    "endrem:witch_eye": {
+      "out": "endrem:witch_eye",
+      "groups": [
+        [
+          "minecraft:ender_eye"
+        ],
+        [
+          "endrem:witch_pupil"
+        ]
+      ],
+      "count": 1,
+      "requires": [
+        "station:crafting"
+      ],
+      "source": "endrem-neoforge-1.21.1-6.3.0.jar!data/endrem/recipe/witch_eye.json",
+      "sha256": "a6f1fc3daa82532c86767c89d53e22ee9241777ba72753c27ee409235d61d4ac"
+    },
+    "minecraft:conduit": {
+      "out": "minecraft:conduit",
+      "groups": [
+        [
+          "minecraft:nautilus_shell"
+        ],
+        [
+          "minecraft:nautilus_shell"
+        ],
+        [
+          "minecraft:nautilus_shell"
+        ],
+        [
+          "minecraft:nautilus_shell"
+        ],
+        [
+          "minecraft:heart_of_the_sea"
+        ],
+        [
+          "minecraft:nautilus_shell"
+        ],
+        [
+          "minecraft:nautilus_shell"
+        ],
+        [
+          "minecraft:nautilus_shell"
+        ],
+        [
+          "minecraft:nautilus_shell"
+        ]
+      ],
+      "count": 1,
+      "requires": [
+        "station:crafting"
+      ],
+      "source": "1.21.1.jar!data/minecraft/recipe/conduit.json",
+      "sha256": "0ea80e70bd871ee3308aafe99a19831b867f124120c7bca42f7df62df3d63b28"
+    },
+    "minecraft:ender_eye": {
+      "out": "minecraft:ender_eye",
+      "groups": [
+        [
+          "minecraft:ender_pearl"
+        ],
+        [
+          "minecraft:blaze_powder"
+        ]
+      ],
+      "count": 1,
+      "requires": [
+        "station:crafting"
+      ],
+      "source": "1.21.1.jar!data/minecraft/recipe/ender_eye.json",
+      "sha256": "6d32a8d66132e93131578605d8b0725ff69aa3245dd2437f37f4ae630b8fe9d1"
+    }
+  },
+  "exoticDirectIngredients": {
+    "minecraft:bubble_coral": 1,
+    "minecraft:conduit": 2,
+    "minecraft:fire_coral": 1,
+    "minecraft:glow_ink_sac": 2,
+    "minecraft:ender_eye": 1,
+    "minecraft:horn_coral": 1,
+    "minecraft:tube_coral": 1
+  },
+  "exoticExpandedVanillaIngredients": {
+    "minecraft:bubble_coral": 1,
+    "minecraft:fire_coral": 1,
+    "minecraft:glow_ink_sac": 2,
+    "minecraft:horn_coral": 1,
+    "minecraft:tube_coral": 1,
+    "minecraft:nautilus_shell": 16,
+    "minecraft:heart_of_the_sea": 2,
+    "minecraft:ender_pearl": 1,
+    "minecraft:blaze_powder": 1
+  },
+  "probabilities": [
+    {
+      "eye": "endrem:black_eye",
+      "p": 0.3,
+      "n95": 9,
+      "n99": 13,
+      "source": "Buried treasure (30%); shipwreck treasure (5%)",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:cold_eye",
+      "p": 0.7,
+      "n95": 3,
+      "n99": 4,
+      "source": "Igloo basement chest",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:corrupted_eye",
+      "p": 0.3,
+      "n95": 9,
+      "n99": 13,
+      "source": "Pillager outpost chest",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:cryptic_eye",
+      "p": 0.008333333333333333,
+      "n95": 358,
+      "n99": 551,
+      "source": "Eligible enchanting event",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:cursed_eye",
+      "p": 0.7,
+      "n95": 3,
+      "n99": 4,
+      "source": "Bastion treasure chest",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:evil_eye",
+      "p": 1.0,
+      "n95": 1,
+      "n99": 1,
+      "source": "Cleric level 5; 12-15 emeralds + rabbit foot",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:guardian_eye",
+      "p": 0.35,
+      "n95": 7,
+      "n99": 11,
+      "source": "Elder guardian drop",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:lost_eye",
+      "p": 0.2,
+      "n95": 14,
+      "n99": 21,
+      "source": "Mineshaft chest (20%); simple dungeon alternate",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:magical_eye",
+      "p": 0.05,
+      "n95": 59,
+      "n99": 90,
+      "source": "Evoker drop",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:nether_eye",
+      "p": 0.3,
+      "n95": 9,
+      "n99": 13,
+      "source": "YUNG fortress keep chest",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:old_eye",
+      "p": 0.15,
+      "n95": 19,
+      "n99": 29,
+      "source": "YUNG desert temple pharaoh tomb (15%); simple dungeon alternate",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:rogue_eye",
+      "p": 0.4,
+      "n95": 6,
+      "n99": 10,
+      "source": "YUNG jungle temple treasure chest",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:undead_eye",
+      "p": 0.25,
+      "n95": 11,
+      "n99": 17,
+      "source": "Craft: skeleton horse soul (25% drop), ghast tear, rotten flesh, bone, phantom membrane",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:witch_eye",
+      "p": 0.1,
+      "n95": 29,
+      "n99": 44,
+      "source": "Craft: witch pupil (10% drop), eye of ender",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    },
+    {
+      "eye": "endrem:wither_eye",
+      "p": 0.99,
+      "n95": 1,
+      "n99": 1,
+      "source": "Wither boss: 2 rolls at 90% each",
+      "assumption": "independent eligible attempts; conditional on source actually available"
+    }
+  ],
+  "scope": "raw installed recipe definitions, explicit source gates, conditional probabilities from prior developer evidence; not effective server recipes or verified acquisition"
+}

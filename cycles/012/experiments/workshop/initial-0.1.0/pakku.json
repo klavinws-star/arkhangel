@@ -1,0 +1,7 @@
+{
+    "name": "Workshop - Mechanical Workshop",
+    "version": "0.1.0",
+    "overrides": [
+        "config"
+    ]
+}

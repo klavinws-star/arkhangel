@@ -1,0 +1,9 @@
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+const root='D:/MinecraftColony_1211/TLauncher/game',profile=root+'/versions/Kingdoms1211-V11-WorldQA/Kingdoms1211-V11-WorldQA.json',j=JSON.parse(fs.readFileSync(profile,'utf8').replace(/^\uFEFF/,''));
+const libs=j.libraries.map(x=>{if(x.downloads?.artifact?.path)return path.join(root,'libraries',x.downloads.artifact.path);const [g,a,v,c]=x.name.split(':');return path.join(root,'libraries',g.replace(/\./g,'/'),a,v,a+'-'+v+(c?'-'+c:'')+'.jar')}).filter(x=>fs.existsSync(x));
+const mapped='D:/MinecraftColony_1211/AI_Companion/jarvis-source/build/moddev/artifacts/neoforge-21.1.251-merged.jar',target=root+'/libraries/net/neoforged/neoforge/21.1.266/neoforge-21.1.266-universal.jar',javac=root+'/runtime/java-runtime-delta/windows/java-runtime-delta/bin/javac.exe';
+const out=path.join(__dirname,'gametest-compile');fs.mkdirSync(out,{recursive:true});
+const src=path.resolve(__dirname,'../003/gametest/src/main/java/lab/minecraft');
+const args=['-J-Xmx384m','-proc:none','-encoding','UTF-8','--release','21','-cp',[target,mapped,...libs].join(path.delimiter),'-d',out,path.join(src,'LabMod.java'),path.join(src,'LabGameTests.java')];
+const r=cp.spawnSync(javac,args,{encoding:'utf8',maxBuffer:4*1024*1024});fs.writeFileSync(__dirname+'/gametest-compile.log',r.stdout+'\n'+r.stderr);
+const results={exit:r.status,scope:'standalone javac against cached mapped 1.21.1 NeoForge 21.1.251 jar + target 21.1.266 universal and profile libraries, not exact Gradle build or GameTest runtime',mappedSHA256:crypto.createHash('sha256').update(fs.readFileSync(mapped)).digest('hex'),classes:r.status===0?fs.readdirSync(path.join(out,'lab/minecraft')):[]};fs.writeFileSync(__dirname+'/gametest-compile.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results));if(r.status!==0)console.log(r.stderr.slice(-3000));

@@ -1,0 +1,550 @@
+{
+  "scope": "exact module metadata and reused pinned artifacts in isolated Maven directory, not resolved Gradle graph",
+  "rows": [
+    {
+      "name": "neoforge-21.1.266-userdev.jar",
+      "status": "reused_verified",
+      "sha256": "676e4a006b2864a611bbf6f5a0a447061ac0f2cad76ce29484764b71e7da6111"
+    },
+    {
+      "name": "neoforge-21.1.266-universal.jar",
+      "status": "reused_verified",
+      "sha256": "5bea2a49d1d661159ad966c983543c21531a94760dd3db13544752a25e54dd14"
+    },
+    {
+      "name": "neoforge-21.1.266-moddev-config.json",
+      "status": "reused_verified",
+      "sha256": "ed684bd728db88f49af3e653c10a6219adf988df6ad238daa36564cf64017efe"
+    },
+    {
+      "name": "neoforge-21.1.266.pom",
+      "status": "verified_metadata",
+      "sha256": "fa6b6b59ff741ef05f10a40df489e7b6ac22aac95c02fb71fc0151dce6aed685",
+      "publisherAlgorithm": "sha256",
+      "publisherDigest": "fa6b6b59ff741ef05f10a40df489e7b6ac22aac95c02fb71fc0151dce6aed685"
+    },
+    {
+      "name": "neoforge-21.1.266.module",
+      "status": "verified_metadata",
+      "sha256": "1a1b9ad81cb42cf06cb2f8d70db5171ee9fca238aaba419714f9ee6fb7a0bbf7",
+      "publisherAlgorithm": "sha256",
+      "publisherDigest": "1a1b9ad81cb42cf06cb2f8d70db5171ee9fca238aaba419714f9ee6fb7a0bbf7",
+      "variants": [
+        {
+          "name": "sourcesElements",
+          "files": [
+            "neoforge-21.1.266-sources.jar"
+          ]
+        },
+        {
+          "name": "modDevBundle",
+          "files": [
+            "neoforge-21.1.266-userdev.jar"
+          ],
+          "dependencies": [
+            [
+              "net.neoforged",
+              "neoform",
+              {
+                "requires": "1.21.1-20240808.144430"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "modDevConfig",
+          "files": [
+            "neoforge-21.1.266-moddev-config.json"
+          ]
+        },
+        {
+          "name": "installerJar",
+          "files": [
+            "neoforge-21.1.266-installer.jar"
+          ]
+        },
+        {
+          "name": "universalJar",
+          "files": [
+            "neoforge-21.1.266-universal.jar"
+          ]
+        },
+        {
+          "name": "changelog",
+          "files": [
+            "neoforge-21.1.266-changelog.txt"
+          ]
+        },
+        {
+          "name": "modDevApiElements",
+          "dependencies": [
+            [
+              "net.neoforged.fancymodloader",
+              "loader",
+              {
+                "requires": "4.0.45"
+              }
+            ],
+            [
+              "net.neoforged.fancymodloader",
+              "earlydisplay",
+              {
+                "requires": "4.0.45"
+              }
+            ],
+            [
+              "net.neoforged",
+              "accesstransformers",
+              {
+                "requires": "10.0.1"
+              }
+            ],
+            [
+              "net.neoforged",
+              "bus",
+              {
+                "requires": "8.0.5"
+              }
+            ],
+            [
+              "net.neoforged",
+              "coremods",
+              {
+                "requires": "7.0.3"
+              }
+            ],
+            [
+              "cpw.mods",
+              "modlauncher",
+              {
+                "requires": "11.0.5"
+              }
+            ],
+            [
+              "net.neoforged",
+              "mergetool",
+              {
+                "requires": "2.0.0"
+              }
+            ],
+            [
+              "com.electronwill.night-config",
+              "core",
+              {
+                "requires": "3.8.3"
+              }
+            ],
+            [
+              "com.electronwill.night-config",
+              "toml",
+              {
+                "requires": "3.8.3"
+              }
+            ],
+            [
+              "org.apache.maven",
+              "maven-artifact",
+              {
+                "requires": "3.8.5"
+              }
+            ],
+            [
+              "net.jodah",
+              "typetools",
+              {
+                "requires": "0.6.3"
+              }
+            ],
+            [
+              "net.minecrell",
+              "terminalconsoleappender",
+              {
+                "requires": "1.3.0"
+              }
+            ],
+            [
+              "net.fabricmc",
+              "sponge-mixin",
+              {
+                "requires": "0.16.4+mixin.0.8.7"
+              }
+            ],
+            [
+              "org.openjdk.nashorn",
+              "nashorn-core",
+              {
+                "requires": "15.4"
+              }
+            ],
+            [
+              "net.neoforged",
+              "JarJarSelector",
+              {
+                "requires": "0.4.1"
+              }
+            ],
+            [
+              "org.apache.commons",
+              "commons-lang3",
+              {
+                "requires": "3.14.0"
+              }
+            ],
+            [
+              "net.neoforged",
+              "JarJarMetadata",
+              {
+                "requires": "0.4.1"
+              }
+            ],
+            [
+              "cpw.mods",
+              "securejarhandler",
+              {
+                "requires": "3.0.8"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-commons",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-tree",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-util",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-analysis",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "cpw.mods",
+              "bootstraplauncher",
+              {
+                "requires": "2.0.2"
+              }
+            ],
+            [
+              "net.neoforged",
+              "JarJarFileSystems",
+              {
+                "requires": "0.4.1"
+              }
+            ],
+            [
+              "io.github.llamalad7",
+              "mixinextras-neoforge",
+              {
+                "requires": "0.5.5"
+              }
+            ],
+            [
+              "net.neoforged",
+              "neoform",
+              {
+                "requires": "1.21.1-20240808.144430"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "modDevRuntimeElements",
+          "dependencies": [
+            [
+              "net.neoforged.fancymodloader",
+              "loader",
+              {
+                "requires": "4.0.45"
+              }
+            ],
+            [
+              "net.neoforged.fancymodloader",
+              "earlydisplay",
+              {
+                "requires": "4.0.45"
+              }
+            ],
+            [
+              "net.neoforged",
+              "accesstransformers",
+              {
+                "requires": "10.0.1"
+              }
+            ],
+            [
+              "net.neoforged",
+              "bus",
+              {
+                "requires": "8.0.5"
+              }
+            ],
+            [
+              "net.neoforged",
+              "coremods",
+              {
+                "requires": "7.0.3"
+              }
+            ],
+            [
+              "cpw.mods",
+              "modlauncher",
+              {
+                "requires": "11.0.5"
+              }
+            ],
+            [
+              "net.neoforged",
+              "mergetool",
+              {
+                "requires": "2.0.0"
+              }
+            ],
+            [
+              "com.electronwill.night-config",
+              "core",
+              {
+                "requires": "3.8.3"
+              }
+            ],
+            [
+              "com.electronwill.night-config",
+              "toml",
+              {
+                "requires": "3.8.3"
+              }
+            ],
+            [
+              "org.apache.maven",
+              "maven-artifact",
+              {
+                "requires": "3.8.5"
+              }
+            ],
+            [
+              "net.jodah",
+              "typetools",
+              {
+                "requires": "0.6.3"
+              }
+            ],
+            [
+              "net.minecrell",
+              "terminalconsoleappender",
+              {
+                "requires": "1.3.0"
+              }
+            ],
+            [
+              "net.fabricmc",
+              "sponge-mixin",
+              {
+                "requires": "0.16.4+mixin.0.8.7"
+              }
+            ],
+            [
+              "org.openjdk.nashorn",
+              "nashorn-core",
+              {
+                "requires": "15.4"
+              }
+            ],
+            [
+              "net.neoforged",
+              "JarJarSelector",
+              {
+                "requires": "0.4.1"
+              }
+            ],
+            [
+              "org.apache.commons",
+              "commons-lang3",
+              {
+                "requires": "3.14.0"
+              }
+            ],
+            [
+              "net.neoforged",
+              "JarJarMetadata",
+              {
+                "requires": "0.4.1"
+              }
+            ],
+            [
+              "cpw.mods",
+              "securejarhandler",
+              {
+                "requires": "3.0.8"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-commons",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-tree",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-util",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-analysis",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "cpw.mods",
+              "bootstraplauncher",
+              {
+                "requires": "2.0.2"
+              }
+            ],
+            [
+              "net.neoforged",
+              "JarJarFileSystems",
+              {
+                "requires": "0.4.1"
+              }
+            ],
+            [
+              "net.neoforged",
+              "neoform",
+              {
+                "requires": "1.21.1-20240808.144430"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "modDevModulePath",
+          "dependencies": [
+            [
+              "cpw.mods",
+              "securejarhandler",
+              {
+                "requires": "3.0.8"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-commons",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-tree",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-util",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "org.ow2.asm",
+              "asm-analysis",
+              {
+                "strictly": "9.10.1",
+                "requires": "9.10.1"
+              }
+            ],
+            [
+              "cpw.mods",
+              "bootstraplauncher",
+              {
+                "requires": "2.0.2"
+              }
+            ],
+            [
+              "net.neoforged",
+              "JarJarFileSystems",
+              {
+                "requires": "0.4.1"
+              }
+            ]
+          ]
+        },
+        {
+          "name": "modDevTestFixtures",
+          "dependencies": [
+            [
+              "net.neoforged.fancymodloader",
+              "junit-fml",
+              {
+                "requires": "4.0.45"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

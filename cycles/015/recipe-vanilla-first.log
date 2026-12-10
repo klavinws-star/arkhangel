@@ -1,0 +1,32 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[09:26:21] [main/WARN] [minecraft/DetectedVersion]: Missing version information!
+
+Exception in thread "main" java.lang.ExceptionInInitializerError
+	at net.minecraft.network.chat.contents.TranslatableContents.decompose(TranslatableContents.java:101)
+	at net.minecraft.network.chat.contents.TranslatableContents.visit(TranslatableContents.java:196)
+	at net.minecraft.network.chat.Component.visit(Component.java:114)
+	at net.minecraft.network.chat.FormattedText.getString(FormattedText.java:91)
+	at net.minecraft.network.chat.Component.getString(Component.java:45)
+	at net.minecraft.world.item.CreativeModeTabs.validate(CreativeModeTabs.java:2063)
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:67)
+	at RecipeProbe.main(RecipeProbe.java:6)
+Caused by: java.lang.NullPointerException
+	at java.base/java.io.Reader.<init>(Reader.java:168)
+	at java.base/java.io.InputStreamReader.<init>(InputStreamReader.java:123)
+	at net.minecraft.locale.Language.loadFromJson(Language.java:83)
+	at net.minecraft.locale.Language.parseTranslations(Language.java:76)
+	at net.minecraft.locale.Language.loadDefault(Language.java:41)
+	at net.minecraft.locale.Language.<clinit>(Language.java:36)
+	at net.minecraft.network.chat.contents.TranslatableContents.decompose(TranslatableContents.java:101)
+	at net.minecraft.network.chat.contents.TranslatableContents.visit(TranslatableContents.java:196)
+	at net.minecraft.network.chat.Component.visit(Component.java:114)
+	at net.minecraft.network.chat.FormattedText.getString(FormattedText.java:91)
+	at net.minecraft.network.chat.Component.getString(Component.java:45)
+	at net.minecraft.world.item.CreativeModeTabs.validate(CreativeModeTabs.java:2063)
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:67)
+	at RecipeProbe.main(RecipeProbe.java:6)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.execute(Main.java:484)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.run(Main.java:208)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.main(Main.java:135)

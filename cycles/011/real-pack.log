@@ -1,0 +1,24 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/block/old iron/iron_door_bottom.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/block/old iron/iron_door_top.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/block/old iron/iron_trapdoor.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_axe.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_boots.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_chestplate.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_helmet.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_hoe.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_leggings.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_pickaxe.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_shovel.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/netherite_sword.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/pack.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/cool netherrite/readme.txt, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/netherite no gold/netherite_boots.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/netherite no gold/netherite_chestplate.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/netherite no gold/netherite_helmet.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/item/netherite no gold/netherite_leggings.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/block/old iron/iron_door_bottom.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/block/old iron/iron_door_top.png, ignoring
+[07:25:16] [main/WARN] [minecraft/FilePackResources]: Invalid path in datapack: minecraft:textures/block/old iron/iron_trapdoor.png, ignoring
+RESULT {"atlasSuppliersVanilla":1684,"atlasSuppliersWithStayTrue":2379,"blockTextureWinnerCounts":{"stay_true":1066,"vanilla":640},"acaciaStack":["vanilla","stay_true"],"oakPlanksTranslation":"Oak Planks","assertions":6,"scope":"native ordered vanilla and Stay True ZIP resource manager, atlas supplier enumeration only, not decoding or baking"}
+

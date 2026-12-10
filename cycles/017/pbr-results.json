@@ -1,0 +1,24 @@
+{
+  "scope": "LabPBR data-map authoring for original Wisp atlas; channel and per-texel validation, not shader render or proof GeckoLib entity PBR binding",
+  "size": [
+    32,
+    32
+  ],
+  "pixels": 1024,
+  "materials": {
+    "oxidized_frame": 201,
+    "brass_edge": 133,
+    "brass": 178,
+    "dark_enamel": 176,
+    "luminous_glass": 108,
+    "glass": 164,
+    "ember": 64
+  },
+  "negative": "changed emission rejected",
+  "files": {
+    "lantern_wisp.png": "1b6ce60a260e758256c12f08cc48fc3e7aaa72bba91013fd4ea9d2bcb03e6005",
+    "lantern_wisp_n.png": "debc1c776cafb5ae0dd032432f31b48a5590e8432203a9cb5eecd5f74c89d435",
+    "lantern_wisp_s.png": "7b15bd89a9c7e9a0392d2514468c331fba01c17122b9b0fa82a07434cee837ab"
+  },
+  "reference": "https://shaderlabs.org/wiki/LabPBR_Material_Standard"
+}

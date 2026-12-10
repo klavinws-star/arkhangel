@@ -1,0 +1,2 @@
+# Cycle 002 input
+Research Voyager, Mindcraft, Mindcraft CE and Airi. Read previous evidence; build and test read-only JAR dependency auditor using existing parsers. Study packwiz and GameTest. Update Skill, site, archive. Do not edit Kingdoms or ARKHANGEL.

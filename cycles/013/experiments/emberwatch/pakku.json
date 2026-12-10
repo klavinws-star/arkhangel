@@ -1,0 +1,10 @@
+{
+  "name": "Emberwatch - Arcane Frontier",
+  "version": "0.1.0",
+  "overrides": [
+    "config",
+    "lab-content",
+    "resourcepacks"
+  ],
+  "description": "A compact arcane frontier: establish a safe outpost, choose a school of magic, sustain rune crafting and return with discoveries."
+}

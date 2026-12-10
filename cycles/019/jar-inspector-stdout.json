@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "jars": [
+    {
+      "file": "masterywisp-0.1.0-content-candidate.jar",
+      "mods": [
+        {
+          "id": "masterywisp",
+          "version": "0.1.0",
+          "loader": "neoforge",
+          "version_source": "META-INF/neoforge.mods.toml",
+          "side": "not_declared",
+          "loader_constraint": "[4,)",
+          "mod_loader": "javafml",
+          "dependencies": [
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21.1]",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.1.251]",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "geckolib",
+              "type": "required",
+              "versionRange": "[4.9.6]",
+              "ordering": "AFTER",
+              "side": "BOTH"
+            }
+          ],
+          "nested_jars": [],
+          "source": "META-INF/neoforge.mods.toml",
+          "evidence": "local_metadata",
+          "version_unresolved": false
+        }
+      ],
+      "manifest": {},
+      "nested_jars": [],
+      "warnings": [],
+      "errors": [],
+      "sha512": "fdfe246c6e08c92ea5a0deb76e637ac8072d75fa1575caccc9019d333cfaf5a8b7f0d08e1344fee4e619d7e29fc5148b9e1c972e4b3968b23d2bf39031f08242",
+      "status": "identified"
+    },
+    {
+      "file": "fabric-a.jar",
+      "mods": [
+        {
+          "id": "lab_fixture",
+          "version": "1.0.0",
+          "loader": "fabric",
+          "side": "client",
+          "dependencies": {
+            "depends": {
+              "minecraft": "1.21.1"
+            }
+          },
+          "provides": [],
+          "nested_jars": [
+            {
+              "file": "nested.jar"
+            }
+          ],
+          "source": "fabric.mod.json",
+          "evidence": "local_metadata",
+          "version_unresolved": false
+        }
+      ],
+      "manifest": {},
+      "nested_jars": [
+        {
+          "source": "fabric.mod.json",
+          "declaration": {
+            "file": "nested.jar"
+          }
+        }
+      ],
+      "warnings": [
+        "Nested JAR declarations only; nested contents were not inspected."
+      ],
+      "errors": [],
+      "sha512": "5fee552e2edd99851d0aa50a512e17475bc6445e001cc7917c1318fe65c9bf64b6b149d7511556061e261db183460c0b4ab0619aab62ea98de4d6899827ad3a1",
+      "status": "identified"
+    },
+    {
+      "file": "fabric-b.jar",
+      "mods": [
+        {
+          "id": "lab_fixture",
+          "version": "1.0.0",
+          "loader": "fabric",
+          "side": "client",
+          "dependencies": {
+            "depends": {
+              "minecraft": "1.21.1"
+            }
+          },
+          "provides": [],
+          "nested_jars": [
+            {
+              "file": "nested.jar"
+            }
+          ],
+          "source": "fabric.mod.json",
+          "evidence": "local_metadata",
+          "version_unresolved": false
+        }
+      ],
+      "manifest": {},
+      "nested_jars": [
+        {
+          "source": "fabric.mod.json",
+          "declaration": {
+            "file": "nested.jar"
+          }
+        }
+      ],
+      "warnings": [
+        "Nested JAR declarations only; nested contents were not inspected."
+      ],
+      "errors": [],
+      "sha512": "5fee552e2edd99851d0aa50a512e17475bc6445e001cc7917c1318fe65c9bf64b6b149d7511556061e261db183460c0b4ab0619aab62ea98de4d6899827ad3a1",
+      "status": "identified"
+    },
+    {
+      "file": "malformed.jar",
+      "mods": [],
+      "manifest": {},
+      "nested_jars": [],
+      "warnings": [
+        "No supported mod identity found; this may be a library or unsupported format."
+      ],
+      "errors": [
+        {
+          "source": "fabric.mod.json",
+          "reason": "JSONDecodeError"
+        }
+      ],
+      "sha512": "bb590dd9d02e2ef2310216b4cf874b3fc4c820f5af095783c3960e07037d9105047587c7218c864d617e1274de9db3b185e9bc67108c42262f8fd477d4b44deb",
+      "status": "error"
+    }
+  ],
+  "duplicate_mod_ids": [
+    {
+      "id": "lab_fixture",
+      "jar_indices": [
+        1,
+        2
+      ]
+    }
+  ],
+  "limitations": "Declared metadata only; constraints not evaluated; nested contents not inspected.",
+  "input_errors": []
+}

@@ -1,0 +1,668 @@
+﻿Compiled from "JigsawPlacement.java"
+final class net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement$Placer {
+  private final net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool> pools;
+
+  private final int maxDepth;
+
+  private final net.minecraft.world.level.chunk.ChunkGenerator chunkGenerator;
+
+  private final net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplateManager structureTemplateManager;
+
+  private final java.util.List<? super net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece> pieces;
+
+  private final net.minecraft.util.RandomSource random;
+
+  final net.minecraft.util.SequencedPriorityIterator<net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement$PieceState> placing;
+
+  net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement$Placer(net.minecraft.core.Registry<net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool>, int, net.minecraft.world.level.chunk.ChunkGenerator, net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplateManager, java.util.List<? super net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece>, net.minecraft.util.RandomSource);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #7                  // class net/minecraft/util/SequencedPriorityIterator
+       8: dup
+       9: invokespecial #9                  // Method net/minecraft/util/SequencedPriorityIterator."<init>":()V
+      12: putfield      #10                 // Field placing:Lnet/minecraft/util/SequencedPriorityIterator;
+      15: aload_0
+      16: aload_1
+      17: putfield      #16                 // Field pools:Lnet/minecraft/core/Registry;
+      20: aload_0
+      21: iload_2
+      22: putfield      #20                 // Field maxDepth:I
+      25: aload_0
+      26: aload_3
+      27: putfield      #24                 // Field chunkGenerator:Lnet/minecraft/world/level/chunk/ChunkGenerator;
+      30: aload_0
+      31: aload         4
+      33: putfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+      36: aload_0
+      37: aload         5
+      39: putfield      #32                 // Field pieces:Ljava/util/List;
+      42: aload_0
+      43: aload         6
+      45: putfield      #36                 // Field random:Lnet/minecraft/util/RandomSource;
+      48: return
+
+  void tryPlacingChildren(net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece, org.apache.commons.lang3.mutable.MutableObject<net.minecraft.world.phys.shapes.VoxelShape>, int, boolean, net.minecraft.world.level.LevelHeightAccessor, net.minecraft.world.level.levelgen.RandomState, net.minecraft.world.level.levelgen.structure.pools.alias.PoolAliasLookup, net.minecraft.world.level.levelgen.structure.templatesystem.LiquidSettings);
+    Code:
+       0: aload_1
+       1: invokevirtual #40                 // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece.getElement:()Lnet/minecraft/world/level/levelgen/structure/pools/StructurePoolElement;
+       4: astore        9
+       6: aload_1
+       7: invokevirtual #46                 // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece.getPosition:()Lnet/minecraft/core/BlockPos;
+      10: astore        10
+      12: aload_1
+      13: invokevirtual #50                 // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece.getRotation:()Lnet/minecraft/world/level/block/Rotation;
+      16: astore        11
+      18: aload         9
+      20: invokevirtual #54                 // Method net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement.getProjection:()Lnet/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection;
+      23: astore        12
+      25: aload         12
+      27: getstatic     #60                 // Field net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection.RIGID:Lnet/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection;
+      30: if_acmpne     37
+      33: iconst_1
+      34: goto          38
+      37: iconst_0
+      38: istore        13
+      40: new           #66                 // class org/apache/commons/lang3/mutable/MutableObject
+      43: dup
+      44: invokespecial #68                 // Method org/apache/commons/lang3/mutable/MutableObject."<init>":()V
+      47: astore        14
+      49: aload_1
+      50: invokevirtual #69                 // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece.getBoundingBox:()Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+      53: astore        15
+      55: aload         15
+      57: invokevirtual #73                 // Method net/minecraft/world/level/levelgen/structure/BoundingBox.minY:()I
+      60: istore        16
+      62: aload         9
+      64: aload_0
+      65: getfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+      68: aload         10
+      70: aload         11
+      72: aload_0
+      73: getfield      #36                 // Field random:Lnet/minecraft/util/RandomSource;
+      76: invokevirtual #79                 // Method net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement.getShuffledJigsawBlocks:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/Rotation;Lnet/minecraft/util/RandomSource;)Ljava/util/List;
+      79: invokeinterface #83,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      84: astore        17
+      86: aload         17
+      88: invokeinterface #89,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+      93: ifeq          1214
+      96: aload         17
+      98: invokeinterface #95,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     103: checkcast     #99                 // class net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo
+     106: astore        18
+     108: aload         18
+     110: invokevirtual #101                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.state:()Lnet/minecraft/world/level/block/state/BlockState;
+     113: invokestatic  #105                // Method net/minecraft/world/level/block/JigsawBlock.getFrontFacing:(Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/core/Direction;
+     116: astore        19
+     118: aload         18
+     120: invokevirtual #111                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.pos:()Lnet/minecraft/core/BlockPos;
+     123: astore        20
+     125: aload         20
+     127: aload         19
+     129: invokevirtual #114                // Method net/minecraft/core/BlockPos.relative:(Lnet/minecraft/core/Direction;)Lnet/minecraft/core/BlockPos;
+     132: astore        21
+     134: aload         20
+     136: invokevirtual #120                // Method net/minecraft/core/BlockPos.getY:()I
+     139: iload         16
+     141: isub
+     142: istore        22
+     144: iconst_m1
+     145: istore        23
+     147: aload         18
+     149: aload         7
+     151: invokestatic  #123                // Method readPoolKey:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo;Lnet/minecraft/world/level/levelgen/structure/pools/alias/PoolAliasLookup;)Lnet/minecraft/resources/ResourceKey;
+     154: astore        24
+     156: aload_0
+     157: getfield      #16                 // Field pools:Lnet/minecraft/core/Registry;
+     160: aload         24
+     162: invokeinterface #127,  2          // InterfaceMethod net/minecraft/core/Registry.getHolder:(Lnet/minecraft/resources/ResourceKey;)Ljava/util/Optional;
+     167: astore        25
+     169: aload         25
+     171: invokevirtual #133                // Method java/util/Optional.isEmpty:()Z
+     174: ifeq          195
+     177: getstatic     #138                // Field net/minecraft/world/level/levelgen/structure/pools/JigsawPlacement.LOGGER:Lorg/slf4j/Logger;
+     180: ldc           #144                // String Empty or non-existent pool: {}
+     182: aload         24
+     184: invokevirtual #146                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+     187: invokeinterface #152,  3          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;)V
+     192: goto          1211
+     195: aload         25
+     197: invokevirtual #158                // Method java/util/Optional.get:()Ljava/lang/Object;
+     200: checkcast     #161                // class net/minecraft/core/Holder
+     203: astore        26
+     205: aload         26
+     207: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+     212: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+     215: invokevirtual #168                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.size:()I
+     218: ifne          252
+     221: aload         26
+     223: getstatic     #171                // Field net/minecraft/data/worldgen/Pools.EMPTY:Lnet/minecraft/resources/ResourceKey;
+     226: invokeinterface #177,  2          // InterfaceMethod net/minecraft/core/Holder.is:(Lnet/minecraft/resources/ResourceKey;)Z
+     231: ifne          252
+     234: getstatic     #138                // Field net/minecraft/world/level/levelgen/structure/pools/JigsawPlacement.LOGGER:Lorg/slf4j/Logger;
+     237: ldc           #144                // String Empty or non-existent pool: {}
+     239: aload         24
+     241: invokevirtual #146                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+     244: invokeinterface #152,  3          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;)V
+     249: goto          1211
+     252: aload         26
+     254: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+     259: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+     262: invokevirtual #181                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.getFallback:()Lnet/minecraft/core/Holder;
+     265: astore        27
+     267: aload         27
+     269: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+     274: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+     277: invokevirtual #168                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.size:()I
+     280: ifne          329
+     283: aload         27
+     285: getstatic     #171                // Field net/minecraft/data/worldgen/Pools.EMPTY:Lnet/minecraft/resources/ResourceKey;
+     288: invokeinterface #177,  2          // InterfaceMethod net/minecraft/core/Holder.is:(Lnet/minecraft/resources/ResourceKey;)Z
+     293: ifne          329
+     296: getstatic     #138                // Field net/minecraft/world/level/levelgen/structure/pools/JigsawPlacement.LOGGER:Lorg/slf4j/Logger;
+     299: ldc           #185                // String Empty or non-existent fallback pool: {}
+     301: aload         27
+     303: invokeinterface #187,  1          // InterfaceMethod net/minecraft/core/Holder.unwrapKey:()Ljava/util/Optional;
+     308: invokedynamic #191,  0            // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+     313: invokevirtual #195                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+     316: ldc           #199                // String <unregistered>
+     318: invokevirtual #201                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+     321: invokeinterface #152,  3          // InterfaceMethod org/slf4j/Logger.warn:(Ljava/lang/String;Ljava/lang/Object;)V
+     326: goto          1211
+     329: aload         15
+     331: aload         21
+     333: invokevirtual #205                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.isInside:(Lnet/minecraft/core/Vec3i;)Z
+     336: istore        28
+     338: iload         28
+     340: ifeq          371
+     343: aload         14
+     345: astore        29
+     347: aload         14
+     349: invokevirtual #209                // Method org/apache/commons/lang3/mutable/MutableObject.getValue:()Ljava/lang/Object;
+     352: ifnonnull     374
+     355: aload         14
+     357: aload         15
+     359: invokestatic  #212                // Method net/minecraft/world/phys/AABB.of:(Lnet/minecraft/world/level/levelgen/structure/BoundingBox;)Lnet/minecraft/world/phys/AABB;
+     362: invokestatic  #218                // Method net/minecraft/world/phys/shapes/Shapes.create:(Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+     365: invokevirtual #224                // Method org/apache/commons/lang3/mutable/MutableObject.setValue:(Ljava/lang/Object;)V
+     368: goto          374
+     371: aload_2
+     372: astore        29
+     374: invokestatic  #228                // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+     377: astore        30
+     379: iload_3
+     380: aload_0
+     381: getfield      #20                 // Field maxDepth:I
+     384: if_icmpeq     412
+     387: aload         30
+     389: aload         26
+     391: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+     396: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+     399: aload_0
+     400: getfield      #36                 // Field random:Lnet/minecraft/util/RandomSource;
+     403: invokevirtual #234                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.getShuffledTemplates:(Lnet/minecraft/util/RandomSource;)Ljava/util/List;
+     406: invokeinterface #238,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+     411: pop
+     412: aload         30
+     414: aload         27
+     416: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+     421: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+     424: aload_0
+     425: getfield      #36                 // Field random:Lnet/minecraft/util/RandomSource;
+     428: invokevirtual #234                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.getShuffledTemplates:(Lnet/minecraft/util/RandomSource;)Ljava/util/List;
+     431: invokeinterface #238,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+     436: pop
+     437: aload         18
+     439: invokevirtual #242                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.nbt:()Lnet/minecraft/nbt/CompoundTag;
+     442: ifnull        458
+     445: aload         18
+     447: invokevirtual #242                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.nbt:()Lnet/minecraft/nbt/CompoundTag;
+     450: ldc           #246                // String placement_priority
+     452: invokevirtual #248                // Method net/minecraft/nbt/CompoundTag.getInt:(Ljava/lang/String;)I
+     455: goto          459
+     458: iconst_0
+     459: istore        31
+     461: aload         30
+     463: invokeinterface #83,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     468: astore        32
+     470: aload         32
+     472: invokeinterface #89,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     477: ifeq          1211
+     480: aload         32
+     482: invokeinterface #95,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     487: checkcast     #55                 // class net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement
+     490: astore        33
+     492: aload         33
+     494: getstatic     #254                // Field net/minecraft/world/level/levelgen/structure/pools/EmptyPoolElement.INSTANCE:Lnet/minecraft/world/level/levelgen/structure/pools/EmptyPoolElement;
+     497: if_acmpne     503
+     500: goto          1211
+     503: aload_0
+     504: getfield      #36                 // Field random:Lnet/minecraft/util/RandomSource;
+     507: invokestatic  #260                // Method net/minecraft/world/level/block/Rotation.getShuffled:(Lnet/minecraft/util/RandomSource;)Ljava/util/List;
+     510: invokeinterface #83,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     515: astore        34
+     517: aload         34
+     519: invokeinterface #89,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     524: ifeq          1208
+     527: aload         34
+     529: invokeinterface #95,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     534: checkcast     #261                // class net/minecraft/world/level/block/Rotation
+     537: astore        35
+     539: aload         33
+     541: aload_0
+     542: getfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+     545: getstatic     #265                // Field net/minecraft/core/BlockPos.ZERO:Lnet/minecraft/core/BlockPos;
+     548: aload         35
+     550: aload_0
+     551: getfield      #36                 // Field random:Lnet/minecraft/util/RandomSource;
+     554: invokevirtual #79                 // Method net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement.getShuffledJigsawBlocks:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/Rotation;Lnet/minecraft/util/RandomSource;)Ljava/util/List;
+     557: astore        36
+     559: aload         33
+     561: aload_0
+     562: getfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+     565: getstatic     #265                // Field net/minecraft/core/BlockPos.ZERO:Lnet/minecraft/core/BlockPos;
+     568: aload         35
+     570: invokevirtual #269                // Method net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement.getBoundingBox:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/Rotation;)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+     573: astore        37
+     575: iload         4
+     577: ifeq          626
+     580: aload         37
+     582: invokevirtual #272                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.getYSpan:()I
+     585: bipush        16
+     587: if_icmpgt     626
+     590: aload         36
+     592: invokeinterface #275,  1          // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     597: aload_0
+     598: aload         37
+     600: aload         7
+     602: invokedynamic #279,  0            // InvokeDynamic #1:applyAsInt:(Lnet/minecraft/world/level/levelgen/structure/pools/JigsawPlacement$Placer;Lnet/minecraft/world/level/levelgen/structure/BoundingBox;Lnet/minecraft/world/level/levelgen/structure/pools/alias/PoolAliasLookup;)Ljava/util/function/ToIntFunction;
+     607: invokeinterface #283,  2          // InterfaceMethod java/util/stream/Stream.mapToInt:(Ljava/util/function/ToIntFunction;)Ljava/util/stream/IntStream;
+     612: invokeinterface #289,  1          // InterfaceMethod java/util/stream/IntStream.max:()Ljava/util/OptionalInt;
+     617: iconst_0
+     618: invokevirtual #295                // Method java/util/OptionalInt.orElse:(I)I
+     621: istore        38
+     623: goto          629
+     626: iconst_0
+     627: istore        38
+     629: aload         36
+     631: invokeinterface #83,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+     636: astore        39
+     638: aload         39
+     640: invokeinterface #89,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+     645: ifeq          1205
+     648: aload         39
+     650: invokeinterface #95,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     655: checkcast     #99                 // class net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo
+     658: astore        40
+     660: aload         18
+     662: aload         40
+     664: invokestatic  #300                // Method net/minecraft/world/level/block/JigsawBlock.canAttach:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo;Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo;)Z
+     667: ifeq          1202
+     670: aload         40
+     672: invokevirtual #111                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.pos:()Lnet/minecraft/core/BlockPos;
+     675: astore        41
+     677: aload         21
+     679: aload         41
+     681: invokevirtual #304                // Method net/minecraft/core/BlockPos.subtract:(Lnet/minecraft/core/Vec3i;)Lnet/minecraft/core/BlockPos;
+     684: astore        42
+     686: aload         33
+     688: aload_0
+     689: getfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+     692: aload         42
+     694: aload         35
+     696: invokevirtual #269                // Method net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement.getBoundingBox:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/Rotation;)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+     699: astore        43
+     701: aload         43
+     703: invokevirtual #73                 // Method net/minecraft/world/level/levelgen/structure/BoundingBox.minY:()I
+     706: istore        44
+     708: aload         33
+     710: invokevirtual #54                 // Method net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement.getProjection:()Lnet/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection;
+     713: astore        45
+     715: aload         45
+     717: getstatic     #60                 // Field net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection.RIGID:Lnet/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection;
+     720: if_acmpne     727
+     723: iconst_1
+     724: goto          728
+     727: iconst_0
+     728: istore        46
+     730: aload         41
+     732: invokevirtual #120                // Method net/minecraft/core/BlockPos.getY:()I
+     735: istore        47
+     737: iload         22
+     739: iload         47
+     741: isub
+     742: aload         18
+     744: invokevirtual #101                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.state:()Lnet/minecraft/world/level/block/state/BlockState;
+     747: invokestatic  #105                // Method net/minecraft/world/level/block/JigsawBlock.getFrontFacing:(Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/core/Direction;
+     750: invokevirtual #308                // Method net/minecraft/core/Direction.getStepY:()I
+     753: iadd
+     754: istore        48
+     756: iload         13
+     758: ifeq          776
+     761: iload         46
+     763: ifeq          776
+     766: iload         16
+     768: iload         48
+     770: iadd
+     771: istore        49
+     773: goto          815
+     776: iload         23
+     778: iconst_m1
+     779: if_icmpne     808
+     782: aload_0
+     783: getfield      #24                 // Field chunkGenerator:Lnet/minecraft/world/level/chunk/ChunkGenerator;
+     786: aload         20
+     788: invokevirtual #313                // Method net/minecraft/core/BlockPos.getX:()I
+     791: aload         20
+     793: invokevirtual #316                // Method net/minecraft/core/BlockPos.getZ:()I
+     796: getstatic     #319                // Field net/minecraft/world/level/levelgen/Heightmap$Types.WORLD_SURFACE_WG:Lnet/minecraft/world/level/levelgen/Heightmap$Types;
+     799: aload         5
+     801: aload         6
+     803: invokevirtual #325                // Method net/minecraft/world/level/chunk/ChunkGenerator.getFirstFreeHeight:(IILnet/minecraft/world/level/levelgen/Heightmap$Types;Lnet/minecraft/world/level/LevelHeightAccessor;Lnet/minecraft/world/level/levelgen/RandomState;)I
+     806: istore        23
+     808: iload         23
+     810: iload         47
+     812: isub
+     813: istore        49
+     815: iload         49
+     817: iload         44
+     819: isub
+     820: istore        50
+     822: aload         43
+     824: iconst_0
+     825: iload         50
+     827: iconst_0
+     828: invokevirtual #331                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.moved:(III)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+     831: astore        51
+     833: aload         42
+     835: iconst_0
+     836: iload         50
+     838: iconst_0
+     839: invokevirtual #335                // Method net/minecraft/core/BlockPos.offset:(III)Lnet/minecraft/core/BlockPos;
+     842: astore        52
+     844: iload         38
+     846: ifle          900
+     849: iload         38
+     851: iconst_1
+     852: iadd
+     853: aload         51
+     855: invokevirtual #339                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.maxY:()I
+     858: aload         51
+     860: invokevirtual #73                 // Method net/minecraft/world/level/levelgen/structure/BoundingBox.minY:()I
+     863: isub
+     864: invokestatic  #342                // Method java/lang/Math.max:(II)I
+     867: istore        53
+     869: aload         51
+     871: new           #115                // class net/minecraft/core/BlockPos
+     874: dup
+     875: aload         51
+     877: invokevirtual #347                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.minX:()I
+     880: aload         51
+     882: invokevirtual #73                 // Method net/minecraft/world/level/levelgen/structure/BoundingBox.minY:()I
+     885: iload         53
+     887: iadd
+     888: aload         51
+     890: invokevirtual #350                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.minZ:()I
+     893: invokespecial #353                // Method net/minecraft/core/BlockPos."<init>":(III)V
+     896: invokevirtual #356                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.encapsulate:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/levelgen/structure/BoundingBox;
+     899: pop
+     900: aload         29
+     902: invokevirtual #209                // Method org/apache/commons/lang3/mutable/MutableObject.getValue:()Ljava/lang/Object;
+     905: checkcast     #360                // class net/minecraft/world/phys/shapes/VoxelShape
+     908: aload         51
+     910: invokestatic  #212                // Method net/minecraft/world/phys/AABB.of:(Lnet/minecraft/world/level/levelgen/structure/BoundingBox;)Lnet/minecraft/world/phys/AABB;
+     913: ldc2_w        #362                // double 0.25d
+     916: invokevirtual #364                // Method net/minecraft/world/phys/AABB.deflate:(D)Lnet/minecraft/world/phys/AABB;
+     919: invokestatic  #218                // Method net/minecraft/world/phys/shapes/Shapes.create:(Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+     922: getstatic     #368                // Field net/minecraft/world/phys/shapes/BooleanOp.ONLY_SECOND:Lnet/minecraft/world/phys/shapes/BooleanOp;
+     925: invokestatic  #374                // Method net/minecraft/world/phys/shapes/Shapes.joinIsNotEmpty:(Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/BooleanOp;)Z
+     928: ifne          1202
+     931: aload         29
+     933: aload         29
+     935: invokevirtual #209                // Method org/apache/commons/lang3/mutable/MutableObject.getValue:()Ljava/lang/Object;
+     938: checkcast     #360                // class net/minecraft/world/phys/shapes/VoxelShape
+     941: aload         51
+     943: invokestatic  #212                // Method net/minecraft/world/phys/AABB.of:(Lnet/minecraft/world/level/levelgen/structure/BoundingBox;)Lnet/minecraft/world/phys/AABB;
+     946: invokestatic  #218                // Method net/minecraft/world/phys/shapes/Shapes.create:(Lnet/minecraft/world/phys/AABB;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+     949: getstatic     #378                // Field net/minecraft/world/phys/shapes/BooleanOp.ONLY_FIRST:Lnet/minecraft/world/phys/shapes/BooleanOp;
+     952: invokestatic  #381                // Method net/minecraft/world/phys/shapes/Shapes.joinUnoptimized:(Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/VoxelShape;Lnet/minecraft/world/phys/shapes/BooleanOp;)Lnet/minecraft/world/phys/shapes/VoxelShape;
+     955: invokevirtual #224                // Method org/apache/commons/lang3/mutable/MutableObject.setValue:(Ljava/lang/Object;)V
+     958: aload_1
+     959: invokevirtual #385                // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece.getGroundLevelDelta:()I
+     962: istore        53
+     964: iload         46
+     966: ifeq          979
+     969: iload         53
+     971: iload         48
+     973: isub
+     974: istore        54
+     976: goto          986
+     979: aload         33
+     981: invokevirtual #388                // Method net/minecraft/world/level/levelgen/structure/pools/StructurePoolElement.getGroundLevelDelta:()I
+     984: istore        54
+     986: new           #41                 // class net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece
+     989: dup
+     990: aload_0
+     991: getfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+     994: aload         33
+     996: aload         52
+     998: iload         54
+    1000: aload         35
+    1002: aload         51
+    1004: aload         8
+    1006: invokespecial #389                // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece."<init>":(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;Lnet/minecraft/world/level/levelgen/structure/pools/StructurePoolElement;Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/level/block/Rotation;Lnet/minecraft/world/level/levelgen/structure/BoundingBox;Lnet/minecraft/world/level/levelgen/structure/templatesystem/LiquidSettings;)V
+    1009: astore        55
+    1011: iload         13
+    1013: ifeq          1026
+    1016: iload         16
+    1018: iload         22
+    1020: iadd
+    1021: istore        56
+    1023: goto          1082
+    1026: iload         46
+    1028: ifeq          1041
+    1031: iload         49
+    1033: iload         47
+    1035: iadd
+    1036: istore        56
+    1038: goto          1082
+    1041: iload         23
+    1043: iconst_m1
+    1044: if_icmpne     1073
+    1047: aload_0
+    1048: getfield      #24                 // Field chunkGenerator:Lnet/minecraft/world/level/chunk/ChunkGenerator;
+    1051: aload         20
+    1053: invokevirtual #313                // Method net/minecraft/core/BlockPos.getX:()I
+    1056: aload         20
+    1058: invokevirtual #316                // Method net/minecraft/core/BlockPos.getZ:()I
+    1061: getstatic     #319                // Field net/minecraft/world/level/levelgen/Heightmap$Types.WORLD_SURFACE_WG:Lnet/minecraft/world/level/levelgen/Heightmap$Types;
+    1064: aload         5
+    1066: aload         6
+    1068: invokevirtual #325                // Method net/minecraft/world/level/chunk/ChunkGenerator.getFirstFreeHeight:(IILnet/minecraft/world/level/levelgen/Heightmap$Types;Lnet/minecraft/world/level/LevelHeightAccessor;Lnet/minecraft/world/level/levelgen/RandomState;)I
+    1071: istore        23
+    1073: iload         23
+    1075: iload         48
+    1077: iconst_2
+    1078: idiv
+    1079: iadd
+    1080: istore        56
+    1082: aload_1
+    1083: new           #392                // class net/minecraft/world/level/levelgen/structure/pools/JigsawJunction
+    1086: dup
+    1087: aload         21
+    1089: invokevirtual #313                // Method net/minecraft/core/BlockPos.getX:()I
+    1092: iload         56
+    1094: iload         22
+    1096: isub
+    1097: iload         53
+    1099: iadd
+    1100: aload         21
+    1102: invokevirtual #316                // Method net/minecraft/core/BlockPos.getZ:()I
+    1105: iload         48
+    1107: aload         45
+    1109: invokespecial #394                // Method net/minecraft/world/level/levelgen/structure/pools/JigsawJunction."<init>":(IIIILnet/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection;)V
+    1112: invokevirtual #397                // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece.addJunction:(Lnet/minecraft/world/level/levelgen/structure/pools/JigsawJunction;)V
+    1115: aload         55
+    1117: new           #392                // class net/minecraft/world/level/levelgen/structure/pools/JigsawJunction
+    1120: dup
+    1121: aload         20
+    1123: invokevirtual #313                // Method net/minecraft/core/BlockPos.getX:()I
+    1126: iload         56
+    1128: iload         47
+    1130: isub
+    1131: iload         54
+    1133: iadd
+    1134: aload         20
+    1136: invokevirtual #316                // Method net/minecraft/core/BlockPos.getZ:()I
+    1139: iload         48
+    1141: ineg
+    1142: aload         12
+    1144: invokespecial #394                // Method net/minecraft/world/level/levelgen/structure/pools/JigsawJunction."<init>":(IIIILnet/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool$Projection;)V
+    1147: invokevirtual #397                // Method net/minecraft/world/level/levelgen/structure/PoolElementStructurePiece.addJunction:(Lnet/minecraft/world/level/levelgen/structure/pools/JigsawJunction;)V
+    1150: aload_0
+    1151: getfield      #32                 // Field pieces:Ljava/util/List;
+    1154: aload         55
+    1156: invokeinterface #401,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+    1161: pop
+    1162: iload_3
+    1163: iconst_1
+    1164: iadd
+    1165: aload_0
+    1166: getfield      #20                 // Field maxDepth:I
+    1169: if_icmpgt     86
+    1172: new           #405                // class net/minecraft/world/level/levelgen/structure/pools/JigsawPlacement$PieceState
+    1175: dup
+    1176: aload         55
+    1178: aload         29
+    1180: iload_3
+    1181: iconst_1
+    1182: iadd
+    1183: invokespecial #407                // Method net/minecraft/world/level/levelgen/structure/pools/JigsawPlacement$PieceState."<init>":(Lnet/minecraft/world/level/levelgen/structure/PoolElementStructurePiece;Lorg/apache/commons/lang3/mutable/MutableObject;I)V
+    1186: astore        57
+    1188: aload_0
+    1189: getfield      #10                 // Field placing:Lnet/minecraft/util/SequencedPriorityIterator;
+    1192: aload         57
+    1194: iload         31
+    1196: invokevirtual #410                // Method net/minecraft/util/SequencedPriorityIterator.add:(Ljava/lang/Object;I)V
+    1199: goto          86
+    1202: goto          638
+    1205: goto          517
+    1208: goto          470
+    1211: goto          86
+    1214: return
+
+  private static net.minecraft.resources.ResourceKey<net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool> readPoolKey(net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate$StructureBlockInfo, net.minecraft.world.level.levelgen.structure.pools.alias.PoolAliasLookup);
+    Code:
+       0: aload_0
+       1: invokevirtual #242                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.nbt:()Lnet/minecraft/nbt/CompoundTag;
+       4: aload_0
+       5: invokedynamic #413,  0            // InvokeDynamic #2:get:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo;)Ljava/util/function/Supplier;
+      10: invokestatic  #416                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      13: checkcast     #249                // class net/minecraft/nbt/CompoundTag
+      16: astore_2
+      17: aload_2
+      18: ldc_w         #422                // String pool
+      21: invokevirtual #424                // Method net/minecraft/nbt/CompoundTag.getString:(Ljava/lang/String;)Ljava/lang/String;
+      24: invokestatic  #428                // Method net/minecraft/data/worldgen/Pools.parseKey:(Ljava/lang/String;)Lnet/minecraft/resources/ResourceKey;
+      27: astore_3
+      28: aload_1
+      29: aload_3
+      30: invokeinterface #432,  2          // InterfaceMethod net/minecraft/world/level/levelgen/structure/pools/alias/PoolAliasLookup.lookup:(Lnet/minecraft/resources/ResourceKey;)Lnet/minecraft/resources/ResourceKey;
+      35: areturn
+
+  private static java.lang.String lambda$readPoolKey$5(net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate$StructureBlockInfo);
+    Code:
+       0: aload_0
+       1: invokestatic  #438                // Method java/lang/String.valueOf:(Ljava/lang/Object;)Ljava/lang/String;
+       4: invokedynamic #444,  0            // InvokeDynamic #3:makeConcatWithConstants:(Ljava/lang/String;)Ljava/lang/String;
+       9: areturn
+
+  private int lambda$tryPlacingChildren$4(net.minecraft.world.level.levelgen.structure.BoundingBox, net.minecraft.world.level.levelgen.structure.pools.alias.PoolAliasLookup, net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate$StructureBlockInfo);
+    Code:
+       0: aload_1
+       1: aload_3
+       2: invokevirtual #111                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.pos:()Lnet/minecraft/core/BlockPos;
+       5: aload_3
+       6: invokevirtual #101                // Method net/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo.state:()Lnet/minecraft/world/level/block/state/BlockState;
+       9: invokestatic  #105                // Method net/minecraft/world/level/block/JigsawBlock.getFrontFacing:(Lnet/minecraft/world/level/block/state/BlockState;)Lnet/minecraft/core/Direction;
+      12: invokevirtual #114                // Method net/minecraft/core/BlockPos.relative:(Lnet/minecraft/core/Direction;)Lnet/minecraft/core/BlockPos;
+      15: invokevirtual #205                // Method net/minecraft/world/level/levelgen/structure/BoundingBox.isInside:(Lnet/minecraft/core/Vec3i;)Z
+      18: ifne          23
+      21: iconst_0
+      22: ireturn
+      23: aload_3
+      24: aload_2
+      25: invokestatic  #123                // Method readPoolKey:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplate$StructureBlockInfo;Lnet/minecraft/world/level/levelgen/structure/pools/alias/PoolAliasLookup;)Lnet/minecraft/resources/ResourceKey;
+      28: astore        4
+      30: aload_0
+      31: getfield      #16                 // Field pools:Lnet/minecraft/core/Registry;
+      34: aload         4
+      36: invokeinterface #127,  2          // InterfaceMethod net/minecraft/core/Registry.getHolder:(Lnet/minecraft/resources/ResourceKey;)Ljava/util/Optional;
+      41: astore        5
+      43: aload         5
+      45: invokedynamic #447,  0            // InvokeDynamic #4:apply:()Ljava/util/function/Function;
+      50: invokevirtual #195                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      53: astore        6
+      55: aload         5
+      57: aload_0
+      58: invokedynamic #448,  0            // InvokeDynamic #5:apply:(Lnet/minecraft/world/level/levelgen/structure/pools/JigsawPlacement$Placer;)Ljava/util/function/Function;
+      63: invokevirtual #195                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      66: iconst_0
+      67: invokestatic  #451                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      70: invokevirtual #201                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      73: checkcast     #452                // class java/lang/Integer
+      76: invokevirtual #456                // Method java/lang/Integer.intValue:()I
+      79: istore        7
+      81: aload         6
+      83: aload_0
+      84: invokedynamic #459,  0            // InvokeDynamic #6:apply:(Lnet/minecraft/world/level/levelgen/structure/pools/JigsawPlacement$Placer;)Ljava/util/function/Function;
+      89: invokevirtual #195                // Method java/util/Optional.map:(Ljava/util/function/Function;)Ljava/util/Optional;
+      92: iconst_0
+      93: invokestatic  #451                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      96: invokevirtual #201                // Method java/util/Optional.orElse:(Ljava/lang/Object;)Ljava/lang/Object;
+      99: checkcast     #452                // class java/lang/Integer
+     102: invokevirtual #456                // Method java/lang/Integer.intValue:()I
+     105: istore        8
+     107: iload         7
+     109: iload         8
+     111: invokestatic  #342                // Method java/lang/Math.max:(II)I
+     114: ireturn
+
+  private java.lang.Integer lambda$tryPlacingChildren$3(net.minecraft.core.Holder);
+    Code:
+       0: aload_1
+       1: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+       6: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+       9: aload_0
+      10: getfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+      13: invokevirtual #460                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.getMaxSize:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;)I
+      16: invokestatic  #451                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      19: areturn
+
+  private java.lang.Integer lambda$tryPlacingChildren$2(net.minecraft.core.Holder);
+    Code:
+       0: aload_1
+       1: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+       6: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+       9: aload_0
+      10: getfield      #28                 // Field structureTemplateManager:Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;
+      13: invokevirtual #460                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.getMaxSize:(Lnet/minecraft/world/level/levelgen/structure/templatesystem/StructureTemplateManager;)I
+      16: invokestatic  #451                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+      19: areturn
+
+  private static net.minecraft.core.Holder lambda$tryPlacingChildren$1(net.minecraft.core.Holder);
+    Code:
+       0: aload_0
+       1: invokeinterface #163,  1          // InterfaceMethod net/minecraft/core/Holder.value:()Ljava/lang/Object;
+       6: checkcast     #166                // class net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool
+       9: invokevirtual #181                // Method net/minecraft/world/level/levelgen/structure/pools/StructureTemplatePool.getFallback:()Lnet/minecraft/core/Holder;
+      12: areturn
+
+  private static java.lang.String lambda$tryPlacingChildren$0(net.minecraft.resources.ResourceKey);
+    Code:
+       0: aload_0
+       1: invokevirtual #146                // Method net/minecraft/resources/ResourceKey.location:()Lnet/minecraft/resources/ResourceLocation;
+       4: invokevirtual #464                // Method net/minecraft/resources/ResourceLocation.toString:()Ljava/lang/String;
+       7: areturn
+}

@@ -1,0 +1,157 @@
+{
+  "harbor": [
+    {
+      "path": "data/farmersdelight/recipe/cooking_pot.json",
+      "sha256": "ce94f852f27402a3e6db68aa1e140e86e80a60487985ec2828bc4d3460579cd2",
+      "type": "minecraft:crafting_shaped",
+      "ingredients": {
+        "S": {
+          "item": "minecraft:wooden_shovel"
+        },
+        "W": {
+          "tag": "c:buckets/water"
+        },
+        "b": {
+          "item": "minecraft:brick"
+        },
+        "i": {
+          "tag": "c:ingots/iron"
+        }
+      },
+      "pattern": [
+        "bSb",
+        "iWi",
+        "iii"
+      ],
+      "result": {
+        "count": 1,
+        "id": "farmersdelight:cooking_pot"
+      }
+    },
+    {
+      "path": "data/farmersdelight/recipe/cooking/fish_stew.json",
+      "sha256": "3152d47ff02e005a49b3c672434d998b1772990942af266a1c64b47a9903b5d5",
+      "type": "farmersdelight:cooking",
+      "ingredients": [
+        {
+          "tag": "c:foods/safe_raw_fish"
+        },
+        {
+          "item": "farmersdelight:tomato_sauce"
+        },
+        {
+          "tag": "c:crops/onion"
+        }
+      ],
+      "pattern": null,
+      "result": {
+        "count": 1,
+        "id": "farmersdelight:fish_stew"
+      }
+    },
+    {
+      "path": "data/farmersdelight/recipe/cooking/vegetable_soup.json",
+      "sha256": "2c1e7ffb1eaa7fea4aed87fa4e7ab0423fc35885d40cbae32616d7be4855a4b7",
+      "type": "farmersdelight:cooking",
+      "ingredients": [
+        {
+          "tag": "c:crops/carrot"
+        },
+        {
+          "tag": "c:crops/potato"
+        },
+        {
+          "tag": "c:crops/beetroot"
+        },
+        {
+          "tag": "c:foods/leafy_green"
+        }
+      ],
+      "pattern": null,
+      "result": {
+        "count": 1,
+        "id": "farmersdelight:vegetable_soup"
+      }
+    }
+  ],
+  "workshop": [
+    {
+      "path": "data/create/recipes/crafting/kinetics/water_wheel.json",
+      "sha256": "a92150a039282f24343f77b5a36be2ed01a7dc3c4920c7f7f3e23afd34b5b6db",
+      "type": "minecraft:crafting_shaped",
+      "ingredients": {
+        "C": {
+          "item": "create:shaft"
+        },
+        "S": {
+          "tag": "minecraft:planks"
+        }
+      },
+      "pattern": [
+        "SSS",
+        "SCS",
+        "SSS"
+      ],
+      "result": {
+        "item": "create:water_wheel"
+      }
+    },
+    {
+      "path": "data/create/recipes/crafting/kinetics/mechanical_press.json",
+      "sha256": "97432ed0c4fecec6196d68a0b194dab3adfbd6a84b464a2be3e9e9c8e2a2481e",
+      "type": "minecraft:crafting_shaped",
+      "ingredients": {
+        "C": {
+          "item": "create:andesite_casing"
+        },
+        "I": {
+          "tag": "c:iron_blocks"
+        },
+        "S": {
+          "item": "create:shaft"
+        }
+      },
+      "pattern": [
+        "S",
+        "C",
+        "I"
+      ],
+      "result": {
+        "item": "create:mechanical_press"
+      }
+    },
+    {
+      "path": "data/create/recipes/pressing/iron_ingot.json",
+      "sha256": "97911215f74a3cbd6ed016ca92c337613c51ec18bbb1a27d8150953de40a2d2c",
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "tag": "c:iron_ingots"
+        }
+      ],
+      "pattern": null,
+      "result": [
+        {
+          "item": "create:iron_sheet"
+        }
+      ]
+    },
+    {
+      "path": "data/create/recipes/crafting/kinetics/belt_connector.json",
+      "sha256": "12321c6f21905e7ef732efd8c1af98745ee4d70a4dc693a45a4cce8d547234f3",
+      "type": "minecraft:crafting_shaped",
+      "ingredients": {
+        "D": {
+          "item": "minecraft:dried_kelp"
+        }
+      },
+      "pattern": [
+        "DDD",
+        "DDD"
+      ],
+      "result": {
+        "item": "create:belt_connector"
+      }
+    }
+  ]
+}

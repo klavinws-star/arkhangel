@@ -1,0 +1,56 @@
+{
+  "scope": "actual pinned upstream main graph builder with explicit SNBT adapter and overridden paths; no LLM, game, or agent. Duplicate IDs silently collapse in stats; separate global ID gate required. Upstream metadata hardcoded, own normalized output separate.",
+  "sourceSHA256": "885f1b7c05d214ed20adc5e2275ddd10eadd34720a0e17a5edfcfc44da96470a",
+  "tests": [
+    {
+      "name": "positive",
+      "stats": {
+        "chapters": 1,
+        "quests": 7,
+        "dependency_edges": 1,
+        "root_quests": 6,
+        "dangling_dependencies": [],
+        "has_cycle": false
+      },
+      "stdout": "wrote D:\\MinecraftEngineeringLab\\cycles\\020\\quest-fixtures\\graph.json\nchapters=1 quests=7 edges=1 roots=6 cycle=False\n  [0] Harbor: жизнь у берега (harbor_life): 7 quests\n"
+    },
+    {
+      "name": "cycle",
+      "stats": {
+        "chapters": 1,
+        "quests": 7,
+        "dependency_edges": 2,
+        "root_quests": 5,
+        "dangling_dependencies": [],
+        "has_cycle": true
+      },
+      "stdout": "wrote D:\\MinecraftEngineeringLab\\cycles\\020\\quest-fixtures\\graph.json\nchapters=1 quests=7 edges=2 roots=5 cycle=True\n  [0] Harbor: жизнь у берега (harbor_life): 7 quests\n"
+    },
+    {
+      "name": "dangling",
+      "stats": {
+        "chapters": 1,
+        "quests": 7,
+        "dependency_edges": 1,
+        "root_quests": 6,
+        "dangling_dependencies": [
+          "DEADBEEFDEADBEEF"
+        ],
+        "has_cycle": false
+      },
+      "stdout": "wrote D:\\MinecraftEngineeringLab\\cycles\\020\\quest-fixtures\\graph.json\nchapters=1 quests=7 edges=1 roots=6 cycle=False\nWARNING: 1 dangling dependency ids: ['DEADBEEFDEADBEEF']\n  [0] Harbor: жизнь у берега (harbor_life): 7 quests\n"
+    },
+    {
+      "name": "duplicate",
+      "stats": {
+        "chapters": 1,
+        "quests": 6,
+        "dependency_edges": 1,
+        "root_quests": 5,
+        "dangling_dependencies": [],
+        "has_cycle": false
+      },
+      "stdout": "wrote D:\\MinecraftEngineeringLab\\cycles\\020\\quest-fixtures\\graph.json\nchapters=1 quests=6 edges=1 roots=5 cycle=False\n  [0] Harbor: жизнь у берега (harbor_life): 7 quests\n"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "siteScript": "PASS",
+  "catalog": 33,
+  "competencies": 12,
+  "skillAssetPins": [
+    {
+      "path": "SKILL.md",
+      "sha256": "6c4f560ee59ea3a6b6df9b6a4f473334ae3476053e7b044601be4246a49c7673"
+    },
+    {
+      "path": "scripts/worldgen-audit.cjs",
+      "sha256": "3131af3cf85779e98e063f921eaff55e13cc34ae393dbed237b66ade66426dd3"
+    },
+    {
+      "path": "scripts/JarAudit.java",
+      "sha256": "4b0e4d4885e3888c7d1b98cb05a0bd69cbbb19e7736c6264354e10d4a7390233"
+    },
+    {
+      "path": "scripts/jar-audit.cjs",
+      "sha256": "8dcbae194413471f7f8c5d6c57bcda7b816d5cb876084936b049ac045e7204c1"
+    },
+    {
+      "path": "scripts/LoaderProbe.java",
+      "sha256": "0578a59b1964f92304ca6d4b34be4f01633a71069bf0af55c9ee89c7ee1ef635"
+    },
+    {
+      "path": "scripts/loader-probe.cjs",
+      "sha256": "105bf9ab67ad34a5348222238063adeae5fc172ca3f1d823db94ff6d1607c996"
+    },
+    {
+      "path": "scripts/task-executor.cjs",
+      "sha256": "68133983be78722102e7fbe305bef5b390e181a954cf36bf2b9fc6165a6dcbfa"
+    }
+  ]
+}

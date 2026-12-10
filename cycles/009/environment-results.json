@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "bytes": 3997110,
+  "sha256": "676e4a006b2864a611bbf6f5a0a447061ac0f2cad76ce29484764b71e7da6111",
+  "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.266/neoforge-21.1.266-userdev.jar",
+  "scope": "publisher hash-verified userdev artifact only; no Gradle dependency resolution or execution",
+  "assertions": 1
+}

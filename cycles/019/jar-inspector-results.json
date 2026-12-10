@@ -1,0 +1,11 @@
+{
+  "exit": 2,
+  "scope": "actual reviewed read-only external tool on own candidate and 3 synthetic JARs, detects metadata/side/hash/nested declarations/duplicate IDs/malformed metadata; no compatibility or nested resolution",
+  "checks": 6,
+  "sourcePin": {
+    "path": ".claude/skills/minecraft-jar-inspect/scripts/inspect_jars.py",
+    "sha256": "fb5d01321023f152bb21be6c51416d72d53b5b579b621a5929112932787fcbf0",
+    "bytes": 9669
+  },
+  "noRedistribution": true
+}

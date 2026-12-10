@@ -1,0 +1,32 @@
+{
+  "assertions": 7,
+  "packHashes": {
+    "base.zip": "7356075865e9833be49f5fb19832eb482966e780786e8bd660f8766ad0e59190",
+    "overlay.zip": "55f010b4a9c1486f1b8ff6df4cddbef100fe3cb45322315989708ad23eff5c1d"
+  },
+  "resolved": {
+    "chain": [
+      [
+        "lab:base",
+        "D:\\MinecraftEngineeringLab\\cycles\\008\\independent-pack\\base.zip"
+      ],
+      [
+        "lab:child",
+        "D:\\MinecraftEngineeringLab\\cycles\\008\\independent-pack\\base.zip"
+      ]
+    ],
+    "textures": [
+      {
+        "id": "lab:renamed",
+        "exists": true
+      }
+    ]
+  },
+  "language": {
+    "assets/lab/lang/en_us.json": {
+      "lab.a": "New",
+      "lab.b": "B"
+    }
+  },
+  "scope": "independent synthetic namespace and ZIP packs, no Kingdoms paths; valid PNG from previous synthetic fixture, not a launchable modpack or rendering test"
+}

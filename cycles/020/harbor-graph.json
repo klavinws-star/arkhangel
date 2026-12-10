@@ -1,0 +1,151 @@
+{
+  "pack": "Harbor candidate",
+  "minecraft": "1.21.1",
+  "modloader": "FTB candidate; runtime unverified",
+  "chapters": [
+    {
+      "id": "7B71020200000000",
+      "filename": "harbor_life",
+      "title": "Harbor: жизнь у берега",
+      "order_index": 0,
+      "quests": [
+        {
+          "id": "7B71020300010000",
+          "chapter": "harbor_life",
+          "title": "Дом, куда хочется вернуться",
+          "description": [
+            "Найди место для дома и устрой безопасную ночёвку. Не нужен дорогой интерьер."
+          ],
+          "dependencies": [],
+          "tasks": [
+            {
+              "id": "7B71020400010001",
+              "type": "advancement",
+              "advancement": "minecraft:adventure/sleep_in_bed"
+            }
+          ],
+          "rewards": [],
+          "optional": false
+        },
+        {
+          "id": "7B71020300020000",
+          "chapter": "harbor_life",
+          "title": "Первый улов",
+          "description": [
+            "Рыбалка даёт еду без обязательного выращивания культур. Попробуй у берега."
+          ],
+          "dependencies": [],
+          "tasks": [
+            {
+              "id": "7B71020400020001",
+              "type": "advancement",
+              "advancement": "minecraft:husbandry/fishy_business"
+            }
+          ],
+          "rewards": [],
+          "optional": false
+        },
+        {
+          "id": "7B71020300030000",
+          "chapter": "harbor_life",
+          "title": "Живой пруд",
+          "description": [
+            "Поймай рыбу ведром. Это начало собственного пруда; не обязательно для других занятий."
+          ],
+          "dependencies": [
+            "7B71020300020000"
+          ],
+          "tasks": [
+            {
+              "id": "7B71020400030001",
+              "type": "advancement",
+              "advancement": "minecraft:husbandry/tactical_fishing"
+            }
+          ],
+          "rewards": [],
+          "optional": true
+        },
+        {
+          "id": "7B71020300040000",
+          "chapter": "harbor_life",
+          "title": "Свой огород",
+          "description": [
+            "Посади семена. Маленький участок уже даёт основу хозяйства."
+          ],
+          "dependencies": [],
+          "tasks": [
+            {
+              "id": "7B71020400040001",
+              "type": "advancement",
+              "advancement": "minecraft:husbandry/plant_seed"
+            }
+          ],
+          "rewards": [],
+          "optional": false
+        },
+        {
+          "id": "7B71020300050000",
+          "chapter": "harbor_life",
+          "title": "Забота о животных",
+          "description": [
+            "Разведи животных, когда будет удобно. Огород может помочь с кормом, но не является условием."
+          ],
+          "dependencies": [],
+          "tasks": [
+            {
+              "id": "7B71020400050001",
+              "type": "advancement",
+              "advancement": "minecraft:husbandry/breed_an_animal"
+            }
+          ],
+          "rewards": [],
+          "optional": true
+        },
+        {
+          "id": "7B71020300060000",
+          "chapter": "harbor_life",
+          "title": "Соседи и обмен",
+          "description": [
+            "Найди поселение и попробуй обмен с жителем. Торговля остаётся альтернативой добыче."
+          ],
+          "dependencies": [],
+          "tasks": [
+            {
+              "id": "7B71020400060001",
+              "type": "advancement",
+              "advancement": "minecraft:adventure/trade"
+            }
+          ],
+          "rewards": [],
+          "optional": true
+        },
+        {
+          "id": "7B71020300070000",
+          "chapter": "harbor_life",
+          "title": "Пасека без спешки",
+          "description": [
+            "Добудь мёд безопасно, используя костёр. Это дополнительное занятие, а не обязательный этап."
+          ],
+          "dependencies": [],
+          "tasks": [
+            {
+              "id": "7B71020400070001",
+              "type": "advancement",
+              "advancement": "minecraft:husbandry/safely_harvest_honey"
+            }
+          ],
+          "rewards": [],
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "chapters": 1,
+    "quests": 7,
+    "dependency_edges": 1,
+    "root_quests": 6,
+    "dangling_dependencies": [],
+    "has_cycle": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "assertions": 4,
+  "scope": "actual ARKHANGEL dispatch-contract module with inert synthetic job; no real client grant, plugin connection or production state writes; Minecraft backend explicitly not admitted",
+  "pins": {
+    "dispatch-contract.cjs": "136e9c1d558ccae304c71e642f59040842b507b83644644e03ed91f15307ddbc",
+    "owner-lease.cjs": "af1e65194966445a1f4b4b9f8cf3df72c30d9c7e6f0e7f28e8002e2aa9ac5ed0",
+    "client-lease.cjs": "f44fcb374eefbd1076cdd1dffb13b6fce9682c079640aa4d214daf45f9c885fb",
+    "mcp-local-plugin.cjs": "1a5625e14e228bf62253efc7efe346e47e562ea5bc060b291dbe22f9de928b85",
+    "owner-shell/QaPluginGrant.cs": "0cc771b90f6edddefdfc7538fc129b3e33cbeeddb04d0ec7ca03e8e2c7dd35c9"
+  }
+}

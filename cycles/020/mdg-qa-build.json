@@ -1,0 +1,10 @@
+{
+  "initialFreeKiB": 6940860,
+  "scope": "actual official MDG offline build attempt, isolated writable Gradle home, existing dependency cache read-only, no run task",
+  "exit": 0,
+  "stopReason": null,
+  "elapsedSeconds": 19.4,
+  "tail": "Picked up JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=2 -Xmx768m\nTo honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.\nDaemon will be stopped at the end of the build \nShared read-only dependency cache is an incubating feature.\n\n> Configure project :\nCreating Minecraft artifacts without recompilation.\n\n> Task :createMinecraftArtifacts UP-TO-DATE\n> Task :compileJava\n> Task :processResources\n> Task :classes\n> Task :jarJar NO-SOURCE\n> Task :jar\n> Task :assemble\n> Task :compileTestJava NO-SOURCE\n> Task :processTestResources NO-SOURCE\n> Task :testClasses UP-TO-DATE\n> Task :test NO-SOURCE\n> Task :check UP-TO-DATE\n> Task :build\n\nBUILD SUCCESSFUL in 16s\n4 actionable tasks: 3 executed, 1 up-to-date\nConsider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html\n",
+  "classes": 6,
+  "jarSHA256": "00d8631ed9e606410675bd54dbc1283b8b839de47b98f4ceb5d80ba7a45f6ef0"
+}

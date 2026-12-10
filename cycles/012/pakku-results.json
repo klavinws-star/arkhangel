@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "name": "tfg-ls",
+      "exit": 0,
+      "signal": null,
+      "bytes": 28188,
+      "tail": "revive-gun-mod-compitability}         MOD            \n1 dep  {[cf, mr]=tacz-applied-ammo-box}                         MOD        BOTH\n       {[cf, mr]=timeless-and-classics-zero}                    MOD        BOTH\n       {[cf, mr]=alekiships}                                    MOD        BOTH\n1 dep  {[cf, mr]=libipn}                                        MOD        CLIE\r\n\r\nProjects total: 286\r\n\r\n"
+    },
+    {
+      "name": "tfg-export-help",
+      "exit": 0,
+      "signal": null,
+      "bytes": 251,
+      "tail": "\r\nUsage: pakku export [<options>]\n\n  Export modpack\n\nOptions:\n  --no-server  Export modpack without server content. Modrinth: exclude\n               server-overrides and SERVER mods; ServerPack: skip export.\n  -h, --help   Show this message and exit\r\n"
+    },
+    {
+      "name": "harbor-add-sodium",
+      "exit": 0,
+      "signal": null,
+      "bytes": 31,
+      "tail": "\r\n??? MOD {mr=sodium} added\r\n\r\n"
+    }
+  ],
+  "tfgLockUnchanged": true,
+  "tfgLockSHA256": "e2579bf4c0ff2e7f217c12bfa4b6985ada3eff322e615f94787e70f417c23904",
+  "scope": "actual CLI, copied metadata only; no game launch or full pack fetch"
+}

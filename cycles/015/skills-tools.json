@@ -1,0 +1,5303 @@
+[
+  {
+    "name": "normalize_migration_block_states",
+    "description": "Fill omitted block-state properties from a caller-supplied generated blocks report. Requires version/source provenance, blocks (the parsed reports/blocks.json object), and states in NBT palette JSON form. Rejects unknown blocks, values, combinations or ambiguous defaults. Never renames IDs, reads or edits worlds, authenticates the report, or declares migration/render equality.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "blocks": {
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 4096,
+          "additionalProperties": {
+            "type": "object"
+          }
+        },
+        "states": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 100000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "Name": {
+                "type": "string"
+              },
+              "Properties": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "Name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "version",
+        "source",
+        "blocks",
+        "states"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_texture_metadata",
+    "description": "Check common texture .png.mcmeta animation frame dimensions, indices and timing, texture blur/clamp, and villager hat shape. Supply metadata JSON and dimensions from a separately validated PNG. Unknown fields and exceeded limits never pass. Not version-specific, not a PNG decoder or rendered animation check.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "metadata": {},
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "metadata",
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_migration_snapshots",
+    "description": "Compare bounded caller-normalized keyed world, entity or item records offline. Each snapshot requires version, coverage (identical scope/normalization identifier), complete and records [{key,value}]. Reports added/removed/changed keys, never values. Empty, incomplete or mismatched coverage never passes. Does not acquire worlds or infer NBT conversions.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "before": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "coverage": {
+              "type": "string",
+              "minLength": 1
+            },
+            "complete": {
+              "type": "boolean"
+            },
+            "records": {
+              "type": "array",
+              "maxItems": 100000,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "key": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 512
+                  },
+                  "value": {}
+                },
+                "required": [
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "version",
+            "coverage",
+            "complete",
+            "records"
+          ],
+          "additionalProperties": false
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "coverage": {
+              "type": "string",
+              "minLength": 1
+            },
+            "complete": {
+              "type": "boolean"
+            },
+            "records": {
+              "type": "array",
+              "maxItems": 100000,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "key": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 512
+                  },
+                  "value": {}
+                },
+                "required": [
+                  "key",
+                  "value"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "version",
+            "coverage",
+            "complete",
+            "records"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "before",
+        "after"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "migrate_legacy_item_model",
+    "description": "Generate separate geometry and item-definition JSON for legacy custom_model_data or normalized damage overrides, including damage plus damaged conditions. Preserve last-match order and duplicate thresholds, and bound wide tables. Mixed numeric properties and inexact custom model data are unsupported. Callers must verify version-specific property semantics; does not write files or prove render equivalence.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "modelId": {
+          "type": "string"
+        },
+        "model": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "modelId",
+        "model"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_migration_captures",
+    "description": "Compare two bounded static 8-bit RGB/RGBA PNG captures as decoded pixels. Each requires version, caseId, context (inventory/first-person/third-person/head/ground/fixed/world), conditions (identical capture setup identifier), and pngBase64. Mismatched setup never passes. Does not run clients or verify capture provenance; exact equality is not gameplay equivalence.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "before": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "caseId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "context": {
+              "type": "string",
+              "enum": [
+                "inventory",
+                "first-person",
+                "third-person",
+                "head",
+                "ground",
+                "fixed",
+                "world"
+              ]
+            },
+            "conditions": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pngBase64": {
+              "type": "string",
+              "maxLength": 11184812
+            }
+          },
+          "required": [
+            "version",
+            "caseId",
+            "context",
+            "conditions",
+            "pngBase64"
+          ],
+          "additionalProperties": false
+        },
+        "after": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "caseId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "context": {
+              "type": "string",
+              "enum": [
+                "inventory",
+                "first-person",
+                "third-person",
+                "head",
+                "ground",
+                "fixed",
+                "world"
+              ]
+            },
+            "conditions": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pngBase64": {
+              "type": "string",
+              "maxLength": 11184812
+            }
+          },
+          "required": [
+            "version",
+            "caseId",
+            "context",
+            "conditions",
+            "pngBase64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "before",
+        "after"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "lookup_java_player_profile",
+    "description": "Resolve a bounded Java player name to canonical UUID and returned profile name through the fixed Mojang profile service. The supplied name is sent to Mojang; the profile lookup itself writes no disk cache or application log. If optional evaluation history is explicitly enabled, its raw MCP call may be stored locally. The exact endpoint and schema are version-specific, undocumented Authlib 9.0.75 behavior.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 16,
+          "pattern": "^[A-Za-z0-9_]{1,16}$"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_verified_java_player_textures",
+    "description": "Resolve metadata for a Java UUID through fixed Mojang session/key services and verify its signed textures property plus UUID/name binding. The supplied UUID is sent to Mojang; the profile lookup itself writes no disk cache or application log. If optional evaluation history is explicitly enabled, its raw MCP call may be stored locally. Returns only canonical identity, texture hashes/HTTPS references, and model evidence—not PNG bytes, layout/crops, ownership, licensing, freshness, or proof that bytes match the 64-hex reference. The exact service API is version-specific, undocumented Authlib 9.0.75 behavior.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "uuid": {
+          "type": "string",
+          "minLength": 32,
+          "maxLength": 36,
+          "pattern": "^(?:[0-9a-fA-F]{32}|[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$"
+        }
+      },
+      "required": [
+        "uuid"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_domains",
+    "description": "List Minecraft authoring domains supported by minecraft-skills.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_skills",
+    "description": "List installable Minecraft Agent Skill folders bundled by minecraft-skills.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_skill",
+    "description": "Get a packaged Minecraft Agent Skill payload, including SKILL.md, agent metadata, and references.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_authoring_checklists",
+    "description": "List pre-generation Minecraft authoring checklists for supported domains.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_checklist",
+    "description": "Get the pre-generation authoring checklist for one Minecraft authoring domain.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "required": [
+        "domain"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_authoring_recipes",
+    "description": "List task recipes that order exact Minecraft authoring lookups for common datapack, resourcepack, and Paper plugin work.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_recipe",
+    "description": "Get one Minecraft authoring task recipe by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_authoring_scenarios",
+    "description": "Search authoring scenarios by task wording using scenario, recipe, and intent text. Results include matched fields only; they are routing hints, not generated facts. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "limit": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_authoring_scenarios",
+    "description": "List realistic Minecraft authoring scenarios and the required lookups for evaluating AI output.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_scenario",
+    "description": "Get one Minecraft authoring scenario by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_plan",
+    "description": "Get one authoring scenario with required recipes, intents, diagnostics, claim policies, fact surfaces, and response patterns resolved.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "scenario": {
+          "type": "string"
+        },
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "scenario"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_catalog",
+    "description": "Search lightweight minecraft-skills catalog entries before listing everything. Use this to find relevant skills, references, fact surfaces, recipes, scenarios, guardrails, diagnostics, claim policies, output requirements, response patterns, intent lookups, source tiers, community datasets, and version-support entries. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "skill",
+            "reference",
+            "fact-surface",
+            "authoring-checklist",
+            "authoring-recipe",
+            "authoring-scenario",
+            "authoring-guardrail",
+            "authoring-diagnostic",
+            "claim-policy",
+            "output-requirement",
+            "response-pattern",
+            "intent-lookup",
+            "source-tier",
+            "community-dataset",
+            "version-support"
+          ]
+        },
+        "limit": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 10
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_server_properties",
+    "description": "Conservatively validate one bounded Java Edition server.properties text using Java Properties syntax, duplicate last-wins evidence, a stable value-type subset, and file-local RCON/resource-pack correlations. No filesystem or network access occurs, no property values are returned, unknown keys remain explicit, and target-version key membership/runtime encoding are not claimed.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "maxLength": 262144,
+          "description": "server.properties text. UTF-8 byte size is checked again before validation; values are not returned."
+        },
+        "targetVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        }
+      },
+      "required": [
+        "content"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_rcon_config_status",
+    "description": "Inspect Minecraft RCON configuration resolution without exposing secrets. This tool is available even when RCON execution is not configured.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "configPath": {
+          "type": "string"
+        },
+        "profile": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "create_rcon_config",
+    "description": "Create an example Minecraft RCON config file. Existing files are not overwritten unless force is true; the result includes a warning when a file already exists.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "configPath": {
+          "type": "string"
+        },
+        "profile": {
+          "type": "string"
+        },
+        "host": {
+          "type": "string"
+        },
+        "port": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "passwordEnv": {
+          "type": "string"
+        },
+        "preset": {
+          "type": "string",
+          "enum": [
+            "readonly",
+            "guarded",
+            "full"
+          ],
+          "default": "readonly"
+        },
+        "force": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_authoring_guardrails",
+    "description": "List output guardrails that prevent unsupported Minecraft authoring claims and generation steps.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_guardrail",
+    "description": "Get one Minecraft authoring output guardrail by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_authoring_diagnostics",
+    "description": "List pre-finalization diagnostics for generated Minecraft datapack, resourcepack, and Paper plugin files, code, and answers.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_diagnostic",
+    "description": "Get one Minecraft authoring diagnostic by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_context",
+    "description": "Get preflight, task recipes, diagnostics, intent lookup routing, and evidence bundle in one source-backed context before generating Minecraft files or code.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "required": [
+        "domain"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_claim_policies",
+    "description": "List required evidence, allowed wording, and disallowed wording for Minecraft authoring claim types.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_claim_policy",
+    "description": "Get one Minecraft authoring claim policy by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_output_requirements",
+    "description": "List final-output requirements that keep Minecraft authoring responses explicit about versions, evidence, gaps, and non-guarantees.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_output_requirement",
+    "description": "Get one Minecraft authoring final-output requirement by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_response_patterns",
+    "description": "List response patterns for source-backed Minecraft authoring answers, including verified facts, gaps, and non-guarantees.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_response_pattern",
+    "description": "Get one Minecraft authoring response pattern by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_authoring_preflight",
+    "description": "Get resolved version, checklist, fact surfaces, coverage, relevant downloadable data, and warnings before generating Minecraft files or code.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "required": [
+        "domain"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_evidence_bundle",
+    "description": "Get source policy, primary sources, version sources, relevant data files, links, and warnings for a Minecraft authoring domain/version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "required": [
+        "domain"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_source_report",
+    "description": "Get source tiers, prohibited automation, community structured datasets, and optional domain/version provenance. Use this before deciding whether an external source is allowed.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_source_tiers",
+    "description": "List allowed source tiers and limits, including official, derived, community structured, human-reviewed, and human-only background tiers.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_source_tier",
+    "description": "Get one source tier by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_community_datasets",
+    "description": "List recommended structured community datasets such as PrismarineJS/minecraft-data, PrismarineJS/minecraft-assets, and misode/mcmeta.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_community_datasets",
+    "description": "Search recommended structured community datasets for corroborating Minecraft facts, including misode/mcmeta and PrismarineJS/minecraft-data. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "limit": {
+          "type": "number",
+          "default": 10
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_community_dataset",
+    "description": "Get one recommended structured community dataset by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_intent_lookups",
+    "description": "List intent-to-lookup routing entries that tell an AI which exact minecraft-skills surfaces to inspect for a user request.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_intent_lookup",
+    "description": "Get one intent-to-lookup routing entry by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_fact_surfaces",
+    "description": "List machine-verifiable minecraft-skills fact surfaces, including guarantees and non-guarantees.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_fact_surface",
+    "description": "Get one minecraft-skills fact surface by id.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_coverage_summary",
+    "description": "Get bundled data coverage counts for Java versions, datapacks, resourcepacks, Paper plugins, and packaged skills.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_data_manifest",
+    "description": "Get the downloadable minecraft-skills data manifest and current data version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_support_matrix",
+    "description": "Get version aliases and bundled/downloadable data support matrix for choosing the right Minecraft data target.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_version_support",
+    "description": "List per-version Minecraft domain coverage, pack formats, Paper support, and generated surface availability.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_cache_status",
+    "description": "Get minecraft-skills cache directory and cached data files.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "fetch_mojang_server_jar",
+    "description": "Cache the official Mojang/Piston server jar for a bundled Java version so vanilla datapack JSON files can be read exactly.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "force": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "fetch_data",
+    "description": "Download manifest data entries into the local minecraft-skills cache by kind, version, or path.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "baseUrl": {
+          "type": "string"
+        },
+        "force": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "clean_cache",
+    "description": "Remove cached files for the current minecraft-skills data version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "latest_version",
+    "description": "Resolve the latest bundled Minecraft version for an edition.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_versions",
+    "description": "List bundled Minecraft versions for an edition.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_mojang_version_metadata",
+    "description": "Get Mojang/Piston official Java version metadata URLs, jar downloads, SHA-1s, pack formats, protocol/world versions, and provenance for a bundled Minecraft version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_version",
+    "description": "Get canonical metadata for a bundled Minecraft version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_pack_formats",
+    "description": "List data pack and resource pack format numbers by bundled Minecraft version, with Paper plugin support status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_pack_format",
+    "description": "Get the data pack or resource pack format for one bundled Minecraft version, including minor format when available.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ],
+          "default": "datapack"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "find_versions_by_pack_format",
+    "description": "Find bundled Minecraft versions that use a data pack or resource pack format, optionally matching a minor format.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ]
+        },
+        "format": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "minor": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "domain",
+        "format"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_versions",
+    "description": "Compare bundled Minecraft version metadata, pack formats, Paper status, and vanilla inventory summaries.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_server_reports",
+    "description": "Get compact official Minecraft server reports summary for a bundled Java version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_command_details",
+    "description": "Read a bounded subtree of an exact-version official command report. Path is an array of literal or argument node names, not an executable command. Returns parser properties, executable markers, explicit redirects, and child names; omitted results are explicit.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "path": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256
+          },
+          "maxItems": 128
+        },
+        "depth": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2000
+        }
+      },
+      "required": [
+        "version"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_entity_metadata",
+    "description": "Get exact-version static entity metadata accessor indexes, inherited declaring classes, value types, serializers and serializer IDs from hash-verified official Java servers (26.3, 26.2 or 1.21.11). Includes source hashes and registry/extraction coverage. Does not establish default values, bit meanings, runtime initialization or mod metadata. Missing heavy data is unavailable with explicit fetch guidance; never downloads implicitly.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "maxLength": 128,
+          "description": "Exact Minecraft version. Supported: 26.3, 26.2 and 1.21.11."
+        },
+        "entityId": {
+          "type": "string",
+          "maxLength": 256,
+          "description": "Namespaced vanilla entity ID, e.g. minecraft:armor_stand. Use registry search with minecraft:entity_type to discover IDs."
+        }
+      },
+      "required": [
+        "version",
+        "entityId"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_block_state_definition",
+    "description": "Get version-specific block properties, allowed values, explicit default state, and paginated state tuples from official server reports. Use registry search to find block IDs. Missing data is unavailable, never an empty definition.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "blockId": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "offset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 4096
+        }
+      },
+      "required": [
+        "version",
+        "blockId"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_registry_entries",
+    "description": "Search version-specific registry entry IDs and optional protocol IDs generated from official Minecraft server reports.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "const": "java",
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "limit": {
+          "type": "integer",
+          "maximum": 500,
+          "minimum": 1,
+          "default": 50
+        },
+        "contains": {
+          "type": "string"
+        },
+        "exact": {
+          "type": "string"
+        },
+        "prefix": {
+          "type": "string"
+        },
+        "registry": {
+          "type": "string"
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_registry_entries",
+    "description": "Compare added and removed registry entry IDs plus reported protocol ID changes only where both official version indexes cover the registry; excluded registries include per-version coverage status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "registry": {
+          "type": "string"
+        },
+        "exact": {
+          "type": "string"
+        },
+        "contains": {
+          "type": "string"
+        },
+        "prefix": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_datapack_schema_surface",
+    "description": "Get observed vanilla datapack JSON field shapes extracted from official server jar data for a bundled Java version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_datapack_schema",
+    "description": "Search observed vanilla datapack JSON field paths by kind, exact path, or text. This is observed vanilla data, not a normative schema.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "contains": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_datapack_schema",
+    "description": "Compare observed vanilla datapack JSON field paths between bundled Java versions.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "contains": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "classify_pack_files",
+    "description": "Classify datapack or resourcepack file paths into known Minecraft file kinds and report whether observed schema data is available.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ]
+        }
+      },
+      "required": [
+        "paths"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_pack_file_schema",
+    "description": "Get an observed JSON Schema-style shape for one datapack or resourcepack file path when schema-backed data is available. Results are non-normative.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "path": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ]
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_pack_files",
+    "description": "Validate datapack or resourcepack file contents against the version-aware non-normative pack file schemas exposed by minecraft-skills.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ]
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "content": {}
+            },
+            "required": [
+              "path",
+              "content"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "domain",
+        "files"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_datapack_json",
+    "description": "Validate one or more datapack JSON files for a target Java version. This is a discoverable datapack JSON validator alias for validate_pack_files using domain=datapack.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "content": {}
+            },
+            "required": [
+              "path",
+              "content"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "files"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "inspect_resourcepack_png_alpha_bounds",
+    "description": "Inspect one complete static PNG for nonzero-alpha content bounds, transparent margins, alpha counts, and optional nonempty/minimum-margin caller policy. The bounded result does not return pixels, RGB samples, paths, rendered output, APNG frames, or .mcmeta animation frames.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "contentBase64": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 22369624,
+          "description": "Canonical padded Base64 for one complete PNG datastream."
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "maxInputBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16777216,
+              "default": 16777216
+            },
+            "maxWidth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16384,
+              "default": 16384
+            },
+            "maxHeight": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16384,
+              "default": 16384
+            },
+            "maxPixels": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 67108864,
+              "default": 67108864
+            },
+            "maxChunks": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100000,
+              "default": 100000
+            },
+            "maxDiagnostics": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 100
+            },
+            "maxInflatedBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 67108864,
+              "default": 67108864
+            }
+          },
+          "additionalProperties": false
+        },
+        "requirements": {
+          "type": "object",
+          "properties": {
+            "nonEmpty": {
+              "type": "boolean",
+              "description": "Require at least one pixel whose decoded alpha sample is nonzero."
+            },
+            "minimumTransparentMarginPixels": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16384,
+              "description": "Require this many fully transparent pixels on every side of a nonempty content box."
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "contentBase64"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_player_skin_layout",
+    "description": "Validate Minecraft Java player-skin dimensions and optional canonical base-face and hat source rectangles. Returns audited 64x64/current and 64x32/legacy layout evidence; it accepts no image bytes or player identity and does not validate pixels, alpha, conversion output, or GUI rendering.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16384
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16384
+        },
+        "sourceRects": {
+          "type": "object",
+          "properties": {
+            "base": {
+              "type": "object",
+              "properties": {
+                "x": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16384
+                },
+                "y": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16384
+                },
+                "width": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 16384
+                },
+                "height": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 16384
+                }
+              },
+              "required": [
+                "x",
+                "y",
+                "width",
+                "height"
+              ],
+              "additionalProperties": false
+            },
+            "hat": {
+              "type": "object",
+              "properties": {
+                "x": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16384
+                },
+                "y": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16384
+                },
+                "width": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 16384
+                },
+                "height": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 16384
+                }
+              },
+              "required": [
+                "x",
+                "y",
+                "width",
+                "height"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_resourcepack_png",
+    "description": "Validate complete PNG bytes for a resource pack using bounded PNG signature, chunk, IHDR, method, and CRC checks. This structural validator does not decompress IDAT data or claim rendered-texture validity.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "contentBase64": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 22369624,
+          "description": "Canonical padded Base64 for one complete PNG datastream."
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "maxInputBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16777216,
+              "default": 16777216
+            },
+            "maxWidth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16384,
+              "default": 16384
+            },
+            "maxHeight": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16384,
+              "default": 16384
+            },
+            "maxPixels": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 67108864,
+              "default": 67108864
+            },
+            "maxChunks": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100000,
+              "default": 100000
+            },
+            "maxDiagnostics": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 100
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "contentBase64"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "resolve_datapack_tag",
+    "description": "Resolve one Java 26.3, 26.2 or 1.21.11 tag across explicitly ordered datapacks (lowest priority first), including append/replace, nested tags, optional entries, ordered membership and source evidence. Cached official vanilla tags are included by default; no download occurs. Required missing references never return a partial loaded tag. Missing metadata/content, overlays, filters, cycles and unvalidated custom registry/function resources remain incomplete.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "enum": [
+            "26.3",
+            "26.2",
+            "1.21.11"
+          ]
+        },
+        "registry": {
+          "type": "string",
+          "maxLength": 512,
+          "description": "Tag-enabled vanilla registry ID, e.g. minecraft:item, minecraft:worldgen/biome, or minecraft:function."
+        },
+        "tag": {
+          "type": "string",
+          "maxLength": 512,
+          "description": "Tag resource ID without the # prefix."
+        },
+        "includeVanilla": {
+          "type": "boolean",
+          "default": true
+        },
+        "packs": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "files"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128,
+                "pattern": "^[a-zA-Z0-9_.-]+$",
+                "description": "Unique provenance name; vanilla is reserved."
+              },
+              "files": {
+                "type": "array",
+                "maxItems": 25000,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "path"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "maxLength": 4096
+                    },
+                    "content": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "maxLength": 16777216
+                        },
+                        {
+                          "type": "object"
+                        }
+                      ],
+                      "description": "JSON text or object for tag files and pack.mcmeta. Other paths provide existence evidence only."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "default": 100
+        }
+      },
+      "required": [
+        "version",
+        "registry",
+        "tag",
+        "packs"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_datapack_project",
+    "description": "Validate a complete datapack project's safe and version-correct paths, pack.mcmeta, command-position function calls, function and registry tags, advancement parents, local cycles, and bounded reference evidence. Optional merged-namespace dependencies, pack overlays, schema-unavailable JSON, macro commands, and unsupported graph kinds are reported as incomplete instead of guessed.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "assumeLocalNamespacesComplete": {
+          "type": "boolean",
+          "default": true,
+          "description": "Treat unresolved references in submitted namespaces and unresolved minecraft references as hard missing errors. Set false when another pack or mod may merge resources into those namespaces."
+        },
+        "files": {
+          "type": "array",
+          "maxItems": 25000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "maxLength": 4096
+              },
+              "content": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 16777216
+                  },
+                  {
+                    "type": "object"
+                  }
+                ],
+                "description": "UTF-8 JSON/mcmeta/mcfunction text, or a parsed JSON object. Binary NBT content should be omitted; its path is indexed but payload semantics are not inspected."
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "default": 100
+        }
+      },
+      "required": [
+        "files"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_resourcepack_project",
+    "description": "Validate supplied target-version pack.mcmeta, blockstate variants/multipart model references, item-definition and legacy override model references, model parents, inherited texture references, local model-parent cycles, sounds.json graphs, bounded Ogg/Vorbis identification headers, and complete PNG bytes across a resource-pack project. Missing root metadata, unsupported asset graphs, overlays, and omitted PNG bytes remain explicit completeness gaps. Blockstate conditions, property values, and rendering are not validated. For OGG files, pass at most the first 58 bytes as contentBase64.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "files": {
+          "type": "array",
+          "maxItems": 25000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "maxLength": 4096
+              },
+              "content": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 16777216
+                  },
+                  {
+                    "type": "object"
+                  }
+                ],
+                "description": "JSON text or object content. OGG and PNG files must use contentBase64 instead."
+              },
+              "contentBase64": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 22369624,
+                "description": "Canonical padded Base64 for one complete PNG datastream, or at most the first 58 bytes of an OGG file. Do not send a full audio file."
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false,
+            "not": {
+              "anyOf": [
+                {
+                  "allOf": [
+                    {
+                      "properties": {
+                        "path": {
+                          "pattern": "\\.[oO][gG][gG]$"
+                        }
+                      },
+                      "required": [
+                        "path"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "content"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "allOf": [
+                    {
+                      "properties": {
+                        "path": {
+                          "pattern": "\\.[pP][nN][gG]$"
+                        }
+                      },
+                      "required": [
+                        "path"
+                      ]
+                    },
+                    {
+                      "required": [
+                        "content"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "default": 100
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "maxBinaryContentBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 67108864,
+              "default": 67108864
+            }
+          },
+          "additionalProperties": false
+        },
+        "pngLimits": {
+          "type": "object",
+          "properties": {
+            "maxInputBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16777216,
+              "default": 16777216
+            },
+            "maxWidth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16384,
+              "default": 16384
+            },
+            "maxHeight": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16384,
+              "default": 16384
+            },
+            "maxPixels": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 67108864,
+              "default": 67108864
+            },
+            "maxChunks": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100000,
+              "default": 100000
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "files"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_server_access_list",
+    "description": "Validate canonical vanilla whitelist.json, ops.json, banned-players.json, or banned-ips.json content offline. Results are bounded and never return input player names, UUIDs, IP addresses, ban reasons, or ban sources.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "whitelist",
+            "ops",
+            "banned-players",
+            "banned-ips"
+          ]
+        },
+        "content": {
+          "type": "string",
+          "maxLength": 2097152,
+          "description": "UTF-8 JSON text. Byte, entry, field, string, node, and diagnostic limits also apply."
+        },
+        "evaluatedAt": {
+          "type": "string",
+          "minLength": 24,
+          "maxLength": 24,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$",
+          "description": "Optional canonical UTC instant used to classify dated bans. The evaluated instant is always returned."
+        }
+      },
+      "required": [
+        "kind",
+        "content"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "inspect_blockbench_project",
+    "description": "Inspect bounded raw JSON text or structured .bbmodel data for metadata and exact case-sensitive animation/group names. This is not a complete Blockbench, animation, rendering, plugin-format, or ModelEngine validator.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "project": {
+          "oneOf": [
+            {
+              "type": "string",
+              "maxLength": 8388608,
+              "description": "Raw uncompressed .bbmodel JSON text. <lz> data is reported unsupported."
+            },
+            {
+              "type": "object",
+              "description": "Parsed .bbmodel object. Original raw-source duplicate keys cannot be proven."
+            }
+          ]
+        },
+        "requireAnimations": {
+          "type": "array",
+          "maxItems": 128,
+          "items": {
+            "type": "string",
+            "maxLength": 512
+          }
+        },
+        "requireGroups": {
+          "type": "array",
+          "maxItems": 128,
+          "items": {
+            "type": "string",
+            "maxLength": 512
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 200
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "analyze_minecraft_performance",
+    "description": "Analyze bounded normalized Minecraft performance time series for coverage, summary statistics, threshold intervals, before/after changes, trends, and exact-timestamp MSPT associations. Results never claim causation; only TPS 20 and MSPT 50 ms use Paper-backed defaults.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "samples": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 10000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "timestamp": {
+                "type": "string",
+                "minLength": 24,
+                "maxLength": 24,
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+              },
+              "tps": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "mspt": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "cpuPercent": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "heapUsedBytes": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "loadedChunks": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "entities": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "players": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "gcPauseMs": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              }
+            },
+            "required": [
+              "timestamp"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "thresholds": {
+          "type": "object",
+          "properties": {
+            "tps": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maximum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            },
+            "mspt": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maximum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            },
+            "cpuPercent": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "maximum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            },
+            "heapUsedBytes": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maximum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            },
+            "loadedChunks": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maximum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            },
+            "entities": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maximum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            },
+            "players": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maximum": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            },
+            "gcPauseMs": {
+              "type": "object",
+              "properties": {
+                "minimum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "maximum": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                }
+              },
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                }
+              ],
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "expectedIntervalSeconds": {
+          "type": "number",
+          "minimum": 0.001,
+          "maximum": 86400
+        },
+        "comparison": {
+          "type": "object",
+          "properties": {
+            "splitAt": {
+              "type": "string",
+              "minLength": 24,
+              "maxLength": 24,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$"
+            }
+          },
+          "required": [
+            "splitAt"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "samples"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_resourcepack_translations",
+    "description": "Validate caller-supplied Java resource-pack locale files as one global translation-key map per locale. Reports bounded raw duplicate-key, selected-locale missing/extra, override-order, and Mojang placeholder-reference evidence without returning translation values.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "default": "latest"
+        },
+        "files": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 512,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              },
+              "content": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 2097152
+                  },
+                  {
+                    "type": "object",
+                    "maxProperties": 50000,
+                    "propertyNames": {
+                      "maxLength": 512
+                    },
+                    "additionalProperties": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "maxLength": 32768
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "boolean"
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "required": [
+              "path",
+              "content"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "referenceLocale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "default": "en_us"
+        },
+        "requiredLocales": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        },
+        "argumentCounts": {
+          "type": "object",
+          "maxProperties": 50000,
+          "propertyNames": {
+            "maxLength": 512
+          },
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1024
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "default": 100
+        }
+      },
+      "required": [
+        "files"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_pack_migration_plan",
+    "description": "Build a datapack or resourcepack version migration plan from from/to versions and optional pack file paths. Includes pack format changes, file classification, observed schema lookups, path changes, and considerations.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ]
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        }
+      },
+      "required": [
+        "domain",
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_mixin_config",
+    "description": "Validate bounded SpongePowered Mixin config JSON and optional supplied-archive entry paths offline. String input preserves raw duplicate-key evidence; parsed object input cannot prove source-key uniqueness. Missing entries from one supplied archive do not prove absence from dependencies, the runtime classpath, or plugin-generated mixins.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "config": {
+          "oneOf": [
+            {
+              "type": "string",
+              "maxLength": 262144
+            },
+            {
+              "type": "object"
+            }
+          ],
+          "description": "Raw Mixin config JSON text or an already-parsed JSON object. Prefer raw text when duplicate-key source evidence matters."
+        },
+        "archiveEntries": {
+          "type": "array",
+          "maxItems": 25000,
+          "items": {
+            "type": "string",
+            "maxLength": 1024
+          },
+          "description": "Logical paths from one supplied archive only; binary archives and local filesystem paths are not accepted."
+        },
+        "archiveEntriesComplete": {
+          "type": "boolean",
+          "default": false,
+          "description": "Caller claim that archiveEntries is complete for the supplied archive, never for the runtime classpath."
+        }
+      },
+      "required": [
+        "config"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "inspect_java_targets",
+    "description": "Assess bounded caller-extracted classfile paths and major/minor versions for supplied Java 8–26 and preview settings. Select standard Multi-Release JAR entries and report unknown/incomplete evidence. Metadata only: does not read local paths, inspect archive/class bytes, execute code, inspect nested JARs, or prove JVM/linkage/Minecraft compatibility. For actual JAR bytes use CLI minecraft inspect-java-targets <jar> --java <release>.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "targetJavaRelease": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 26
+        },
+        "previewEnabled": {
+          "type": "boolean",
+          "description": "Supplied runtime setting; actual JVM flags are not observed. Defaults to false."
+        },
+        "multiRelease": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Extracted main-manifest Multi-Release setting; null when unknown."
+        },
+        "classEntriesComplete": {
+          "type": "boolean",
+          "description": "Caller claim that classes covers every .class entry in this archive. Does not cover nested JARs or the runtime classpath."
+        },
+        "classes": {
+          "type": "array",
+          "maxItems": 16384,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1024
+              },
+              "majorVersion": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 65535
+              },
+              "minorVersion": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 65535
+              }
+            },
+            "required": [
+              "path",
+              "majorVersion",
+              "minorVersion"
+            ]
+          }
+        }
+      },
+      "required": [
+        "targetJavaRelease",
+        "multiRelease",
+        "classEntriesComplete",
+        "classes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_jar_inventories",
+    "description": "Compare bounded extracted Fabric, Paper/Bukkit and Velocity JAR inventory records by exact platform and declared ID. Report known hash/version/filename changes, duplicates and unidentified or incomplete evidence without treating unknown hashes as content changes or asserting absence against incomplete inventories. All hashes and scan completeness are caller claims. No local paths, binary uploads, downloads, recursive scanning, code execution, dependency resolution or runtime compatibility proof. Use CLI minecraft jars inventory/diff to collect local JAR bytes.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "left": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "schemaVersion": {
+              "type": "integer",
+              "const": 1
+            },
+            "scanComplete": {
+              "type": "boolean",
+              "description": "Caller claim that all direct archive candidates were inventoried; not binary verification."
+            },
+            "records": {
+              "type": "array",
+              "maxItems": 512,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "archiveName": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 255,
+                    "description": "Logical .jar basename only, never an absolute or relative filesystem path."
+                  },
+                  "platform": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "enum": [
+                      "fabric",
+                      "paper",
+                      "velocity",
+                      null
+                    ]
+                  },
+                  "id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1,
+                    "maxLength": 128
+                  },
+                  "version": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1,
+                    "maxLength": 2048
+                  },
+                  "sha256": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^[a-fA-F0-9]{64}$"
+                  },
+                  "byteLength": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 67108864
+                  },
+                  "metadataIssue": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "enum": [
+                      "archive-limit",
+                      "archive-unreadable",
+                      "descriptor-missing",
+                      "multiple-platform-descriptors",
+                      "identity-unavailable",
+                      "jar-read-failed",
+                      null
+                    ]
+                  }
+                },
+                "required": [
+                  "archiveName",
+                  "platform",
+                  "id",
+                  "version",
+                  "sha256",
+                  "byteLength",
+                  "metadataIssue"
+                ]
+              }
+            }
+          },
+          "required": [
+            "schemaVersion",
+            "scanComplete",
+            "records"
+          ]
+        },
+        "right": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "schemaVersion": {
+              "type": "integer",
+              "const": 1
+            },
+            "scanComplete": {
+              "type": "boolean",
+              "description": "Caller claim that all direct archive candidates were inventoried; not binary verification."
+            },
+            "records": {
+              "type": "array",
+              "maxItems": 512,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "archiveName": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 255,
+                    "description": "Logical .jar basename only, never an absolute or relative filesystem path."
+                  },
+                  "platform": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "enum": [
+                      "fabric",
+                      "paper",
+                      "velocity",
+                      null
+                    ]
+                  },
+                  "id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1,
+                    "maxLength": 128
+                  },
+                  "version": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1,
+                    "maxLength": 2048
+                  },
+                  "sha256": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^[a-fA-F0-9]{64}$"
+                  },
+                  "byteLength": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 67108864
+                  },
+                  "metadataIssue": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "enum": [
+                      "archive-limit",
+                      "archive-unreadable",
+                      "descriptor-missing",
+                      "multiple-platform-descriptors",
+                      "identity-unavailable",
+                      "jar-read-failed",
+                      null
+                    ]
+                  }
+                },
+                "required": [
+                  "archiveName",
+                  "platform",
+                  "id",
+                  "version",
+                  "sha256",
+                  "byteLength",
+                  "metadataIssue"
+                ]
+              }
+            }
+          },
+          "required": [
+            "schemaVersion",
+            "scanComplete",
+            "records"
+          ]
+        }
+      },
+      "required": [
+        "left",
+        "right"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "analyze_minecraft_log",
+    "description": "Structure a bounded Minecraft Java log, Java stack trace, or crash report into explicit log events, exception and suppressed branches, the last explicit primary cause, explicit Mixin runtime failure wording, explicit missing-class and class-initialization failure evidence, crash metadata, platform/version statements, JAR artifacts, and explicitly named mod/plugin IDs. Sensitive values, IP addresses, and absolute paths are redacted before retained output; extracted evidence does not assign blame or validate Mixin mappings, refmaps, configuration, target bytecode, dependencies, classpaths, JAR contents, shading, fixes, root causes, or runtime compatibility.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "maxLength": 2097152,
+          "description": "UTF-8-decoded log text. Do not send binary log archives."
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "maxInputBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2097152
+            },
+            "maxCharacters": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2097152
+            },
+            "maxLines": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50000
+            },
+            "maxLineCharacters": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16384
+            },
+            "maxEvents": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 500
+            },
+            "maxExceptionChains": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "maxMixinFailures": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "maxClassLoadingFailures": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            },
+            "maxExceptionDepth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64
+            },
+            "maxExceptionEntries": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 500
+            },
+            "maxStackFrames": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2000
+            },
+            "maxPlatforms": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50
+            },
+            "maxArtifacts": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 250
+            },
+            "maxComponents": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 250
+            },
+            "maxTextCharacters": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2048
+            },
+            "maxRetainedTextCharacters": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 524288
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_all",
+    "description": "Search across Minecraft catalog guidance, datapack command/schema/path indexes, resourcepack path/model/asset indexes, and Paper API indexes. Read-only: unavailable downloadable indexes are skipped, with searchComplete=false, unavailableSurfaces, and explicit fetch_data recovery guidance; no data is downloaded automatically. searchComplete describes indexed-source availability, not complete Minecraft behavior coverage. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "limit": {
+          "type": "number",
+          "default": 20
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_modrinth_pack",
+    "description": "Validate Modrinth modrinth.index.json data and optional .mrpack archive-entry metadata offline, including paths, hashes, URLs, environments, overrides, and index/archive consistency. Pass metadata only; binary archives are not accepted.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "index": {},
+        "archiveEntries": {
+          "type": "array",
+          "maxItems": 25000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "compressedSize": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "directory": {
+                "type": "boolean"
+              },
+              "compressionMethod": {
+                "type": "integer",
+                "enum": [
+                  0,
+                  8
+                ]
+              },
+              "flags": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65535
+              },
+              "crc32": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4294967295
+              },
+              "unixMode": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 65535
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "additionalDownloadHosts": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "type": "string"
+          },
+          "description": "Exact additional HTTPS host names to allow. Each use produces a non-official-host warning."
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "maxArchiveBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 536870912
+            },
+            "maxArchiveEntries": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 25000
+            },
+            "maxIndexBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16777216
+            },
+            "maxEntryUncompressedBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 536870912
+            },
+            "maxTotalUncompressedBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4294967296
+            },
+            "maxCompressionRatio": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 200
+            },
+            "maxDiagnostics": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "index"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_fabric_mod_set",
+    "description": "Check dependencies of a fixed, explicitly selected Fabric mod metadata set offline. Supply schema-v1 fabric.mod.json objects or JSON text, physical environment, exact Loader-reported runtime versions, and a completeness assertion. Applies Fabric predicates, provides aliases, dependency severities, and v1 environment softening. Does not solve candidate versions, select nested JARs, or prove runtime compatibility; nested declarations keep whole-set coverage incomplete.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "mods": {
+          "type": "array",
+          "maxItems": 512,
+          "items": {
+            "type": "object",
+            "properties": {
+              "metadata": {
+                "oneOf": [
+                  {
+                    "type": "object"
+                  },
+                  {
+                    "type": "string",
+                    "maxLength": 2097152
+                  }
+                ]
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              }
+            },
+            "required": [
+              "metadata"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "environment": {
+          "type": "string",
+          "enum": [
+            "client",
+            "server"
+          ]
+        },
+        "runtimeVersions": {
+          "type": "object",
+          "properties": {
+            "minecraft": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            },
+            "java": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            },
+            "fabricloader": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "required": [
+            "minecraft",
+            "java",
+            "fabricloader"
+          ],
+          "additionalProperties": false,
+          "description": "Exact versions reported by Loader; launcher snapshot names are not normalized."
+        },
+        "selectionComplete": {
+          "type": "boolean",
+          "description": "Explicit caller assertion that the entire selected set is supplied. Missing dependencies remain unverified for incomplete sets."
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "maxMods": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 512
+            },
+            "maxInputBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 8388608
+            },
+            "maxDependencyEdges": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50000
+            },
+            "maxDiagnostics": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200
+            },
+            "maxMetadataBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2097152
+            },
+            "maxMetadataNodes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20000
+            },
+            "maxMetadataDepth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64
+            },
+            "maxMetadataStringBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2097152
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "mods",
+        "environment",
+        "runtimeVersions",
+        "selectionComplete"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_fabric_mod",
+    "description": "Check bounded structural rules for current Fabric Loader fabric.mod.json schema v1 and optional JAR entry metadata offline. Pass parsed metadata or bounded JSON text plus entry metadata; binary JARs are not accepted. This does not validate dependency predicates or satisfaction, entrypoint classes or runtime loading, mixin/access-widener syntax, nested JAR metadata, or icon pixels.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "metadata": {
+          "oneOf": [
+            {
+              "type": "string",
+              "maxLength": 2097152
+            },
+            {
+              "type": "object"
+            }
+          ],
+          "description": "Parsed fabric.mod.json data or its UTF-8 JSON text. This tool supports the current schemaVersion 1 only."
+        },
+        "archiveEntries": {
+          "type": "array",
+          "maxItems": 20000,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "maxLength": 4096
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "directory": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Optional central-directory-style metadata. Omit it for fabric.mod.json-only validation; do not send archive bytes."
+        },
+        "limits": {
+          "type": "object",
+          "properties": {
+            "maxArchiveEntries": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20000
+            },
+            "maxMetadataBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2097152
+            },
+            "maxDiagnostics": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200
+            },
+            "maxMetadataNodes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 20000
+            },
+            "maxMetadataDepth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 64
+            },
+            "maxMetadataStringBytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2097152
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "metadata"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_paper_plugin_jar",
+    "description": "Validate bounded plugin.yml/paper-plugin.yml text plus local Paper/Bukkit plugin JAR entry metadata offline. MCP does not accept binary JARs, so ZIP structure and CRC integrity remain explicitly unverified.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "archiveEntries": {
+          "type": "array",
+          "maxItems": 16384,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1024
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 134217728
+              },
+              "compressedSize": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 67108864
+              },
+              "directory": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "path",
+              "size"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "archiveEntriesComplete": {
+          "type": "boolean",
+          "description": "True only when archiveEntries is the complete JAR central-directory listing. Missing-entry errors require this evidence."
+        },
+        "pluginYml": {
+          "type": "string",
+          "maxLength": 262144
+        },
+        "paperPluginYml": {
+          "type": "string",
+          "maxLength": 262144
+        }
+      },
+      "required": [
+        "archiveEntries",
+        "archiveEntriesComplete"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "validate_velocity_plugin_jar",
+    "description": "Validate bounded velocity-plugin.json data plus Velocity plugin JAR entry metadata offline. MCP does not accept binary JARs, so ZIP structure, CRC integrity, entrypoint classfile/Java target, and runtime-visible @Plugin evidence remain explicitly unverified.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "descriptor": {
+          "oneOf": [
+            {
+              "type": "string",
+              "maxLength": 262144
+            },
+            {
+              "type": "object"
+            }
+          ],
+          "description": "velocity-plugin.json text or its parsed JSON object."
+        },
+        "archiveEntries": {
+          "type": "array",
+          "maxItems": 16384,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1024
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 134217728
+              },
+              "compressedSize": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 67108864
+              },
+              "directory": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "path",
+              "size"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "archiveEntriesComplete": {
+          "type": "boolean",
+          "description": "True only for a complete JAR central-directory listing. Missing-entry errors require this evidence."
+        }
+      },
+      "required": [
+        "descriptor",
+        "archiveEntries",
+        "archiveEntriesComplete"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_fabric_toolchain",
+    "description": "Resolve the maintained mapping mode and Loom plugin ID, then look up bounded Fabric Loader, Intermediary, and Yarn candidates for a Minecraft game version from the official live Fabric Meta v2 API. Loader recommendations do not require Yarn; stable flags are selection metadata, not a full compatibility guarantee.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "limit": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 50,
+          "default": 10
+        },
+        "timeoutMs": {
+          "type": "number",
+          "minimum": 100,
+          "maximum": 30000,
+          "default": 5000
+        }
+      },
+      "required": [
+        "gameVersion"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_fabric_api_types",
+    "description": "Search public Fabric API types under net.fabricmc.fabric.api in official Maven fatjavadoc search indexes for an exact Minecraft game version. Accepts fabricApiVersion to select a pinned artifact; otherwise selects the highest matching release. Covers API subpackages including rendering, networking, and GameTest; excludes Fabric internals, Loader, Mojang client internals, and runtime compatibility.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fabricApiVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "Exact Fabric API artifact version with matching +gameVersion suffix; defaults to highest matching release."
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[0-9A-Za-z][0-9A-Za-z._-]*$"
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "packagePrefix": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "description": "Exact package or subpackage prefix under net.fabricmc.fabric.api.client.rendering.v1 or net.fabricmc.fabric.api.client.renderer.v1."
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 50
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 60000,
+          "default": 15000
+        }
+      },
+      "required": [
+        "gameVersion"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_fabric_api_members",
+    "description": "Search declared public Fabric API members under net.fabricmc.fabric.api in official Maven fatjavadoc search indexes for an exact Minecraft game version. Preserves overload fragments and nested type names across API subpackages. For declarations and documentation prose, copy the returned artifact and member selectors to get_fabric_api_member_details. Search indexes do not infer inherited members, Fabric internals, Loader, Mojang client internals, runtime behavior, or compatibility.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fabricApiVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "description": "Exact Fabric API artifact version with matching +gameVersion suffix; defaults to highest matching release."
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[0-9A-Za-z][0-9A-Za-z._-]*$"
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "packagePrefix": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "description": "Exact package or subpackage prefix under net.fabricmc.fabric.api.client.rendering.v1 or net.fabricmc.fabric.api.client.renderer.v1."
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 50
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 60000,
+          "default": 15000
+        },
+        "type": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "constructor",
+            "method",
+            "field-or-enum-constant",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "gameVersion"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_fabric_api_member_details",
+    "description": "Extract bounded declaration and documentation prose for one exact member from the same verified official Fabric API fat Javadoc artifact selected by search_fabric_api_members. Copy fabricApiVersion, javadocPath, and javadocFragment from that search result. Documentation text is evidence, not an inferred runtime, lifecycle, thread-safety, or compatibility guarantee.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[0-9A-Za-z][0-9A-Za-z._-]*$"
+        },
+        "fabricApiVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "javadocPath": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "javadocFragment": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 60000,
+          "default": 15000
+        }
+      },
+      "required": [
+        "gameVersion",
+        "fabricApiVersion",
+        "javadocPath",
+        "javadocFragment"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "resolve_velocity_toolchain",
+    "description": "Resolve the current velocity-api Maven coordinate, official PaperMC repository and documentation links, and applicable documented Java requirement from bounded live official sources. Velocity versions are not treated as Minecraft game-version compatibility evidence.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50,
+          "default": 10
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 30000,
+          "default": 5000
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_modrinth_projects",
+    "description": "Search public Modrinth projects by text with optional Minecraft version, project type, loader, category, sorting, and pagination filters. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "version": {
+          "type": "string"
+        },
+        "projectType": {
+          "type": "string"
+        },
+        "loader": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "index": {
+          "type": "string",
+          "enum": [
+            "relevance",
+            "downloads",
+            "follows",
+            "newest",
+            "updated"
+          ],
+          "default": "relevance"
+        },
+        "offset": {
+          "type": "number",
+          "default": 0
+        },
+        "limit": {
+          "type": "number",
+          "default": 10
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_modrinth_project_versions",
+    "description": "List versions published for a Modrinth project ID or slug, optionally filtered by Minecraft versions, loaders, or featured status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "project": {
+          "type": "string"
+        },
+        "gameVersions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "loaders": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "includeChangelog": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "resolve_modrinth_compatibility",
+    "description": "Resolve bounded common Minecraft-version/loader metadata pairs and pair-specific latest published concrete versions for 2-10 public Modrinth projects. This reports Modrinth version metadata, not runtime interoperability.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 96
+          },
+          "minItems": 2,
+          "maxItems": 10
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "loader": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "default": 3
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30000,
+          "default": 10000
+        }
+      },
+      "required": [
+        "projects"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_modrinth_resource",
+    "description": "Get a public Modrinth project, dependency graph, version, version by file hash, user, tag list, or instance statistics.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "resource": {
+          "type": "string",
+          "enum": [
+            "project",
+            "project-dependencies",
+            "version",
+            "version-file",
+            "user",
+            "categories",
+            "loaders",
+            "game-versions",
+            "project-types",
+            "side-types",
+            "donation-platforms",
+            "report-types",
+            "statistics"
+          ]
+        },
+        "identifier": {
+          "type": "string"
+        },
+        "algorithm": {
+          "type": "string",
+          "enum": [
+            "sha1",
+            "sha512"
+          ]
+        }
+      },
+      "required": [
+        "resource"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "find_datapack_entries",
+    "description": "Search datapack commands, observed schema paths, and vanilla datapack paths. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "limit": {
+          "type": "number",
+          "default": 25
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "find_resourcepack_assets",
+    "description": "Search resourcepack vanilla paths, model/item summaries, and cached external asset indexes together. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "model",
+            "item-definition",
+            "texture",
+            "sound",
+            "language",
+            "blockstate",
+            "atlas",
+            "font",
+            "any"
+          ],
+          "default": "any"
+        },
+        "limit": {
+          "type": "number",
+          "default": 25
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "explain_pack_path",
+    "description": "Classify one datapack/resourcepack path, return its best schema, notes, and next lookup commands.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "path": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ]
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "suggest_minecraft_lookups",
+    "description": "Suggest the next minecraft-skills tools to call for a natural-language Minecraft task. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "task": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        },
+        "limit": {
+          "type": "number",
+          "default": 8
+        }
+      },
+      "required": [
+        "task"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_commands",
+    "description": "Search executable Minecraft command syntax paths generated from official server reports.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "const": "java",
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "limit": {
+          "type": "integer",
+          "maximum": 500,
+          "minimum": 1,
+          "default": 50
+        },
+        "contains": {
+          "type": "string"
+        },
+        "parser": {
+          "type": "string"
+        },
+        "prefix": {
+          "type": "string"
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_commands",
+    "description": "Compare executable Minecraft command syntax paths generated from official server reports between bundled versions.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "contains": {
+          "type": "string"
+        },
+        "prefix": {
+          "type": "string"
+        },
+        "parser": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_resourcepack_model_summary",
+    "description": "Get compact vanilla resource pack model and item definition JSON shape summary for a bundled Java version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_resourcepack_models",
+    "description": "Search vanilla resource pack model and item definition JSON paths for a bundled Java version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "const": "java",
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "limit": {
+          "type": "integer",
+          "maximum": 500,
+          "minimum": 1,
+          "default": 50
+        },
+        "contains": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "item-definition",
+            "model"
+          ]
+        },
+        "prefix": {
+          "type": "string"
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_resourcepack_assets_status",
+    "description": "Inspect the local cache state for InventivetalentDev/minecraft-assets resource pack assets for a Minecraft version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "ref": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "fetch_resourcepack_assets",
+    "description": "Cache a Minecraft version's InventivetalentDev/minecraft-assets path index and optionally its archive.zip.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "ref": {
+          "type": "string"
+        },
+        "indexOnly": {
+          "type": "boolean",
+          "default": false
+        },
+        "force": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_resourcepack_assets",
+    "description": "Search a cached InventivetalentDev/minecraft-assets path index for vanilla resource pack asset paths.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "const": "java",
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        },
+        "fetch": {
+          "type": "boolean",
+          "default": false
+        },
+        "force": {
+          "type": "boolean",
+          "default": false
+        },
+        "contains": {
+          "type": "string"
+        },
+        "extension": {
+          "type": "string"
+        },
+        "prefix": {
+          "type": "string"
+        },
+        "ref": {
+          "type": "string"
+        },
+        "suffix": {
+          "type": "string"
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_resourcepack_asset",
+    "description": "Fetch one InventivetalentDev/minecraft-assets resource pack file into cache and return metadata plus text content for text-like files.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string"
+        },
+        "ref": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "force": {
+          "type": "boolean",
+          "default": false
+        },
+        "includeContent": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "required": [
+        "version",
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_vanilla_inventory",
+    "description": "Get compact inventory of vanilla client assets and server data bundled for a Minecraft version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_vanilla_datapack_json_files",
+    "description": "Search exact vanilla data/**/*.json files inside a cached official Mojang server jar by kind, prefix, or substring. Fetch the jar first with fetch_mojang_server_jar.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "default": "latest"
+        },
+        "kind": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "prefix": {
+          "type": "string",
+          "maxLength": 4096
+        },
+        "contains": {
+          "type": "string",
+          "maxLength": 256
+        },
+        "limit": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 200,
+          "default": 25
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_vanilla_datapack_json_content",
+    "description": "Search parsed keys and primitive values across exact vanilla data/**/*.json files in one cached official Mojang server jar read. Fetch the jar first with fetch_mojang_server_jar.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "default": "latest"
+        },
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256
+        },
+        "kind": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "prefix": {
+          "type": "string",
+          "maxLength": 4096
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "keys",
+            "values",
+            "all"
+          ],
+          "default": "all"
+        },
+        "caseSensitive": {
+          "type": "boolean",
+          "default": false
+        },
+        "limit": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 25
+        },
+        "matchesPerFile": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 10,
+          "default": 3
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_vanilla_datapack_json",
+    "description": "Read one exact vanilla datapack JSON file from a cached official Mojang server jar. Returns either parsed JSON or raw text, never both, with a bounded serialized response.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "default": "latest"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "output": {
+          "type": "string",
+          "enum": [
+            "parsed",
+            "text"
+          ],
+          "default": "parsed",
+          "description": "Select parsed JSON or exact raw text output."
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_vanilla_paths",
+    "description": "Search bundled vanilla asset/data paths for a Minecraft version without returning the full inventory.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ],
+          "default": "datapack"
+        },
+        "prefix": {
+          "type": "string"
+        },
+        "contains": {
+          "type": "string"
+        },
+        "extension": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_vanilla_paths",
+    "description": "Compare bundled vanilla asset/data paths between Minecraft versions without returning full inventories.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "edition": {
+          "type": "string",
+          "enum": [
+            "java"
+          ],
+          "default": "java"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack"
+          ],
+          "default": "datapack"
+        },
+        "prefix": {
+          "type": "string"
+        },
+        "contains": {
+          "type": "string"
+        },
+        "extension": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number",
+          "default": 50
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "list_references",
+    "description": "List generated skill references, optionally filtered by domain.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "domain": {
+          "type": "string",
+          "enum": [
+            "datapack",
+            "resourcepack",
+            "paper-plugin"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_paper_plugin_data",
+    "description": "Get Paper plugin support metadata, latest Paper build information, and the spigot-event-list event search API contract.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_paper_api_reference",
+    "description": "Get Paper API Maven dependency, versioned Javadocs URL, Paper docs links, and event search defaults for a Minecraft version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_paper_api_index",
+    "description": "Get Paper Javadocs package index for a supported Minecraft version without copying Javadocs prose.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_paper_api",
+    "description": "Compare Paper Javadocs package indexes between two supported Minecraft versions.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_paper_api_surface",
+    "description": "Get Paper Javadocs type and member search-index surface for a supported Minecraft version without copying Javadocs prose.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "default": "latest"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_paper_types",
+    "description": "Search Paper Javadocs type names by package or text for a supported version.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "limit": {
+          "type": "integer",
+          "maximum": 500,
+          "minimum": 1,
+          "default": 50
+        },
+        "contains": {
+          "type": "string"
+        },
+        "packageName": {
+          "type": "string"
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_paper_members",
+    "description": "Search Paper Javadocs member labels by type, package, kind, or text for a supported version. Type-scoped searches include known supertypes with Javadocs hierarchy coverage and preserve declaring types. Read-only by default: explicitly set fetchMissing:true to download a missing, exact-version manifest-verified surface into the local cache, then search. For declarations and documentation, pass a returned URL to get_paper_member_details. Search labels alone do not prove behavioral guarantees.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "limit": {
+          "type": "integer",
+          "maximum": 500,
+          "minimum": 1,
+          "default": 50
+        },
+        "fetchMissing": {
+          "type": "boolean",
+          "description": "a boolean that explicitly allows downloading the missing exact-version surface into the local cache (manifest size and SHA-256 verified; 30-second deadline). Does not refresh existing data.",
+          "default": false
+        },
+        "contains": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "constructor",
+            "field-or-enum-constant",
+            "method",
+            "unknown"
+          ]
+        },
+        "packageName": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_paper_member_details",
+    "description": "Fetch one exact indexed Paper member's declaration, annotations, description, deprecation, and labeled documentation notes from official versioned Javadocs. Copy memberUrl from search_paper_members. Bound the request and output; missing sections remain explicit. Does not infer contracts or fetch other versions, linked pages, or missing API surfaces.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "default": "latest"
+        },
+        "memberUrl": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 30000,
+          "default": 10000
+        }
+      },
+      "required": [
+        "memberUrl"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "compare_paper_api_surface",
+    "description": "Compare Paper Javadocs type and member search-index surfaces between versions.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "from",
+        "to"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "search_paper_events",
+    "description": "Search Paper/Bukkit events through the configured sya-ri/spigot-event-list API. For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "For intent-based discovery, use concise English canonical Minecraft terms; translate non-English user intent before calling. Use the English terms only for the lookup, and keep the user's requested response language. Keep exact identifiers, namespace IDs, file paths, project titles, and content literals unchanged."
+        },
+        "version": {
+          "type": "string",
+          "default": "latest"
+        },
+        "source": {
+          "type": "string"
+        },
+        "limit": {
+          "type": "number",
+          "default": 20
+        }
+      },
+      "required": [
+        "query"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_source_policy",
+    "description": "Get source priority and license policy for redistributable Minecraft Skills data.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "get_evaluation_status",
+    "description": "Get the local opt-in MCP evaluation-history status and current minecraft-skills MCP and catalog data versions for this client context, including whether a project marker disables recording. This management call is never recorded.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "list_pending_evaluations",
+    "description": "List minimal summaries, including the recorded minecraft-skills MCP and catalog data versions, of recent tool calls recorded by this MCP process that still need an evaluation. Raw arguments and results are not returned. If multiple pending records share a tool name and no same-call receipt or metadata is available, do not infer their IDs from list position. This management call is never recorded.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100,
+          "default": 20
+        }
+      },
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  },
+  {
+    "name": "record_tool_evaluation",
+    "description": "Immediately evaluate one saved MCP tool call using the record ID from that same call's evaluation receipt or metadata. Use 1=unusable, 2=major gaps, 3=partly useful, 4=minor gaps, and 5=fully sufficient. Describe the information need independently instead of quoting conversation text. Reuse stable missing-feature keys for the same in-scope minecraft-skills capability; put wrong-tool choices and out-of-scope needs in the comment instead of missingFeatures. Replaces an existing evaluation for the same record. This management call is never recorded.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "1=unusable, 2=major gaps, 3=partly useful, 4=minor gaps, 5=fully sufficient."
+        },
+        "informationNeed": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "comment": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "missingFeatures": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100,
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "summary": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              }
+            },
+            "required": [
+              "key",
+              "summary"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "id",
+        "score",
+        "informationNeed",
+        "comment"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    }
+  }
+]

@@ -1,0 +1,2 @@
+# Cycle 010 input
+Exact NeoForge, async durable game executor, actual jigsaw shapes and processors, multi-stage progression and 12 eyes, native visual resources and portability. No working project edits; actual isolated gameplay if safe.

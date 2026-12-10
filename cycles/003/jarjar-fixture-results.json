@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "assertions": 4,
+  "compatible_selected": [
+    "b.jar!META-INF/jarjar/lib-2.0.jar"
+  ],
+  "conflict_exit": 1,
+  "scope": "actual JarJarSelector 0.4.1 on generated metadata fixtures"
+}

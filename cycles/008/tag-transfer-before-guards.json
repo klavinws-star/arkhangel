@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "assertions": 11,
+  "scope": "independent synthetic two-pack directory+ZIP transfer fixture; explicit order, no game/registry/atlas/custom loaders; texture files existence only",
+  "zipSHA256": "d34a8c63d433d2ba895fafb5aa8e4fc43dd0656177e22ea6400f81a4ab5fa4f8"
+}

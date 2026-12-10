@@ -1,0 +1,3 @@
+   > Could not resolve all artifacts for configuration ':neoFormRuntimeDependenciesNeoForgeClasses'.
+      > Could not resolve net.neoforged:neoforge:21.1.266.
+         > No cached version of net.neoforged:neoforge:21.1.266 available for offline mode.

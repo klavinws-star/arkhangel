@@ -1,0 +1,195 @@
+[
+  {
+    "repo": "Mysticpasta1/QuestGen",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "0fdd419c4cb5b723f5886704a86fcd8622da14bbd39b5b718ce0107d6df6bd2f",
+        "bytes": 22345
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "f0453aae31a45add6ec6e8885012678343e9b794a7fa3f0130a850b9254414bf",
+        "bytes": 1069
+      },
+      {
+        "path": "questgen/names.py",
+        "sha256": "afea6b164eaf5c841d2642de0e26c900a56f273b88029c9a358204e71142c51f",
+        "bytes": 14492
+      },
+      {
+        "path": "questgen/generate.py",
+        "sha256": "1ad6f913dd60cf407e0bff37ae5bbb9d85d9683b5cea2aa2d80cbba1466ea913",
+        "bytes": 16649
+      }
+    ],
+    "commit": "c2c805341026e8b7768ab59ac07d070023ed2e90",
+    "license": "MIT",
+    "truncated": false,
+    "selected": [
+      "README.md",
+      "LICENSE",
+      "questgen/names.py",
+      "questgen/generate.py"
+    ]
+  },
+  {
+    "repo": "Zatho-Volkith/ftb-universal-questbook",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "2cc2bbf6e1e0e7b8c6214bb81afee88743d18a4e1aad03173e4cae9cef1edbcb",
+        "bytes": 22323
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "55a7528a05f7a4a4bee4e5831cb11b25f9155a966571006c9302ac01e84f206d",
+        "bytes": 1110
+      },
+      {
+        "path": "tools/validate.py",
+        "sha256": "c6371d42ef0138ca66b0f6f929b8b2843f1fc8e9ea1d91a293fda5a5bdd22699",
+        "bytes": 40985
+      },
+      {
+        "path": "tools/qid.py",
+        "sha256": "902690dd0c387e74be64238683c9bbefd5da0eeec7650595c8599ee2be1d5360",
+        "bytes": 6171
+      },
+      {
+        "path": "tools/snbt.py",
+        "sha256": "56263d35d7a876fc40a6bffbd44c34e81cc69c2fcdc58eaa9770f9b774c175cb",
+        "bytes": 11258
+      },
+      {
+        "path": "tests/test_validate.py",
+        "sha256": "1d3e8dd8418f67b0fb501f37f9890fac7d80b2e6943d324524540fda09de19d2",
+        "bytes": 8398
+      },
+      {
+        "path": "library.json",
+        "sha256": "1ec2b61ec54fec8fb4c05da860667fa10a5ae7d46846e0ca003ab072cdd1c795",
+        "bytes": 1448
+      },
+      {
+        "path": "ID-REGISTRY.md",
+        "sha256": "58b5026b6694761ff90fa355475926c693b62fda60725b33bf7130d245b0fd7a",
+        "bytes": 10203
+      },
+      {
+        "path": "tools/compose.py",
+        "sha256": "aa4327edd89e4fd6e4422f45415ab604402abd7230c53683df612200feb88709",
+        "bytes": 9040
+      }
+    ],
+    "commit": "c9ad273e530873e8d62643efa3b6e72d105f111c",
+    "license": "NOASSERTION",
+    "truncated": false,
+    "selected": [
+      "README.md",
+      "LICENSE",
+      "tools/validate.py",
+      "tools/qid.py",
+      "tools/snbt.py",
+      "tests/test_validate.py",
+      "library.json",
+      "ID-REGISTRY.md"
+    ]
+  },
+  {
+    "repo": "ParticleG/ftb-quests",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "720ecf9f13832daba202e48bfabfaa6b6862e7809b8bcce240919d2742758edb",
+        "bytes": 2130
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "951b899351e8bfb773b31b02b4e4b0bdaa8c9b5ea05adc6b97fa6126f87cfeca",
+        "bytes": 1066
+      },
+      {
+        "path": "SKILL.md",
+        "sha256": "3668c78b4fef3df1d78115216e8624ac91f3f3b078a7e18730966de1f18ee29b",
+        "bytes": 10785
+      }
+    ],
+    "commit": "94020d0d3c58a2dcaa1712a9795994f408afbfab",
+    "license": "MIT",
+    "truncated": false,
+    "selected": [
+      "README.md",
+      "LICENSE",
+      "SKILL.md"
+    ]
+  },
+  {
+    "repo": "VazkiiMods/Bliss",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "cdb68260e5ff1d11d7c759498a449659f5a9ef4d30612b265c25eb2da8334784",
+        "bytes": 68
+      },
+      {
+        "path": "patchouli_books/blissguide/en_us/entries/gossip/animal_transport.json",
+        "sha256": "9d62e248ffbb19ca73068097eb1befa930078122f8139597ddbf1d981603eeec",
+        "bytes": 483
+      },
+      {
+        "path": "patchouli_books/blissguide/en_us/entries/gossip/automatic_block_breaking.json",
+        "sha256": "28b8b531d6b860fc7cf07ed6e9cfa6455f7f911b471a270d7f66342c3890d27f",
+        "bytes": 595
+      },
+      {
+        "path": "patchouli_books/blissguide/en_us/entries/gossip/automatic_breeding.json",
+        "sha256": "805db2fbb68b30e99512f216f94706e5645342ba50eb4e29f2bf423d8b36bb48",
+        "bytes": 522
+      },
+      {
+        "path": "patchouli_books/blissguide/en_us/entries/gossip/beacon_redirection.json",
+        "sha256": "c923522242868b5ef2e84508799be324c550fd5121951807c96449fe148f1bf1",
+        "bytes": 540
+      },
+      {
+        "path": "patchouli_books/blissguide/en_us/entries/gossip/bigger_inventory.json",
+        "sha256": "bb3c6a6193a4223ebd48ad707887d48ed9983f4ca7792cb72b9317eaca9896f8",
+        "bytes": 552
+      }
+    ],
+    "commit": "1f56661bbdbc1fd89ecad77703dbbd405ceddbd7",
+    "license": "unknown",
+    "truncated": false,
+    "selected": [
+      "README.md",
+      "patchouli_books/blissguide/en_us/entries/gossip/animal_transport.json",
+      "patchouli_books/blissguide/en_us/entries/gossip/automatic_block_breaking.json",
+      "patchouli_books/blissguide/en_us/entries/gossip/automatic_breeding.json",
+      "patchouli_books/blissguide/en_us/entries/gossip/beacon_redirection.json",
+      "patchouli_books/blissguide/en_us/entries/gossip/bigger_inventory.json"
+    ]
+  },
+  {
+    "repo": "Prunoideae/ProbeJS",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "e1bc22ac928d4e6dbaabf9581149d835a069aa146dfd0b14d19246d45ae6ba15",
+        "bytes": 2174
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad",
+        "bytes": 35129
+      }
+    ],
+    "commit": "3932d8c1169396a1b8779892b7bdc41627ced4ed",
+    "license": "GPL-3.0",
+    "truncated": false,
+    "selected": [
+      "README.md",
+      "LICENSE"
+    ]
+  }
+]

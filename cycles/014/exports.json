@@ -1,0 +1,23 @@
+[
+  {
+    "pack": "harbor",
+    "version": "0.3.0",
+    "file": "D:\\MinecraftEngineeringLab\\cycles\\014\\experiments\\harbor\\build\\modrinth\\Harbor - Coastal Living-0.3.0.mrpack",
+    "sha256": "04f73cfd9b530ce5c8dfc9d62247f2eca69857e90c75f078a173bbc65e1f83b2",
+    "bytes": 7334
+  },
+  {
+    "pack": "workshop",
+    "version": "0.3.0",
+    "file": "D:\\MinecraftEngineeringLab\\cycles\\014\\experiments\\workshop\\build\\modrinth\\Workshop - Mechanical Workshop-0.3.0.mrpack",
+    "sha256": "41ac5c1e677ba8501b8cb7d1e576d2dbd39d56eec8ccbbe490f27a1956b2696b",
+    "bytes": 7114
+  },
+  {
+    "pack": "emberwatch",
+    "version": "0.2.0",
+    "file": "D:\\MinecraftEngineeringLab\\cycles\\014\\experiments\\emberwatch\\build\\modrinth\\Emberwatch - Arcane Frontier-0.2.0.mrpack",
+    "sha256": "d7bf516afbb5107ec04cbbd74d2f9e163e1f8bb2451d55c782b461733ab4cf52",
+    "bytes": 10142
+  }
+]

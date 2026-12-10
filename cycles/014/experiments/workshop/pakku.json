@@ -1,0 +1,9 @@
+{
+  "name": "Workshop - Mechanical Workshop",
+  "version": "0.3.0",
+  "overrides": [
+    "config",
+    "lab-content"
+  ],
+  "description": "Learn mechanical processes by building useful machines, not by reading a giant questbook."
+}

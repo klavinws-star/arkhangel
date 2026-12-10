@@ -1,0 +1,20 @@
+{
+  "sourceSHA256": "bc9e589bd5587a5ddbf981f992bb550aa99b78c1e83e9bccb2449f22f62723f4",
+  "sha256": "b1bb3fffc2f87e00cd31b1a79239db91b961874a28d71e30bbfea80fcd4c1c24",
+  "size": [
+    29,
+    10,
+    26
+  ],
+  "blocks": 628,
+  "replacedBlocks": 161,
+  "palette": 8,
+  "connectedFloorCells": 239,
+  "reachable": [
+    "net_menders",
+    "boatwright",
+    "common_house",
+    "beacon_pavilion"
+  ],
+  "scope": "actual Deepslate NBT read/write; differentiated boatwright and beacon pavilion, sparse flat placement candidate, no terrain or live nav/placement"
+}

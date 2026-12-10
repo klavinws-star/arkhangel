@@ -1,0 +1,13 @@
+
+Usage: pakku init [<options>]
+
+  Initialize modpack
+
+Options:
+  -n, --name=<text>                Init the name of the modpack
+  -v, --version=<text>             Init the version of the modpack
+  --mc-v, --mc-versions=<text>...  Init the minecraft versions
+  -l, --loaders=<name>=<version>   Init the mod loaders
+  -t, --target=(curseforge|modrinth|multiplatform)
+                                   Init the target of the pack
+  -h, --help                       Show this message and exit

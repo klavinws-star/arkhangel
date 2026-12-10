@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path');
+const f=path.resolve(__dirname,'../../skill/scripts/task-journal.cjs'),t=path.join(__dirname,'test-journal.cjs');
+fs.copyFileSync(path.join(__dirname,'journal-results.json'),path.join(__dirname,'journal-before-scoped-recovery.json'));
+let s=fs.readFileSync(f,'utf8');
+const start=s.indexOf(' recoverStopped(){'),end=s.indexOf('\n reconcile(',start);
+if(start<0||end<0)throw Error('anchor missing');
+s=s.slice(0,start)+` recoverStopped(id,dispatch,proof){if(!proof||proof.workerStopped!==true||proof.dispatch!==dispatch||!Number.isInteger(proof.exitCode))throw Error('exact stop evidence required');return this.tx(()=>{const t=this.get(id);if(!t||t.status!=='running'||t.dispatch!==dispatch)throw Error('not recoverable');this.db.prepare("UPDATE tasks SET status='unknown' WHERE id=?").run(id);this.event(id,'unknown',{reason:'owner proved old worker stopped',proof});return 1})}`+s.slice(end);
+fs.writeFileSync(f,s);
+let q=fs.readFileSync(t,'utf8');q=q.replace("check('recover after confirmed child exit',()=>assert.equal(j.recoverStopped(),1));","const claim=j.get('crash');check('missing stop evidence denied',()=>assert.throws(()=>j.recoverStopped('crash',claim.dispatch,{})));check('wrong dispatch recovery denied',()=>assert.throws(()=>j.recoverStopped('crash','wrong',{workerStopped:true,dispatch:'wrong',exitCode:74})));check('recover after confirmed child exit',()=>assert.equal(j.recoverStopped('crash',claim.dispatch,{workerStopped:true,dispatch:claim.dispatch,exitCode:child.status}),1));");
+q=q.replace("const events=j.db.prepare","check('unknown recovery is not repeated',()=>assert.throws(()=>j.recoverStopped('crash',t.dispatch,{workerStopped:true,dispatch:t.dispatch,exitCode:74})));const events=j.db.prepare");fs.writeFileSync(t,q);

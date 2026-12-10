@@ -1,0 +1,4 @@
+[0.718s][info][jfr,startup] Started recording 1. No limit specified, using maxsize=250MB as default.
+[0.718s][info][jfr,startup] 
+[0.718s][info][jfr,startup] Use jcmd 9348 JFR.dump name=1 to copy recording data to file.
+fixture checksum=7488

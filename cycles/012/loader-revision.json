@@ -1,0 +1,27 @@
+{
+  "version": "0.19.3",
+  "reason": "three native predicate mismatches; same pin as studied FO 1.21.1, official Fabric metadata exists for both MC versions; not latest stable or runtime guarantee",
+  "rows": [
+    {
+      "pack": "harbor",
+      "stage": "loader",
+      "exit": 0
+    },
+    {
+      "pack": "harbor",
+      "stage": "version",
+      "exit": 0
+    },
+    {
+      "pack": "workshop",
+      "stage": "loader",
+      "exit": 0
+    },
+    {
+      "pack": "workshop",
+      "stage": "version",
+      "exit": 0
+    }
+  ],
+  "projectFilesUnchanged": true
+}

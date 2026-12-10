@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.147'
+}
+version = '0.1.0'
+group = 'lab.minecraft'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.266'
+    runs {
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = project.file('run-gametest')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'mclab'
+            systemProperty 'mclab.intentionalFailure', providers.gradleProperty('intentionalFailure').orElse('false').get()
+            jvmArgument '-Xmx2G'
+        }
+    }
+    mods { mclab { sourceSet sourceSets.main } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

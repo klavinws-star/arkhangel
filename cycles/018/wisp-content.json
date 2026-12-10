@@ -1,0 +1,15 @@
+{
+  "jar": "D:\\MinecraftEngineeringLab\\cycles\\018\\wisp-mod\\masterywisp-0.1.0-content-candidate.jar",
+  "sha256": "01c707898b7c5d8a6e536b18c2ea04badbb12fc6b998a04a92807e61ad0fea76",
+  "recipeSHA256": "77515c494812b3f42d12dc9314a336fc23dbf2fe80f5951fc2f07c5f47d5447d",
+  "recipeID": "masterywisp:guide_seal",
+  "classes": 5,
+  "scope": "compiled classes + identical previously native-tested recipe JSON in separate namespace; not runtime/modpack tested",
+  "limitations": [
+    "NeoForge 21.1.251 only, not current Fabric Emberwatch",
+    "no natural spawn or egg; operator summon for lab",
+    "no bundled paper override or PBR integration; seal may look like paper",
+    "no automatic registration/actual pathfinding/save reload tested",
+    "compile classpath contains launcher libraries, not official Gradle build"
+  ]
+}

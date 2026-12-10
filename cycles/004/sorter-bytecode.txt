@@ -1,0 +1,1213 @@
+﻿Compiled from "ModSorter.java"
+public class net.neoforged.fml.loading.ModSorter {
+  private static final org.slf4j.Logger LOGGER;
+
+  private final net.neoforged.fml.loading.UniqueModListBuilder uniqueModListBuilder;
+
+  private java.util.List<net.neoforged.fml.loading.moddiscovery.ModFile> modFiles;
+
+  private java.util.List<net.neoforged.fml.loading.moddiscovery.ModInfo> sortedList;
+
+  private java.util.Map<net.neoforged.fml.loading.moddiscovery.ModInfo, java.util.List<net.neoforged.fml.loading.moddiscovery.ModInfo>> modDependencies;
+
+  private java.util.Map<java.lang.String, net.neoforged.neoforgespi.language.IModInfo> modIdNameLookup;
+
+  private java.util.List<net.neoforged.fml.loading.moddiscovery.ModFile> systemMods;
+
+  private net.neoforged.fml.loading.ModSorter(java.util.List<net.neoforged.fml.loading.moddiscovery.ModFile>);
+    Code:
+       0: aload_0
+       1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: new           #7                  // class net/neoforged/fml/loading/UniqueModListBuilder
+       8: dup
+       9: aload_1
+      10: invokespecial #9                  // Method net/neoforged/fml/loading/UniqueModListBuilder."<init>":(Ljava/util/List;)V
+      13: putfield      #12                 // Field uniqueModListBuilder:Lnet/neoforged/fml/loading/UniqueModListBuilder;
+      16: return
+
+  public static net.neoforged.fml.loading.LoadingModList sort(java.util.List<net.neoforged.fml.loading.moddiscovery.ModFile>, java.util.List<net.neoforged.fml.loading.moddiscovery.ModFile>, java.util.List<net.neoforged.fml.ModLoadingIssue>);
+    Code:
+       0: new           #13                 // class net/neoforged/fml/loading/ModSorter
+       3: dup
+       4: aload_1
+       5: invokespecial #18                 // Method "<init>":(Ljava/util/List;)V
+       8: astore_3
+       9: aload_3
+      10: invokevirtual #19                 // Method buildUniqueList:()V
+      13: goto          79
+      16: astore        4
+      18: aload_0
+      19: aload_3
+      20: getfield      #24                 // Field systemMods:Ljava/util/List;
+      23: aload_3
+      24: getfield      #24                 // Field systemMods:Ljava/util/List;
+      27: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      32: invokedynamic #34,  0             // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+      37: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      42: invokestatic  #44                 // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+      45: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      50: checkcast     #29                 // class java/util/List
+      53: iconst_2
+      54: anewarray     #29                 // class java/util/List
+      57: dup
+      58: iconst_0
+      59: aload_2
+      60: aastore
+      61: dup
+      62: iconst_1
+      63: aload         4
+      65: invokevirtual #54                 // Method net/neoforged/fml/ModLoadingException.getIssues:()Ljava/util/List;
+      68: aastore
+      69: invokestatic  #58                 // Method concat:([Ljava/util/List;)Ljava/util/List;
+      72: invokestatic  #62                 // InterfaceMethod java/util/Map.of:()Ljava/util/Map;
+      75: invokestatic  #68                 // Method net/neoforged/fml/loading/LoadingModList.of:(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/Map;)Lnet/neoforged/fml/loading/LoadingModList;
+      78: areturn
+      79: aload_3
+      80: invokevirtual #73                 // Method verifyDependencyVersions:()Lnet/neoforged/fml/loading/ModSorter$DependencyResolutionResult;
+      83: astore        4
+      85: aload         4
+      87: getfield      #77                 // Field net/neoforged/fml/loading/ModSorter$DependencyResolutionResult.versionResolution:Ljava/util/Collection;
+      90: invokeinterface #83,  1           // InterfaceMethod java/util/Collection.isEmpty:()Z
+      95: ifeq          111
+      98: aload         4
+     100: getfield      #89                 // Field net/neoforged/fml/loading/ModSorter$DependencyResolutionResult.incompatibilities:Ljava/util/Collection;
+     103: invokeinterface #83,  1           // InterfaceMethod java/util/Collection.isEmpty:()Z
+     108: ifne          176
+     111: aload_0
+     112: aload_3
+     113: getfield      #24                 // Field systemMods:Ljava/util/List;
+     116: aload_3
+     117: getfield      #24                 // Field systemMods:Ljava/util/List;
+     120: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     125: invokedynamic #92,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+     130: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     135: invokestatic  #44                 // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+     138: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     143: checkcast     #29                 // class java/util/List
+     146: iconst_2
+     147: anewarray     #29                 // class java/util/List
+     150: dup
+     151: iconst_0
+     152: aload_2
+     153: aastore
+     154: dup
+     155: iconst_1
+     156: aload         4
+     158: invokevirtual #93                 // Method net/neoforged/fml/loading/ModSorter$DependencyResolutionResult.buildErrorMessages:()Ljava/util/List;
+     161: aastore
+     162: invokestatic  #58                 // Method concat:([Ljava/util/List;)Ljava/util/List;
+     165: invokestatic  #62                 // InterfaceMethod java/util/Map.of:()Ljava/util/Map;
+     168: invokestatic  #68                 // Method net/neoforged/fml/loading/LoadingModList.of:(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/Map;)Lnet/neoforged/fml/loading/LoadingModList;
+     171: astore        5
+     173: goto          282
+     176: aconst_null
+     177: astore        6
+     179: aload_3
+     180: aload_2
+     181: invokevirtual #96                 // Method sort:(Ljava/util/List;)V
+     184: goto          193
+     187: astore        7
+     189: aload         7
+     191: astore        6
+     193: aload         6
+     195: ifnonnull     220
+     198: aload_0
+     199: aload_3
+     200: getfield      #99                 // Field modFiles:Ljava/util/List;
+     203: aload_3
+     204: getfield      #102                // Field sortedList:Ljava/util/List;
+     207: aload_2
+     208: aload_3
+     209: getfield      #105                // Field modDependencies:Ljava/util/Map;
+     212: invokestatic  #68                 // Method net/neoforged/fml/loading/LoadingModList.of:(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/Map;)Lnet/neoforged/fml/loading/LoadingModList;
+     215: astore        5
+     217: goto          282
+     220: aload_0
+     221: aload_3
+     222: getfield      #24                 // Field systemMods:Ljava/util/List;
+     225: aload_3
+     226: getfield      #24                 // Field systemMods:Ljava/util/List;
+     229: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     234: invokedynamic #109,  0            // InvokeDynamic #2:apply:()Ljava/util/function/Function;
+     239: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     244: invokestatic  #44                 // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+     247: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     252: checkcast     #29                 // class java/util/List
+     255: iconst_2
+     256: anewarray     #29                 // class java/util/List
+     259: dup
+     260: iconst_0
+     261: aload_2
+     262: aastore
+     263: dup
+     264: iconst_1
+     265: aload         6
+     267: invokevirtual #54                 // Method net/neoforged/fml/ModLoadingException.getIssues:()Ljava/util/List;
+     270: aastore
+     271: invokestatic  #58                 // Method concat:([Ljava/util/List;)Ljava/util/List;
+     274: invokestatic  #62                 // InterfaceMethod java/util/Map.of:()Ljava/util/Map;
+     277: invokestatic  #68                 // Method net/neoforged/fml/loading/LoadingModList.of:(Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/Map;)Lnet/neoforged/fml/loading/LoadingModList;
+     280: astore        5
+     282: aload         4
+     284: getfield      #110                // Field net/neoforged/fml/loading/ModSorter$DependencyResolutionResult.discouraged:Ljava/util/Collection;
+     287: invokeinterface #83,  1           // InterfaceMethod java/util/Collection.isEmpty:()Z
+     292: ifne          311
+     295: aload         5
+     297: invokevirtual #113                // Method net/neoforged/fml/loading/LoadingModList.getModLoadingIssues:()Ljava/util/List;
+     300: aload         4
+     302: invokevirtual #116                // Method net/neoforged/fml/loading/ModSorter$DependencyResolutionResult.buildWarningMessages:()Ljava/util/List;
+     305: invokeinterface #119,  2          // InterfaceMethod java/util/List.addAll:(Ljava/util/Collection;)Z
+     310: pop
+     311: aload         5
+     313: areturn
+    Exception table:
+       from    to  target type
+           9    13    16   Class net/neoforged/fml/ModLoadingException
+         179   184   187   Class net/neoforged/fml/ModLoadingException
+
+  private static <T> java.util.List<T> concat(java.util.List<T>...);
+    Code:
+       0: new           #123                // class java/util/ArrayList
+       3: dup
+       4: invokespecial #125                // Method java/util/ArrayList."<init>":()V
+       7: astore_1
+       8: aload_0
+       9: astore_2
+      10: aload_2
+      11: arraylength
+      12: istore_3
+      13: iconst_0
+      14: istore        4
+      16: iload         4
+      18: iload_3
+      19: if_icmpge     41
+      22: aload_2
+      23: iload         4
+      25: aaload
+      26: astore        5
+      28: aload_1
+      29: aload         5
+      31: invokevirtual #126                // Method java/util/ArrayList.addAll:(Ljava/util/Collection;)Z
+      34: pop
+      35: iinc          4, 1
+      38: goto          16
+      41: aload_1
+      42: areturn
+
+  private void sort(java.util.List<net.neoforged.fml.ModLoadingIssue>);
+    Code:
+       0: invokestatic  #127                // Method com/google/common/graph/GraphBuilder.directed:()Lcom/google/common/graph/GraphBuilder;
+       3: invokevirtual #133                // Method com/google/common/graph/GraphBuilder.build:()Lcom/google/common/graph/MutableGraph;
+       6: astore_2
+       7: new           #137                // class java/util/concurrent/atomic/AtomicInteger
+      10: dup
+      11: invokespecial #139                // Method java/util/concurrent/atomic/AtomicInteger."<init>":()V
+      14: astore_3
+      15: aload_0
+      16: getfield      #99                 // Field modFiles:Ljava/util/List;
+      19: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      24: invokedynamic #140,  0            // InvokeDynamic #3:apply:()Ljava/util/function/Function;
+      29: invokeinterface #141,  2          // InterfaceMethod java/util/stream/Stream.flatMap:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      34: ldc           #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      36: dup
+      37: invokestatic  #146                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      40: pop
+      41: invokedynamic #152,  0            // InvokeDynamic #4:apply:(Ljava/lang/Class;)Ljava/util/function/Function;
+      46: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      51: invokestatic  #155                // InterfaceMethod java/util/function/Function.identity:()Ljava/util/function/Function;
+      54: aload_3
+      55: invokedynamic #160,  0            // InvokeDynamic #5:apply:(Ljava/util/concurrent/atomic/AtomicInteger;)Ljava/util/function/Function;
+      60: invokestatic  #163                // Method java/util/stream/Collectors.toMap:(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/stream/Collector;
+      63: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      68: checkcast     #63                 // class java/util/Map
+      71: astore        4
+      73: aload         4
+      75: invokeinterface #167,  1          // InterfaceMethod java/util/Map.keySet:()Ljava/util/Set;
+      80: aload_2
+      81: dup
+      82: invokestatic  #146                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      85: pop
+      86: invokedynamic #171,  0            // InvokeDynamic #6:accept:(Lcom/google/common/graph/MutableGraph;)Ljava/util/function/Consumer;
+      91: invokeinterface #175,  2          // InterfaceMethod java/util/Set.forEach:(Ljava/util/function/Consumer;)V
+      96: aload_0
+      97: getfield      #99                 // Field modFiles:Ljava/util/List;
+     100: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     105: invokedynamic #181,  0            // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+     110: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     115: invokedynamic #182,  0            // InvokeDynamic #8:accept:()Ljava/util/function/BiConsumer;
+     120: invokeinterface #185,  2          // InterfaceMethod java/util/stream/Stream.mapMulti:(Ljava/util/function/BiConsumer;)Ljava/util/stream/Stream;
+     125: invokedynamic #189,  0            // InvokeDynamic #9:apply:()Ljava/util/function/Function;
+     130: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     135: invokedynamic #182,  0            // InvokeDynamic #8:accept:()Ljava/util/function/BiConsumer;
+     140: invokeinterface #185,  2          // InterfaceMethod java/util/stream/Stream.mapMulti:(Ljava/util/function/BiConsumer;)Ljava/util/stream/Stream;
+     145: aload_0
+     146: aload_2
+     147: invokedynamic #190,  0            // InvokeDynamic #10:accept:(Lnet/neoforged/fml/loading/ModSorter;Lcom/google/common/graph/MutableGraph;)Ljava/util/function/Consumer;
+     152: invokeinterface #193,  2          // InterfaceMethod java/util/stream/Stream.forEach:(Ljava/util/function/Consumer;)V
+     157: invokestatic  #194                // Method net/neoforged/fml/loading/FMLConfig.getDependencyOverrides:()Ljava/util/Map;
+     160: aload_0
+     161: aload_1
+     162: aload_2
+     163: invokedynamic #199,  0            // InvokeDynamic #11:accept:(Lnet/neoforged/fml/loading/ModSorter;Ljava/util/List;Lcom/google/common/graph/MutableGraph;)Ljava/util/function/BiConsumer;
+     168: invokeinterface #202,  2          // InterfaceMethod java/util/Map.forEach:(Ljava/util/function/BiConsumer;)V
+     173: aload_2
+     174: aload         4
+     176: dup
+     177: invokestatic  #146                // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+     180: pop
+     181: invokedynamic #205,  0            // InvokeDynamic #12:apply:(Ljava/util/Map;)Ljava/util/function/Function;
+     186: invokestatic  #208                // InterfaceMethod java/util/Comparator.comparing:(Ljava/util/function/Function;)Ljava/util/Comparator;
+     189: invokestatic  #214                // Method net/neoforged/fml/loading/toposort/TopologicalSort.topologicalSort:(Lcom/google/common/graph/Graph;Ljava/util/Comparator;)Ljava/util/List;
+     192: astore        5
+     194: goto          281
+     197: astore        6
+     199: aload         6
+     201: invokevirtual #222                // Method net/neoforged/fml/loading/toposort/CyclePresentException.getCycles:()Ljava/util/Set;
+     204: astore        7
+     206: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     209: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     212: invokeinterface #235,  2          // InterfaceMethod org/slf4j/Logger.isErrorEnabled:(Lorg/slf4j/Marker;)Z
+     217: ifeq          235
+     220: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     223: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     226: ldc           #241                // String Mod Sorting failed.\nDetected Cycles: {}\n
+     228: aload         7
+     230: invokeinterface #243,  4          // InterfaceMethod org/slf4j/Logger.error:(Lorg/slf4j/Marker;Ljava/lang/String;Ljava/lang/Object;)V
+     235: aload         7
+     237: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     242: invokedynamic #248,  0            // InvokeDynamic #13:apply:()Ljava/util/function/Function;
+     247: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     252: aload         6
+     254: invokedynamic #249,  0            // InvokeDynamic #14:apply:(Lnet/neoforged/fml/loading/toposort/CyclePresentException;)Ljava/util/function/Function;
+     259: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     264: invokeinterface #252,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+     269: astore        8
+     271: new           #22                 // class net/neoforged/fml/ModLoadingException
+     274: dup
+     275: aload         8
+     277: invokespecial #254                // Method net/neoforged/fml/ModLoadingException."<init>":(Ljava/util/List;)V
+     280: athrow
+     281: aload_0
+     282: aload         5
+     284: invokestatic  #255                // InterfaceMethod java/util/List.copyOf:(Ljava/util/Collection;)Ljava/util/List;
+     287: putfield      #102                // Field sortedList:Ljava/util/List;
+     290: aload_0
+     291: aload         5
+     293: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     298: invokedynamic #259,  0            // InvokeDynamic #15:apply:()Ljava/util/function/Function;
+     303: aload_2
+     304: invokedynamic #260,  0            // InvokeDynamic #16:apply:(Lcom/google/common/graph/MutableGraph;)Ljava/util/function/Function;
+     309: invokestatic  #163                // Method java/util/stream/Collectors.toMap:(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/stream/Collector;
+     312: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     317: checkcast     #63                 // class java/util/Map
+     320: putfield      #105                // Field modDependencies:Ljava/util/Map;
+     323: aload_0
+     324: aload         5
+     326: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+     331: invokedynamic #263,  0            // InvokeDynamic #17:apply:()Ljava/util/function/Function;
+     336: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     341: invokeinterface #264,  1          // InterfaceMethod java/util/stream/Stream.distinct:()Ljava/util/stream/Stream;
+     346: invokeinterface #252,  1          // InterfaceMethod java/util/stream/Stream.toList:()Ljava/util/List;
+     351: putfield      #99                 // Field modFiles:Ljava/util/List;
+     354: return
+    Exception table:
+       from    to  target type
+         173   194   197   Class net/neoforged/fml/loading/toposort/CyclePresentException
+
+  private void addDependency(com.google.common.graph.MutableGraph<net.neoforged.fml.loading.moddiscovery.ModInfo>, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_2
+       1: invokeinterface #267,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getOwner:()Lnet/neoforged/neoforgespi/language/IModInfo;
+       6: checkcast     #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+       9: astore_3
+      10: aload_0
+      11: getfield      #273                // Field modIdNameLookup:Ljava/util/Map;
+      14: aload_2
+      15: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+      20: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      25: checkcast     #283                // class net/neoforged/neoforgespi/language/IModInfo
+      28: astore        4
+      30: aload         4
+      32: instanceof    #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      35: ifeq          48
+      38: aload         4
+      40: checkcast     #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      43: astore        5
+      45: goto          49
+      48: return
+      49: aload_3
+      50: aload         5
+      52: if_acmpne     56
+      55: return
+      56: getstatic     #285                // Field net/neoforged/fml/loading/ModSorter$1.$SwitchMap$net$neoforged$neoforgespi$language$IModInfo$Ordering:[I
+      59: aload_2
+      60: invokeinterface #291,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getOrdering:()Lnet/neoforged/neoforgespi/language/IModInfo$Ordering;
+      65: invokevirtual #295                // Method net/neoforged/neoforgespi/language/IModInfo$Ordering.ordinal:()I
+      68: iaload
+      69: lookupswitch  { // 2
+
+                     1: 96
+
+                     2: 109
+               default: 119
+          }
+      96: aload_1
+      97: aload_3
+      98: aload         5
+     100: invokeinterface #301,  3          // InterfaceMethod com/google/common/graph/MutableGraph.putEdge:(Ljava/lang/Object;Ljava/lang/Object;)Z
+     105: pop
+     106: goto          119
+     109: aload_1
+     110: aload         5
+     112: aload_3
+     113: invokeinterface #301,  3          // InterfaceMethod com/google/common/graph/MutableGraph.putEdge:(Ljava/lang/Object;Ljava/lang/Object;)Z
+     118: pop
+     119: return
+
+  private void buildUniqueList();
+    Code:
+       0: aload_0
+       1: getfield      #12                 // Field uniqueModListBuilder:Lnet/neoforged/fml/loading/UniqueModListBuilder;
+       4: invokevirtual #307                // Method net/neoforged/fml/loading/UniqueModListBuilder.buildUniqueList:()Lnet/neoforged/fml/loading/UniqueModListBuilder$UniqueModListData;
+       7: astore_1
+       8: aload_0
+       9: aload_1
+      10: invokevirtual #310                // Method net/neoforged/fml/loading/UniqueModListBuilder$UniqueModListData.modFiles:()Ljava/util/List;
+      13: putfield      #99                 // Field modFiles:Ljava/util/List;
+      16: aload_0
+      17: aload_1
+      18: invokevirtual #314                // Method net/neoforged/fml/loading/UniqueModListBuilder$UniqueModListData.modFilesByFirstId:()Ljava/util/Map;
+      21: invokevirtual #317                // Method detectSystemMods:(Ljava/util/Map;)V
+      24: aload_0
+      25: aload_1
+      26: invokevirtual #310                // Method net/neoforged/fml/loading/UniqueModListBuilder$UniqueModListData.modFiles:()Ljava/util/List;
+      29: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      34: invokedynamic #321,  0            // InvokeDynamic #18:apply:()Ljava/util/function/Function;
+      39: invokeinterface #141,  2          // InterfaceMethod java/util/stream/Stream.flatMap:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      44: invokedynamic #322,  0            // InvokeDynamic #19:apply:()Ljava/util/function/Function;
+      49: invokedynamic #323,  0            // InvokeDynamic #20:apply:()Ljava/util/function/Function;
+      54: invokestatic  #163                // Method java/util/stream/Collectors.toMap:(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/stream/Collector;
+      57: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      62: checkcast     #63                 // class java/util/Map
+      65: putfield      #273                // Field modIdNameLookup:Ljava/util/Map;
+      68: return
+
+  private void detectSystemMods(java.util.Map<java.lang.String, java.util.List<net.neoforged.fml.loading.moddiscovery.ModFile>>);
+    Code:
+       0: new           #324                // class java/util/HashSet
+       3: dup
+       4: invokespecial #326                // Method java/util/HashSet."<init>":()V
+       7: astore_2
+       8: aload_2
+       9: ldc_w         #327                // String minecraft
+      12: invokeinterface #329,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      17: pop
+      18: aload_2
+      19: ldc_w         #333                // String neoforge
+      22: invokeinterface #329,  2          // InterfaceMethod java/util/Set.add:(Ljava/lang/Object;)Z
+      27: pop
+      28: aload_0
+      29: getfield      #99                 // Field modFiles:Ljava/util/List;
+      32: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      37: invokedynamic #335,  0            // InvokeDynamic #21:apply:()Ljava/util/function/Function;
+      42: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      47: invokedynamic #336,  0            // InvokeDynamic #22:apply:()Ljava/util/function/Function;
+      52: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      57: invokedynamic #337,  0            // InvokeDynamic #23:apply:()Ljava/util/function/Function;
+      62: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      67: invokedynamic #338,  0            // InvokeDynamic #24:apply:()Ljava/util/function/Function;
+      72: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      77: invokedynamic #339,  0            // InvokeDynamic #25:apply:()Ljava/util/function/Function;
+      82: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      87: invokedynamic #340,  0            // InvokeDynamic #26:test:()Ljava/util/function/Predicate;
+      92: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      97: invokeinterface #348,  1          // InterfaceMethod java/util/stream/Stream.findFirst:()Ljava/util/Optional;
+     102: aload_2
+     103: invokedynamic #352,  0            // InvokeDynamic #27:accept:(Ljava/util/Set;)Ljava/util/function/Consumer;
+     108: invokevirtual #355                // Method java/util/Optional.ifPresent:(Ljava/util/function/Consumer;)V
+     111: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     114: ldc_w         #360                // String Configured system mods: {}
+     117: aload_2
+     118: invokeinterface #362,  3          // InterfaceMethod org/slf4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+     123: aload_0
+     124: new           #123                // class java/util/ArrayList
+     127: dup
+     128: invokespecial #125                // Method java/util/ArrayList."<init>":()V
+     131: putfield      #24                 // Field systemMods:Ljava/util/List;
+     134: aload_2
+     135: invokeinterface #366,  1          // InterfaceMethod java/util/Set.iterator:()Ljava/util/Iterator;
+     140: astore_3
+     141: aload_3
+     142: invokeinterface #370,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+     147: ifeq          225
+     150: aload_3
+     151: invokeinterface #375,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+     156: checkcast     #379                // class java/lang/String
+     159: astore        4
+     161: aload_1
+     162: aload         4
+     164: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+     169: checkcast     #29                 // class java/util/List
+     172: astore        5
+     174: aload         5
+     176: ifnull        222
+     179: aload         5
+     181: invokeinterface #381,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+     186: ifne          222
+     189: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     192: ldc_w         #382                // String Found system mod: {}
+     195: aload         4
+     197: invokeinterface #362,  3          // InterfaceMethod org/slf4j/Logger.debug:(Ljava/lang/String;Ljava/lang/Object;)V
+     202: aload_0
+     203: getfield      #24                 // Field systemMods:Ljava/util/List;
+     206: aload         5
+     208: invokeinterface #384,  1          // InterfaceMethod java/util/List.getFirst:()Ljava/lang/Object;
+     213: checkcast     #387                // class net/neoforged/fml/loading/moddiscovery/ModFile
+     216: invokeinterface #389,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     221: pop
+     222: goto          141
+     225: return
+
+  private net.neoforged.fml.loading.ModSorter$DependencyResolutionResult verifyDependencyVersions();
+    Code:
+       0: aload_0
+       1: getfield      #99                 // Field modFiles:Ljava/util/List;
+       4: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+       9: invokedynamic #181,  0            // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+      14: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      19: invokedynamic #182,  0            // InvokeDynamic #8:accept:()Ljava/util/function/BiConsumer;
+      24: invokeinterface #185,  2          // InterfaceMethod java/util/stream/Stream.mapMulti:(Ljava/util/function/BiConsumer;)Ljava/util/stream/Stream;
+      29: invokedynamic #322,  0            // InvokeDynamic #19:apply:()Ljava/util/function/Function;
+      34: invokedynamic #390,  0            // InvokeDynamic #28:apply:()Ljava/util/function/Function;
+      39: invokestatic  #163                // Method java/util/stream/Collectors.toMap:(Ljava/util/function/Function;Ljava/util/function/Function;)Ljava/util/stream/Collector;
+      42: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      47: checkcast     #63                 // class java/util/Map
+      50: astore_1
+      51: aload_0
+      52: getfield      #99                 // Field modFiles:Ljava/util/List;
+      55: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      60: invokedynamic #181,  0            // InvokeDynamic #7:apply:()Ljava/util/function/Function;
+      65: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      70: invokedynamic #182,  0            // InvokeDynamic #8:accept:()Ljava/util/function/BiConsumer;
+      75: invokeinterface #185,  2          // InterfaceMethod java/util/stream/Stream.mapMulti:(Ljava/util/function/BiConsumer;)Ljava/util/stream/Stream;
+      80: invokestatic  #155                // InterfaceMethod java/util/function/Function.identity:()Ljava/util/function/Function;
+      83: invokedynamic #391,  0            // InvokeDynamic #29:apply:()Ljava/util/function/Function;
+      88: invokestatic  #44                 // Method java/util/stream/Collectors.toList:()Ljava/util/stream/Collector;
+      91: invokestatic  #392                // Method java/util/stream/Collectors.flatMapping:(Ljava/util/function/Function;Ljava/util/stream/Collector;)Ljava/util/stream/Collector;
+      94: invokestatic  #396                // Method java/util/stream/Collectors.groupingBy:(Ljava/util/function/Function;Ljava/util/stream/Collector;)Ljava/util/stream/Collector;
+      97: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     102: checkcast     #63                 // class java/util/Map
+     105: astore_2
+     106: aload_2
+     107: invokeinterface #399,  1          // InterfaceMethod java/util/Map.values:()Ljava/util/Collection;
+     112: invokeinterface #403,  1          // InterfaceMethod java/util/Collection.stream:()Ljava/util/stream/Stream;
+     117: invokedynamic #182,  0            // InvokeDynamic #8:accept:()Ljava/util/function/BiConsumer;
+     122: invokeinterface #185,  2          // InterfaceMethod java/util/stream/Stream.mapMulti:(Ljava/util/function/BiConsumer;)Ljava/util/stream/Stream;
+     127: invokedynamic #404,  0            // InvokeDynamic #30:test:()Ljava/util/function/Predicate;
+     132: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     137: invokestatic  #405                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+     140: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     145: checkcast     #176                // class java/util/Set
+     148: astore_3
+     149: aload_3
+     150: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     155: invokedynamic #408,  0            // InvokeDynamic #31:test:()Ljava/util/function/Predicate;
+     160: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     165: invokeinterface #409,  1          // InterfaceMethod java/util/stream/Stream.count:()J
+     170: lstore        4
+     172: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     175: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     178: ldc_w         #413                // String Found {} mod requirements ({} mandatory, {} optional)
+     181: iconst_3
+     182: anewarray     #2                  // class java/lang/Object
+     185: dup
+     186: iconst_0
+     187: aload_3
+     188: invokeinterface #415,  1          // InterfaceMethod java/util/Set.size:()I
+     193: invokestatic  #418                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     196: aastore
+     197: dup
+     198: iconst_1
+     199: lload         4
+     201: invokestatic  #424                // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+     204: aastore
+     205: dup
+     206: iconst_2
+     207: aload_3
+     208: invokeinterface #415,  1          // InterfaceMethod java/util/Set.size:()I
+     213: i2l
+     214: lload         4
+     216: lsub
+     217: invokestatic  #424                // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+     220: aastore
+     221: invokeinterface #429,  4          // InterfaceMethod org/slf4j/Logger.debug:(Lorg/slf4j/Marker;Ljava/lang/String;[Ljava/lang/Object;)V
+     226: aload_3
+     227: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     232: aload_0
+     233: aload_1
+     234: invokedynamic #432,  0            // InvokeDynamic #32:test:(Lnet/neoforged/fml/loading/ModSorter;Ljava/util/Map;)Ljava/util/function/Predicate;
+     239: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     244: invokestatic  #405                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+     247: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     252: checkcast     #176                // class java/util/Set
+     255: astore        6
+     257: aload         6
+     259: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     264: invokedynamic #435,  0            // InvokeDynamic #33:test:()Ljava/util/function/Predicate;
+     269: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     274: invokeinterface #409,  1          // InterfaceMethod java/util/stream/Stream.count:()J
+     279: lstore        7
+     281: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     284: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     287: ldc_w         #436                // String Found {} mod requirements missing ({} mandatory, {} optional)
+     290: iconst_3
+     291: anewarray     #2                  // class java/lang/Object
+     294: dup
+     295: iconst_0
+     296: aload         6
+     298: invokeinterface #415,  1          // InterfaceMethod java/util/Set.size:()I
+     303: invokestatic  #418                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+     306: aastore
+     307: dup
+     308: iconst_1
+     309: lload         7
+     311: invokestatic  #424                // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+     314: aastore
+     315: dup
+     316: iconst_2
+     317: aload         6
+     319: invokeinterface #415,  1          // InterfaceMethod java/util/Set.size:()I
+     324: i2l
+     325: lload         7
+     327: lsub
+     328: invokestatic  #424                // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+     331: aastore
+     332: invokeinterface #429,  4          // InterfaceMethod org/slf4j/Logger.debug:(Lorg/slf4j/Marker;Ljava/lang/String;[Ljava/lang/Object;)V
+     337: aload_3
+     338: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     343: invokedynamic #438,  0            // InvokeDynamic #34:test:()Ljava/util/function/Predicate;
+     348: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     353: aload_0
+     354: aload_1
+     355: invokedynamic #439,  0            // InvokeDynamic #35:test:(Lnet/neoforged/fml/loading/ModSorter;Ljava/util/Map;)Ljava/util/function/Predicate;
+     360: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     365: invokestatic  #405                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+     368: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     373: checkcast     #176                // class java/util/Set
+     376: astore        9
+     378: aload_3
+     379: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     384: invokedynamic #440,  0            // InvokeDynamic #36:test:()Ljava/util/function/Predicate;
+     389: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     394: aload_0
+     395: aload_1
+     396: invokedynamic #441,  0            // InvokeDynamic #37:test:(Lnet/neoforged/fml/loading/ModSorter;Ljava/util/Map;)Ljava/util/function/Predicate;
+     401: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     406: invokestatic  #405                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+     409: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     414: checkcast     #176                // class java/util/Set
+     417: astore        10
+     419: aload         10
+     421: invokeinterface #442,  1          // InterfaceMethod java/util/Set.isEmpty:()Z
+     426: ifne          472
+     429: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     432: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     435: ldc_w         #443                // String Conflicts between mods:\n{}\n\tIssues may arise. Continue at your own risk.
+     438: aload         10
+     440: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     445: aload_1
+     446: invokedynamic #445,  0            // InvokeDynamic #38:apply:(Ljava/util/Map;)Ljava/util/function/Function;
+     451: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     456: ldc_w         #446                // String \n
+     459: invokestatic  #448                // Method java/util/stream/Collectors.joining:(Ljava/lang/CharSequence;)Ljava/util/stream/Collector;
+     462: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     467: invokeinterface #243,  4          // InterfaceMethod org/slf4j/Logger.error:(Lorg/slf4j/Marker;Ljava/lang/String;Ljava/lang/Object;)V
+     472: lload         7
+     474: lconst_0
+     475: lcmp
+     476: ifle          532
+     479: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     482: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     485: ldc_w         #452                // String Missing or unsupported mandatory dependencies:\n{}
+     488: aload         6
+     490: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     495: invokedynamic #454,  0            // InvokeDynamic #39:test:()Ljava/util/function/Predicate;
+     500: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     505: aload_1
+     506: invokedynamic #455,  0            // InvokeDynamic #40:apply:(Ljava/util/Map;)Ljava/util/function/Function;
+     511: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     516: ldc_w         #446                // String \n
+     519: invokestatic  #448                // Method java/util/stream/Collectors.joining:(Ljava/lang/CharSequence;)Ljava/util/stream/Collector;
+     522: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     527: invokeinterface #243,  4          // InterfaceMethod org/slf4j/Logger.error:(Lorg/slf4j/Marker;Ljava/lang/String;Ljava/lang/Object;)V
+     532: aload         6
+     534: invokeinterface #415,  1          // InterfaceMethod java/util/Set.size:()I
+     539: i2l
+     540: lload         7
+     542: lsub
+     543: lconst_0
+     544: lcmp
+     545: ifle          601
+     548: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     551: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     554: ldc_w         #456                // String Unsupported installed optional dependencies:\n{}
+     557: aload         6
+     559: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     564: invokedynamic #458,  0            // InvokeDynamic #41:test:()Ljava/util/function/Predicate;
+     569: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+     574: aload_1
+     575: invokedynamic #459,  0            // InvokeDynamic #42:apply:(Ljava/util/Map;)Ljava/util/function/Function;
+     580: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     585: ldc_w         #446                // String \n
+     588: invokestatic  #448                // Method java/util/stream/Collectors.joining:(Ljava/lang/CharSequence;)Ljava/util/stream/Collector;
+     591: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     596: invokeinterface #243,  4          // InterfaceMethod org/slf4j/Logger.error:(Lorg/slf4j/Marker;Ljava/lang/String;Ljava/lang/Object;)V
+     601: aload         9
+     603: invokeinterface #442,  1          // InterfaceMethod java/util/Set.isEmpty:()Z
+     608: ifne          654
+     611: getstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+     614: getstatic     #229                // Field net/neoforged/fml/loading/LogMarkers.LOADING:Lorg/slf4j/Marker;
+     617: ldc_w         #460                // String Incompatibilities between mods:\n{}
+     620: aload         9
+     622: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+     627: aload_1
+     628: invokedynamic #462,  0            // InvokeDynamic #43:apply:(Ljava/util/Map;)Ljava/util/function/Function;
+     633: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     638: ldc_w         #446                // String \n
+     641: invokestatic  #448                // Method java/util/stream/Collectors.joining:(Ljava/lang/CharSequence;)Ljava/util/stream/Collector;
+     644: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+     649: invokeinterface #243,  4          // InterfaceMethod org/slf4j/Logger.error:(Lorg/slf4j/Marker;Ljava/lang/String;Ljava/lang/Object;)V
+     654: new           #78                 // class net/neoforged/fml/loading/ModSorter$DependencyResolutionResult
+     657: dup
+     658: aload         9
+     660: aload         10
+     662: aload         6
+     664: aload_1
+     665: invokespecial #463                // Method net/neoforged/fml/loading/ModSorter$DependencyResolutionResult."<init>":(Ljava/util/Collection;Ljava/util/Collection;Ljava/util/Collection;Ljava/util/Map;)V
+     668: areturn
+
+  private static java.lang.String formatDependencyError(net.neoforged.neoforgespi.language.IModInfo$ModVersion, java.util.Map<java.lang.String, org.apache.maven.artifact.versioning.ArtifactVersion>);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+       7: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      12: checkcast     #466                // class org/apache/maven/artifact/versioning/ArtifactVersion
+      15: astore_2
+      16: ldc_w         #468                // String \tMod ID: \'%s\', Requested by: \'%s\', Expected range: \'%s\', Actual version: \'%s\'
+      19: iconst_4
+      20: anewarray     #2                  // class java/lang/Object
+      23: dup
+      24: iconst_0
+      25: aload_0
+      26: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+      31: aastore
+      32: dup
+      33: iconst_1
+      34: aload_0
+      35: invokeinterface #267,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getOwner:()Lnet/neoforged/neoforgespi/language/IModInfo;
+      40: invokeinterface #470,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo.getModId:()Ljava/lang/String;
+      45: aastore
+      46: dup
+      47: iconst_2
+      48: aload_0
+      49: invokeinterface #471,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getVersionRange:()Lorg/apache/maven/artifact/versioning/VersionRange;
+      54: aastore
+      55: dup
+      56: iconst_3
+      57: aload_2
+      58: ifnull        70
+      61: aload_2
+      62: invokeinterface #475,  1          // InterfaceMethod org/apache/maven/artifact/versioning/ArtifactVersion.toString:()Ljava/lang/String;
+      67: goto          73
+      70: ldc_w         #478                // String [MISSING]
+      73: aastore
+      74: invokestatic  #480                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      77: areturn
+
+  private static java.lang.String formatIncompatibleDependencyError(net.neoforged.neoforgespi.language.IModInfo$ModVersion, java.lang.String, java.util.Map<java.lang.String, org.apache.maven.artifact.versioning.ArtifactVersion>);
+    Code:
+       0: ldc_w         #484                // String \tMod \'%s\' %s \'%s\', versions: \'%s\'; Version found: \'%s\'
+       3: iconst_5
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_0
+      10: invokeinterface #267,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getOwner:()Lnet/neoforged/neoforgespi/language/IModInfo;
+      15: invokeinterface #470,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo.getModId:()Ljava/lang/String;
+      20: aastore
+      21: dup
+      22: iconst_1
+      23: aload_1
+      24: aastore
+      25: dup
+      26: iconst_2
+      27: aload_0
+      28: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+      33: aastore
+      34: dup
+      35: iconst_3
+      36: aload_0
+      37: invokeinterface #471,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getVersionRange:()Lorg/apache/maven/artifact/versioning/VersionRange;
+      42: aastore
+      43: dup
+      44: iconst_4
+      45: aload_2
+      46: aload_0
+      47: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+      52: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      57: checkcast     #466                // class org/apache/maven/artifact/versioning/ArtifactVersion
+      60: invokeinterface #486,  1          // InterfaceMethod org/apache/maven/artifact/versioning/ArtifactVersion.toString:()Ljava/lang/String;
+      65: aastore
+      66: invokestatic  #480                // Method java/lang/String.format:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+      69: areturn
+
+  private boolean modVersionNotContained(net.neoforged.neoforgespi.language.IModInfo$ModVersion, java.util.Map<java.lang.String, org.apache.maven.artifact.versioning.ArtifactVersion>);
+    Code:
+       0: aload_1
+       1: invokeinterface #471,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getVersionRange:()Lorg/apache/maven/artifact/versioning/VersionRange;
+       6: aload_1
+       7: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+      12: ldc_w         #487                // String mod
+      15: aload_2
+      16: invokedynamic #489,  0            // InvokeDynamic #44:test:(Ljava/util/Map;)Ljava/util/function/BiPredicate;
+      21: invokestatic  #492                // Method net/neoforged/fml/loading/VersionSupportMatrix.testVersionSupportMatrix:(Lorg/apache/maven/artifact/versioning/VersionRange;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/BiPredicate;)Z
+      24: ifne          31
+      27: iconst_1
+      28: goto          32
+      31: iconst_0
+      32: ireturn
+
+  private static boolean lambda$modVersionNotContained$32(java.util.Map, java.lang.String, org.apache.maven.artifact.versioning.VersionRange);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #498,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+       7: ifeq          55
+      10: aload_2
+      11: aload_0
+      12: aload_1
+      13: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      18: checkcast     #466                // class org/apache/maven/artifact/versioning/ArtifactVersion
+      21: invokevirtual #501                // Method org/apache/maven/artifact/versioning/VersionRange.containsVersion:(Lorg/apache/maven/artifact/versioning/ArtifactVersion;)Z
+      24: ifne          51
+      27: aload_0
+      28: aload_1
+      29: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      34: checkcast     #466                // class org/apache/maven/artifact/versioning/ArtifactVersion
+      37: invokeinterface #507,  1          // InterfaceMethod org/apache/maven/artifact/versioning/ArtifactVersion.toString:()Ljava/lang/String;
+      42: ldc_w         #508                // String 0.0NONE
+      45: invokevirtual #510                // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+      48: ifeq          55
+      51: iconst_1
+      52: goto          56
+      55: iconst_0
+      56: ireturn
+
+  private static java.lang.String lambda$verifyDependencyVersions$31(java.util.Map, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_1
+       1: ldc_w         #513                // String is incompatible with
+       4: aload_0
+       5: invokestatic  #515                // Method formatIncompatibleDependencyError:(Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+       8: areturn
+
+  private static java.lang.String lambda$verifyDependencyVersions$30(java.util.Map, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokestatic  #519                // Method formatDependencyError:(Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;Ljava/util/Map;)Ljava/lang/String;
+       5: areturn
+
+  private static boolean lambda$verifyDependencyVersions$29(net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       6: getstatic     #527                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.OPTIONAL:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       9: if_acmpne     16
+      12: iconst_1
+      13: goto          17
+      16: iconst_0
+      17: ireturn
+
+  private static java.lang.String lambda$verifyDependencyVersions$28(java.util.Map, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_1
+       1: aload_0
+       2: invokestatic  #519                // Method formatDependencyError:(Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;Ljava/util/Map;)Ljava/lang/String;
+       5: areturn
+
+  private static boolean lambda$verifyDependencyVersions$27(net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       6: getstatic     #533                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.REQUIRED:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       9: if_acmpne     16
+      12: iconst_1
+      13: goto          17
+      16: iconst_0
+      17: ireturn
+
+  private static java.lang.String lambda$verifyDependencyVersions$26(java.util.Map, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_1
+       1: ldc_w         #536                // String discourages
+       4: aload_0
+       5: invokestatic  #515                // Method formatIncompatibleDependencyError:(Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;Ljava/lang/String;Ljava/util/Map;)Ljava/lang/String;
+       8: areturn
+
+  private boolean lambda$verifyDependencyVersions$25(java.util.Map, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_1
+       1: aload_2
+       2: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+       7: invokeinterface #498,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      12: ifeq          28
+      15: aload_0
+      16: aload_2
+      17: aload_1
+      18: invokevirtual #538                // Method modVersionNotContained:(Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;Ljava/util/Map;)Z
+      21: ifne          28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: ireturn
+
+  private static boolean lambda$verifyDependencyVersions$24(net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       6: getstatic     #542                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.DISCOURAGED:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       9: if_acmpne     16
+      12: iconst_1
+      13: goto          17
+      16: iconst_0
+      17: ireturn
+
+  private boolean lambda$verifyDependencyVersions$23(java.util.Map, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_1
+       1: aload_2
+       2: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+       7: invokeinterface #498,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      12: ifeq          28
+      15: aload_0
+      16: aload_2
+      17: aload_1
+      18: invokevirtual #538                // Method modVersionNotContained:(Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;Ljava/util/Map;)Z
+      21: ifne          28
+      24: iconst_1
+      25: goto          29
+      28: iconst_0
+      29: ireturn
+
+  private static boolean lambda$verifyDependencyVersions$22(net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       6: getstatic     #545                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.INCOMPATIBLE:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       9: if_acmpne     16
+      12: iconst_1
+      13: goto          17
+      16: iconst_0
+      17: ireturn
+
+  private static boolean lambda$verifyDependencyVersions$21(net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       6: getstatic     #533                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.REQUIRED:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       9: if_acmpne     16
+      12: iconst_1
+      13: goto          17
+      16: iconst_0
+      17: ireturn
+
+  private boolean lambda$verifyDependencyVersions$20(java.util.Map, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_2
+       1: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       6: getstatic     #533                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.REQUIRED:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       9: if_acmpeq     39
+      12: aload_1
+      13: aload_2
+      14: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+      19: invokeinterface #498,  2          // InterfaceMethod java/util/Map.containsKey:(Ljava/lang/Object;)Z
+      24: ifeq          52
+      27: aload_2
+      28: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+      33: getstatic     #527                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.OPTIONAL:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+      36: if_acmpne     52
+      39: aload_0
+      40: aload_2
+      41: aload_1
+      42: invokevirtual #538                // Method modVersionNotContained:(Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;Ljava/util/Map;)Z
+      45: ifeq          52
+      48: iconst_1
+      49: goto          53
+      52: iconst_0
+      53: ireturn
+
+  private static boolean lambda$verifyDependencyVersions$19(net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: invokeinterface #523,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getType:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       6: getstatic     #533                // Field net/neoforged/neoforgespi/language/IModInfo$DependencyType.REQUIRED:Lnet/neoforged/neoforgespi/language/IModInfo$DependencyType;
+       9: if_acmpne     16
+      12: iconst_1
+      13: goto          17
+      16: iconst_0
+      17: ireturn
+
+  private static boolean lambda$verifyDependencyVersions$18(net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: invokeinterface #548,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getSide:()Lnet/neoforged/neoforgespi/language/IModInfo$DependencySide;
+       6: invokevirtual #552                // Method net/neoforged/neoforgespi/language/IModInfo$DependencySide.isCorrectSide:()Z
+       9: ireturn
+
+  private static java.util.stream.Stream lambda$verifyDependencyVersions$17(net.neoforged.neoforgespi.language.IModInfo);
+    Code:
+       0: aload_0
+       1: invokeinterface #470,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo.getModId:()Ljava/lang/String;
+       6: invokestatic  #557                // Method net/neoforged/fml/loading/FMLConfig.getOverrides:(Ljava/lang/String;)Ljava/util/List;
+       9: astore_1
+      10: aload_1
+      11: invokeinterface #381,  1          // InterfaceMethod java/util/List.isEmpty:()Z
+      16: ifne          80
+      19: aload_1
+      20: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      25: invokedynamic #561,  0            // InvokeDynamic #45:test:()Ljava/util/function/Predicate;
+      30: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      35: invokedynamic #562,  0            // InvokeDynamic #46:apply:()Ljava/util/function/Function;
+      40: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      45: invokestatic  #405                // Method java/util/stream/Collectors.toSet:()Ljava/util/stream/Collector;
+      48: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      53: checkcast     #176                // class java/util/Set
+      56: astore_2
+      57: aload_0
+      58: invokeinterface #563,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo.getDependencies:()Ljava/util/List;
+      63: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      68: aload_2
+      69: invokedynamic #566,  0            // InvokeDynamic #47:test:(Ljava/util/Set;)Ljava/util/function/Predicate;
+      74: invokeinterface #344,  2          // InterfaceMethod java/util/stream/Stream.filter:(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
+      79: areturn
+      80: aload_0
+      81: invokeinterface #563,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo.getDependencies:()Ljava/util/List;
+      86: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      91: areturn
+
+  private static boolean lambda$verifyDependencyVersions$16(java.util.Set, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #276,  1          // InterfaceMethod net/neoforged/neoforgespi/language/IModInfo$ModVersion.getModId:()Ljava/lang/String;
+       7: invokeinterface #569,  2          // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+      12: ifne          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  private static void lambda$detectSystemMods$15(java.util.Set, java.lang.String);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: ldc_w         #572                // String ,
+       5: invokevirtual #574                // Method java/lang/String.split:(Ljava/lang/String;)[Ljava/lang/String;
+       8: invokestatic  #578                // Method java/util/Arrays.asList:([Ljava/lang/Object;)Ljava/util/List;
+      11: invokeinterface #584,  2          // InterfaceMethod java/util/Set.addAll:(Ljava/util/Collection;)Z
+      16: pop
+      17: return
+
+  private static java.lang.String lambda$detectSystemMods$14(java.util.jar.Attributes);
+    Code:
+       0: aload_0
+       1: ldc_w         #585                // String FML-System-Mods
+       4: invokevirtual #587                // Method java/util/jar/Attributes.getValue:(Ljava/lang/String;)Ljava/lang/String;
+       7: areturn
+
+  private static net.neoforged.neoforgespi.language.IModInfo lambda$buildUniqueList$13(net.neoforged.neoforgespi.language.IModInfo);
+    Code:
+       0: aload_0
+       1: areturn
+
+  private static java.util.stream.Stream lambda$buildUniqueList$12(net.neoforged.fml.loading.moddiscovery.ModFile);
+    Code:
+       0: aload_0
+       1: invokevirtual #593                // Method net/neoforged/fml/loading/moddiscovery/ModFile.getModInfos:()Ljava/util/List;
+       4: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+       9: areturn
+
+  private static net.neoforged.fml.loading.moddiscovery.ModFile lambda$sort$11(net.neoforged.fml.loading.moddiscovery.ModInfo);
+    Code:
+       0: aload_0
+       1: invokevirtual #596                // Method net/neoforged/fml/loading/moddiscovery/ModInfo.getOwningFile:()Lnet/neoforged/fml/loading/moddiscovery/ModFileInfo;
+       4: invokevirtual #600                // Method net/neoforged/fml/loading/moddiscovery/ModFileInfo.getFile:()Lnet/neoforged/fml/loading/moddiscovery/ModFile;
+       7: areturn
+
+  private static java.util.List lambda$sort$10(com.google.common.graph.MutableGraph, net.neoforged.fml.loading.moddiscovery.ModInfo);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokeinterface #606,  2          // InterfaceMethod com/google/common/graph/MutableGraph.predecessors:(Ljava/lang/Object;)Ljava/util/Set;
+       7: invokestatic  #255                // InterfaceMethod java/util/List.copyOf:(Ljava/util/Collection;)Ljava/util/List;
+      10: areturn
+
+  private static net.neoforged.fml.loading.moddiscovery.ModInfo lambda$sort$9(net.neoforged.fml.loading.moddiscovery.ModInfo);
+    Code:
+       0: aload_0
+       1: areturn
+
+  private static net.neoforged.fml.ModLoadingIssue lambda$sort$8(net.neoforged.fml.loading.toposort.CyclePresentException, java.lang.String);
+    Code:
+       0: ldc_w         #610                // String fml.modloadingissue.cycle
+       3: iconst_1
+       4: anewarray     #2                  // class java/lang/Object
+       7: dup
+       8: iconst_0
+       9: aload_1
+      10: aastore
+      11: invokestatic  #612                // Method net/neoforged/fml/ModLoadingIssue.error:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/neoforged/fml/ModLoadingIssue;
+      14: aload_0
+      15: invokevirtual #617                // Method net/neoforged/fml/ModLoadingIssue.withCause:(Ljava/lang/Throwable;)Lnet/neoforged/fml/ModLoadingIssue;
+      18: areturn
+
+  private static java.lang.String lambda$sort$7(java.util.Set);
+    Code:
+       0: aload_0
+       1: invokeinterface #247,  1          // InterfaceMethod java/util/Set.stream:()Ljava/util/stream/Stream;
+       6: invokedynamic #621,  0            // InvokeDynamic #48:apply:()Ljava/util/function/Function;
+      11: invokeinterface #38,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      16: invokeinterface #622,  1          // InterfaceMethod java/util/stream/Stream.sorted:()Ljava/util/stream/Stream;
+      21: ldc_w         #625                // String ,
+      24: invokestatic  #448                // Method java/util/stream/Collectors.joining:(Ljava/lang/CharSequence;)Ljava/util/stream/Collector;
+      27: invokeinterface #50,  2           // InterfaceMethod java/util/stream/Stream.collect:(Ljava/util/stream/Collector;)Ljava/lang/Object;
+      32: checkcast     #379                // class java/lang/String
+      35: areturn
+
+  private void lambda$sort$6(java.util.List, com.google.common.graph.MutableGraph, java.lang.String, java.util.List);
+    Code:
+       0: aload_0
+       1: getfield      #273                // Field modIdNameLookup:Ljava/util/Map;
+       4: aload_3
+       5: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      10: checkcast     #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      13: astore        5
+      15: aload         5
+      17: ifnonnull     44
+      20: aload_1
+      21: ldc_w         #627                // String fml.modloadingissue.depoverride.unknown_target
+      24: iconst_1
+      25: anewarray     #2                  // class java/lang/Object
+      28: dup
+      29: iconst_0
+      30: aload_3
+      31: aastore
+      32: invokestatic  #629                // Method net/neoforged/fml/ModLoadingIssue.warning:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/neoforged/fml/ModLoadingIssue;
+      35: invokeinterface #389,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+      40: pop
+      41: goto          153
+      44: aload         4
+      46: invokeinterface #632,  1          // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+      51: astore        6
+      53: aload         6
+      55: invokeinterface #370,  1          // InterfaceMethod java/util/Iterator.hasNext:()Z
+      60: ifeq          153
+      63: aload         6
+      65: invokeinterface #375,  1          // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+      70: checkcast     #633                // class net/neoforged/fml/loading/FMLConfig$DependencyOverride
+      73: astore        7
+      75: aload_0
+      76: getfield      #273                // Field modIdNameLookup:Ljava/util/Map;
+      79: aload         7
+      81: invokevirtual #635                // Method net/neoforged/fml/loading/FMLConfig$DependencyOverride.modId:()Ljava/lang/String;
+      84: invokeinterface #280,  2          // InterfaceMethod java/util/Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+      89: checkcast     #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      92: astore        8
+      94: aload         8
+      96: ifnonnull     131
+      99: aload_1
+     100: ldc_w         #638                // String fml.modloadingissue.depoverride.unknown_dependency
+     103: iconst_2
+     104: anewarray     #2                  // class java/lang/Object
+     107: dup
+     108: iconst_0
+     109: aload         7
+     111: invokevirtual #635                // Method net/neoforged/fml/loading/FMLConfig$DependencyOverride.modId:()Ljava/lang/String;
+     114: aastore
+     115: dup
+     116: iconst_1
+     117: aload_3
+     118: aastore
+     119: invokestatic  #629                // Method net/neoforged/fml/ModLoadingIssue.warning:(Ljava/lang/String;[Ljava/lang/Object;)Lnet/neoforged/fml/ModLoadingIssue;
+     122: invokeinterface #389,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     127: pop
+     128: goto          150
+     131: aload         7
+     133: invokevirtual #640                // Method net/neoforged/fml/loading/FMLConfig$DependencyOverride.remove:()Z
+     136: ifne          150
+     139: aload_2
+     140: aload         8
+     142: aload         5
+     144: invokeinterface #301,  3          // InterfaceMethod com/google/common/graph/MutableGraph.putEdge:(Ljava/lang/Object;Ljava/lang/Object;)Z
+     149: pop
+     150: goto          53
+     153: return
+
+  private void lambda$sort$5(com.google.common.graph.MutableGraph, net.neoforged.neoforgespi.language.IModInfo$ModVersion);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: aload_2
+       3: invokevirtual #643                // Method addDependency:(Lcom/google/common/graph/MutableGraph;Lnet/neoforged/neoforgespi/language/IModInfo$ModVersion;)V
+       6: return
+
+  private static java.lang.Integer lambda$sort$4(java.util.concurrent.atomic.AtomicInteger, net.neoforged.fml.loading.moddiscovery.ModInfo);
+    Code:
+       0: aload_0
+       1: invokevirtual #647                // Method java/util/concurrent/atomic/AtomicInteger.incrementAndGet:()I
+       4: invokestatic  #418                // Method java/lang/Integer.valueOf:(I)Ljava/lang/Integer;
+       7: areturn
+
+  private static java.util.stream.Stream lambda$sort$3(net.neoforged.fml.loading.moddiscovery.ModFile);
+    Code:
+       0: aload_0
+       1: invokevirtual #593                // Method net/neoforged/fml/loading/moddiscovery/ModFile.getModInfos:()Ljava/util/List;
+       4: invokeinterface #28,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+       9: areturn
+
+  private static net.neoforged.fml.loading.moddiscovery.ModInfo lambda$sort$2(net.neoforged.fml.loading.moddiscovery.ModFile);
+    Code:
+       0: aload_0
+       1: invokevirtual #593                // Method net/neoforged/fml/loading/moddiscovery/ModFile.getModInfos:()Ljava/util/List;
+       4: iconst_0
+       5: invokeinterface #650,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      10: checkcast     #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      13: areturn
+
+  private static net.neoforged.fml.loading.moddiscovery.ModInfo lambda$sort$1(net.neoforged.fml.loading.moddiscovery.ModFile);
+    Code:
+       0: aload_0
+       1: invokevirtual #593                // Method net/neoforged/fml/loading/moddiscovery/ModFile.getModInfos:()Ljava/util/List;
+       4: iconst_0
+       5: invokeinterface #650,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      10: checkcast     #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      13: areturn
+
+  private static net.neoforged.fml.loading.moddiscovery.ModInfo lambda$sort$0(net.neoforged.fml.loading.moddiscovery.ModFile);
+    Code:
+       0: aload_0
+       1: invokevirtual #593                // Method net/neoforged/fml/loading/moddiscovery/ModFile.getModInfos:()Ljava/util/List;
+       4: iconst_0
+       5: invokeinterface #650,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+      10: checkcast     #144                // class net/neoforged/fml/loading/moddiscovery/ModInfo
+      13: areturn
+
+  static {};
+    Code:
+       0: invokestatic  #653                // Method com/mojang/logging/LogUtils.getLogger:()Lorg/slf4j/Logger;
+       3: putstatic     #225                // Field LOGGER:Lorg/slf4j/Logger;
+       6: return
+}

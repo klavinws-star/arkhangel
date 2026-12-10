@@ -1,0 +1,88 @@
+[
+  {
+    "repo": "headlesshq/headlessmc-skill",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "81a30044bd1898defca052e9148347c732967d585fac447a61bfdb6f141f6c43",
+        "bytes": 1062
+      },
+      {
+        "path": "README.md",
+        "sha256": "ffef41bc6a7525cca36fde6106ae8e6a234c37baa4ced890172666db138c9e45",
+        "bytes": 5816
+      },
+      {
+        "path": "skills/headlessmc/SKILL.md",
+        "sha256": "fff516576bd90981fba28fe9aa936a50dadeaf7cfe9fc9e94e7f4b5191c6d43a",
+        "bytes": 9963
+      }
+    ],
+    "commit": "2210c9a4b7a6505168440d617a493c887ba6e76e",
+    "license": "MIT"
+  },
+  {
+    "repo": "headlesshq/mc-runtime-test",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "1ba9afb309c95a8651a51dc923a4402703d3f8ec4e26c730d63208f2a9103800",
+        "bytes": 1067
+      },
+      {
+        "path": "README.md",
+        "sha256": "72e7041af8700776f85ed459b8b8b08d6b4b277bd0271f34d7282b141af0df5f",
+        "bytes": 9090
+      },
+      {
+        "path": "action.yml",
+        "sha256": "9fadca5db8081b24ab6a273b3519ae33a09dfcb1c278068d9244dd621f10b251",
+        "bytes": 7536
+      }
+    ],
+    "commit": "af8b81f4e032799ade629bb4f6082d9befd04162",
+    "license": "MIT"
+  },
+  {
+    "repo": "west3436/ftbquests-mcp",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "b6192dd21a04df724fd8ba6655a2cde14c1990bfb8703e6bc72995a4e241e745",
+        "bytes": 1065
+      },
+      {
+        "path": "README.md",
+        "sha256": "0c72a41a915f0ab8223f7de9f80dbb68bece76a905d41756ac8422c54e70af8a",
+        "bytes": 3536
+      },
+      {
+        "path": "ftbquests-bridge/common/src/main/java/com/ftbqbridge/backend/ApiException.java",
+        "sha256": "8c38d4e2da8993967122e62290e9e897baf6429b4c6388302f5b3479253b0f32",
+        "bytes": 845
+      },
+      {
+        "path": "ftbquests-bridge/common/src/main/java/com/ftbqbridge/backend/QuestBackend.java",
+        "sha256": "fdcae85807ca4eb02b238528ef55887f117b54b0b0a2b94c5372c0a17d69763d",
+        "bytes": 861
+      },
+      {
+        "path": "ftbquests-bridge/common/src/test/java/com/ftbqbridge/backend/ApiExceptionTest.java",
+        "sha256": "84c8c459846202cce3420086c740d9efab8982fdf108e3d666d11f98adcdd5dd",
+        "bytes": 722
+      },
+      {
+        "path": "ftbquests-bridge/common/src/test/java/com/ftbqbridge/backend/FakeQuestBackend.java",
+        "sha256": "6268a83ac2306f5b245304a6b66316727618613ad4a1b3a484dad026f2df91fe",
+        "bytes": 3070
+      },
+      {
+        "path": "ftbquests-plugin/skills/ftbquests/SKILL.md",
+        "sha256": "586f09050304427544b4e0b1c7f3344719b7050af3ecf15e15da8bc3c38ef481",
+        "bytes": 3792
+      }
+    ],
+    "commit": "64eea096c8f9585896f74106b751c8afdf5b3d28",
+    "license": "MIT"
+  }
+]

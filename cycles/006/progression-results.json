@@ -1,0 +1,129 @@
+{
+  "scope": "FTB native SNBT parsed quest graph, default ALL dependency assumption; tasks assumed satisfiable for structural closure; raw top-level resource candidates not effective registry or loot odds",
+  "quests": 154,
+  "tasks": 154,
+  "chapters": 11,
+  "rootQuests": 92,
+  "dependencies": 62,
+  "missingDependencies": [],
+  "structurallyReachable": 154,
+  "unreachable": [],
+  "advancementIds": 5236,
+  "missingAdvancementCandidates": [],
+  "recipeFiles": 7640,
+  "recipeFilesBySource": {
+    "1.21.1.jar": 1290,
+    "Aquaculture-1.21.1-2.7.22.jar": 63,
+    "astikorcartsredux-1.2.4.jar": 67,
+    "BOMD-NeoForge-1.21-1.3.3.jar": 7,
+    "comforts-neoforge-9.0.5+1.21.1.jar": 66,
+    "create-1.21.1-6.0.10.jar": 1884,
+    "CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar": 54,
+    "crittersandcompanions-neoforge-1.21.1-2.7.0.jar": 16,
+    "domum-ornamentum-1.0.237-snapshot-main.jar": 138,
+    "endrem-neoforge-1.21.1-6.3.0.jar": 3,
+    "epic-knights-1.21.1-neoforge-10.17.jar": 420,
+    "FarmersDelight-1.21.1-1.3.4.jar": 333,
+    "fruitsdelight-1.2.14+2.jar": 480,
+    "ftb-quests-neoforge-2101.1.39.jar": 7,
+    "handcrafted-neoforge-1.21.1-4.0.3.jar": 317,
+    "HorseExpert-v21.1.0-1.21.1-NeoForge.jar": 1,
+    "immersive_melodies-neoforge-0.8.5+1.21.1.jar": 11,
+    "letsdo-vinery-neoforge-1.5.6.jar": 147,
+    "mcw-bridges-3.1.2-mc1.21.1neoforge.jar": 254,
+    "mcw-doors-1.1.5-mc1.21.1neoforge.jar": 257,
+    "mcw-roofs-2.3.2-mc1.21.1neoforge.jar": 607,
+    "millenaire-9.1.1.jar": 106,
+    "minecolonies-1.1.1426-1.21.1-snapshot.jar": 158,
+    "multipiston-1.2.58-1.21.1.jar": 1,
+    "naturalist-2.0.7-neoforge-1.21.1.jar": 106,
+    "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar": 2,
+    "smallships-neoforge-1.21.1-2.0.2.jar": 9,
+    "sophisticatedbackpacks-1.21.1-3.26.22.2257.jar": 85,
+    "sophisticatedcore-1.21.1-1.5.39.2489.jar": 4,
+    "sophisticatedstorage-1.21.1-1.6.20.2239.jar": 361,
+    "structurize-1.0.840-1.21.1.jar": 6,
+    "supplementaries-1.21.1-4.1.3-neoforge.jar": 320,
+    "Terralith_1.21.1_v2.6.2_Neoforge.jar": 6,
+    "waystones-neoforge-1.21.1-21.1.47.jar": 54
+  },
+  "eyeLootCandidates": {
+    "endrem:lost_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/abandoned_mineshaft",
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/simple_dungeon"
+    ],
+    "endrem:cursed_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/bastion_treasure"
+    ],
+    "endrem:black_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/buried_treasure",
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/shipwreck_treasure"
+    ],
+    "endrem:old_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/desert_pyramid",
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/simple_dungeon",
+      "kubejs:betterdeserttemples:chests/tomb_pharaoh"
+    ],
+    "endrem:cold_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/igloo_chest"
+    ],
+    "endrem:rogue_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/jungle_temple",
+      "kubejs:betterjungletemples:chests/treasure"
+    ],
+    "endrem:nether_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/nether_bridge",
+      "kubejs:betterfortresses:chests/keep"
+    ],
+    "endrem:corrupted_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/pillager_outpost"
+    ],
+    "endrem:magical_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/chests/woodland_mansion",
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/entities/evoker"
+    ],
+    "endrem:guardian_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/entities/elder_guardian"
+    ],
+    "endrem:wither_eye": [
+      "endrem-neoforge-1.21.1-6.3.0.jar:endrem:minecraft/entities/wither"
+    ]
+  },
+  "lockCounts": {
+    "attack_skill_locks.json": 0,
+    "craft_skill_locks.json": 0,
+    "skill_locks.json": 195
+  },
+  "questItemLockOverlap": [
+    {
+      "quest": "7B00000000090600",
+      "item": "minecraft:diamond_axe"
+    },
+    {
+      "quest": "7B00000000090800",
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "quest": "7B00000000090B00",
+      "item": "minecraft:iron_chestplate"
+    },
+    {
+      "quest": "7B00000000090C00",
+      "item": "minecraft:diamond_chestplate"
+    },
+    {
+      "quest": "7B00000000091700",
+      "item": "minecraft:enchanting_table"
+    },
+    {
+      "quest": "7B000000000B0200",
+      "item": "minecraft:iron_pickaxe"
+    },
+    {
+      "quest": "7B000000000B1500",
+      "item": "minecraft:diamond_pickaxe"
+    }
+  ],
+  "lootParseErrors": [],
+  "assertions": 5
+}

@@ -1,0 +1,2569 @@
+{
+  "tools": [
+    {
+      "name": "report_issue",
+      "description": "Prepare a ModLens GitHub issue and direct the coding agent to submit it using its own GitHub tools or gh CLI; this tool does not publish anything. Use help for guidance or prepare with title/summary and sanitized reproduction details. Available locally and remotely; always returns executed:false. The caller separately reports the GitHub URL after submission.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "help",
+              "prepare"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160,
+            "pattern": "^[^\\r\\n]+$"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "component": {
+            "type": "string",
+            "enum": [
+              "runtime",
+              "source-analysis",
+              "installation",
+              "other"
+            ]
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "maxItems": 12
+          },
+          "expected": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          },
+          "actual": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          },
+          "environment": {
+            "type": "object",
+            "properties": {
+              "minecraft": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              },
+              "loader": {
+                "$ref": "#/properties/environment/properties/minecraft"
+              },
+              "java": {
+                "$ref": "#/properties/environment/properties/minecraft"
+              },
+              "os": {
+                "$ref": "#/properties/environment/properties/minecraft"
+              },
+              "codingAgent": {
+                "$ref": "#/properties/environment/properties/minecraft"
+              },
+              "connection": {
+                "type": "string",
+                "enum": [
+                  "local",
+                  "remote",
+                  "unknown"
+                ]
+              },
+              "localHelperVersion": {
+                "$ref": "#/properties/environment/properties/minecraft"
+              }
+            },
+            "additionalProperties": false,
+            "description": "User/client environment, not the remote MCP server's OS or Java version."
+          },
+          "diagnostics": {
+            "type": "string",
+            "maxLength": 4000,
+            "description": "A short, already-sanitized log/error excerpt. Remove tokens, credentials, private source and personal paths before calling this tool, especially remotely."
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mod_license",
+      "description": "Inspect a mod's license evidence before hosted source access, or request consent for local decompilation. Precedence: applicable GitHub version, mod JAR, CurseForge. action=check|local_plan. Provide modId/dbId or projectKey+environmentId+className. Local plans must run on the user's computer; never claim a plan has executed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "check",
+              "local_plan"
+            ]
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ]
+          },
+          "dbId": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1 (40 hexadecimal characters)"
+          },
+          "projectKey": {
+            "type": "string"
+          },
+          "environmentId": {
+            "type": "string"
+          },
+          "className": {
+            "type": "string"
+          },
+          "operation": {
+            "type": "string",
+            "enum": [
+              "source",
+              "bytecode"
+            ]
+          },
+          "startLine": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "maxLines": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 10000
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "runtime",
+      "description": "Optional Minecraft live dev runtime: help/setup/status/sessions/launch/events/command/artifact. Uses SDL on 26.3, GLFW on 1.13–1.21, and LWJGL2 on 1.7.10–1.12.2. The AI can set up the Java agent and IntelliJ Gradle launch itself with setup(projectDir), then launch or detect a user launch. Remote MCP returns a local execution plan for the --runtime CLI helper; execute it using local terminal/file tools. Monitor JVM metrics/crashes and allocation hotspots filtered by mod package, control keyboard/mouse internally, capture screenshots, and switch visible watch-only/hidden/human modes. No desktop control or extra local MCP connection required. Plans have executed:false; verify local results. Call help for setup. Poll events with a cursor to actively monitor.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "help",
+              "setup",
+              "status",
+              "sessions",
+              "launch",
+              "events",
+              "command",
+              "artifact"
+            ]
+          },
+          "projectDir": {
+            "type": "string",
+            "description": "Absolute local mod project directory for setup; requires an existing Gradle dev run."
+          },
+          "projectId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "sessionId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "mcVersion": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._+-]*$",
+            "description": "Minecraft version for setup; defaults to 26.3. Specify older versions such as 1.7.10."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "interactive",
+              "observe",
+              "hidden"
+            ],
+            "description": "interactive=human input, observe=visible/MCP input only, hidden=invisible/MCP input only"
+          },
+          "gradleTask": {
+            "type": "string",
+            "description": "Existing client JavaExec task, defaults to runClient; e.g. :fabric:runClient"
+          },
+          "minecraftHooks": {
+            "type": "boolean",
+            "description": "Enable optional 26.3 Minecraft-specific hooks (default true). LWJGL input and JVM monitoring are independent."
+          },
+          "javaHome": {
+            "type": "string",
+            "description": "JDK home for the Gradle launch; use the JDK required by the Minecraft version"
+          },
+          "afterCursor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "waitMs": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 30000
+          },
+          "command": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "mode"
+                  },
+                  "mode": {
+                    "$ref": "#/properties/mode"
+                  }
+                },
+                "required": [
+                  "type",
+                  "mode"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "key"
+                  },
+                  "key": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 32
+                  },
+                  "down": {
+                    "type": "boolean"
+                  },
+                  "holdMs": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10000,
+                    "default": 250
+                  }
+                },
+                "required": [
+                  "type",
+                  "key",
+                  "down"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "mouse_button"
+                  },
+                  "button": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 8
+                  },
+                  "down": {
+                    "type": "boolean"
+                  },
+                  "holdMs": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 10000,
+                    "default": 100
+                  }
+                },
+                "required": [
+                  "type",
+                  "button",
+                  "down"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "mouse_move"
+                  },
+                  "x": {
+                    "type": "number",
+                    "minimum": -100000,
+                    "maximum": 100000
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": -100000,
+                    "maximum": 100000
+                  },
+                  "relative": {
+                    "type": "boolean",
+                    "default": false
+                  }
+                },
+                "required": [
+                  "type",
+                  "x",
+                  "y"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "scroll"
+                  },
+                  "x": {
+                    "type": "number",
+                    "minimum": -100,
+                    "maximum": 100,
+                    "default": 0
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": -100,
+                    "maximum": 100
+                  }
+                },
+                "required": [
+                  "type",
+                  "y"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "text"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1024
+                  }
+                },
+                "required": [
+                  "type",
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "release_all"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "screenshot"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "threads"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "recording"
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "allocations"
+                  },
+                  "packagePrefix": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200,
+                    "pattern": "^[A-Za-z_$][\\w$]*(?:\\.[A-Za-z_$][\\w$]*)*\\.?$",
+                    "description": "Filter sampled allocation stacks to your mod package, e.g. com.example.mymod"
+                  },
+                  "windowSeconds": {
+                    "type": "integer",
+                    "minimum": 5,
+                    "maximum": 120,
+                    "default": 30
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 50,
+                    "default": 20
+                  }
+                },
+                "required": [
+                  "type"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "artifactName": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mod",
+      "description": "Mod database, decompile, and source browser. Mod readers accept optional sha1 for an exact JAR and can resolve an unambiguous missing mod through modpacks.ch. action=ingest|list|get|search|stats|dependencies|dep_graph|version_conflicts|source_urls|decompile|decompile_status|decompile_class|source|search_source|reindex|batch_ingest|batch_decompile|refresh_metadata|index_fts|search_indexed|index_semantic|search_semantic|get_paths|delete|graph_build|graph_status|graph_query|graph_report|graph_enrich_next|graph_enrich_submit|graph_download|graph_export|graph_submit|embed_export|embed_download|embed_download_all|embed_status|embed_submit. index_fts/search_indexed: BM25-ranked FTS over source code. index_semantic/search_semantic: vector search (requires Ollama). refresh_metadata: re-parse all mods with degraded metadata (filename/@Mod annotation) and upgrade if a higher-quality manifest is found. graph_enrich_next: get next un-enriched chunk for chat enrichment. graph_enrich_submit: submit enriched nodes/edges (chunkIndex, nodes, edges). graph_download: download pre-built graph from registry (targetType=mod|vanilla|modloader with targetId/targetVersion). graph_export: export a mod's local graph as a shareable gzipped bundle. graph_submit: validate an exported bundle and open a draft GitHub registry PR (bundlePath required). embed_export/embed_download/embed_status: targetType-aware embeddings actions for mod/vanilla/modloader. embed_download: downloads registry embeddings; protects local embeddings by default (use force=true to overwrite). embed_download_all: download embeddings for all mods. embed_submit: validate an exported bundle and open a draft GitHub registry PR (bundlePath required). Auto-behaviors: decompile_status auto-queues embedding (MODLENS_AUTO_EMBED) and graph build (MODLENS_AUTO_GRAPH). Pass autoEmbed/autoGraph to override per-call.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "ingest",
+              "list",
+              "get",
+              "search",
+              "stats",
+              "dependencies",
+              "dep_graph",
+              "version_conflicts",
+              "source_urls",
+              "decompile",
+              "decompile_status",
+              "decompile_class",
+              "source",
+              "search_source",
+              "reindex",
+              "batch_ingest",
+              "batch_decompile",
+              "refresh_metadata",
+              "index_fts",
+              "search_indexed",
+              "index_semantic",
+              "search_semantic",
+              "get_paths",
+              "delete",
+              "graph_build",
+              "graph_status",
+              "graph_query",
+              "graph_report",
+              "graph_enrich_next",
+              "graph_enrich_submit",
+              "graph_download",
+              "graph_export",
+              "graph_submit",
+              "embed_export",
+              "embed_download",
+              "embed_download_all",
+              "embed_status",
+              "embed_submit"
+            ]
+          },
+          "jarPath": {
+            "type": "string"
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "mod ID or DB id"
+          },
+          "dbId": {
+            "type": "number",
+            "description": "DB id"
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "query": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "startLine": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "description": "First source line, 1-based"
+          },
+          "maxLines": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "description": "Source lines to return"
+          },
+          "className": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string",
+            "description": "fabric|neoforge|forge|quilt"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "hasMixins": {
+            "type": "boolean"
+          },
+          "decompiled": {
+            "type": "boolean"
+          },
+          "recursive": {
+            "type": "boolean"
+          },
+          "skipSource": {
+            "type": "boolean"
+          },
+          "isRegex": {
+            "type": "boolean"
+          },
+          "force": {
+            "type": "boolean"
+          },
+          "limit": {
+            "type": "number"
+          },
+          "directory": {
+            "type": "string",
+            "description": "Directory of JARs (batch_ingest)"
+          },
+          "indexClasses": {
+            "type": "boolean"
+          },
+          "replace": {
+            "type": "boolean",
+            "description": "Replace existing mod with same modId (batch_ingest, ingest)"
+          },
+          "budget": {
+            "type": "number",
+            "description": "Token budget for graph_query (default 2000)"
+          },
+          "backend": {
+            "type": "string",
+            "description": "Graph backend override: ollama|gemini|deepseek|openai|claude|kimi|custom|ast-only"
+          },
+          "chunkIndex": {
+            "type": "number",
+            "description": "Chunk index for graph_enrich_submit"
+          },
+          "nodes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": {}
+            },
+            "description": "Enriched nodes for graph_enrich_submit"
+          },
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": {}
+            },
+            "description": "Enriched edges for graph_enrich_submit"
+          },
+          "outputDir": {
+            "type": "string",
+            "description": "Output directory for embed_export"
+          },
+          "modVersion": {
+            "type": "string",
+            "description": "Mod version for embed_download"
+          },
+          "targetType": {
+            "type": "string",
+            "enum": [
+              "mod",
+              "vanilla",
+              "modloader"
+            ],
+            "description": "Target scope for graph/embed actions"
+          },
+          "targetId": {
+            "type": "string",
+            "description": "Target identifier (mod id, minecraft, loader id)"
+          },
+          "targetVersion": {
+            "type": "string",
+            "description": "Target version (mod version, MC version, loader version)"
+          },
+          "targetLoader": {
+            "type": "string",
+            "description": "Optional loader hint for registry matching"
+          },
+          "targetMcVersion": {
+            "type": "string",
+            "description": "Optional MC version hint for registry matching"
+          },
+          "model": {
+            "type": "string",
+            "description": "Embedding model override for embed_download"
+          },
+          "bundlePath": {
+            "type": "string",
+            "description": "Exported bundle file for graph_submit or embed_submit"
+          },
+          "contributor": {
+            "type": "string",
+            "description": "Contributor alias for a registry submission"
+          },
+          "note": {
+            "type": "string",
+            "description": "Note for the registry pull request"
+          },
+          "autoEmbed": {
+            "type": "boolean",
+            "description": "Override auto-embed on decompile completion (default: env MODLENS_AUTO_EMBED, true)"
+          },
+          "autoGraph": {
+            "type": "boolean",
+            "description": "Override auto-graph-build on decompile/source-download (default: env MODLENS_AUTO_GRAPH, true)"
+          },
+          "provenance": {
+            "type": "string",
+            "enum": [
+              "local",
+              "registry",
+              "community"
+            ],
+            "description": "Filter search_semantic results by embedding source (default: all sources)"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mod_bytecode",
+      "description": "Mod JAR bytecode and class analysis. A modId may resolve a missing exact JAR through modpacks.ch; sha1 identifies a specific file. For vanilla Minecraft classes use mc_source instead. action=search_class|class_members|bytecode|find_refs|cross_refs|inheritance|diff|diff_detailed|cache_diff|find_implementors|scan_registrations|annotated_by|event_listeners|optional_integrations|network_payloads|config_schema. Most actions require dbId or modId. cross_refs/find_implementors/annotated_by/event_listeners can omit modId to search all mods. diff/diff_detailed/cache_diff require dbIdA+dbIdB. diff_detailed gives AST-level method/field changes with breaking-change flags (add semantic=true for cosine similarity, requires mod index_semantic). cache_diff forces a (re)compute and writes to DB. Set env AUTO_CACHE_MOD_DIFFS=1 to auto-cache all diff_detailed calls.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "search_class",
+              "class_members",
+              "bytecode",
+              "find_refs",
+              "cross_refs",
+              "inheritance",
+              "diff",
+              "diff_detailed",
+              "cache_diff",
+              "find_implementors",
+              "scan_registrations",
+              "annotated_by",
+              "event_listeners",
+              "optional_integrations",
+              "network_payloads",
+              "config_schema"
+            ]
+          },
+          "dbId": {
+            "type": "number",
+            "description": "DB id"
+          },
+          "dbIdA": {
+            "type": "number",
+            "description": "older DB id"
+          },
+          "dbIdB": {
+            "type": "number",
+            "description": "newer DB id"
+          },
+          "query": {
+            "type": "string"
+          },
+          "className": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string",
+            "description": "slash/dot class/method/field, e.g. 'Cls:meth:(I)V'"
+          },
+          "annotation": {
+            "type": "string",
+            "description": "slash/dot annotation class"
+          },
+          "event": {
+            "type": "string",
+            "description": "slash/dot event class"
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Mod ID string (e.g. 'polylib') or numeric DB id. Resolved via DB lookup."
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "transitive": {
+            "type": "boolean"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number"
+          },
+          "packages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Slash-prefix filter for diff_detailed / cache_diff"
+          },
+          "semantic": {
+            "type": "boolean",
+            "description": "Enrich diff_detailed with Ollama cosine similarity"
+          },
+          "cache": {
+            "type": "boolean",
+            "description": "Read from / write to DB cache for diff_detailed"
+          },
+          "force": {
+            "type": "boolean",
+            "description": "Recompute and overwrite DB cache (implies cache=true) for diff_detailed / cache_diff"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mod_mixins",
+      "description": "Mod mixin and access transformer analysis. action=targets|resolve|conflicts|targets_in_package|at_conflicts|at_entries|aw_entries.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "targets",
+              "resolve",
+              "conflicts",
+              "targets_in_package",
+              "at_conflicts",
+              "at_entries",
+              "aw_entries"
+            ]
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "mod ID or DB id"
+          },
+          "dbId": {
+            "type": "number",
+            "description": "DB id"
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "targetClass": {
+            "type": "string",
+            "description": "slash/dot class name"
+          },
+          "packagePrefix": {
+            "type": "string",
+            "description": "slash/dot package prefix"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "platform",
+      "description": "Modrinth/CurseForge platform sync and source download. action=sync_modrinth|sync_curseforge|check_updates|batch_sync|download_source|search|batch_check_updates. action=search: unified mod search across both Modrinth and CurseForge — deduplicated, sorted by downloads (query required, loader, mcVersion, limit). Missing modpacks.ch loader labels are recovered by inspecting cached/downloaded JARs. action=batch_check_updates: check ALL linked mods for newer versions on Modrinth/CurseForge in one pass (mcVersion, loader, modIdFilter, limit). download_source downloads GitHub source without decompilation — auto-queues graph build (override with autoGraph). Env: MODLENS_AUTO_GRAPH (default: 1).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "sync_modrinth",
+              "sync_curseforge",
+              "check_updates",
+              "batch_sync",
+              "download_source",
+              "search",
+              "batch_check_updates"
+            ]
+          },
+          "dbId": {
+            "type": "number",
+            "description": "DB id"
+          },
+          "query": {
+            "type": "string",
+            "description": "Search query (required for action=search)"
+          },
+          "syncModrinth": {
+            "type": "boolean"
+          },
+          "syncCurseforge": {
+            "type": "boolean"
+          },
+          "downloadSources": {
+            "type": "boolean"
+          },
+          "modIdFilter": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number"
+          },
+          "loader": {
+            "type": "string",
+            "description": "Loader filter for search (e.g. neoforge, fabric)"
+          },
+          "mcVersion": {
+            "type": "string",
+            "description": "MC version filter for search"
+          },
+          "autoGraph": {
+            "type": "boolean",
+            "description": "Override auto-graph-build on source download (default: env MODLENS_AUTO_GRAPH, true)"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "modpacks_ch",
+      "description": "Search, resolve, list versions for, and ingest arbitrary modpacks so other ModLens tools can analyze the exact pack contents. General workflow: when the user names a modpack and possibly a fuzzy version like 7.1, call action=list_versions with packRef/versionRef, choose the best matching version, then call action=ingest_pack before using analyze_crash_log, reports, pack_tools, dependency checks, mixin scans, source search, or other pack-aware analysis. Crash triage is one common use, not the only use. Metadata comes from modpacks.ch for all providers; downloads use the supplied URLs and Modrinth .mrpack archives. Loader-filtered mod queries automatically download and inspect unlabeled JARs; recovered labels report loaderSource=jar. No CurseForge API key is required. Modrinth packRef may be a slug/project ID, a modrinth.com modpack/version URL, an api.modrinth.com project/version URL, a cdn.modrinth.com .mrpack URL, or any direct HTTPS .mrpack URL. action=search|featured|info|manifest|resolve_pack|list_versions|ingest_pack|sync_pack_mods|search_mods|mod_info|download_mod|download_overrides|list_pack_versions|list_pack_files|find_mod_in_packs. mod_info returns up to limit versions (default 20). search_ftb_mods and ftb_mod_info remain compatibility aliases. namespace=ftb|curseforge|modrinth|feedthebeast (default: ftb). feedthebeast uses the modpacks.ch /ftb catalog; ftb uses /modpack. resolve_pack/list_versions/ingest_pack accept packRef=name/slug/id and versionRef=version id/name/number/partial text. list_versions returns matches for fuzzy refs; list_pack_versions is DB-backed synced-pack history. User-Agent is set per modpacks.ch (CreeperHost) team request for usage tracking.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "search",
+              "featured",
+              "info",
+              "manifest",
+              "resolve_pack",
+              "list_versions",
+              "ingest_pack",
+              "sync_pack_mods",
+              "search_mods",
+              "mod_info",
+              "search_ftb_mods",
+              "ftb_mod_info",
+              "download_mod",
+              "download_overrides",
+              "list_pack_versions",
+              "list_pack_files",
+              "find_mod_in_packs"
+            ]
+          },
+          "namespace": {
+            "type": "string",
+            "enum": [
+              "ftb",
+              "curseforge",
+              "modrinth",
+              "feedthebeast"
+            ],
+            "description": "Provider catalog on modpacks.ch (default: ftb). feedthebeast selects /ftb; ftb selects /modpack."
+          },
+          "packId": {
+            "type": "number",
+            "description": "Numeric FTB/CurseForge pack ID or internal Modrinth pack key returned by resolve/list actions"
+          },
+          "versionId": {
+            "type": "number",
+            "description": "Numeric FTB/CurseForge version ID or internal Modrinth version key returned by resolve/list actions"
+          },
+          "packRef": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Pack name, slug, Modrinth project ID, CurseForge pack ID, FTB/feedthebeast pack ID, Modrinth web/API/CDN URL, or direct HTTPS .mrpack URL. Use for resolve_pack/list_versions/ingest_pack."
+          },
+          "versionRef": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Version ID, full version name, version number, or fuzzy partial text such as 7.1. Use list_versions first if ambiguous."
+          },
+          "packVersionDbId": {
+            "type": "number",
+            "description": "Pack version DB id returned by sync_pack_mods (shortcut for list_pack_files)"
+          },
+          "query": {
+            "type": "string",
+            "description": "Search query (required for search, search_mods)"
+          },
+          "modId": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "CurseForge project ID or Modrinth project ID/slug (required for mod_info, download_mod)"
+          },
+          "fileId": {
+            "type": [
+              "number",
+              "string"
+            ],
+            "description": "Exact CurseForge file ID or Modrinth version ID to download (download_mod; skips mcVersion/loader filter)"
+          },
+          "loader": {
+            "type": "string",
+            "description": "Loader filter for mod_info/download_mod (e.g. forge, fabric, neoforge)"
+          },
+          "mcVersionFilter": {
+            "type": "string",
+            "description": "MC version filter for mod_info/download_mod (e.g. 1.7.10, 1.12.2, 1.21.1)"
+          },
+          "force": {
+            "type": "boolean",
+            "description": "Force re-download even if cached (download_mod)"
+          },
+          "modDbId": {
+            "type": "number",
+            "description": "ModLens DB mod id (for find_mod_in_packs)"
+          },
+          "cfProject": {
+            "type": "number",
+            "description": "CurseForge project id (for find_mod_in_packs)"
+          },
+          "fileType": {
+            "type": "string",
+            "description": "Filter list_pack_files by file type (e.g. mod, resource, config)"
+          },
+          "limit": {
+            "type": "number",
+            "description": "Max results for search/featured (default: 20)"
+          },
+          "fileTypes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "File types to ingest (default: ['mod','resource'])"
+          },
+          "skipServer": {
+            "type": "boolean",
+            "description": "Skip server-only files (default: false)"
+          },
+          "skipOptional": {
+            "type": "boolean",
+            "description": "Skip optional files (default: false)"
+          },
+          "concurrency": {
+            "type": "number",
+            "description": "Parallel downloads for sync_pack_mods (default: 3)"
+          },
+          "maxFiles": {
+            "type": "number",
+            "description": "Optional cap on files processed, useful for smoke tests"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mc_versions",
+      "description": "Minecraft and mod loader version management. action=list_mc|list_neoforge|list_forge|list_fabric|ingest_neoforge|ingest_forge|ingest_fabric.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "list_mc",
+              "list_neoforge",
+              "list_forge",
+              "list_fabric",
+              "ingest_neoforge",
+              "ingest_forge",
+              "ingest_fabric"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "release",
+              "snapshot",
+              "all"
+            ]
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "skipIndex": {
+            "type": "boolean"
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mc_source",
+      "description": "Vanilla Minecraft source code, decompilation, and validation — use this for vanilla MC classes (net/minecraft/...), NOT mod_bytecode. Requires version param. action=search_class|source_info|index_status|get_source|bytecode|class_members|find_refs|inheritance|diff|diff_detailed|decompile|decompile_status|search_code|index|search_indexed|search_events|validate_aw|analyze_mixin|index_semantic|search_semantic|get_paths. source_info returns cached line count without source text or decompilation. index_status reports full-version index readiness. get_paths returns the on-disk jar, decompiled source directory, and index paths so the agent can grep/search files natively. diff_detailed gives AST-level method/field changes with breaking-change flags per class; add semantic=true for cosine similarity scoring (requires Ollama + index_semantic run first). index_semantic/search_semantic require Ollama running.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "search_class",
+              "source_info",
+              "index_status",
+              "get_source",
+              "bytecode",
+              "class_members",
+              "find_refs",
+              "inheritance",
+              "diff",
+              "diff_detailed",
+              "decompile",
+              "decompile_status",
+              "search_code",
+              "index",
+              "search_indexed",
+              "search_events",
+              "validate_aw",
+              "analyze_mixin",
+              "index_semantic",
+              "search_semantic",
+              "get_paths"
+            ]
+          },
+          "version": {
+            "type": "string"
+          },
+          "versionA": {
+            "type": "string"
+          },
+          "versionB": {
+            "type": "string"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "query": {
+            "type": "string"
+          },
+          "className": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string",
+            "description": "slash/dot class/method/field, e.g. 'Cls:meth:(I)V'"
+          },
+          "searchType": {
+            "type": "string",
+            "enum": [
+              "class",
+              "method",
+              "field",
+              "content",
+              "all"
+            ]
+          },
+          "isRegex": {
+            "type": "boolean"
+          },
+          "force": {
+            "type": "boolean"
+          },
+          "packages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Slash-prefix filter for diff_detailed, e.g. ['net/minecraft/world/entity']"
+          },
+          "semantic": {
+            "type": "boolean",
+            "description": "Enrich diff_detailed with Ollama cosine similarity (requires Ollama + index_semantic)"
+          },
+          "cache": {
+            "type": "boolean",
+            "description": "Read/write DB cache for diff_detailed (default true; set false to skip cache)"
+          },
+          "modloader": {
+            "type": "string",
+            "enum": [
+              "minecraft",
+              "neoforge",
+              "forge",
+              "fabric",
+              "fabric-api"
+            ]
+          },
+          "content": {
+            "type": "string",
+            "description": "Full .accesswidener file text (validate_aw)"
+          },
+          "source": {
+            "type": "string",
+            "description": "Full mixin Java source code (analyze_mixin)"
+          },
+          "startLine": {
+            "type": "number",
+            "description": "1-based start line"
+          },
+          "endLine": {
+            "type": "number",
+            "description": "1-based end line"
+          },
+          "maxLines": {
+            "type": "number"
+          },
+          "limit": {
+            "type": "number"
+          },
+          "provenance": {
+            "type": "string",
+            "enum": [
+              "local",
+              "registry",
+              "community"
+            ],
+            "description": "Filter search_semantic results by embedding source (default: all sources)"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mappings",
+      "description": "Minecraft name mappings and Parchment parameter docs. action=find translates one symbol between namespaces, including exact-version Forge SRG members (for example Mob.m_20183_() or f_77313_) to Mojmap; ambiguous names return found=false. action=remap rewrites a mod JAR and requires inputJar/outputJar/toMapping; action=parchment|list_parchment|parchment_summary reads Parchment docs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "find",
+              "remap",
+              "parchment",
+              "list_parchment",
+              "parchment_summary"
+            ]
+          },
+          "symbol": {
+            "type": "string",
+            "description": "Symbol to translate; use with action=find, not action=remap. SRG members accept Owner.m_123_(), Owner.f_123_, or bare m_123_ / f_123_. Supply owner and descriptor when available."
+          },
+          "version": {
+            "type": "string"
+          },
+          "sourceNs": {
+            "type": "string",
+            "enum": [
+              "official",
+              "intermediary",
+              "yarn",
+              "mojmap",
+              "srg",
+              "mcp"
+            ],
+            "description": "Source namespace for action=find. Allowed: official, intermediary, yarn, mojmap, srg, mcp"
+          },
+          "targetNs": {
+            "type": "string",
+            "enum": [
+              "official",
+              "intermediary",
+              "yarn",
+              "mojmap",
+              "srg",
+              "mcp"
+            ],
+            "description": "Target namespace for action=find. Allowed: official, intermediary, yarn, mojmap, srg, mcp"
+          },
+          "inputJar": {
+            "type": "string",
+            "description": "Input mod JAR for action=remap"
+          },
+          "outputJar": {
+            "type": "string",
+            "description": "Output mod JAR for action=remap"
+          },
+          "toMapping": {
+            "type": "string",
+            "enum": [
+              "yarn",
+              "mojmap"
+            ],
+            "description": "Target JAR mapping for action=remap"
+          },
+          "className": {
+            "type": "string"
+          },
+          "mcVersion": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "docs",
+      "description": "Minecraft modding documentation database. action=ingest|seed|get|search|list|delete|semantic_search|backfill_embeddings. semantic_search requires Ollama running.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "ingest",
+              "seed",
+              "get",
+              "search",
+              "list",
+              "delete",
+              "semantic_search",
+              "backfill_embeddings"
+            ]
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "className": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "summary": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string",
+                  "enum": [
+                    "minecraft",
+                    "neoforge",
+                    "fabric",
+                    "forge",
+                    "quilt",
+                    "mod",
+                    "other"
+                  ],
+                  "default": "minecraft"
+                },
+                "namespace": {
+                  "type": "string",
+                  "default": "vanilla"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "default": []
+                },
+                "source": {
+                  "type": "string",
+                  "default": "manual"
+                }
+              },
+              "required": [
+                "title",
+                "url"
+              ],
+              "additionalProperties": false
+            },
+            "description": "Doc entries to add/update (ingest)"
+          },
+          "query": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "description": "minecraft|neoforge|fabric|forge|quilt|mod|other"
+          },
+          "namespace": {
+            "type": "string"
+          },
+          "tag": {
+            "type": "string"
+          },
+          "id": {
+            "type": "number"
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "primers",
+      "description": "Minecraft migration primers. by_version finds each migration step, including vanilla changes for the selected loader; includeContent=true bundles the Markdown with a shared maxChars budget. Continue with nextCursor until null, keeping the same range and loader. get reads one guide (follow nextStartLine). Missing content is fetched and cached unless fetchContent=false. seed populates the catalogue. Bundles report per-guide failures; retry failed IDs with get. Published guides may leave coverage gaps. semantic_search requires Ollama.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "ingest",
+              "seed",
+              "get",
+              "by_version",
+              "search",
+              "list",
+              "delete",
+              "semantic_search",
+              "backfill_embeddings"
+            ]
+          },
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "fromVersion": {
+                  "type": "string"
+                },
+                "toVersion": {
+                  "type": "string"
+                },
+                "modloader": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "summary": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "content": {
+                  "type": "string"
+                },
+                "tags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "source": {
+                  "type": "string"
+                },
+                "fetchContent": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "fromVersion",
+                "toVersion",
+                "title",
+                "url"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "description": "Primer entries to ingest; set entries[].fetchContent=true to fetch before saving"
+          },
+          "id": {
+            "type": "integer",
+            "exclusiveMinimum": 0
+          },
+          "fromVersion": {
+            "type": "string"
+          },
+          "toVersion": {
+            "type": "string"
+          },
+          "modloader": {
+            "type": "string",
+            "description": "neoforge|forge|fabric|quilt|vanilla; discovery includes vanilla guides"
+          },
+          "query": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 200
+          },
+          "fetchContent": {
+            "type": "boolean",
+            "description": "get/seed/by_version: fetch missing content (default true); false permits cached/offline reads"
+          },
+          "includeContent": {
+            "type": "boolean",
+            "description": "by_version: bundle guide bodies (default false); includes vanilla guides for the selected loader"
+          },
+          "maxChars": {
+            "type": "integer",
+            "minimum": 1000,
+            "maximum": 200000,
+            "description": "by_version with includeContent: combined text budget (default 60000); up to 20 guides per page"
+          },
+          "cursor": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048,
+            "description": "by_version with includeContent: nextCursor from the previous page; retain the same range and loader"
+          },
+          "refresh": {
+            "type": "boolean",
+            "description": "get: re-fetch even if cached; failed refresh preserves the cached guide"
+          },
+          "startLine": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "description": "get: first line, 1-based (default 1)"
+          },
+          "maxLines": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2000,
+            "description": "get: page size (default 400); follow nextStartLine until null"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mc_registry",
+      "description": "Vanilla MC registry and meta data (blocks, commands, registries, sounds, item components). action=blocks|commands|registries|sounds|item_components|registry_entries|mcmeta_versions.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "blocks",
+              "commands",
+              "registries",
+              "sounds",
+              "item_components",
+              "registry_entries",
+              "mcmeta_versions"
+            ]
+          },
+          "version": {
+            "type": "string"
+          },
+          "registry": {
+            "type": "string",
+            "description": "registry key e.g. 'block','item','entity_type'"
+          },
+          "filter": {
+            "type": "string",
+            "enum": [
+              "release",
+              "snapshot",
+              "all"
+            ],
+            "description": "Version filter for mcmeta_versions (default all)"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mc_data",
+      "description": "Vanilla MC data browser — tags, recipes, loot tables, lang, blockstates, models, biomes, enchantments, advancements, structures, particles, entity attributes. action=tags|find_tags_for|recipes|get_recipe|find_recipes_for|loot_tables|get_loot_table|lang|blockstate|model|model_tree|biomes|get_biome|damage_types|enchantments|get_enchantment|advancements|get_advancement|structures|get_structure|particles|get_particle|entity_attributes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "tags",
+              "find_tags_for",
+              "recipes",
+              "get_recipe",
+              "find_recipes_for",
+              "loot_tables",
+              "get_loot_table",
+              "lang",
+              "blockstate",
+              "model",
+              "model_tree",
+              "biomes",
+              "get_biome",
+              "damage_types",
+              "enchantments",
+              "get_enchantment",
+              "advancements",
+              "get_advancement",
+              "structures",
+              "get_structure",
+              "particles",
+              "get_particle",
+              "entity_attributes"
+            ]
+          },
+          "version": {
+            "type": "string"
+          },
+          "registry": {
+            "type": "string",
+            "description": "tag registry e.g. block|item|entity_type"
+          },
+          "tagId": {
+            "type": "string"
+          },
+          "namespace": {
+            "type": "string"
+          },
+          "entry": {
+            "type": "string",
+            "description": "Entry to find tags for (find_tags_for), e.g. 'minecraft:iron_ore'"
+          },
+          "type": {
+            "type": "string",
+            "description": "recipe type e.g. 'crafting_shaped'"
+          },
+          "outputItem": {
+            "type": "string"
+          },
+          "recipeId": {
+            "type": "string",
+            "description": "recipe id"
+          },
+          "item": {
+            "type": "string",
+            "description": "item id"
+          },
+          "category": {
+            "type": "string",
+            "description": "loot: blocks|entities|chests|gameplay; advancements: story|nether|end|adventure"
+          },
+          "path": {
+            "type": "string",
+            "description": "loot table path e.g. 'blocks/iron_ore'"
+          },
+          "filter": {
+            "type": "string"
+          },
+          "block": {
+            "type": "string",
+            "description": "block id"
+          },
+          "modelPath": {
+            "type": "string",
+            "description": "model path e.g. 'block/stone'"
+          },
+          "resolveParents": {
+            "type": "boolean"
+          },
+          "biomeId": {
+            "type": "string",
+            "description": "biome id"
+          },
+          "id": {
+            "type": "string"
+          },
+          "entity": {
+            "type": "string",
+            "description": "entity id e.g. 'player'"
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "mod ID or DB id"
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1 for entity_attributes modId"
+          },
+          "limit": {
+            "type": "number",
+            "description": "Max results (lang)"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mc_files",
+      "description": "Vanilla MC file access via misode/mcmeta (data packs, assets, atlases, diffs, changelogs). action=get_data|get_asset|list_files|diff|atlas|raw|compare|changelog. list_files requires dirPath+version+branch. diff requires filePath+versionA+versionB. get_data/get_asset require filePath.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "get_data",
+              "get_asset",
+              "list_files",
+              "diff",
+              "atlas",
+              "raw",
+              "compare",
+              "changelog"
+            ]
+          },
+          "filePath": {
+            "type": "string",
+            "description": "relative path in branch"
+          },
+          "version": {
+            "type": "string"
+          },
+          "versionA": {
+            "type": "string"
+          },
+          "versionB": {
+            "type": "string"
+          },
+          "branch": {
+            "type": "string",
+            "description": "data|assets|registries|summary|diff|atlas"
+          },
+          "dirPath": {
+            "type": "string"
+          },
+          "jsonOnly": {
+            "type": "boolean"
+          },
+          "atlas": {
+            "type": "string",
+            "description": "atlas name e.g. 'blocks'"
+          },
+          "ref": {
+            "type": "string",
+            "description": "git ref e.g. '26.1.2-data'"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mod_jar",
+      "description": "Mod JAR file access and registry discovery (lang, sounds, atlases, configs, manifests). action=list_files|get_file|lang|sounds|atlas|registry_entries|manifest|list_configs|get_config.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "list_files",
+              "get_file",
+              "lang",
+              "sounds",
+              "atlas",
+              "registry_entries",
+              "manifest",
+              "list_configs",
+              "get_config"
+            ]
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "mod ID or DB id"
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "prefix": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "description": "internal JAR path"
+          },
+          "filter": {
+            "type": "string"
+          },
+          "namespace": {
+            "type": "string"
+          },
+          "atlas": {
+            "type": "string",
+            "description": "Atlas name e.g. 'blocks' (atlas)"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "item",
+              "block",
+              "entity_type",
+              "enchantment",
+              "effect",
+              "biome",
+              "container",
+              "sound",
+              "potion",
+              "banner_pattern",
+              "painting",
+              "attribute",
+              "trim_material",
+              "trim_pattern",
+              "creative_tab",
+              "jukebox_song",
+              "death_message",
+              "fluid",
+              "all"
+            ],
+            "description": "Registry type filter (registry_entries, default all)"
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "action",
+          "modId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mod_data",
+      "description": "Mod JAR structured data — list/get/diff JSON (recipes, loot tables, advancements, blockstates, models, biomes, tags, etc.) or trace a crafting dependency tree. action=list|get|diff|trace_item.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "list",
+              "get",
+              "diff",
+              "trace_item"
+            ],
+            "description": "list/get: JAR data operations; diff: compare two mod versions; trace_item: recipe chain"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "recipe",
+              "loot_table",
+              "advancement",
+              "blockstate",
+              "model",
+              "biome",
+              "structure",
+              "data_tag",
+              "particle",
+              "damage_type",
+              "enchantment",
+              "configured_feature",
+              "placed_feature",
+              "structure_set",
+              "noise",
+              "density_function",
+              "processor_list",
+              "template_pool",
+              "dimension_type",
+              "dimension",
+              "trim_material",
+              "trim_pattern",
+              "painting_variant",
+              "wolf_variant",
+              "cat_variant",
+              "chat_type"
+            ],
+            "description": "Data type to query"
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "mod ID or DB id"
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "dbIdA": {
+            "type": "number",
+            "description": "older DB id"
+          },
+          "dbIdB": {
+            "type": "number",
+            "description": "newer DB id"
+          },
+          "itemId": {
+            "type": "string",
+            "description": "resource id e.g. 'mekanism:steel_ingot'"
+          },
+          "maxDepth": {
+            "type": "number"
+          },
+          "id": {
+            "type": "string",
+            "description": "resource id"
+          },
+          "modelPath": {
+            "type": "string",
+            "description": "model path"
+          },
+          "namespace": {
+            "type": "string"
+          },
+          "filter": {
+            "type": "string",
+            "description": "Substring filter on path (list, diff)"
+          },
+          "registry": {
+            "type": "string",
+            "description": "tag registry e.g. item|block|entity_type"
+          },
+          "dataType": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action",
+          "type"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mod_tags",
+      "description": "Cross-mod data-pack tag indexing — index, browse, expand, find contributors, and detect replace:true conflicts. action=index|index_all|namespaces|contributors|expand|mod_list|find_conflicts|search.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "index",
+              "index_all",
+              "namespaces",
+              "contributors",
+              "expand",
+              "mod_list",
+              "find_conflicts",
+              "search"
+            ]
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Mod ID string or DB id (index, mod_list)"
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "tagPath": {
+            "type": "string",
+            "description": "Tag path to look up contributors or expand (contributors, expand), e.g. 'c:ores/iron', '#forge:storage_blocks'"
+          },
+          "registry": {
+            "type": "string",
+            "description": "block|item|entity_type|fluid|..."
+          },
+          "query": {
+            "type": "string"
+          },
+          "maxDepth": {
+            "type": "number"
+          },
+          "limit": {
+            "type": "number",
+            "description": "Max results (search, default 50)"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "mixin_scan",
+      "description": "Cross-mod mixin conflict analysis. action=list_mods|conflict_matrix|class_detail|hotspots|batch_resolve.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "list_mods",
+              "conflict_matrix",
+              "class_detail",
+              "hotspots",
+              "batch_resolve"
+            ]
+          },
+          "loader": {
+            "type": "string",
+            "description": "fabric|neoforge|forge|quilt"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "minConflicts": {
+            "type": "number"
+          },
+          "targetClass": {
+            "type": "string",
+            "description": "slash/dot class name"
+          },
+          "top": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "gradle",
+      "description": "Gradle build file analysis — extract deps/plugins, search across mods, compare dependency versions. action=get_files|search|compare_deps.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "get_files",
+              "search",
+              "compare_deps"
+            ]
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ],
+            "description": "Mod ID string or DB id (get_files)"
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "query": {
+            "type": "string"
+          },
+          "modIdFilter": {
+            "type": "string",
+            "description": "modId substring filter"
+          },
+          "groupFilter": {
+            "type": "string",
+            "description": "group:artifact substring"
+          },
+          "limit": {
+            "type": "number",
+            "description": "Max results (search, default 20)"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "project",
+      "description": "Import and query a private Gradle compile environment, including prepared ATs, mappings and loader patches. Use this instead of mc_source/mod source or member tools when answering about an imported project. Every query requires projectKey and immutable environmentId; no shared vanilla caches are modified. Export with scripts/gradle/modlens.init.gradle; use scripts/project-upload.mjs for remote imports. action=import_local|upload_begin|upload_chunk|upload_finish|upload_abort|list|info|classes|source|search|members|bytecode. list is restricted to the supplied private key. Search covers provided sources and cached decompiles, not all runtime transformations.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "import_local",
+              "upload_begin",
+              "upload_chunk",
+              "upload_finish",
+              "upload_abort",
+              "list",
+              "info",
+              "classes",
+              "source",
+              "search",
+              "members",
+              "bytecode"
+            ]
+          },
+          "projectKey": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "Private project access key from .gradle/modlens/project-key.txt. Never share or log it."
+          },
+          "environmentId": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$",
+            "description": "Immutable snapshot ID returned by import/list; required for queries."
+          },
+          "bundlePath": {
+            "type": "string"
+          },
+          "uploadId": {
+            "$ref": "#/properties/environmentId"
+          },
+          "size": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 536870912
+          },
+          "sha256": {
+            "$ref": "#/properties/environmentId"
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "data": {
+            "type": "string",
+            "maxLength": 1398104,
+            "description": "Base64 upload chunk (at most 1 MiB decoded)."
+          },
+          "className": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "query": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 200
+          },
+          "startLine": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "maxLines": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000
+          }
+        },
+        "required": [
+          "action",
+          "projectKey"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "reports",
+      "description": "Generate Markdown reports. report=mixin_conflicts|tag_conflicts|version_conflicts|mod_overview|gradle_deps|pack_compat|dep_graph|sidedness|mod_complexity|pack_changelog. savePath to write to disk.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "report": {
+            "type": "string",
+            "enum": [
+              "mixin_conflicts",
+              "tag_conflicts",
+              "version_conflicts",
+              "mod_overview",
+              "gradle_deps",
+              "pack_compat",
+              "dep_graph",
+              "sidedness",
+              "mod_complexity",
+              "pack_changelog"
+            ]
+          },
+          "savePath": {
+            "type": "string",
+            "description": "Absolute path to save the .md file, e.g. 'C:/reports/mixin_conflicts.md'"
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ]
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "loader": {
+            "type": "string"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "registry": {
+            "type": "string"
+          },
+          "minConflicts": {
+            "type": "number"
+          },
+          "groupFilter": {
+            "type": "string"
+          },
+          "modIdFilter": {
+            "type": "string"
+          },
+          "dbIds": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "oldIds": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "newIds": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "required": [
+          "report"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pack_tools",
+      "description": "Modpack-specific analysis tools. action=asset_conflicts: find assets/ paths shipped by 2+ mods — last-loaded mod silently wins, causing visual/audio corruption (assetType, mcVersion, loader, limit). action=vanilla_overrides: find mods overriding data/minecraft/ or assets/minecraft/ — affects vanilla recipes, loot tables, textures (overrideType, dataSubtype, mcVersion, loader). action=sidedness: determine whether a single mod is client_only / client_optional / common / server_only (modId). action=pack_sidedness: classify ALL mods in the DB by sidedness in one pass (mcVersion, loader). action=complexity: compute class/mixin/AT/AW complexity score per mod — ranked list for perf/crash triage (mcVersion, loader). action=pack_changelog: diff two pack snapshots by DB id lists — added/removed/updated mods (oldIds, newIds). action=data_conflicts: find data/ paths (recipes, loot_tables, advancements, etc.) shipped by 2+ mods — last-loaded mod silently wins (dataType, mcVersion, loader, limit). action=pack_graph: build a composite knowledge graph of the entire modpack — nodes (mods, tags, MC classes, KubeJS scripts) and edges (depends_on, mixes_into, contributes_tag, tag_conflict, script_modifies). Includes hub detection and mixin hotspots (mcVersion, loader, scriptsDir). action=config_diff: compare a modpack's on-disk config/ directory against default configs bundled in mod JARs — identifies modified, unchanged, custom, and missing configs (configDir required, mcVersion, loader). action=health: one-shot modpack health overview — mod count, loader breakdown, missing deps, mixin hotspots, tag conflicts, platform link stats (mcVersion, loader).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "asset_conflicts",
+              "vanilla_overrides",
+              "sidedness",
+              "pack_sidedness",
+              "complexity",
+              "pack_changelog",
+              "data_conflicts",
+              "pack_graph",
+              "config_diff",
+              "health"
+            ]
+          },
+          "modId": {
+            "type": [
+              "string",
+              "number"
+            ]
+          },
+          "sha1": {
+            "type": "string",
+            "description": "Exact JAR SHA-1"
+          },
+          "assetType": {
+            "type": "string",
+            "enum": [
+              "textures",
+              "models",
+              "sounds",
+              "blockstates",
+              "shaders",
+              "all"
+            ],
+            "description": "Asset sub-folder filter (asset_conflicts)"
+          },
+          "dataType": {
+            "type": "string",
+            "enum": [
+              "recipe",
+              "loot_tables",
+              "advancements",
+              "tags",
+              "structures",
+              "all"
+            ],
+            "description": "Data sub-folder filter (data_conflicts)"
+          },
+          "overrideType": {
+            "type": "string",
+            "enum": [
+              "data",
+              "assets",
+              "all"
+            ],
+            "description": "Override type filter (vanilla_overrides)"
+          },
+          "dataSubtype": {
+            "type": "string",
+            "description": "Data subfolder, e.g. 'recipes', 'loot_tables', 'advancements' (vanilla_overrides)"
+          },
+          "scriptsDir": {
+            "type": "string",
+            "description": "Absolute path to kubejs/ folder for pack_graph KubeJS integration"
+          },
+          "configDir": {
+            "type": "string",
+            "description": "Absolute path to the modpack's config/ directory (config_diff)"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string"
+          },
+          "oldIds": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "newIds": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "kubejs",
+      "description": "KubeJS script analysis — index a kubejs/ directory or text-search scripts. action=index|search|semantic_search. semantic_search requires Ollama running.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "index",
+              "search",
+              "semantic_search"
+            ]
+          },
+          "scriptsDir": {
+            "type": "string",
+            "description": "Absolute path to the kubejs/ folder or a subfolder like kubejs/server_scripts/"
+          },
+          "query": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "action",
+          "scriptsDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "analyze_crash_log",
+      "description": "Parse a NeoForge/Forge/Fabric crash log and return suspect mods ranked by stack-frame hits against the indexed class DB. Verified Forge SRG member translations appear in crashFacts.mappedMembers and mapped frame names; these names do not establish cause.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "logText": {
+            "type": "string",
+            "description": "full crash log text"
+          }
+        },
+        "required": [
+          "logText"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "find_missing_deps",
+      "description": "Find declared mod dependencies not satisfied by any ingested mod in the DB. Skips loader pseudo-deps (minecraft, neoforge, java, etc.).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mcVersion": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string",
+            "description": "neoforge|forge|fabric|quilt"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "check_mod_compat",
+      "description": "Pre-flight check a candidate JAR against the DB — mixin conflicts, AT/AW overlaps, asset conflicts, missing deps, sidedness. Does not require prior ingestion.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "jarPath": {
+            "type": "string",
+            "description": "Absolute path to the candidate mod JAR"
+          },
+          "mcVersion": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string",
+            "description": "neoforge|forge|fabric|quilt"
+          }
+        },
+        "required": [
+          "jarPath"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    }
+  ],
+  "stderr": "[modlens] First run — initialized embedded SQLite database at D:\\MinecraftEngineeringLab\\cycles\\014\\modlens-home\\data\\modlens.db\n[modlens] Run `npx @creeperhost/modlens-mcp --setup` to switch to Postgres or enable semantic search.\n"
+}

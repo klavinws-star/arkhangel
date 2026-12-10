@@ -1,0 +1,10 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+RESULT {"assertions":4,"texture":"32x32","scope":"cached mapped Minecraft native BlockModel parser plus Java PNG decoding; no model baking, GPU or game registry","elements":2}
+
+D:\MinecraftEngineeringLab\cycles\013\CreativeProbe.java:5: warning: [deprecation] getElements() in BlockModel has been deprecated
+  if(a.getElements().size()!=2||b.getElements().size()!=2)throw new AssertionError("elements");
+      ^
+D:\MinecraftEngineeringLab\cycles\013\CreativeProbe.java:5: warning: [deprecation] getElements() in BlockModel has been deprecated
+  if(a.getElements().size()!=2||b.getElements().size()!=2)throw new AssertionError("elements");
+                                 ^
+2 warnings

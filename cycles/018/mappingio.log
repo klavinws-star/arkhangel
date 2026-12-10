@@ -1,0 +1,6 @@
+PASS getCount()I -> H
+PASS setCount(I)V -> e
+PASS isEmpty()Z -> e
+PASS wrong descriptor rejected
+CLASSES 8269
+

@@ -1,0 +1,13 @@
+
+1 dep   {mr=balm}                         Balm                       MOD BOTH  
+        {mr=fabric-api}                   Fabric API                 MOD BOTH  
+1 dep   {mr=farmers-delight-refabricated} Farmer's Delight Refabrica MOD BOTH  
+2 deps  {mr=handcrafted}                  Handcrafted                MOD BOTH  
+        {mr=lithium}                      Lithium                    MOD BOTH  
+1 dep   {mr=resourceful-lib}              Resourceful Lib            MOD BOTH  
+        {mr=sodium}                       Sodium                     MOD CLIENT
+2 deps  {mr=waystones}                    Waystones                  MOD BOTH  
+
+Projects total: 8
+
+

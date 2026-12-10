@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "assertions": 20,
+  "tests": [
+    "duplicate idempotent",
+    "conflict",
+    "one concurrent claimant",
+    "unknown retained",
+    "unresolved blocks other owner",
+    "no proof no completion",
+    "before actual crash",
+    "before durable claim",
+    "before replay denied",
+    "before world effect",
+    "before effect remains unknown",
+    "after actual crash",
+    "after durable claim",
+    "after replay denied",
+    "after world effect",
+    "stale read denied",
+    "recover exact effect",
+    "duplicate receipt denied",
+    "normal executor integrated",
+    "duplicate effect denied"
+  ],
+  "scope": "actual process exits and concurrent SQLite claims; simulated world stored in same DB, trusted stop proof, no real Minecraft or production coordinator integration"
+}

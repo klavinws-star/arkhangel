@@ -1,0 +1,10 @@
+{
+  "commit": "97a8a80d3a37bf95c5e136d93d2c7da399fff753",
+  "source": "D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\blockbench\\blockbench-mcp-plugin-97a8a80d3a37bf95c5e136d93d2c7da399fff753",
+  "sourceZipSHA256": "3595a26297da29c35b634f7d4b648232130e0e8f621774ac287216829e794de0",
+  "bun": "D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\blockbench\\bun\\node_modules\\@oven\\bun-windows-x64\\bin\\bun.exe",
+  "bunVersion": "1.4.5",
+  "bunIntegrity": "sha512-FNvply651vcE/GHgNWz6mZvhmkwBuu8Hw54oNzA+CQog+HW+542rXQmZqNHRkFxazD9L3xi+iTtvO3engAgJfw==",
+  "bunSHA256": "e06ad0864463c68892ae71a2a64af7eae1585cac5dd9b80bc042f45605587cb1",
+  "dependenciesExit": 0
+}

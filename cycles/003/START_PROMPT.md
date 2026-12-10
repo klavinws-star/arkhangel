@@ -1,0 +1,2 @@
+# Cycle 003 input
+Investigate actual FancyModLoader and JarJar, improve JAR auditor, create isolated NeoForge 1.21.1 GameTest project and run if resources suffice, implement independent task executor cancellation fixture, update Skill/site/archive. Do not modify production projects.

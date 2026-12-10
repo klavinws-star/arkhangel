@@ -1,0 +1,63 @@
+{
+  "siteScript": "PASS",
+  "catalog": 42,
+  "competencies": 12,
+  "skillAssetPins": [
+    {
+      "path": "SKILL.md",
+      "sha256": "9d53ed38dcaf74c5e977be6d4a601398ece6db2d6533e8777239091ab3b85477"
+    },
+    {
+      "path": "scripts/worldgen-audit.cjs",
+      "sha256": "3131af3cf85779e98e063f921eaff55e13cc34ae393dbed237b66ade66426dd3"
+    },
+    {
+      "path": "scripts/JarAudit.java",
+      "sha256": "4b0e4d4885e3888c7d1b98cb05a0bd69cbbb19e7736c6264354e10d4a7390233"
+    },
+    {
+      "path": "scripts/jar-audit.cjs",
+      "sha256": "8dcbae194413471f7f8c5d6c57bcda7b816d5cb876084936b049ac045e7204c1"
+    },
+    {
+      "path": "scripts/LoaderProbe.java",
+      "sha256": "0578a59b1964f92304ca6d4b34be4f01633a71069bf0af55c9ee89c7ee1ef635"
+    },
+    {
+      "path": "scripts/loader-probe.cjs",
+      "sha256": "105bf9ab67ad34a5348222238063adeae5fc172ca3f1d823db94ff6d1607c996"
+    },
+    {
+      "path": "scripts/task-executor.cjs",
+      "sha256": "68133983be78722102e7fbe305bef5b390e181a954cf36bf2b9fc6165a6dcbfa"
+    },
+    {
+      "path": "scripts/UniqueProbe.java",
+      "sha256": "8efdaa1cc096a7aa0ec01b225db16020aabfcbf88ace9d13f0df3c79489d889e"
+    },
+    {
+      "path": "scripts/unique-probe.cjs",
+      "sha256": "a724396ae40a05b9f1c1b2e14297e8795f4b638c06c98102c853947b864665f8"
+    },
+    {
+      "path": "scripts/ResolveRanges.java",
+      "sha256": "ed1b85e0d335861cd2e646c92ecd5a7a03e08b348e7faf689c79320bf225d8b8"
+    },
+    {
+      "path": "scripts/resolve-ranges.cjs",
+      "sha256": "2c09ed0614ad56c6780b0ab9d7fd7b566ca6d66bf8dcca94e909af42850ba7e6"
+    },
+    {
+      "path": "scripts/NbtProbe.java",
+      "sha256": "094339f473e35ef28d55df4aa01741a536d5c3ed8e8905aa6aaaf2f541fab705"
+    },
+    {
+      "path": "scripts/nbt-probe.cjs",
+      "sha256": "54ebc02ab9584a8d9d2a20711f3ab0a2f1feabece5d44482550841527c79a031"
+    },
+    {
+      "path": "scripts/task-journal.cjs",
+      "sha256": "c894c7e0516ffa9ca2fb12d62e85af9e555b7b51ea4b7f8f84192fc571bf6301"
+    }
+  ]
+}

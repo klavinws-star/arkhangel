@@ -1,0 +1,161 @@
+[
+  {
+    "id": "format",
+    "name": "get_pack_format",
+    "args": {
+      "version": "1.21.1",
+      "domain": "datapack"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"schemaVersion\": 1,\n  \"edition\": \"java\",\n  \"version\": \"1.21.1\",\n  \"releaseTime\": \"2024-08-08T12:24:45+00:00\",\n  \"domain\": \"datapack\",\n  \"format\": 48,\n  \"minor\": null,\n  \"status\": \"extracted\"\n}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "recipe",
+    "name": "validate_datapack_json",
+    "args": {
+      "version": "1.21.1",
+      "files": [
+        {
+          "path": "data/emberwatch/recipe/field_seal.json",
+          "content": {
+            "type": "minecraft:crafting_shapeless",
+            "category": "misc",
+            "ingredients": [
+              {
+                "item": "minecraft:paper"
+              },
+              {
+                "item": "minecraft:copper_ingot"
+              },
+              {
+                "item": "minecraft:amethyst_shard"
+              }
+            ],
+            "result": {
+              "id": "minecraft:paper",
+              "count": 1,
+              "components": {
+                "minecraft:custom_model_data": 13013,
+                "minecraft:custom_name": "{\"translate\": \"item.emberwatch.field_seal\", \"italic\": false}"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "No available observed datapack schema surface for java 1.21.1. This data is downloadable. In MCP, call fetch_data with {\"kind\":\"datapack-schema-surface\",\"version\":\"1.21.1\"}, then retry this lookup. In CLI, run minecraft-skills data fetch datapack-schema-surface --version 1.21.1."
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "id": "recipe-negative",
+    "name": "validate_datapack_json",
+    "args": {
+      "version": "1.21.1",
+      "files": [
+        {
+          "path": "data/emberwatch/recipe/field_seal.json",
+          "content": {
+            "type": "minecraft:crafting_shapeless",
+            "category": "misc",
+            "ingredients": [
+              {
+                "item": "minecraft:paper"
+              },
+              {
+                "item": "minecraft:copper_ingot"
+              },
+              {
+                "item": "minecraft:amethyst_shard"
+              }
+            ],
+            "result": {
+              "id": "minecraft:paper",
+              "count": 0,
+              "components": {
+                "minecraft:custom_model_data": 13013,
+                "minecraft:custom_name": "{\"translate\": \"item.emberwatch.field_seal\", \"italic\": false}"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "No available observed datapack schema surface for java 1.21.1. This data is downloadable. In MCP, call fetch_data with {\"kind\":\"datapack-schema-surface\",\"version\":\"1.21.1\"}, then retry this lookup. In CLI, run minecraft-skills data fetch datapack-schema-surface --version 1.21.1."
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "id": "animation",
+    "name": "validate_texture_metadata",
+    "args": {
+      "metadata": {
+        "animation": {
+          "frametime": 8,
+          "width": 32,
+          "height": 32,
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "interpolate": true
+        }
+      },
+      "width": 32,
+      "height": 128
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"schemaVersion\": 1,\n  \"profile\": \"common-texture-metadata\",\n  \"valid\": true,\n  \"validationComplete\": true,\n  \"frameSize\": {\n    \"width\": 32,\n    \"height\": 32\n  },\n  \"frameCount\": 4,\n  \"diagnostics\": [],\n  \"unsupported\": []\n}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "animation-negative",
+    "name": "validate_texture_metadata",
+    "args": {
+      "metadata": {
+        "animation": {
+          "width": 32,
+          "height": 32,
+          "frames": [
+            8
+          ]
+        }
+      },
+      "width": 32,
+      "height": 128
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"schemaVersion\": 1,\n  \"profile\": \"common-texture-metadata\",\n  \"valid\": false,\n  \"validationComplete\": true,\n  \"frameSize\": {\n    \"width\": 32,\n    \"height\": 32\n  },\n  \"frameCount\": 4,\n  \"diagnostics\": [\n    {\n      \"path\": \"/animation/frames/0\",\n      \"message\": \"Frame index must be a nonnegative integer within the image.\"\n    }\n  ],\n  \"unsupported\": []\n}"
+        }
+      ]
+    }
+  }
+]

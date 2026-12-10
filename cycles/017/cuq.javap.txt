@@ -1,0 +1,464 @@
+Compiled from "SourceFile"
+public final class cuq implements kl {
+  public static final com.mojang.serialization.Codec<jm<cul>> a;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final com.mojang.serialization.Codec<cuq> b;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final com.mojang.serialization.Codec<cuq> c;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final com.mojang.serialization.Codec<cuq> d;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final com.mojang.serialization.Codec<cuq> e;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final com.mojang.serialization.Codec<cuq> f;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final com.mojang.serialization.Codec<cuq> g;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final yx<wk, cuq> h;
+    descriptor: Lyx;
+  public static final yx<wk, cuq> i;
+    descriptor: Lyx;
+  public static final yx<wk, java.util.List<cuq>> j;
+    descriptor: Lyx;
+  public static final yx<wk, java.util.List<cuq>> k;
+    descriptor: Lyx;
+  private static final org.slf4j.Logger m;
+    descriptor: Lorg/slf4j/Logger;
+  public static final cuq l;
+    descriptor: Lcuq;
+  private static final wz n;
+    descriptor: Lwz;
+  private int o;
+    descriptor: I
+  private int p;
+    descriptor: I
+  private final cul q;
+    descriptor: Lcul;
+  final kr r;
+    descriptor: Lkr;
+  private bsr s;
+    descriptor: Lbsr;
+  private static com.mojang.serialization.DataResult<cuq> b(cuq);
+    descriptor: (Lcuq;)Lcom/mojang/serialization/DataResult;
+
+  public static yx<wk, cuq> a(yx<wk, cuq>);
+    descriptor: (Lyx;)Lyx;
+
+  public java.util.Optional<csa> b();
+    descriptor: ()Ljava/util/Optional;
+
+  public km a();
+    descriptor: ()Lkm;
+
+  public km c();
+    descriptor: ()Lkm;
+
+  public kn d();
+    descriptor: ()Lkn;
+
+  public cuq(dcv);
+    descriptor: (Ldcv;)V
+
+  public cuq(jm<cul>);
+    descriptor: (Ljm;)V
+
+  public cuq(jm<cul>, int, kn);
+    descriptor: (Ljm;ILkn;)V
+
+  public cuq(jm<cul>, int);
+    descriptor: (Ljm;I)V
+
+  public cuq(dcv, int);
+    descriptor: (Ldcv;I)V
+
+  private cuq(dcv, int, kr);
+    descriptor: (Ldcv;ILkr;)V
+
+  private cuq(java.lang.Void);
+    descriptor: (Ljava/lang/Void;)V
+
+  public static com.mojang.serialization.DataResult<azs> a(km);
+    descriptor: (Lkm;)Lcom/mojang/serialization/DataResult;
+
+  public static java.util.Optional<cuq> a(jo$a, uy);
+    descriptor: (Ljo$a;Luy;)Ljava/util/Optional;
+
+  public static cuq a(jo$a, ub);
+    descriptor: (Ljo$a;Lub;)Lcuq;
+
+  public boolean e();
+    descriptor: ()Z
+
+  public boolean a(cpl);
+    descriptor: (Lcpl;)Z
+
+  public cuq a(int);
+    descriptor: (I)Lcuq;
+
+  public cuq f();
+    descriptor: ()Lcuq;
+
+  public cul g();
+    descriptor: ()Lcul;
+
+  public jm<cul> h();
+    descriptor: ()Ljm;
+
+  public boolean a(awu<cul>);
+    descriptor: (Lawu;)Z
+
+  public boolean a(cul);
+    descriptor: (Lcul;)Z
+
+  public boolean a(java.util.function.Predicate<jm<cul>>);
+    descriptor: (Ljava/util/function/Predicate;)Z
+
+  public boolean a(jm<cul>);
+    descriptor: (Ljm;)Z
+
+  public boolean a(jq<cul>);
+    descriptor: (Ljq;)Z
+
+  public java.util.stream.Stream<awu<cul>> i();
+    descriptor: ()Ljava/util/stream/Stream;
+
+  public bqr a(cyf);
+    descriptor: (Lcyf;)Lbqr;
+
+  public float a(dtc);
+    descriptor: (Ldtc;)F
+
+  public bqs<cuq> a(dcw, cmx, bqq);
+    descriptor: (Ldcw;Lcmx;Lbqq;)Lbqs;
+
+  public cuq a(dcw, btn);
+    descriptor: (Ldcw;Lbtn;)Lcuq;
+
+  public uy b(jo$a, uy);
+    descriptor: (Ljo$a;Luy;)Luy;
+
+  public uy a(jo$a);
+    descriptor: (Ljo$a;)Luy;
+
+  public uy b(jo$a);
+    descriptor: (Ljo$a;)Luy;
+
+  public int j();
+    descriptor: ()I
+
+  public boolean k();
+    descriptor: ()Z
+
+  public boolean l();
+    descriptor: ()Z
+
+  public boolean m();
+    descriptor: ()Z
+
+  public int n();
+    descriptor: ()I
+
+  public void b(int);
+    descriptor: (I)V
+
+  public int o();
+    descriptor: ()I
+
+  public void a(int, aqu, aqv, java.util.function.Consumer<cul>);
+    descriptor: (ILaqu;Laqv;Ljava/util/function/Consumer;)V
+
+  public void a(int, btn, bsy);
+    descriptor: (ILbtn;Lbsy;)V
+
+  public cuq a(int, dcv, btn, bsy);
+    descriptor: (ILdcv;Lbtn;Lbsy;)Lcuq;
+
+  public boolean p();
+    descriptor: ()Z
+
+  public int q();
+    descriptor: ()I
+
+  public int r();
+    descriptor: ()I
+
+  public boolean a(crq, cqd, cmx);
+    descriptor: (Lcrq;Lcqd;Lcmx;)Z
+
+  public boolean a(cuq, crq, cqd, cmx, bug);
+    descriptor: (Lcuq;Lcrq;Lcqd;Lcmx;Lbug;)Z
+
+  public boolean a(btn, cmx);
+    descriptor: (Lbtn;Lcmx;)Z
+
+  public void b(btn, cmx);
+    descriptor: (Lbtn;Lcmx;)V
+
+  public void a(dcw, dtc, jd, cmx);
+    descriptor: (Ldcw;Ldtc;Ljd;Lcmx;)V
+
+  public boolean b(dtc);
+    descriptor: (Ldtc;)Z
+
+  public bqr a(cmx, btn, bqq);
+    descriptor: (Lcmx;Lbtn;Lbqq;)Lbqr;
+
+  public cuq s();
+    descriptor: ()Lcuq;
+
+  public cuq c(int);
+    descriptor: (I)Lcuq;
+
+  public cuq a(dcv);
+    descriptor: (Ldcv;)Lcuq;
+
+  public cuq a(dcv, int);
+    descriptor: (Ldcv;I)Lcuq;
+
+  private cuq b(dcv, int);
+    descriptor: (Ldcv;I)Lcuq;
+
+  public static boolean a(cuq, cuq);
+    descriptor: (Lcuq;Lcuq;)Z
+
+  public static boolean a(java.util.List<cuq>, java.util.List<cuq>);
+    descriptor: (Ljava/util/List;Ljava/util/List;)Z
+
+  public static boolean b(cuq, cuq);
+    descriptor: (Lcuq;Lcuq;)Z
+
+  public static boolean c(cuq, cuq);
+    descriptor: (Lcuq;Lcuq;)Z
+
+  public static com.mojang.serialization.MapCodec<cuq> a(java.lang.String);
+    descriptor: (Ljava/lang/String;)Lcom/mojang/serialization/MapCodec;
+
+  public static int a(cuq);
+    descriptor: (Lcuq;)I
+
+  public static int a(java.util.List<cuq>);
+    descriptor: (Ljava/util/List;)I
+
+  public java.lang.String t();
+    descriptor: ()Ljava/lang/String;
+
+  public java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+
+  public void a(dcw, bsr, int, boolean);
+    descriptor: (Ldcw;Lbsr;IZ)V
+
+  public void a(dcw, cmx, int);
+    descriptor: (Ldcw;Lcmx;I)V
+
+  public void a(dcw);
+    descriptor: (Ldcw;)V
+
+  public int a(btn);
+    descriptor: (Lbtn;)I
+
+  public cwo u();
+    descriptor: ()Lcwo;
+
+  public void a(dcw, btn, int);
+    descriptor: (Ldcw;Lbtn;I)V
+
+  public boolean v();
+    descriptor: ()Z
+
+  public <T> T b(kp<? super T>, T);
+    descriptor: (Lkp;Ljava/lang/Object;)Ljava/lang/Object;
+
+  public <T, U> T a(kp<T>, T, U, java.util.function.BiFunction<T, U, T>);
+    descriptor: (Lkp;Ljava/lang/Object;Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;
+
+  public <T> T a(kp<T>, T, java.util.function.UnaryOperator<T>);
+    descriptor: (Lkp;Ljava/lang/Object;Ljava/util/function/UnaryOperator;)Ljava/lang/Object;
+
+  public <T> T c(kp<? extends T>);
+    descriptor: (Lkp;)Ljava/lang/Object;
+
+  public void a(kn);
+    descriptor: (Lkn;)V
+
+  public void b(kn);
+    descriptor: (Lkn;)V
+
+  public void b(km);
+    descriptor: (Lkm;)V
+
+  public wz w();
+    descriptor: ()Lwz;
+
+  private <T extends cxy> void a(kp<T>, cul$b, java.util.function.Consumer<wz>, cwm);
+    descriptor: (Lkp;Lcul$b;Ljava/util/function/Consumer;Lcwm;)V
+
+  public java.util.List<wz> a(cul$b, cmx, cwm);
+    descriptor: (Lcul$b;Lcmx;Lcwm;)Ljava/util/List;
+
+  private void a(java.util.function.Consumer<wz>, cmx);
+    descriptor: (Ljava/util/function/Consumer;Lcmx;)V
+
+  private void a(java.util.function.Consumer<wz>, cmx, jm<bur>, buu);
+    descriptor: (Ljava/util/function/Consumer;Lcmx;Ljm;Lbuu;)V
+
+  public boolean x();
+    descriptor: ()Z
+
+  public cvo y();
+    descriptor: ()Lcvo;
+
+  public boolean z();
+    descriptor: ()Z
+
+  public void a(jm<dac>, int);
+    descriptor: (Ljm;I)V
+
+  public boolean A();
+    descriptor: ()Z
+
+  public dai B();
+    descriptor: ()Ldai;
+
+  public boolean C();
+    descriptor: ()Z
+
+  public void a(bsr);
+    descriptor: (Lbsr;)V
+
+  public cja D();
+    descriptor: ()Lcja;
+
+  public bsr E();
+    descriptor: ()Lbsr;
+
+  public void a(bsz, java.util.function.BiConsumer<jm<bur>, buu>);
+    descriptor: (Lbsz;Ljava/util/function/BiConsumer;)V
+
+  public void a(bsy, java.util.function.BiConsumer<jm<bur>, buu>);
+    descriptor: (Lbsy;Ljava/util/function/BiConsumer;)V
+
+  public wz F();
+    descriptor: ()Lwz;
+
+  public boolean a(dtg);
+    descriptor: (Ldtg;)Z
+
+  public boolean b(dtg);
+    descriptor: (Ldtg;)Z
+
+  public int G();
+    descriptor: ()I
+
+  public void d(int);
+    descriptor: (I)V
+
+  public int H();
+    descriptor: ()I
+
+  public void e(int);
+    descriptor: (I)V
+
+  public void f(int);
+    descriptor: (I)V
+
+  public void g(int);
+    descriptor: (I)V
+
+  public void h(int);
+    descriptor: (I)V
+
+  public void a(int, btn);
+    descriptor: (ILbtn;)V
+
+  public cuq b(int, btn);
+    descriptor: (ILbtn;)Lcuq;
+
+  public void b(dcw, btn, int);
+    descriptor: (Ldcw;Lbtn;I)V
+
+  public void a(cjh);
+    descriptor: (Lcjh;)V
+
+  public avo I();
+    descriptor: ()Lavo;
+
+  public avo J();
+    descriptor: ()Lavo;
+
+  public avo K();
+    descriptor: ()Lavo;
+
+  public boolean a(brk);
+    descriptor: (Lbrk;)Z
+
+  private xw a(xw);
+    descriptor: (Lxw;)Lxw;
+
+  private static void a(jm, int, dai$a);
+    descriptor: (Ljm;ILdai$a;)V
+
+  private void a(org.apache.commons.lang3.mutable.MutableBoolean, java.util.function.Consumer, bsz, cmx, jm, buu);
+    descriptor: (Lorg/apache/commons/lang3/mutable/MutableBoolean;Ljava/util/function/Consumer;Lbsz;Lcmx;Ljm;Lbuu;)V
+
+  private static java.util.Optional c(cuq);
+    descriptor: (Lcuq;)Ljava/util/Optional;
+
+  private static cuq a(java.util.Optional);
+    descriptor: (Ljava/util/Optional;)Lcuq;
+
+  private static void a(btn, bsy, cul);
+    descriptor: (Lbtn;Lbsy;Lcul;)V
+
+  private static void b(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  private static java.lang.String a(int, int);
+    descriptor: (II)Ljava/lang/String;
+
+  private static java.lang.String L();
+    descriptor: ()Ljava/lang/String;
+
+  private static java.util.Optional d(cuq);
+    descriptor: (Lcuq;)Ljava/util/Optional;
+
+  private static cuq b(java.util.Optional);
+    descriptor: (Ljava/util/Optional;)Lcuq;
+
+  private static java.lang.String e(cuq);
+    descriptor: (Lcuq;)Ljava/lang/String;
+
+  private static cuq a(cuq, azs);
+    descriptor: (Lcuq;Lazs;)Lcuq;
+
+  private static com.mojang.serialization.Codec M();
+    descriptor: ()Lcom/mojang/serialization/Codec;
+
+  private static com.mojang.datafixers.kinds.App a(com.mojang.serialization.codecs.RecordCodecBuilder$Instance);
+    descriptor: (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+
+  private static cuq a(jm, kn);
+    descriptor: (Ljm;Lkn;)Lcuq;
+
+  private static kn f(cuq);
+    descriptor: (Lcuq;)Lkn;
+
+  private static com.mojang.serialization.Codec N();
+    descriptor: ()Lcom/mojang/serialization/Codec;
+
+  private static com.mojang.datafixers.kinds.App b(com.mojang.serialization.codecs.RecordCodecBuilder$Instance);
+    descriptor: (Lcom/mojang/serialization/codecs/RecordCodecBuilder$Instance;)Lcom/mojang/datafixers/kinds/App;
+
+  private static kn g(cuq);
+    descriptor: (Lcuq;)Lkn;
+
+  private static com.mojang.serialization.DataResult b(jm);
+    descriptor: (Ljm;)Lcom/mojang/serialization/DataResult;
+
+  private static java.lang.String O();
+    descriptor: ()Ljava/lang/String;
+
+  static {};
+    descriptor: ()V
+}
+

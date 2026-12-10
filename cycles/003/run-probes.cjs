@@ -1,0 +1,5 @@
+const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'../..'),wrapper=path.join(root,'skill/scripts/loader-probe.cjs');
+function run(args,name){const r=cp.spawnSync(process.execPath,[wrapper,...args],{encoding:'utf8',maxBuffer:32*1024*1024});fs.writeFileSync(path.join(__dirname,name+'.log'),r.stdout+'\n'+r.stderr);if(r.status!==0)throw Error(name+' failed '+r.status);const obj=JSON.parse(r.stdout.slice(r.stdout.indexOf('{')));fs.writeFileSync(path.join(__dirname,name+'.json'),JSON.stringify(obj,null,2));return obj;}
+const v=run(['versions'],'versions');assert.equal(v.versions[0].rawMaven,false);assert.equal(v.versions[0].fmlMatrix,true);assert.equal(v.versions[1].fmlMatrix,true);assert.equal(v.versions[2].fmlMatrix,false);assert.equal(v.versions[7].fmlMatrix,true);assert.equal(v.versions[8].fmlMatrix,false);console.log('Version assertions 6 PASS');
+const s=run(['select','D:/MinecraftColony_1211/TLauncher/game/versions/Kingdoms1211-V11-WorldQA/mods'],'jarjar-real');console.log('JarJar selected '+s.selected.length);

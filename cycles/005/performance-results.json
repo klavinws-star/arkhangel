@@ -1,0 +1,17 @@
+{
+  "source": "observed_runtime.txt",
+  "sourceSHA256": "517518a6174f837b19c1208b14aaff9752f7ffc075f0f32d602d2d5e46c062c9",
+  "historical": {
+    "startupSeconds": 104.028,
+    "menuToGameSeconds": 76.59827,
+    "aquiferWarnings": 20,
+    "mspt": null,
+    "tps": null,
+    "fps": null,
+    "onePercentLow": null,
+    "heap": null,
+    "gc": null
+  },
+  "assertions": 5,
+  "scope": "historical log startup evidence only; no new gameplay benchmark; synthetic metric unit tests"
+}

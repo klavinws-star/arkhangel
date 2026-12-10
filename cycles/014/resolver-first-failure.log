@@ -1,0 +1,23 @@
+
+Exception in thread "main" java.lang.NoClassDefFoundError: org/objectweb/asm/ClassVisitor
+	at net.fabricmc.loader.impl.lib.classtweaker.api.ClassTweaker.newInstance(ClassTweaker.java:45)
+	at net.fabricmc.loader.impl.FabricLoaderImpl.<init>(FabricLoaderImpl.java:93)
+	at net.fabricmc.loader.impl.FabricLoaderImpl.<init>(FabricLoaderImpl.java:74)
+	at net.fabricmc.loader.impl.FabricLoaderImpl$InitHelper.get(FabricLoaderImpl.java:636)
+	at net.fabricmc.loader.FabricLoader.<clinit>(FabricLoader.java:38)
+	at FabricResolveProbe.main(FabricResolveProbe.java:10)
+Caused by: java.lang.ClassNotFoundException: org.objectweb.asm.ClassVisitor
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at net.fabricmc.loader.impl.lib.classtweaker.api.ClassTweaker.newInstance(ClassTweaker.java:45)
+	at net.fabricmc.loader.impl.FabricLoaderImpl.<init>(FabricLoaderImpl.java:93)
+	at net.fabricmc.loader.impl.FabricLoaderImpl.<init>(FabricLoaderImpl.java:74)
+	at net.fabricmc.loader.impl.FabricLoaderImpl$InitHelper.get(FabricLoaderImpl.java:636)
+	at net.fabricmc.loader.FabricLoader.<clinit>(FabricLoader.java:38)
+	at FabricResolveProbe.main(FabricResolveProbe.java:10)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.execute(Main.java:484)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.run(Main.java:208)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.main(Main.java:135)

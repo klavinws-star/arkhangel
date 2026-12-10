@@ -1,0 +1,108 @@
+{
+  "scope": "actual ModLens proguardToTiny/parseTinyV2/lookupInIndex functions on cached Mojang 1.21.1 client mapping; class/member queries, owner ambiguity measured, no remap or game",
+  "sourceSHA256": "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec",
+  "classes": 8269,
+  "checks": [
+    {
+      "kind": "class_roundtrip",
+      "ob": "cuq",
+      "named": "net/minecraft/world/item/ItemStack",
+      "a": {
+        "found": true,
+        "source": "cuq",
+        "target": "net/minecraft/world/item/ItemStack",
+        "type": "class"
+      },
+      "b": {
+        "found": true,
+        "source": "net/minecraft/world/item/ItemStack",
+        "target": "cuq",
+        "type": "class"
+      }
+    },
+    {
+      "kind": "class_roundtrip",
+      "ob": "jd",
+      "named": "net/minecraft/core/BlockPos",
+      "a": {
+        "found": true,
+        "source": "jd",
+        "target": "net/minecraft/core/BlockPos",
+        "type": "class"
+      },
+      "b": {
+        "found": true,
+        "source": "net/minecraft/core/BlockPos",
+        "target": "jd",
+        "type": "class"
+      }
+    },
+    {
+      "kind": "method",
+      "owner": "cuq",
+      "key": "H()I",
+      "target": "getCount",
+      "direct": {
+        "found": true,
+        "source": "H()I",
+        "target": "getAnalogOutput",
+        "type": "method",
+        "containingClass": "net/minecraft/world/entity/decoration/ItemFrame"
+      },
+      "bare": {
+        "found": true,
+        "source": "getCount",
+        "target": "d",
+        "type": "method",
+        "containingClass": "faz"
+      },
+      "ownerScopedCorrect": false,
+      "reverseOwnerCorrect": false
+    },
+    {
+      "kind": "method",
+      "owner": "cuq",
+      "key": "e(I)V",
+      "target": "setCount",
+      "direct": {
+        "found": true,
+        "source": "e(I)V",
+        "target": "updateEntryWidth",
+        "type": "method",
+        "containingClass": "com/mojang/realmsclient/RealmsMainScreen$NotificationMessageEntry"
+      },
+      "bare": {
+        "found": true,
+        "source": "setCount",
+        "target": "e",
+        "type": "method",
+        "containingClass": "cuq"
+      },
+      "ownerScopedCorrect": false,
+      "reverseOwnerCorrect": true
+    },
+    {
+      "kind": "method",
+      "owner": "cuq",
+      "key": "e()Z",
+      "target": "isEmpty",
+      "direct": {
+        "found": true,
+        "source": "e()Z",
+        "target": "beginProcessing",
+        "type": "method",
+        "containingClass": "com/mojang/blaze3d/pipeline/RenderPipeline"
+      },
+      "bare": {
+        "found": true,
+        "source": "isEmpty",
+        "target": "a",
+        "type": "method",
+        "containingClass": "fdo"
+      },
+      "ownerScopedCorrect": false,
+      "reverseOwnerCorrect": false
+    }
+  ],
+  "missingDenied": true
+}

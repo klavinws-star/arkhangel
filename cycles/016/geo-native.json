@@ -1,0 +1,17 @@
+{
+  "exit": 0,
+  "geckolibSHA256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+  "passes": [
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS one root",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS 12 actual baked cubes",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone root",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone lantern",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone wing_left",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone wing_right",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS idle clip loaded",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS two seconds at 20 ticks",
+    "[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS three animated bones"
+  ],
+  "scope": "actual GeckoLib NeoForge 4.9.6 FileLoader and BakedModelFactory on standalone mapped Minecraft; not Fabric entity registration/render",
+  "tail": "WARN StatusConsoleListener Advanced terminal features are not available in this environment\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS one root\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS 12 actual baked cubes\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone root\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone lantern\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone wing_left\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS bone wing_right\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS idle clip loaded\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS two seconds at 20 ticks\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS three animated bones\r\n[09:48:56] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: RESULT 9\r\n\n"
+}

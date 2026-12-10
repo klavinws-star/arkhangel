@@ -1,0 +1,9 @@
+{
+  "name": "Harbor - Coastal Living",
+  "version": "0.3.0",
+  "overrides": [
+    "config",
+    "lab-content"
+  ],
+  "description": "A quiet home that grows through cooking, furnishing and travel. No forced linear grind."
+}

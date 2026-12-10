@@ -1,0 +1,8 @@
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const cfg=require('../010/native-classpath-pins.json'),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+assert.equal(hash(cfg.java),cfg.javaSHA256);for(const x of cfg.classpath)assert.equal(hash(x.path),x.sha256);
+const saves='D:/MinecraftColony_1211/TLauncher/game/versions/Kingdoms1211-V11-WorldQA/saves',names=['V11QA_baseline_A','V11QA_2x_A','V11QA_4x_A','V11QA_6x_A'];
+const r=cp.spawnSync(cfg.java,['-Xmx192m','-cp',cfg.classpath.map(x=>x.path).join(path.delimiter),path.join(__dirname,'ChunkLootProbe.java'),...names.map(n=>path.join(saves,n))],{encoding:'utf8',timeout:45000,maxBuffer:4*1024*1024});
+fs.writeFileSync(__dirname+'/chunk-loot.log',(r.stdout||'')+'\n'+(r.stderr||''));if(r.status!==0)throw Error(r.stderr||r.error);const data=JSON.parse(r.stdout.split(/\r?\n/).find(x=>x.startsWith('RESULT ')).slice(7));
+assert.equal(data.length,4);assert.ok(data.every(x=>x.fullChunks<=x.chunkRecords));const out={scope:'read-only saved Overworld region chunks from four prior QA worlds; only full chunks, unopened block-entity LootTable ids and direct Items; no loot roll or player inventory, not new gameplay',worlds:data,assertions:2};
+fs.writeFileSync(__dirname+'/chunk-loot-results.json',JSON.stringify(out,null,2));console.log(JSON.stringify(data.map(({world,chunkRecords,fullChunks,unopenedLootContainers,materializedEyeItems,errors})=>({world,chunkRecords,fullChunks,unopenedLootContainers,materializedEyeItems,errors:errors.length}))));

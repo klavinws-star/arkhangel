@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "assertions": 8,
+  "jfr": {
+    "eventCounts": {
+      "jdk.GCHeapSummary": 16,
+      "jdk.GCPhasePause": 8,
+      "jdk.GarbageCollection": 8
+    },
+    "pauseMs": {
+      "samples": 8,
+      "meanMs": 11.575775,
+      "p50Ms": 10.8362,
+      "p95Ms": 16.8219,
+      "p99Ms": 16.8219,
+      "maxMs": 16.8219
+    },
+    "gcIds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "beforeHeapBytes": [
+      23068672,
+      36470784,
+      24350424,
+      17485440,
+      16432640,
+      16432640,
+      16432640,
+      16432640
+    ],
+    "afterHeapBytes": [
+      2916352,
+      6524632,
+      11193984,
+      11189760,
+      11189760,
+      11189760,
+      11189760,
+      11189760
+    ]
+  },
+  "gc": {
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pauseMs": {
+      "samples": 8,
+      "meanMs": 11.66375,
+      "p50Ms": 10.932,
+      "p95Ms": 16.923,
+      "p99Ms": 16.923,
+      "maxMs": 16.923
+    }
+  },
+  "meanPauseDifferenceMs": 0.08797500000000014,
+  "framesSynthetic": {
+    "samples": 100,
+    "meanMs": 10.9,
+    "p50Ms": 10.0,
+    "p95Ms": 10.0,
+    "p99Ms": 10.0,
+    "maxMs": 100.0,
+    "fpsPresents": 91.74311926605505,
+    "onePercentLow": 10.0,
+    "invalidRows": 1
+  },
+  "scope": "real isolated JVM JFR and GC data, synthetic PresentMon CSV, no Minecraft FPS/MSPT",
+  "hashes": {
+    "fixture.jfr": "8cc7c68fc539f5828fb16f1dbfd9b62a3c4143252ee162f3b3a2dde130cf3f10",
+    "fixture-gc.log": "584eca9857bbfb07569757452bbbf792b81d4f3fe2245c7d17d14fb2a1a23af5",
+    "jfr-events.json": "c6b623987b7fa818d67d928015887501f4f6ca8e6f8cd165e2f262ef79bfe480",
+    "synthetic-frames.csv": "28e65d30059276db1e62210b4c78de4edce59d8cc8422a43ebfeda40e5c269c7"
+  }
+}

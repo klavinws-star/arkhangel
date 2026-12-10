@@ -1,0 +1,4 @@
+{
+  "exit": 0,
+  "tail": "Prisma schema loaded from prisma\\schema.prisma\n\n✔ Generated Prisma Client (v6.19.3) to .\\..\\..\\@prisma\\client in 2.13s\n\nStart by importing your Prisma Client (See: https://pris.ly/d/importing-client)\n\nTip: Need your database queries to be 1000x faster? Accelerate offers you that and more: https://pris.ly/tip-2-accelerate\n\n"
+}

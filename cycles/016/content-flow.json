@@ -1,0 +1,20 @@
+{
+  "exit": 0,
+  "passes": [
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS manager selects recipe for permuted inputs",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS manager rejects wrong inputs",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS crafted seal satisfies original advancement predicate",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS ordinary paper rejected",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS incorrect model data rejected",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS initial progress incomplete",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS criterion grant completes requirements",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS revocation clears completion",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS native item command parser produces expected component",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS native item predicate parser accepts exact component only",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS negative PackTest item predicate",
+    "[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS invalid component value rejected"
+  ],
+  "sourceSHA256": "b4a20f3d69bf9956a8e4e34978d78690f3a71fdf839216a0ab801c141d8d3907",
+  "scope": "native recipe manager, exact advancement item predicate, explicit criterion grant/revoke and command argument parsers; no world/player trigger",
+  "tail": "WARN StatusConsoleListener Advanced terminal features are not available in this environment\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS manager selects recipe for permuted inputs\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS manager rejects wrong inputs\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS crafted seal satisfies original advancement predicate\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS ordinary paper rejected\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS incorrect model data rejected\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS initial progress incomplete\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS criterion grant completes requirements\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS revocation clears completion\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS native item command parser produces expected component\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS native item predicate parser accepts exact component only\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS negative PackTest item predicate\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS invalid component value rejected\r\n[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: RESULT 12\r\n\n"
+}

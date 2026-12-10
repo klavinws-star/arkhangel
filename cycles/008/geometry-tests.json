@@ -1,0 +1,7 @@
+{
+  "assertions": 14,
+  "status": "PASS",
+  "realRows": 86,
+  "equivalentPairs": 34,
+  "mirroredOnlyPairs": 4
+}

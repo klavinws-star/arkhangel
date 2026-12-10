@@ -1,0 +1,38 @@
+{
+  "size": [
+    9,
+    7,
+    7
+  ],
+  "blocks": 160,
+  "palette": 5,
+  "rotations": [
+    {
+      "p": [
+        1,
+        2,
+        3
+      ],
+      "clockwise": [
+        -3,
+        2,
+        1
+      ]
+    },
+    {
+      "p": [
+        7,
+        4,
+        5
+      ],
+      "clockwise": [
+        -5,
+        4,
+        7
+      ]
+    }
+  ],
+  "assertions": 6,
+  "sha256": "c4b4634c8b70b2e3bd98b0a24164549171a03be22bc7a7cdd40c062530348def",
+  "scope": "Deepslate 0.27.3 NBT writer and independent structure reader; original shelter, no in-world placement"
+}

@@ -1,0 +1,2 @@
+# Cycle 004 input
+Investigate actual FML duplicate selection, resolve six ambiguous dependencies and recursively audit JAR. Recheck GameTest resources; persistent task journal and crash recovery using existing ARKHANGEL patterns; begin NBT/jigsaw/resource graph research. Update Skill/site/archive without changing working projects.

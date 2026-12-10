@@ -1,0 +1,122 @@
+[
+  {
+    "repo": "raspmary/Raspberry-Flavoured",
+    "commit": "6e584dd00e2d89bb4b89a2dab7386ccc762d8909",
+    "license": "unknown",
+    "truncated": false,
+    "files": [
+      {
+        "path": "config/bettermineshafts/forge-1_19/README.txt",
+        "sha256": "9a19891b5669b7601c2602e3fd2949ba894a656409aee973a719c22f2039e167"
+      },
+      {
+        "path": "config/bettermineshafts/README.txt",
+        "sha256": "05d0ea6f43b09d5deffe914611f32551a103248e1152bfe7660ca94c671a5a6d"
+      },
+      {
+        "path": "config/YungsExtras/forge-1_19/README.txt",
+        "sha256": "589122f27daf80f48e4e1196b283e42559beecde99a6312a7375b45919e4e6f7"
+      },
+      {
+        "path": "config/YungsExtras/README.txt",
+        "sha256": "2e494050535555835f5d0cc89bde1207711e208e9a190ce9dce798ad80d5216f"
+      },
+      {
+        "path": "README.md",
+        "sha256": "e7fee522abbd2e8e39843d9f2f6d2372017f3999a004dce0fcf3bc00d8471622"
+      },
+      {
+        "path": "config/openloader/data/ZZZ_Advancements/data/minecraft/advancements/nether/distract_piglin.json",
+        "sha256": "4e72f620351096bd22354b5966aa90d332baccbe230f1b3f893798710ce287f1"
+      },
+      {
+        "path": "config/openloader/data/ZZZ_Advancements/data/raspberry_flavoured/advancements/exploration/adventure_tools.json",
+        "sha256": "5a9cf2b8b3446be66fdd44c786da9f77427bd27a87cc789bcb5ea5fa69360ddd"
+      },
+      {
+        "path": "config/openloader/data/ZZZ_Advancements/data/raspberry_flavoured/advancements/exploration/aftershock.json",
+        "sha256": "9a2d24354ce7980a815ce8009c1b2b4d89bafe427c53877928558985866a88fa"
+      }
+    ]
+  },
+  {
+    "repo": "sleepingdragoninn/tinkerers-quilt",
+    "commit": "4295ef746e5728f7ce187e1765a5d0a25ce80b45",
+    "license": "LGPL-3.0",
+    "truncated": false,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "c7b268dd2f44a916641de1d51a50e44f1ad02a45f7816c19e349ec825a65af1d"
+      },
+      {
+        "path": "config/ftbquests/quests/chapter_groups.snbt",
+        "sha256": "7896313f20004224eef0280e2c277eab0538d6c5448b390781ef5d2022a759c4"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/combat.snbt",
+        "sha256": "b305e4a03caab9d30595d905d5d87ed7b4d175be75267312fad83fd0dcd76db4"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/homesteading.snbt",
+        "sha256": "76b6c1b2f0c9f8a269e9a8af42b762162439d899bc40c175d0565041b4cca1e3"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/the_basics.snbt",
+        "sha256": "1b441bcab9bd38ad421f33b5d4513d6c1637cc0a28f53599ce4a0c2f5f1b8451"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/tinkerers_modpack.snbt",
+        "sha256": "7e567d7dd501cfa3ed3d3baae7594c2376ac16d83e226c9b15db595e4806aa63"
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/world.snbt",
+        "sha256": "eac7be8a16abafab438e65d96b1300ec60b1d0f3741a53797958977dd90e1130"
+      },
+      {
+        "path": "config/ftbquests/quests/data.snbt",
+        "sha256": "9bf6f4b6b9569a784ddc6610196fba7e0c17fbca4af2923c819485c1b999d3c6"
+      }
+    ]
+  },
+  {
+    "repo": "jasonjgardner/blockbench-mcp-project",
+    "commit": "e9c29a93e54bdd9aaa8a308196dfd4147e47d88c",
+    "license": "Apache-2.0",
+    "truncated": false,
+    "files": [
+      {
+        "path": ".claude/skills/blockbench-albedo-to-pbr/SKILL.md",
+        "sha256": "618e33250cb7af0b1910e8a245721915ff4fb8aad93ac9a3a00d0902e608cf8d"
+      },
+      {
+        "path": ".claude/skills/blockbench-animation/SKILL.md",
+        "sha256": "5855539b439ca21a16cfbc84df1d44c2fd5f36fbed2f8e7f6e6e4dfa21633347"
+      },
+      {
+        "path": ".claude/skills/blockbench-gpt-image-textures/SKILL.md",
+        "sha256": "c9181fbd0c9a4422205152bd9f6a814af5b75846bc9f4b3baad44d2f6f3f6698"
+      },
+      {
+        "path": ".claude/skills/blockbench-hytale/SKILL.md",
+        "sha256": "43ce6f0393858e20acf1d7c1f938433753e5f97aa389a9a5b93c794d67c2ac56"
+      },
+      {
+        "path": ".claude/skills/blockbench-mcp-overview/SKILL.md",
+        "sha256": "4a8b104c3df9603516f72f20e78a6f40fa766870f7e97027ffb7425981557717"
+      },
+      {
+        "path": ".claude/skills/blockbench-modeling/SKILL.md",
+        "sha256": "7ceba209e23ace82b1f99945d08bab7d6ab8f0b0e653e7e438b93f42023899cf"
+      },
+      {
+        "path": ".claude/skills/blockbench-new-model/SKILL.md",
+        "sha256": "cda78748c3f1735ebfc5f56e26e970dbb11ea9b43da4acf4d9d6030d41248ad3"
+      },
+      {
+        "path": ".claude/skills/blockbench-pbr-materials/SKILL.md",
+        "sha256": "6d8b97625a39860d2797ec5c8afe05f89bbd6f848bb06db26cb5f9e12af7b608"
+      }
+    ]
+  }
+]

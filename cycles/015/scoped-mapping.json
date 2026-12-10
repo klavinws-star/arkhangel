@@ -1,0 +1,70 @@
+{
+  "assertions": 9,
+  "config": {
+    "mapping": {
+      "path": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/artifacts/minecraft_1.21.1_client_mappings.txt",
+      "sha256": "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec"
+    },
+    "parser": {
+      "path": "D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\@creeperhost\\modlens-mcp\\dist\\mappings.js",
+      "sha256": "44f20edeeb1fef5dbf47ee2d95671523e4dccbb46cb560e9d4dd190d0f3e1988"
+    }
+  },
+  "results": [
+    {
+      "x": {
+        "status": "found",
+        "officialOwner": "cuq",
+        "namedOwner": "net/minecraft/world/item/ItemStack",
+        "officialName": "H",
+        "descriptor": "()I",
+        "namedName": "getCount"
+      },
+      "y": {
+        "status": "found",
+        "officialOwner": "cuq",
+        "namedOwner": "net/minecraft/world/item/ItemStack",
+        "officialName": "H",
+        "descriptor": "()I",
+        "namedName": "getCount"
+      }
+    },
+    {
+      "x": {
+        "status": "found",
+        "officialOwner": "cuq",
+        "namedOwner": "net/minecraft/world/item/ItemStack",
+        "officialName": "e",
+        "descriptor": "(I)V",
+        "namedName": "setCount"
+      },
+      "y": {
+        "status": "found",
+        "officialOwner": "cuq",
+        "namedOwner": "net/minecraft/world/item/ItemStack",
+        "officialName": "e",
+        "descriptor": "(I)V",
+        "namedName": "setCount"
+      }
+    },
+    {
+      "x": {
+        "status": "found",
+        "officialOwner": "cuq",
+        "namedOwner": "net/minecraft/world/item/ItemStack",
+        "officialName": "e",
+        "descriptor": "()Z",
+        "namedName": "isEmpty"
+      },
+      "y": {
+        "status": "found",
+        "officialOwner": "cuq",
+        "namedOwner": "net/minecraft/world/item/ItemStack",
+        "officialName": "e",
+        "descriptor": "()Z",
+        "namedName": "isEmpty"
+      }
+    }
+  ],
+  "scope": "exact official owner and official JVM descriptor; named method reverse uses official owner and descriptor; not general namespace remapper"
+}

@@ -1,0 +1,23 @@
+{
+  "sourceCommit": "1fdf05ef00ba0bb7be63a6918c40f2d448bc47f9",
+  "packs": [
+    {
+      "file": "positive.zip",
+      "tests": [
+        "stone",
+        "components"
+      ],
+      "sha256": "47743b24a59d955cdfdb166cebb6d43bb4396f0912f64ae2788bbe47a1feb326",
+      "status": "SOURCE_REVIEWED_NOT_EXECUTED"
+    },
+    {
+      "file": "negative.zip",
+      "tests": [
+        "wrong_block"
+      ],
+      "sha256": "49abfbafb1936f33cfb6d6e66b057e189944935e710b31faf8edda81c1195e5e",
+      "status": "SOURCE_REVIEWED_NOT_EXECUTED"
+    }
+  ],
+  "runtime": "NOT_RUN"
+}

@@ -1,0 +1,239 @@
+[
+  {
+    "repo": "embeddedt/mcdev-mcp",
+    "files": [
+      {
+        "path": "FAQ.md",
+        "sha256": "e962d32dcf6d1d9c7a0fd7d400d8b21d22e2ef3fb2278bf575df652c3b3a3312"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "be4741d827008446e5e8bf9ee42f9e57b57245b6aed260fbdaf00ffebe958fb7"
+      },
+      {
+        "path": "README.md",
+        "sha256": "b82ac890fa0616328ad5568cca8739fdc42799fd3ae1f05fd5eacd50d416fb34"
+      },
+      {
+        "path": "build.gradle.kts",
+        "sha256": "d6f6ca615534e92c39a67bbe3e550ef3aa0b78a6cb682eee80bc0123715f4b08"
+      },
+      {
+        "path": "src/main/java/com/embeddedt/mcdevmcp/external/ExternalJVMTool.java",
+        "sha256": "3d3f760af4adf840c5f18ca13a189bd17b27b582d38d44fba0a71fc11f320ea9"
+      },
+      {
+        "path": "src/main/java/com/embeddedt/mcdevmcp/external/ExternalToolException.java",
+        "sha256": "06271c8d43fe1e49289ad940028baa9c8a8da68565939bab4cc3476ac680d94b"
+      },
+      {
+        "path": "src/main/java/com/embeddedt/mcdevmcp/external/GetMinecraftSourcesTool.java",
+        "sha256": "9b5dc0bebba7458892c9795bb847b0ad7f9439f4367a7cea792c44889d6ac153"
+      },
+      {
+        "path": "src/main/java/com/embeddedt/mcdevmcp/mappings/SearchMappingsTool.java",
+        "sha256": "a7dff7233e4d9d9e66061f84e42b9794045213d3abf425d9e8f1256608440608"
+      },
+      {
+        "path": "src/test/java/com/embeddedt/mcdevmcp/mappings/SearchMappingsToolTest.java",
+        "sha256": "87f93b39ab85b927f510946982d0400015f2c5b25eae08be245cd5ad13819818"
+      }
+    ],
+    "commit": "ab157d72dfcde23079f1c4fca464473d4f4a7c97",
+    "license": "OSL-3.0",
+    "truncated": false,
+    "candidatePaths": [
+      "FAQ.md",
+      "LICENSE",
+      "README.md",
+      "build.gradle.kts",
+      "src/main/java/com/embeddedt/mcdevmcp/external/ExternalJVMTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/external/ExternalToolException.java",
+      "src/main/java/com/embeddedt/mcdevmcp/external/GetMinecraftSourcesTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/jsonrpc/JsonRpcServer.java",
+      "src/main/java/com/embeddedt/mcdevmcp/jsonrpc/ToolCallResult.java",
+      "src/main/java/com/embeddedt/mcdevmcp/jsonrpc/ToolDefinition.java",
+      "src/main/java/com/embeddedt/mcdevmcp/mappings/SearchMappingsTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/mcp/ToolBuilder.java",
+      "src/main/java/com/embeddedt/mcdevmcp/moddex/GetModFilesTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/moddex/GetModProjectInfoTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/moddex/SearchModsTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/modindex/ModIndexClient.java",
+      "src/main/java/com/embeddedt/mcdevmcp/modindex/ModIndexException.java",
+      "src/main/java/com/embeddedt/mcdevmcp/modindex/ModIndexSchema.java",
+      "src/main/java/com/embeddedt/mcdevmcp/modindex/ModIndexTools.java",
+      "src/main/java/com/embeddedt/mcdevmcp/mojira/GetMojiraIssueTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/mojira/SearchMojiraTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/primers/ReadPrimerTool.java",
+      "src/main/java/com/embeddedt/mcdevmcp/primers/SearchPrimersTool.java",
+      "src/test/java/com/embeddedt/mcdevmcp/mappings/SearchMappingsToolTest.java",
+      "src/test/java/com/embeddedt/mcdevmcp/modindex/GetModIndexSchemaToolTest.java",
+      "src/test/java/com/embeddedt/mcdevmcp/modindex/ModIndexSchemaTest.java",
+      "src/test/java/com/embeddedt/mcdevmcp/primers/ReadPrimerToolTest.java",
+      "src/test/java/com/embeddedt/mcdevmcp/primers/SearchPrimersToolTest.java",
+      "src/test/java/com/embeddedt/mcdevmcp/tool/AbstractToolTest.java"
+    ]
+  },
+  {
+    "repo": "langyo/minecraft-mod-mcp",
+    "files": [
+      {
+        "path": "CONTRIBUTING.md",
+        "sha256": "17a8d08466984b2b19dad3eeb74232ed1dfdbe41c4803417c220909b3c90434f"
+      },
+      {
+        "path": "packages/minecraft-mod-mcp/src/discovery/scanner.ts",
+        "sha256": "9786ad5f8c34c2a590534bd890c49b2741c58fbf30f541a147562ff85552f7e8"
+      },
+      {
+        "path": "packages/minecraft-mod-mcp/src/mc/server.ts",
+        "sha256": "026e13c40c8e60e748f4689889b160c0cbad45d56bc41877983833fc0bc58745"
+      },
+      {
+        "path": "packages/minecraft-mod-mcp/src/mcp/tools.ts",
+        "sha256": "2be2e6136d4115ef972b51a0a4d9607826ed4b71146a3d3d7ac39ed076fce5df"
+      },
+      {
+        "path": "packages/minecraft-mod-mcp/src/mcp/transport.ts",
+        "sha256": "2aa347d566320d13d08183e8fdc99c66dbf16450d7281b0916f77889a9092d52"
+      },
+      {
+        "path": "packages/minecraft-mod-mcp/src/server.ts",
+        "sha256": "72d9b001ad7492f2b31d0f650378da6eaf9a297ba8774983053761a543983bbc"
+      }
+    ],
+    "commit": "87736bfb3bea9b9d4da33c4c2eaffc2959ff0481",
+    "license": "Apache-2.0",
+    "truncated": false,
+    "candidatePaths": [
+      "CONTRIBUTING.md",
+      "packages/minecraft-mod-mcp/src/discovery/scanner.ts",
+      "packages/minecraft-mod-mcp/src/mc/server.ts",
+      "packages/minecraft-mod-mcp/src/mcp/tools.ts",
+      "packages/minecraft-mod-mcp/src/mcp/transport.ts",
+      "packages/minecraft-mod-mcp/src/server.ts"
+    ]
+  },
+  {
+    "repo": "VazkiiMods/Bliss",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "cdb68260e5ff1d11d7c759498a449659f5a9ef4d30612b265c25eb2da8334784"
+      },
+      {
+        "path": "patchouli_books/blissguide/de_de/entries/gossip/animal_transport.json",
+        "sha256": "1e87e71aba471bc6fcb281871e7f5e2cdb6cf937a28513512907196761962898"
+      }
+    ],
+    "commit": "1f56661bbdbc1fd89ecad77703dbbd405ceddbd7",
+    "license": "unknown",
+    "truncated": false,
+    "candidatePaths": [
+      "README.md"
+    ],
+    "guideCandidates": [
+      "config/MouseTweaks.cfg",
+      "config/MusicTriggers/bliss_music/commands.toml",
+      "config/MusicTriggers/bliss_music/jukebox.txt",
+      "config/MusicTriggers/bliss_music/main.toml",
+      "config/MusicTriggers/bliss_music/redirect.txt",
+      "config/MusicTriggers/bliss_music/toggles.toml",
+      "config/MusicTriggers/bliss_music/transitions.toml",
+      "config/MusicTriggers/channels.toml",
+      "config/MusicTriggers/debug.toml",
+      "config/MusicTriggers/registration.toml",
+      "config/MusicTriggers/songs/songs.txt",
+      "config/YungsBridges-forge-1_18.toml",
+      "config/YungsExtras-forge-1_18.toml",
+      "config/YungsExtras/README.txt",
+      "config/YungsExtras/forge-1_18/README.txt",
+      "config/YungsExtras/forge-1_18/wishing_wells.json",
+      "config/advancementplaques-common.toml",
+      "config/ambientsounds-client.json",
+      "config/apathy-boss.toml",
+      "config/apathy-general.toml",
+      "config/apathy-mobs.json",
+      "config/apathy-mobs.toml",
+      "config/betteradvancements-client.toml",
+      "config/betterfpsdist-common.toml",
+      "config/bettermineshafts-forge-1_18.toml",
+      "config/bettermineshafts/README.txt",
+      "config/bettermineshafts/forge-1_18_2/README.txt",
+      "config/betterstrongholds-forge-1_18.toml",
+      "config/betterstrongholds/README.txt",
+      "config/betterstrongholds/forge-1_18_2/README.txt",
+      "config/betterstrongholds/forge-1_18_2/armorstands.json",
+      "config/betterstrongholds/forge-1_18_2/itemframes.json",
+      "config/betterstrongholds/forge-1_18_2/ores.json",
+      "config/betterstrongholds/forge-1_18_2/rareblocks.json",
+      "config/biomesoplenty/biome_toggles.json",
+      "config/biomesoplenty/generation.toml",
+      "config/blueprint-client.toml",
+      "config/blueprint-common.toml",
+      "config/canary.properties",
+      "config/chalk-common.toml",
+      "config/chickensshed.json5",
+      "config/chickensshed.toml",
+      "config/chunksending.json",
+      "config/configured-client.toml",
+      "config/connectivity-common.toml",
+      "config/controllable-client.toml",
+      "config/controllable/bindings.properties",
+      "config/controllable/controller.properties",
+      "config/controllable/key_adapters.properties",
+      "config/controllable/mappings/nintendo_switch_pro_controller.json",
+      "config/controllable/radial_menu_items.json",
+      "config/corail_woodcutter-server.toml",
+      "config/corn_delight-common.toml",
+      "config/craftingtweaks-common.toml",
+      "config/defaultoptions-common.toml",
+      "config/defaultoptions/keybindings.txt",
+      "config/defaultoptions/options.txt",
+      "config/despawn_tweaker-common.toml",
+      "config/drippyloadingscreen/config.cfg",
+      "config/drippyloadingscreen/customization/bliss_loading.dllayout",
+      "config/drippyloadingscreen/locals/en_us.local",
+      "config/dynamic_asset_generator.json",
+      "config/enchdesc.json",
+      "config/entityculling.json",
+      "config/excavated_variants.json",
+      "config/excavated_variants/betterend.json",
+      "config/excavated_variants/betternether.json",
+      "config/excavated_variants/blockus.json",
+      "config/excavated_variants/byg.json",
+      "config/excavated_variants/create.json",
+      "config/excavated_variants/immersiveengineering.json",
+      "config/excavated_variants/minecraft.json",
+      "config/excavated_variants/oreganized.json",
+      "config/excavated_variants/promenade.json",
+      "config/excavated_variants/quark.json",
+      "config/excavated_variants/techreborn.json",
+      "config/excavated_variants/twigs.json",
+      "config/excavated_variants/unearthed.json",
+      "config/fancymenu/config.txt",
+      "config/fancymenu/customizablemenus.txt",
+      "config/fancymenu/customization/bliss_title.txt",
+      "config/fancymenu/locals/de_de.local",
+      "config/fancymenu/locals/pl_pl.local",
+      "config/fancymenu/locals/pt_br.local",
+      "config/fancymenu/locals/zh_cn.local",
+      "config/fancymenu/menu_identifiers.db",
+      "config/fancymenu/minecraftwindow/icons/icon16x16.png",
+      "config/fancymenu/minecraftwindow/icons/icon32x32.png",
+      "config/fancymenu/user_variables.db",
+      "config/farmersdelight-client.toml",
+      "config/farmersdelight-common.toml",
+      "config/farmersrespite-common.toml",
+      "config/fastsuite.cfg",
+      "config/ferritecore-mixin.toml",
+      "config/fml.toml",
+      "config/forge-client.toml",
+      "config/forge-common.toml",
+      "config/forgivingvoid-common.toml",
+      "config/globalgamerules-common.toml",
+      "config/goaloptimizer-common.toml"
+    ],
+    "extraError": "'charmap' codec can't encode character '\\xe4' in position 321: character maps to <undefined>"
+  }
+]

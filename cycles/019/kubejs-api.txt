@@ -1,0 +1,460 @@
+Compiled from "ServerEvents.java"
+public interface dev.latvian.mods.kubejs.plugin.builtin.event.ServerEvents {
+  public static final dev.latvian.mods.kubejs.event.EventGroup GROUP;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventGroup;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<net.minecraft.resources.ResourceKey<net.minecraft.core.Registry<?>>> REGISTRY;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<dev.latvian.mods.kubejs.script.data.GeneratedDataStage> GENERATE_DATA;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler LOADED;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler UNLOADED;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler TICK;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<net.minecraft.resources.ResourceKey<net.minecraft.core.Registry<?>>> TAGS;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler COMMAND_REGISTRY;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<java.lang.String> COMMAND;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<java.lang.String> BASIC_COMMAND;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<java.lang.String> BASIC_PUBLIC_COMMAND;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler RECIPE_MAPPING_REGISTRY;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler RECIPE_SCHEMA_REGISTRY;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler RECIPES;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler RECIPES_AFTER_LOADED;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler SPECIAL_RECIPES;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.EventHandler COMPOSTABLE_RECIPES;
+    descriptor: Ldev/latvian/mods/kubejs/event/EventHandler;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<java.lang.String> MODIFY_RECIPE_RESULT;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  public static final dev.latvian.mods.kubejs.event.TargetedEventHandler<java.lang.String> MODIFY_RECIPE_INGREDIENT;
+    descriptor: Ldev/latvian/mods/kubejs/event/TargetedEventHandler;
+  private static java.lang.Class lambda$static$17();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$16();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$15();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$14();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$13();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$12();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$11();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$10();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$9();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$8();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$7();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$6();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$5();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$4();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$3();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$2();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$1();
+    descriptor: ()Ljava/lang/Class;
+
+  private static java.lang.Class lambda$static$0();
+    descriptor: ()Ljava/lang/Class;
+
+  static {};
+    descriptor: ()V
+}
+Compiled from "ItemStackKJS.java"
+public interface dev.latvian.mods.kubejs.core.ItemStackKJS extends dev.latvian.mods.rhino.util.SpecialEquality, dev.latvian.mods.kubejs.util.WithCodec, dev.latvian.mods.kubejs.core.IngredientSupplierKJS, dev.latvian.mods.rhino.util.ToStringJS, dev.latvian.mods.kubejs.recipe.match.Replaceable, dev.latvian.mods.kubejs.component.ItemComponentFunctions, dev.latvian.mods.kubejs.component.MutableDataComponentHolderFunctions, dev.latvian.mods.kubejs.recipe.match.ItemMatch, dev.latvian.mods.kubejs.core.RegistryObjectKJS<net.minecraft.world.item.Item> {
+  public default net.minecraft.world.item.ItemStack kjs$self();
+    descriptor: ()Lnet/minecraft/world/item/ItemStack;
+
+  public default boolean specialEquals(dev.latvian.mods.rhino.Context, java.lang.Object, boolean);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ljava/lang/Object;Z)Z
+
+  public default boolean kjs$equalsIgnoringCount(net.minecraft.world.item.ItemStack);
+    descriptor: (Lnet/minecraft/world/item/ItemStack;)Z
+
+  public default net.minecraft.resources.ResourceKey<net.minecraft.core.Registry<net.minecraft.world.item.Item>> kjs$getRegistryId();
+    descriptor: ()Lnet/minecraft/resources/ResourceKey;
+
+  public default net.minecraft.core.Registry<net.minecraft.world.item.Item> kjs$getRegistry();
+    descriptor: ()Lnet/minecraft/core/Registry;
+
+  public default net.minecraft.resources.ResourceLocation kjs$getIdLocation();
+    descriptor: ()Lnet/minecraft/resources/ResourceLocation;
+
+  public default net.minecraft.core.Holder<net.minecraft.world.item.Item> kjs$asHolder();
+    descriptor: ()Lnet/minecraft/core/Holder;
+
+  public default net.minecraft.resources.ResourceKey<net.minecraft.world.item.Item> kjs$getKey();
+    descriptor: ()Lnet/minecraft/resources/ResourceKey;
+
+  public default java.lang.String kjs$getId();
+    descriptor: ()Ljava/lang/String;
+
+  public default java.lang.String kjs$getMod();
+    descriptor: ()Ljava/lang/String;
+
+  public default net.minecraft.world.level.block.Block kjs$getBlock();
+    descriptor: ()Lnet/minecraft/world/level/block/Block;
+
+  public default net.minecraft.world.item.ItemStack kjs$withCount(int);
+    descriptor: (I)Lnet/minecraft/world/item/ItemStack;
+
+  public default java.lang.String kjs$getComponentString(dev.latvian.mods.rhino.Context);
+    descriptor: (Ldev/latvian/mods/rhino/Context;)Ljava/lang/String;
+
+  public default net.minecraft.world.item.ItemStack kjs$withCustomName(net.minecraft.network.chat.Component);
+    descriptor: (Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/ItemStack;
+
+  public default net.minecraft.world.item.enchantment.ItemEnchantments kjs$getEnchantments();
+    descriptor: ()Lnet/minecraft/world/item/enchantment/ItemEnchantments;
+
+  public default boolean kjs$hasEnchantment(net.minecraft.core.Holder<net.minecraft.world.item.enchantment.Enchantment>, int);
+    descriptor: (Lnet/minecraft/core/Holder;I)Z
+
+  public default net.minecraft.world.item.ItemStack kjs$enchant(net.minecraft.core.Holder<net.minecraft.world.item.enchantment.Enchantment>, int);
+    descriptor: (Lnet/minecraft/core/Holder;I)Lnet/minecraft/world/item/ItemStack;
+
+  public default net.minecraft.world.item.ItemStack kjs$enchant(net.minecraft.world.item.enchantment.ItemEnchantments);
+    descriptor: (Lnet/minecraft/world/item/enchantment/ItemEnchantments;)Lnet/minecraft/world/item/ItemStack;
+
+  public default boolean kjs$areItemsEqual(net.minecraft.world.item.ItemStack);
+    descriptor: (Lnet/minecraft/world/item/ItemStack;)Z
+
+  public default boolean kjs$areComponentsEqual(net.minecraft.world.item.ItemStack);
+    descriptor: (Lnet/minecraft/world/item/ItemStack;)Z
+
+  public default float kjs$getHarvestSpeed(dev.latvian.mods.kubejs.level.LevelBlock);
+    descriptor: (Ldev/latvian/mods/kubejs/level/LevelBlock;)F
+
+  public default float kjs$getHarvestSpeed();
+    descriptor: ()F
+
+  public default java.util.Map<java.lang.String, java.lang.Object> kjs$getTypeData();
+    descriptor: ()Ljava/util/Map;
+
+  public default java.lang.String toStringJS(dev.latvian.mods.rhino.Context);
+    descriptor: (Ldev/latvian/mods/rhino/Context;)Ljava/lang/String;
+
+  public default java.lang.String kjs$toItemString(dev.latvian.mods.rhino.Context);
+    descriptor: (Ldev/latvian/mods/rhino/Context;)Ljava/lang/String;
+
+  public default net.minecraft.world.item.ItemStack kjs$withChance(dev.latvian.mods.rhino.Context, float);
+    descriptor: (Ldev/latvian/mods/rhino/Context;F)Lnet/minecraft/world/item/ItemStack;
+
+  public default java.lang.String kjs$toItemString0(com.mojang.serialization.DynamicOps<net.minecraft.nbt.Tag>);
+    descriptor: (Lcom/mojang/serialization/DynamicOps;)Ljava/lang/String;
+
+  public default net.minecraft.world.item.crafting.Ingredient kjs$asIngredient();
+    descriptor: ()Lnet/minecraft/world/item/crafting/Ingredient;
+
+  public default com.mojang.serialization.Codec<net.minecraft.world.item.ItemStack> getCodec(dev.latvian.mods.rhino.Context);
+    descriptor: (Ldev/latvian/mods/rhino/Context;)Lcom/mojang/serialization/Codec;
+
+  public default net.minecraft.world.item.ItemStack kjs$withLore(net.minecraft.network.chat.Component[]);
+    descriptor: ([Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/ItemStack;
+
+  public default net.minecraft.world.item.ItemStack kjs$withLore(net.minecraft.network.chat.Component[], net.minecraft.network.chat.Component[]);
+    descriptor: ([Lnet/minecraft/network/chat/Component;[Lnet/minecraft/network/chat/Component;)Lnet/minecraft/world/item/ItemStack;
+
+  public default java.lang.Object replaceThisWith(dev.latvian.mods.kubejs.recipe.RecipeScriptContext, java.lang.Object);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/RecipeScriptContext;Ljava/lang/Object;)Ljava/lang/Object;
+
+  public default boolean matches(dev.latvian.mods.kubejs.recipe.filter.RecipeMatchContext, net.minecraft.world.item.ItemStack, boolean);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/filter/RecipeMatchContext;Lnet/minecraft/world/item/ItemStack;Z)Z
+
+  public default boolean matches(dev.latvian.mods.kubejs.recipe.filter.RecipeMatchContext, net.minecraft.world.item.crafting.Ingredient, boolean);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/filter/RecipeMatchContext;Lnet/minecraft/world/item/crafting/Ingredient;Z)Z
+
+  public default boolean matches(dev.latvian.mods.kubejs.recipe.filter.RecipeMatchContext, net.minecraft.world.level.ItemLike, boolean);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/filter/RecipeMatchContext;Lnet/minecraft/world/level/ItemLike;Z)Z
+
+  public default dev.latvian.mods.kubejs.web.RelativeURL kjs$getWebIconURL(com.mojang.serialization.DynamicOps<net.minecraft.nbt.Tag>, int);
+    descriptor: (Lcom/mojang/serialization/DynamicOps;I)Ldev/latvian/mods/kubejs/web/RelativeURL;
+
+  private static void lambda$kjs$enchant$0(net.minecraft.world.item.enchantment.ItemEnchantments, net.minecraft.world.item.enchantment.ItemEnchantments$Mutable);
+    descriptor: (Lnet/minecraft/world/item/enchantment/ItemEnchantments;Lnet/minecraft/world/item/enchantment/ItemEnchantments$Mutable;)V
+}
+Compiled from "KubeRecipeEventOps.java"
+public class dev.latvian.mods.kubejs.recipe.KubeRecipeEventOps<T> extends net.neoforged.neoforge.common.conditions.ConditionalOps<T> {
+  private final dev.latvian.mods.kubejs.recipe.RecipesKubeEvent event;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipesKubeEvent;
+  public static final com.mojang.serialization.Codec<dev.latvian.mods.kubejs.recipe.KubeRecipe> KUBE_RECIPE_CODEC;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public static final java.util.function.Function<dev.latvian.mods.kubejs.recipe.KubeRecipe, dev.latvian.mods.kubejs.recipe.KubeRecipe> MARK_SYNTHETIC;
+    descriptor: Ljava/util/function/Function;
+  public static final com.mojang.serialization.Codec<dev.latvian.mods.kubejs.recipe.KubeRecipe> SYNTHETIC_CODEC;
+    descriptor: Lcom/mojang/serialization/Codec;
+  public dev.latvian.mods.kubejs.recipe.KubeRecipeEventOps(dev.latvian.mods.kubejs.recipe.RecipesKubeEvent, net.minecraft.resources.RegistryOps<T>);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/RecipesKubeEvent;Lnet/minecraft/resources/RegistryOps;)V
+
+  private static dev.latvian.mods.kubejs.recipe.KubeRecipe lambda$static$1(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Ldev/latvian/mods/kubejs/recipe/KubeRecipe;
+
+  private static com.google.gson.JsonElement lambda$static$0(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Lcom/google/gson/JsonElement;
+
+  static {};
+    descriptor: ()V
+}
+Compiled from "RecipesKubeEvent.java"
+public class dev.latvian.mods.kubejs.recipe.RecipesKubeEvent implements dev.latvian.mods.kubejs.event.KubeEvent {
+  public static final java.util.regex.Pattern POST_SKIP_ERROR;
+    descriptor: Ljava/util/regex/Pattern;
+  public static final java.util.regex.Pattern CREATE_RECIPE_SKIP_ERROR;
+    descriptor: Ljava/util/regex/Pattern;
+  private static final java.util.function.Predicate<dev.latvian.mods.kubejs.recipe.KubeRecipe> RECIPE_NOT_REMOVED;
+    descriptor: Ljava/util/function/Predicate;
+  private static final java.util.function.Predicate<dev.latvian.mods.kubejs.recipe.KubeRecipe> RECIPE_IS_SYNTHETIC;
+    descriptor: Ljava/util/function/Predicate;
+  private final com.google.common.base.Stopwatch overallTimer;
+    descriptor: Lcom/google/common/base/Stopwatch;
+  public final dev.latvian.mods.kubejs.recipe.schema.RecipeSchemaStorage recipeSchemaStorage;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/schema/RecipeSchemaStorage;
+  public final dev.latvian.mods.kubejs.util.RegistryAccessContainer registries;
+    descriptor: Ldev/latvian/mods/kubejs/util/RegistryAccessContainer;
+  public final net.minecraft.server.packs.resources.ResourceManager resourceManager;
+    descriptor: Lnet/minecraft/server/packs/resources/ResourceManager;
+  public final dev.latvian.mods.kubejs.util.RegistryOpsContainer ops;
+    descriptor: Ldev/latvian/mods/kubejs/util/RegistryOpsContainer;
+  public final java.util.Map<net.minecraft.resources.ResourceLocation, dev.latvian.mods.kubejs.recipe.KubeRecipe> originalRecipes;
+    descriptor: Ljava/util/Map;
+  public final java.util.Collection<dev.latvian.mods.kubejs.recipe.KubeRecipe> addedRecipes;
+    descriptor: Ljava/util/Collection;
+  public final java.util.Collection<dev.latvian.mods.kubejs.recipe.KubeRecipe> removedRecipes;
+    descriptor: Ljava/util/Collection;
+  int modifiedCount;
+    descriptor: I
+  int failedCount;
+    descriptor: I
+  private final java.util.Map<net.minecraft.resources.ResourceLocation, dev.latvian.mods.kubejs.recipe.KubeRecipe> takenIds;
+    descriptor: Ljava/util/Map;
+  private final java.util.Map<java.lang.String, java.lang.Object> recipeFunctions;
+    descriptor: Ljava/util/Map;
+  public final transient dev.latvian.mods.kubejs.recipe.RecipeTypeFunction vanillaShaped;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final transient dev.latvian.mods.kubejs.recipe.RecipeTypeFunction vanillaShapeless;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction shaped;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction shapeless;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction smelting;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction blasting;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction smoking;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction campfireCooking;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction stonecutting;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction smithing;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public final dev.latvian.mods.kubejs.recipe.RecipeTypeFunction smithingTrim;
+    descriptor: Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+  public dev.latvian.mods.kubejs.recipe.RecipesKubeEvent(dev.latvian.mods.kubejs.server.ServerScriptManager, net.minecraft.server.packs.resources.ResourceManager);
+    descriptor: (Ldev/latvian/mods/kubejs/server/ServerScriptManager;Lnet/minecraft/server/packs/resources/ResourceManager;)V
+
+  public void post(dev.latvian.mods.kubejs.core.RecipeManagerKJS, java.util.Map<net.minecraft.resources.ResourceLocation, com.google.gson.JsonElement>);
+    descriptor: (Ldev/latvian/mods/kubejs/core/RecipeManagerKJS;Ljava/util/Map;)V
+
+  public void discoverRecipes(dev.latvian.mods.kubejs.core.RecipeManagerKJS, java.util.Map<net.minecraft.resources.ResourceLocation, com.google.gson.JsonElement>);
+    descriptor: (Ldev/latvian/mods/kubejs/core/RecipeManagerKJS;Ljava/util/Map;)V
+
+  private void parseOriginalRecipe(com.google.gson.JsonObject, net.minecraft.resources.ResourceLocation);
+    descriptor: (Lcom/google/gson/JsonObject;Lnet/minecraft/resources/ResourceLocation;)V
+
+  private void infoSkip(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  private void warnSkip(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  private void errorSkip(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public void postEvent();
+    descriptor: ()V
+
+  public void applyChanges(java.util.Map<net.minecraft.resources.ResourceLocation, com.google.gson.JsonElement>);
+    descriptor: (Ljava/util/Map;)V
+
+  public void finishEvent();
+    descriptor: ()V
+
+  private void addToExport(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)V
+
+  public void handleFailedRecipe(net.minecraft.resources.ResourceLocation, com.google.gson.JsonElement, java.lang.Throwable);
+    descriptor: (Lnet/minecraft/resources/ResourceLocation;Lcom/google/gson/JsonElement;Ljava/lang/Throwable;)V
+
+  public java.util.Map<java.lang.String, java.lang.Object> getRecipes();
+    descriptor: ()Ljava/util/Map;
+
+  public dev.latvian.mods.kubejs.recipe.KubeRecipe addRecipe(dev.latvian.mods.kubejs.recipe.KubeRecipe, boolean);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;Z)Ldev/latvian/mods/kubejs/recipe/KubeRecipe;
+
+  public java.util.stream.Stream<dev.latvian.mods.kubejs.recipe.KubeRecipe> recipeStream(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;)Ljava/util/stream/Stream;
+
+  private <T> T reduceRecipesAsync(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter, java.util.function.Function<java.util.stream.Stream<dev.latvian.mods.kubejs.recipe.KubeRecipe>, T>);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;Ljava/util/function/Function;)Ljava/lang/Object;
+
+  public void forEachRecipe(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter, java.util.function.Consumer<dev.latvian.mods.kubejs.recipe.KubeRecipe>);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;Ljava/util/function/Consumer;)V
+
+  public int countRecipes(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;)I
+
+  public boolean containsRecipe(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;)Z
+
+  public java.util.Collection<dev.latvian.mods.kubejs.recipe.KubeRecipe> findRecipes(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;)Ljava/util/Collection;
+
+  public java.util.Collection<net.minecraft.resources.ResourceLocation> findRecipeIds(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;)Ljava/util/Collection;
+
+  public void remove(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;)V
+
+  public void replaceInput(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter, dev.latvian.mods.kubejs.recipe.match.ReplacementMatchInfo, java.lang.Object);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;Ldev/latvian/mods/kubejs/recipe/match/ReplacementMatchInfo;Ljava/lang/Object;)V
+
+  public void replaceOutput(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter, dev.latvian.mods.kubejs.recipe.match.ReplacementMatchInfo, java.lang.Object);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;Ldev/latvian/mods/kubejs/recipe/match/ReplacementMatchInfo;Ljava/lang/Object;)V
+
+  public dev.latvian.mods.kubejs.recipe.RecipeTypeFunction getRecipeFunction(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ldev/latvian/mods/kubejs/recipe/RecipeTypeFunction;
+
+  public dev.latvian.mods.kubejs.recipe.KubeRecipe custom(dev.latvian.mods.rhino.Context, com.google.gson.JsonObject);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Lcom/google/gson/JsonObject;)Ldev/latvian/mods/kubejs/recipe/KubeRecipe;
+
+  public com.mojang.serialization.DataResult<dev.latvian.mods.kubejs.recipe.KubeRecipe> parseJson(com.google.gson.JsonObject, dev.latvian.mods.kubejs.script.SourceLine);
+    descriptor: (Lcom/google/gson/JsonObject;Ldev/latvian/mods/kubejs/script/SourceLine;)Lcom/mojang/serialization/DataResult;
+
+  private void printTypes(java.util.function.Predicate<dev.latvian.mods.kubejs.recipe.schema.RecipeSchemaType>, boolean);
+    descriptor: (Ljava/util/function/Predicate;Z)V
+
+  public void printTypes(dev.latvian.mods.rhino.Context);
+    descriptor: (Ldev/latvian/mods/rhino/Context;)V
+
+  public void printAllTypes();
+    descriptor: ()V
+
+  public void printExamples(java.lang.String);
+    descriptor: (Ljava/lang/String;)V
+
+  public synchronized net.minecraft.resources.ResourceLocation takeId(dev.latvian.mods.kubejs.recipe.KubeRecipe, java.lang.String, java.lang.String);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;Ljava/lang/String;Ljava/lang/String;)Lnet/minecraft/resources/ResourceLocation;
+
+  public void stage(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.filter.RecipeFilter, java.lang.String);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;Ljava/lang/String;)V
+
+  private static void lambda$stage$22(java.lang.String, dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ljava/lang/String;Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)V
+
+  private static boolean lambda$printExamples$21(java.lang.String, dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ljava/lang/String;Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Z
+
+  private static boolean lambda$printAllTypes$20(dev.latvian.mods.kubejs.recipe.schema.RecipeSchemaType);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/schema/RecipeSchemaType;)Z
+
+  private static boolean lambda$printTypes$19(java.util.Set, dev.latvian.mods.kubejs.recipe.schema.RecipeSchemaType);
+    descriptor: (Ljava/util/Set;Ldev/latvian/mods/kubejs/recipe/schema/RecipeSchemaType;)Z
+
+  private static java.util.Set lambda$printTypes$18(java.util.stream.Stream);
+    descriptor: (Ljava/util/stream/Stream;)Ljava/util/Set;
+
+  private static net.minecraft.resources.ResourceLocation lambda$printTypes$17(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Lnet/minecraft/resources/ResourceLocation;
+
+  private static java.util.Set lambda$printTypes$16(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Ljava/util/Set;
+
+  private static java.lang.String lambda$parseJson$15(java.lang.String);
+    descriptor: (Ljava/lang/String;)Ljava/lang/String;
+
+  private static java.lang.String lambda$parseJson$14(com.google.gson.JsonObject);
+    descriptor: (Lcom/google/gson/JsonObject;)Ljava/lang/String;
+
+  private static java.lang.String lambda$parseJson$13();
+    descriptor: ()Ljava/lang/String;
+
+  private static void lambda$replaceOutput$12(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.match.ReplacementMatchInfo, java.lang.Object, java.lang.String, dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/match/ReplacementMatchInfo;Ljava/lang/Object;Ljava/lang/String;Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)V
+
+  private static void lambda$replaceInput$11(dev.latvian.mods.rhino.Context, dev.latvian.mods.kubejs.recipe.match.ReplacementMatchInfo, java.lang.Object, java.lang.String, dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/match/ReplacementMatchInfo;Ljava/lang/Object;Ljava/lang/String;Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)V
+
+  private static java.util.List lambda$findRecipeIds$10(java.util.stream.Stream);
+    descriptor: (Ljava/util/stream/Stream;)Ljava/util/List;
+
+  private static java.lang.Boolean lambda$containsRecipe$9(java.util.stream.Stream);
+    descriptor: (Ljava/util/stream/Stream;)Ljava/lang/Boolean;
+
+  private static java.lang.Integer lambda$countRecipes$8(java.util.stream.Stream);
+    descriptor: (Ljava/util/stream/Stream;)Ljava/lang/Integer;
+
+  private dev.latvian.mods.kubejs.recipe.KubeRecipe lambda$recipeStream$7(dev.latvian.mods.kubejs.recipe.filter.RecipeFilter);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/filter/RecipeFilter;)Ldev/latvian/mods/kubejs/recipe/KubeRecipe;
+
+  private static com.google.gson.JsonObject lambda$applyChanges$6(com.google.gson.JsonObject, com.google.gson.JsonObject);
+    descriptor: (Lcom/google/gson/JsonObject;Lcom/google/gson/JsonObject;)Lcom/google/gson/JsonObject;
+
+  private static com.google.gson.JsonObject lambda$applyChanges$5(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Lcom/google/gson/JsonObject;
+
+  private static com.google.gson.JsonObject lambda$applyChanges$4(com.google.gson.JsonObject, com.google.gson.JsonObject);
+    descriptor: (Lcom/google/gson/JsonObject;Lcom/google/gson/JsonObject;)Lcom/google/gson/JsonObject;
+
+  private static com.google.gson.JsonObject lambda$applyChanges$3(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Lcom/google/gson/JsonObject;
+
+  private void lambda$discoverRecipes$2(dev.latvian.mods.kubejs.core.RecipeManagerKJS, java.util.Map, dev.latvian.mods.kubejs.plugin.KubeJSPlugin);
+    descriptor: (Ldev/latvian/mods/kubejs/core/RecipeManagerKJS;Ljava/util/Map;Ldev/latvian/mods/kubejs/plugin/KubeJSPlugin;)V
+
+  private static boolean lambda$static$1(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Z
+
+  private static boolean lambda$static$0(dev.latvian.mods.kubejs.recipe.KubeRecipe);
+    descriptor: (Ldev/latvian/mods/kubejs/recipe/KubeRecipe;)Z
+
+  static {};
+    descriptor: ()V
+}
+

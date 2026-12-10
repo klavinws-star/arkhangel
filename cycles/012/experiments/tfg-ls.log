@@ -1,0 +1,357 @@
+
+       {[cf, mr]=aaa-particles}                                 MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=ae2-import-export-card}                        MOD        BOTH
+7 deps {cf=ae2-network-analyser}                                MOD            
+1 dep  {cf=ae2-uelm}                                            MOD            
+1 dep  {cf=ae2wtlib-uelm}                                       MOD            
+       {[cf, mr]=ai-improvements}                               MOD        BOTH
+       {cf=accurate-tfg-create-machines}                        RESOURCE_P     
+6 deps {[cf, mr]=ad-astra}                                      MOD        BOTH
+       {[cf, mr]=adaptive-performance-tweaks-core}              MOD        SERV
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {[cf, mr]=adaptive-performance-tweaks-gamerules}         MOD        SERV
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {[cf, mr]=adaptive-performance-tweaks-items}             MOD        SERV
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {[cf, mr]=adaptive-performance-tweaks-player}            MOD        SERV
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=additional-placements}                         MOD        BOTH
+       {cf=advanced-core-info}                                  MOD            
+1 dep  {cf=advanced-loot-info}                                  MOD            
+1 dep  {cf=advanced-peripherals, mr=advancedperipherals}        MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {cf=macaws-for-terrafirmacraft}                          MOD            
+       {cf=alltheleaks}                                         MOD            
+       {cf=almanac-lib, mr=almanac}                             MOD        SERV
+1 dep  {[cf, mr]=ambientsounds}                                 MOD        CLIE
+1 dep  {cf=arborfirmacraft, mr=arborfirmacraft-(afc)}           MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=architectury-api}                              MOD        BOTH
+1 dep  {[cf, mr]=armor-quick-swap}                              MOD        BOTH
+3 deps {cf=astikor-carts-tfc, mr=tfc-astikor-carts}             MOD        BOTH
+       {cf=astikor-carts-redux, mr=astikorcarts-redux}          MOD        BOTH
+       {[cf, mr]=attributefix}                                  MOD        BOTH
+       {[cf, mr]=baguettelib}                                   MOD        SERV
+       {[cf, mr]=balm}                                          MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+2 deps {[cf, mr]=barrels-2012}                                  MOD        BOTH
+2 deps {cf=belroft-motor-company-iv-mts}                        MOD            
+1 dep  {[cf, mr]=beneath}                                       MOD        BOTH
+1 dep  {[cf, mr]=betterp2p}                                     MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=better-ping-display}                           MOD        CLIE
+1 dep  {[cf, mr]=block-runner}                                  MOD        SERV
+       {[cf, mr]=blur-forge}                                    MOD        CLIE
+       {cf=bookshelf, mr=bookshelf-lib}                         MOD        BOTH
+       {[cf, mr]=botarium}                                      MOD        BOTH
+       {cf=building-gadgets}                                    MOD            
+       {cf=cc-utf-8-compat}                                     MOD            
+       {mr=cc-tweaked}                                          MOD        BOTH
+1 dep  {[cf, mr]=carpeted-stairs}                               MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=carry-on}                                      MOD        BOTH
+       {cf=chalk, mr=chalk-mod}                                 MOD        BOTH
+       {[cf, mr]=chat-heads}                                    MOD        CLIE
+       {[cf, mr]=cherished-worlds}                              MOD        CLIE
+       {cf=chunky-pregenerator-forge, mr=chunky}                MOD        BOTH
+1 dep  {[cf, mr]=client-tweaks}                                 MOD        CLIE
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=cloth-config}                                  MOD        BOTH
+1 dep  {[cf, mr]=colorwheel}                                    MOD        CLIE
+       {[cf, mr]=comforts}                                      MOD        BOTH
+       {[cf, mr]=complementary-unbound}                         SHADER     CLIE
+       {[cf, mr]=computercraft-greg-flavored}                   RESOURCE_P CLIE
+       {[cf, mr]=configuration}                                 MOD        BOTH
+       {[cf, mr]=construction-wand}                             MOD        BOTH
+1 dep  {[cf, mr]=controlling}                                   MOD        CLIE
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=corpse}                                        MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+2 deps {[cf, mr]=corpse-x-curios-api-compat}                    MOD        SERV
+       {cf=cosmetic-armor-reworked}                             MOD            
+       {[cf, mr]=cosy-critters}                                 MOD        CLIE
+1 dep  {[cf, mr]=craftpresence}                                 MOD        CLIE
+       {cf=crafting-station-improved}                           MOD            
+       {[cf, mr]=crafting-tweaks}                               MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=crash-assistant}                               MOD        CLIE
+       {[cf, mr]=crashexploitfixer}                             MOD        SERV
+       {[cf, mr]=create}                                        MOD        BOTH
+1 dep  {[cf, mr]=createaddition}                                MOD        BOTH
+       {[cf, mr]=create-deco}                                   MOD        BOTH
+       {[cf, mr]=create-horse-power}                            MOD        BOTH
+1 dep  {cf=create-picky-waterwheels}                            MOD            
+1 dep  {[cf, mr]=create-repair}                                 MOD        BOTH
+1 dep  {[cf, mr]=create-stock-bridge}                           MOD        BOTH
+2 deps {[cf, mr]=create-automotives}                            MOD        BOTH
+       {[cf, mr]=create-connected}                              MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {[cf, mr]=copycats}                                      MOD        BOTH
+1 dep  {mr=createfluidlogistic, cf=create-fluidlogistic}        MOD        BOTH
+1 dep  {cf=hypertubes, mr=hypertube}                            MOD        BOTH
+       {[cf, mr]=create-steam-n-rails}                          MOD        BOTH
+1 dep  {mr=create-steam-powered}                                MOD        BOTH
+1 dep  {[cf, mr]=create-threaded-trains}                        MOD        SERV
+       {[cf, mr]=creativecore}                                  MOD        BOTH
+       {[cf, mr]=cubes-without-borders}                         MOD        CLIE
+       {[cf, mr]=cucumber}                                      MOD        BOTH
+       {[cf, mr]=curios}                                        MOD        BOTH
+1 dep  {[cf, mr]=cut-through}                                   MOD        CLIE
+2 deps {cf=deafission}                                          MOD            
+       {cf=decay-2012}                                          MOD            
+1 dep  {[cf, mr]=default-options}                               MOD        CLIE
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {cf=desert-behemoths-sandworms-fix}                      MOD            
+       {cf=detected-setblock-be-gone, mr=dsbg}                  MOD        BOTH
+3 deps {[cf, mr]=digger-helmet}                                 MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {cf=domum-ornamentum}                                    MOD            
+2 deps {[cf, mr]=drippy-loading-screen}                         MOD        CLIE
+       {[cf, mr]=emi}                                           MOD        BOTH
+       {[cf, mr]=embeddium}                                     MOD        CLIE
+5 deps {[cf, mr]=enderman-overhaul}                             MOD        BOTH
+       {[cf, mr]=enhancedvisuals}                               MOD        BOTH
+       {[cf, mr]=entityculling}                                 MOD        CLIE
+       {[cf, mr]=etched}                                        MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=euphoria-patches}                              MOD        CLIE
+2 deps {[cf, mr]=every-compat}                                  MOD        BOTH
+       {[cf, mr]=expanded-ae}                                   MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=exposure}                                      MOD        BOTH
+8 deps {cf=ex-pattern-provider}                                 MOD            
+       {cf=extreme-sound-muffler, mr=extreme_sound_muffler}     MOD        CLIE
+       {[cf, mr]=fps-reducer}                                   MOD        CLIE
+5 deps {cf=ftb-backups-2}                                       MOD        BOTH
+4 deps {cf=ftb-chunks-forge}                                    MOD            
+2 deps {cf=ftbxaerocompat}                                      MOD            
+       {cf=ftb-essentials}                                      MOD            
+2 deps {cf=ftb-filter-system}                                   MOD            
+2 deps {cf=ftb-library-forge}                                   MOD            
+3 deps {cf=ftb-quests-forge}                                    MOD            
+2 deps {cf=ftb-ranks-forge}                                     MOD            
+2 deps {cf=ftb-teams-forge}                                     MOD            
+4 deps {cf=ftb-xmod-compat}                                     MOD            
+2 deps {[cf, mr]=fancymenu}                                     MOD        CLIE
+       {[cf, mr]=fast-ip-ping}                                  MOD        CLIE
+1 dep  {cf=fastsuite}                                           MOD            
+       {cf=fastworkbench}                                       MOD            
+       {cf=ferritecore, mr=ferrite-core}                        MOD        BOTH
+2 deps {[cf, mr]=firmaciv}                                      MOD        BOTH
+       {[cf, mr]=firmacivplus}                                  MOD        BOTH
+1 dep  {[cf, mr]=firmalife}                                     MOD        BOTH
+       {[cf, mr]=flickerfix}                                    MOD        CLIE
+3 deps {[cf, mr]=fowlplay}                                      MOD        BOTH
+       {[cf, mr]=framedblocks}                                  MOD        BOTH
+       {[cf, mr]=fullstack-watchdog}                            MOD        SERV
+1 dep  {[cf, mr]=fzzy-config}                                   MOD        BOTH
+       {[cf, mr]=geckolib}                                      MOD        BOTH
+       {[cf, mr]=glodium}                                       MOD        BOTH
+       {cf=goprone}                                             MOD            
+       {cf=grappling-hook-mod-reforged}                         MOD            
+2 deps {[cf, mr]=greate}                                        MOD        BOTH
+       {cf=gregpacks-gtceu-modern-backpacks}                    MOD            
+       {[cf, mr]=gregtechceu-modern}                            MOD        BOTH
+1 dep  {cf=gregtech-cables}                                     MOD            
+2 deps {[cf, mr]=gregtech-modern-utilities}                     MOD        BOTH
+1 dep  {cf=gregtech-molecule-drawings}                          MOD            
+1 dep  {[cf, mr]=gtceu-terminals}                               MOD        BOTH
+       {[cf, mr]=guideme}                                       MOD        BOTH
+1 dep  {[cf, mr]=hang-glider}                                   MOD        BOTH
+       {cf=horses-can-swim, mr=swimming-horses-forge}           MOD        BOTH
+1 dep  {cf=i-3-tfc-hardcore-resource-pack}                      RESOURCE_P     
+1 dep  {[cf, mr]=ihearttfc}                                     MOD        CLIE
+1 dep  {[cf, mr]=icon-xaeros}                                   RESOURCE_P CLIE
+       {[cf, mr]=immediatelyfast}                               MOD        CLIE
+       {[cf, mr]=immersive-aircraft}                            MOD        BOTH
+       {[cf, mr]=immersive-optimization}                        MOD        SERV
+       {cf=minecraft-transport-simulator, mr=immersive-vehicle  MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {cf=transport-simulator-official-vehicle-set}            MOD            
+       {cf=inventory-hud-forge}                                 MOD        CLIE
+2 deps {[cf, mr]=inventory-profiles-next}                       MOD        CLIE
+1 dep  {cf=iris-search, mr=irissearch}                          MOD        CLIE
+1 dep  {[cf, mr]=iris-shader-folder}                            MOD        CLIE
+       {cf=itemphysic-guns, mr=itemphysicguns}                  MOD        CLIE
+       {[cf, mr]=itemphysic-lite}                               MOD        CLIE
+1 dep  {cf=jade-addons, mr=jade-addons-forge}                   MOD        BOTH
+       {[cf, mr]=jade}                                          MOD        BOTH
+       {[cf, mr]=jellies}                                       MOD        BOTH
+       {[cf, mr]=joy-of-painting}                               MOD        BOTH
+       {[cf, mr]=konkrete}                                      MOD        CLIE
+       {[cf, mr]=kotlin-for-forge}                              MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=krypton-fnp}                                   MOD        BOTH
+1 dep  {[cf, mr]=kubejs}                                        MOD        BOTH
+       {[cf, mr]=kubejs-create}                                 MOD        BOTH
+1 dep  {[cf, mr]=kubejs-tfc}                                    MOD        BOTH
+       {[cf, mr]=ldlib}                                         MOD        BOTH
+1 dep  {cf=let-me-despawn, mr=lmd}                              MOD        SERV
+       {[cf, mr]=lithostitched}                                 MOD        SERV
+       {[cf, mr]=lmft}                                          MOD        SERV
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {mr=lodestonelib, cf=lodestone}                          MOD        BOTH
+       {[cf, mr]=lootjs}                                        MOD        BOTH
+       {[cf, mr]=lootr}                                         MOD        BOTH
+       {[cf, mr]=merequester}                                   MOD        BOTH
+1 dep  {cf=mega-cells, mr=mega}                                 MOD        BOTH
+       {[cf, mr]=man-of-many-planes}                            MOD        BOTH
+       {cf=matter-manipulator-reborn}                           MOD            
+       {[cf, mr]=measurements}                                  MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=melody}                                        MOD        CLIE
+       {cf=mixin-in-heaven}                                     MOD            
+       {cf=modern-create-steam-powered}                         RESOURCE_P     
+       {[cf, mr]=modernfix}                                     MOD        BOTH
+       {[cf, mr]=modernmarkings}                                MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {cf=selene, mr=moonlight}                                MOD        BOTH
+       {[cf, mr]=more-red}                                      MOD        BOTH
+       {[cf, mr]=more-red-x-cc-tweaked-compat}                  MOD        BOTH
+       {[cf, mr]=mouse-tweaks}                                  MOD        CLIE
+       {[cf, mr]=my-server-is-compatible}                       MOD        CLIE
+       {[cf, mr]=nan-health-fixer}                              MOD        SERV
+       {cf=new-animals-for-terrafirmacraft}                     RESOURCE_P     
+       {[cf, mr]=not-enough-animations}                         MOD        CLIE
+1 dep  {[cf, mr]=notenoughrecipebook}                           MOD        BOTH
+       {[cf, mr]=oculus}                                        MOD        CLIE
+       {[cf, mr]=packet-fixer}                                  MOD        BOTH
+2 deps {[cf, mr]=pandas-falling-trees}                          MOD        BOTH
+1 dep  {[cf, mr]=pandalib}                                      MOD        BOTH
+2 deps {[cf, mr]=particle-core}                                 MOD        CLIE
+       {[cf, mr]=particular-reforged}                           MOD        BOTH
+       {[cf, mr]=patchouli}                                     MOD        BOTH
+       {cf=phoenixs-chromatic-colors}                           MOD            
+1 dep  {[cf, mr]=pick-up-notifier}                              MOD        CLIE
+       {cf=placebo}                                             MOD            
+       {[cf, mr]=player-real-zero-gravity}                      MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=playerrevive}                                  MOD        BOTH
+       {[cf, mr]=polylib}                                       MOD        BOTH
+1 dep  {[cf, mr]=ponder-kjs}                                    MOD        CLIE
+1 dep  {cf=primitive-creatures, mr=primitivecreatures}          MOD        BOTH
+1 dep  {cf=probejs}                                             MOD        CLIE
+       {[cf, mr]=puzzles-lib}                                   MOD        BOTH
+       {cf=radium-reforged}                                     MOD            
+       {[cf, mr]=realm-rpg-fallen-adventurers}                  MOD        BOTH
+2 deps {[cf, mr]=reliable-emi}                                  MOD        CLIE
+       {[cf, mr]=reliable-recipes}                              MOD        BOTH
+1 dep  {[cf, mr]=reliable-remover}                              MOD        BOTH
+       {[cf, mr]=resourceful-config}                            MOD        BOTH
+       {[cf, mr]=resourceful-lib}                               MOD        BOTH
+       {[cf, mr]=rhino}                                         MOD        BOTH
+2 deps {[cf, mr]=roads-and-roofs-tfc}                           MOD        BOTH
+1 dep  {[cf, mr]=sacks-n-such}                                  MOD        BOTH
+       {[cf, mr]=saturn}                                        MOD        BOTH
+       {[cf, mr]=searchables}                                   MOD        CLIE
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=seasonhud}                                     MOD        CLIE
+1 dep  {[cf, mr]=shatterbyte-lib}                               MOD        BOTH
+1 dep  {[cf, mr]=showcaser}                                     MOD        BOTH
+       {[cf, mr]=simple-voice-chat}                             MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {cf=simply-light}                                        MOD            
+       {cf=simply-stacked-dimensions}                           MOD            
+       {[cf, mr]=smartbrainlib}                                 MOD        SERV
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=smooth-boot-reloaded}                          MOD        BOTH
+2 deps {mr=sodium-extras, cf=magnesium-extras}                  MOD        CLIE
+1 dep  {cf=dynamiclights-reforged, mr=sodium-dynamic-lights}    MOD        CLIE
+       {[cf, mr]=sodium-options-api}                            MOD        CLIE
+1 dep  {[cf, mr]=sophisticated-backpacks}                       MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=sophisticated-core}                            MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {cf=soulbinding}                                         MOD            
+       {[cf, mr]=sound-physics-remastered}                      MOD        CLIE
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=species}                                       MOD        BOTH
+       {cf=splice}                                              MOD            
+       {[cf, mr]=strut-your-stuff}                              MOD        BOTH
+       {[cf, mr]=supermartijn642s-config-lib}                   MOD        BOTH
+       {cf=tfc-aged-alcohol}                                    MOD            
+       {[cf, mr]=tfc-ambiental-refreshed}                       RESOURCE_P CLIE
+       {cf=tfc-anvil-helper-patched}                            RESOURCE_P     
+1 dep  {[cf, mr]=tfc-better-blast-furnace}                      MOD        BOTH
+1 dep  {[cf, mr]=tfc-canes}                                     MOD        BOTH
+6 deps {cf=tfc-casting-with-channels}                           MOD            
+1 dep  {[cf, mr]=tfc-grooming-station}                          MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+1 dep  {[cf, mr]=tfc-hot-or-not}                                MOD        BOTH
+1 dep  {[cf, mr]=tfc-lunch-box}                                 MOD        BOTH
+1 dep  {[cf, mr]=tfc-punishment-for-death}                      MOD        BOTH
+1 dep  {[cf, mr]=tfc-ruins}                                     MOD        SERV
+2 deps {[cf, mr]=tfc-support-indicator}                         MOD        CLIE
+1 dep  {[cf, mr]=tfc-tumbleweed}                                MOD        BOTH
+1 dep  {[cf, mr]=tfc-vessel-tooltip}                            MOD        CLIE
+1 dep  {[cf, mr]=water-flasks}                                  MOD        BOTH
+1 dep  {[cf, mr]=tfc-weld-button}                               MOD        BOTH
+       {cf=tfc-ruined-world}                                    MOD            
+1 dep  {[cf, mr]=tfcgenviewer}                                  MOD        BOTH
+2 deps {cf=tacz-ammo-query}                                     MOD            
+2 deps {cf=tacz-js}                                             MOD            
+3 deps {[cf, mr]=tacz-tweaks}                                   MOD        BOTH
+1 dep  {[cf, mr]=terrafirmagreg-core}                           MOD        BOTH
+       {[cf, mr]=terrafirmagreg-shaders}                        SHADER     CLIE
+1 dep  {cf=tfc-scraping-knives}                                 MOD            
+       {cf=timeoutfixes}                                        MOD            
+       {[cf, mr]=too-fast}                                      MOD        SERV
+1 dep  {[cf, mr]=tmrv}                                          MOD        CLIE
+       {cf=tool-belt}                                           MOD            
+       {cf=tumbleweed}                                          MOD            
+       {[cf, mr]=u-team-core}                                   MOD        BOTH
+       {[cf, mr]=unilib}                                        MOD        CLIE
+       {cf=terrafirmacraft-vexxed-visuals, mr=vexxed-visuals-t  RESOURCE_P CLIE
+1 dep  {cf=vintage-improvenents-ssw-edition}                    MOD            
+4 deps {[cf, mr]=vintage-kubejs}                                MOD        BOTH
+1 dep  {[cf, mr]=wakes-reforged}                                MOD        BOTH
+1 dep  {cf=wans-ancient-beasts, mr=wab}                         MOD        BOTH
+       ??? Versions do not match across platforms.                             
+                                                                               
+       {[cf, mr]=xaeros-minimap}                                MOD        BOTH
+       {[cf, mr]=xaeros-world-map}                              MOD        BOTH
+       {cf=yeetusexperimentus}                                  MOD            
+       {[cf, mr]=yacl}                                          MOD        BOTH
+       {[cf, mr]=arthropocolypse}                               MOD        BOTH
+1 dep  {cf=tacz-sbw-playerrevive-gun-mod-compitability}         MOD            
+1 dep  {[cf, mr]=tacz-applied-ammo-box}                         MOD        BOTH
+       {[cf, mr]=timeless-and-classics-zero}                    MOD        BOTH
+       {[cf, mr]=alekiships}                                    MOD        BOTH
+1 dep  {[cf, mr]=libipn}                                        MOD        CLIE
+
+Projects total: 286
+
+

@@ -1,0 +1,2 @@
+# Cycle 005 input
+Investigate resource priority, 131 missing edges, 43 duplicates and 18 parser/weight findings; contextual aliases, inline pools, multi-palette NBT, selected nested mods. Integrate task journal/executor and test concurrency/crashes/recovery. Recheck GameTest resources. Begin performance profiling. Update Skill/site/archive without changing working projects.

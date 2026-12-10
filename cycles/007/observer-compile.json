@@ -1,0 +1,8 @@
+{
+  "exit": 0,
+  "scope": "standalone javac against cached mapped 1.21.1 NeoForge 21.1.251 jar + target 21.1.266 universal and profile libraries, not exact Gradle build or GameTest runtime",
+  "mappedSHA256": "f5ef014f56583e3bf231412303a95bf34e3b426a063696acfea6b4c71cbafdc3",
+  "classes": [
+    "Observer.class"
+  ]
+}

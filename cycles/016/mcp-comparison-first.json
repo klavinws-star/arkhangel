@@ -1,0 +1,308 @@
+[
+  {
+    "id": "metadata",
+    "args": {
+      "jarPath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "includeClasses": false
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"result\":{\"loader\":\"fabric\",\"jarKind\":\"binary\",\"modId\":\"farmersdelight\",\"modName\":\"Farmer's Delight\",\"modVersion\":\"1.21.1-3.3.6+refabricated\",\"description\":\"A cozy expansion to farming and cooking!\",\"entrypoints\":{\"main\":[\"vectorwing.farmersdelight.FarmersDelight\"],\"client\":[\"vectorwing.farmersdelight.client.FarmersDelightClient\"],\"fabric-datagen\":[\"vectorwing.farmersdelight.data.DataGenerators\"],\"jei_mod_plugin\":[\"vectorwing.farmersdelight.integration.jei.JEIPlugin\"],\"rei_client\":[\"vectorwing.farmersdelight.integration.rei.ClientREIPlugin\"],\"rei_server\":[\"vectorwing.farmersdelight.integration.rei.ServerREIPlugin\"],\"emi\":[\"vectorwing.farmersdelight.integration.emi.EMIPlugin\"],\"modmenu\":[\"vectorwing.farmersdelight.integration.modmenu.ModMenuCompat\"]},\"mixinConfigs\":[\"farmersdelight.mixins.json\"],\"accessWidener\":\"farmersdelight.classtweaker\",\"dependencies\":[{\"modId\":\"fabricloader\",\"versionRange\":\">=0.19\",\"kind\":\"required\"},{\"modId\":\"fabric-api\",\"versionRange\":\"*\",\"kind\":\"required\"},{\"modId\":\"minecraft\",\"versionRange\":\">=1.21 <=1.21.1\",\"kind\":\"required\"}],\"classCount\":362},\"meta\":{\"requestId\":\"mxh780zc-fh1es24g\",\"tool\":\"analyze-mod-jar\",\"durationMs\":105}}"
+        }
+      ],
+      "structuredContent": {
+        "result": {
+          "loader": "fabric",
+          "jarKind": "binary",
+          "modId": "farmersdelight",
+          "modName": "Farmer's Delight",
+          "modVersion": "1.21.1-3.3.6+refabricated",
+          "description": "A cozy expansion to farming and cooking!",
+          "entrypoints": {
+            "main": [
+              "vectorwing.farmersdelight.FarmersDelight"
+            ],
+            "client": [
+              "vectorwing.farmersdelight.client.FarmersDelightClient"
+            ],
+            "fabric-datagen": [
+              "vectorwing.farmersdelight.data.DataGenerators"
+            ],
+            "jei_mod_plugin": [
+              "vectorwing.farmersdelight.integration.jei.JEIPlugin"
+            ],
+            "rei_client": [
+              "vectorwing.farmersdelight.integration.rei.ClientREIPlugin"
+            ],
+            "rei_server": [
+              "vectorwing.farmersdelight.integration.rei.ServerREIPlugin"
+            ],
+            "emi": [
+              "vectorwing.farmersdelight.integration.emi.EMIPlugin"
+            ],
+            "modmenu": [
+              "vectorwing.farmersdelight.integration.modmenu.ModMenuCompat"
+            ]
+          },
+          "mixinConfigs": [
+            "farmersdelight.mixins.json"
+          ],
+          "accessWidener": "farmersdelight.classtweaker",
+          "dependencies": [
+            {
+              "modId": "fabricloader",
+              "versionRange": ">=0.19",
+              "kind": "required"
+            },
+            {
+              "modId": "fabric-api",
+              "versionRange": "*",
+              "kind": "required"
+            },
+            {
+              "modId": "minecraft",
+              "versionRange": ">=1.21 <=1.21.1",
+              "kind": "required"
+            }
+          ],
+          "classCount": 362
+        },
+        "meta": {
+          "requestId": "mxh780zc-fh1es24g",
+          "tool": "analyze-mod-jar",
+          "durationMs": 105
+        }
+      }
+    }
+  },
+  {
+    "id": "getCount",
+    "args": {
+      "owner": "net.minecraft.world.item.ItemStack",
+      "member": {
+        "kind": "method",
+        "name": "getCount",
+        "descriptor": "()I"
+      },
+      "target": {
+        "kind": "jar",
+        "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+      },
+      "mapping": "mojang",
+      "autoRemap": false,
+      "detail": "standard"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":{\"type\":\"https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied\",\"title\":\"Tool execution error\",\"detail\":\"Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.\",\"status\":422,\"code\":\"ERR_MAPPING_NOT_APPLIED\",\"instance\":\"mxh781di-3gft5inn\",\"retryClass\":\"permanent\",\"issueOrigin\":\"tool_issue\",\"hints\":[\"Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \\\"version\\\" instead.\"],\"suggestedCall\":{\"tool\":\"resolve-artifact\",\"params\":{\"target\":{\"kind\":\"jar\",\"value\":\"D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar\"},\"mapping\":\"obfuscated\"}}},\"meta\":{\"requestId\":\"mxh781di-3gft5inn\",\"tool\":\"verify-mixin-target\",\"durationMs\":137}}"
+        }
+      ],
+      "structuredContent": {
+        "error": {
+          "type": "https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied",
+          "title": "Tool execution error",
+          "detail": "Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.",
+          "status": 422,
+          "code": "ERR_MAPPING_NOT_APPLIED",
+          "instance": "mxh781di-3gft5inn",
+          "retryClass": "permanent",
+          "issueOrigin": "tool_issue",
+          "hints": [
+            "Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \"version\" instead."
+          ],
+          "suggestedCall": {
+            "tool": "resolve-artifact",
+            "params": {
+              "target": {
+                "kind": "jar",
+                "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+              },
+              "mapping": "obfuscated"
+            }
+          }
+        },
+        "meta": {
+          "requestId": "mxh781di-3gft5inn",
+          "tool": "verify-mixin-target",
+          "durationMs": 137
+        }
+      },
+      "isError": true
+    }
+  },
+  {
+    "id": "setCount",
+    "args": {
+      "owner": "net.minecraft.world.item.ItemStack",
+      "member": {
+        "kind": "method",
+        "name": "setCount",
+        "descriptor": "(I)V"
+      },
+      "target": {
+        "kind": "jar",
+        "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+      },
+      "mapping": "mojang",
+      "autoRemap": false,
+      "detail": "standard"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":{\"type\":\"https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied\",\"title\":\"Tool execution error\",\"detail\":\"Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.\",\"status\":422,\"code\":\"ERR_MAPPING_NOT_APPLIED\",\"instance\":\"mxh781hf-pj850eln\",\"retryClass\":\"permanent\",\"issueOrigin\":\"tool_issue\",\"hints\":[\"Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \\\"version\\\" instead.\"],\"suggestedCall\":{\"tool\":\"resolve-artifact\",\"params\":{\"target\":{\"kind\":\"jar\",\"value\":\"D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar\"},\"mapping\":\"obfuscated\"}}},\"meta\":{\"requestId\":\"mxh781hf-pj850eln\",\"tool\":\"verify-mixin-target\",\"durationMs\":61}}"
+        }
+      ],
+      "structuredContent": {
+        "error": {
+          "type": "https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied",
+          "title": "Tool execution error",
+          "detail": "Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.",
+          "status": 422,
+          "code": "ERR_MAPPING_NOT_APPLIED",
+          "instance": "mxh781hf-pj850eln",
+          "retryClass": "permanent",
+          "issueOrigin": "tool_issue",
+          "hints": [
+            "Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \"version\" instead."
+          ],
+          "suggestedCall": {
+            "tool": "resolve-artifact",
+            "params": {
+              "target": {
+                "kind": "jar",
+                "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+              },
+              "mapping": "obfuscated"
+            }
+          }
+        },
+        "meta": {
+          "requestId": "mxh781hf-pj850eln",
+          "tool": "verify-mixin-target",
+          "durationMs": 61
+        }
+      },
+      "isError": true
+    }
+  },
+  {
+    "id": "isEmpty",
+    "args": {
+      "owner": "net.minecraft.world.item.ItemStack",
+      "member": {
+        "kind": "method",
+        "name": "isEmpty",
+        "descriptor": "()Z"
+      },
+      "target": {
+        "kind": "jar",
+        "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+      },
+      "mapping": "mojang",
+      "autoRemap": false,
+      "detail": "standard"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":{\"type\":\"https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied\",\"title\":\"Tool execution error\",\"detail\":\"Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.\",\"status\":422,\"code\":\"ERR_MAPPING_NOT_APPLIED\",\"instance\":\"mxh781j7-g911izd8\",\"retryClass\":\"permanent\",\"issueOrigin\":\"tool_issue\",\"hints\":[\"Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \\\"version\\\" instead.\"],\"suggestedCall\":{\"tool\":\"resolve-artifact\",\"params\":{\"target\":{\"kind\":\"jar\",\"value\":\"D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar\"},\"mapping\":\"obfuscated\"}}},\"meta\":{\"requestId\":\"mxh781j7-g911izd8\",\"tool\":\"verify-mixin-target\",\"durationMs\":60}}"
+        }
+      ],
+      "structuredContent": {
+        "error": {
+          "type": "https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied",
+          "title": "Tool execution error",
+          "detail": "Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.",
+          "status": 422,
+          "code": "ERR_MAPPING_NOT_APPLIED",
+          "instance": "mxh781j7-g911izd8",
+          "retryClass": "permanent",
+          "issueOrigin": "tool_issue",
+          "hints": [
+            "Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \"version\" instead."
+          ],
+          "suggestedCall": {
+            "tool": "resolve-artifact",
+            "params": {
+              "target": {
+                "kind": "jar",
+                "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+              },
+              "mapping": "obfuscated"
+            }
+          }
+        },
+        "meta": {
+          "requestId": "mxh781j7-g911izd8",
+          "tool": "verify-mixin-target",
+          "durationMs": 60
+        }
+      },
+      "isError": true
+    }
+  },
+  {
+    "id": "negative-descriptor",
+    "args": {
+      "owner": "net.minecraft.world.item.ItemStack",
+      "member": {
+        "kind": "method",
+        "name": "getCount",
+        "descriptor": "(Z)I"
+      },
+      "target": {
+        "kind": "jar",
+        "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+      },
+      "mapping": "mojang",
+      "autoRemap": false,
+      "detail": "standard"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":{\"type\":\"https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied\",\"title\":\"Tool execution error\",\"detail\":\"Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.\",\"status\":422,\"code\":\"ERR_MAPPING_NOT_APPLIED\",\"instance\":\"mxh781ky-0d1mf6ta\",\"retryClass\":\"permanent\",\"issueOrigin\":\"tool_issue\",\"hints\":[\"Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \\\"version\\\" instead.\"],\"suggestedCall\":{\"tool\":\"resolve-artifact\",\"params\":{\"target\":{\"kind\":\"jar\",\"value\":\"D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar\"},\"mapping\":\"obfuscated\"}}},\"meta\":{\"requestId\":\"mxh781ky-0d1mf6ta\",\"tool\":\"verify-mixin-target\",\"durationMs\":50}}"
+        }
+      ],
+      "structuredContent": {
+        "error": {
+          "type": "https://minecraft-modding-mcp.dev/problems/err_mapping_not_applied",
+          "title": "Tool execution error",
+          "detail": "Requested mojang mapping cannot be guaranteed for this artifact because only decompile path is available.",
+          "status": 422,
+          "code": "ERR_MAPPING_NOT_APPLIED",
+          "instance": "mxh781ky-0d1mf6ta",
+          "retryClass": "permanent",
+          "issueOrigin": "tool_issue",
+          "hints": [
+            "Retry with mapping=obfuscated to read this jar's names as shipped (already Mojang names on Minecraft 26.1+). For a vanilla Minecraft release, use target kind \"version\" instead."
+          ],
+          "suggestedCall": {
+            "tool": "resolve-artifact",
+            "params": {
+              "target": {
+                "kind": "jar",
+                "value": "D:/MinecraftColony_1211/AI_Companion/gradle-cache/caches/neoformruntime/intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar"
+              },
+              "mapping": "obfuscated"
+            }
+          }
+        },
+        "meta": {
+          "requestId": "mxh781ky-0d1mf6ta",
+          "tool": "verify-mixin-target",
+          "durationMs": 50
+        }
+      },
+      "isError": true
+    }
+  }
+]

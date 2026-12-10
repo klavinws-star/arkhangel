@@ -1,0 +1,2 @@
+# Cycle 007 input
+Isolated game observer, 76 NBT targets, lease/cancel/restart external executor, exact GameTest if safe, progression hypergraph including 12/16 eyes, visual asset diagnostics; update Skill/site/archive without modifying working projects.

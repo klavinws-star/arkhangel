@@ -1,0 +1,19 @@
+{
+  "defaultRun": {
+    "status": "PASS",
+    "checks": {
+      "worldgen": 8,
+      "executor": 20,
+      "progression": 7
+    },
+    "scope": "temporary own fixtures; not Minecraft runtime"
+  },
+  "javaRunObservedEarlier": {
+    "status": "PASS",
+    "worldgen": 8,
+    "executor": 20,
+    "progression": 7,
+    "asyncFence": 45
+  },
+  "scope": "fresh temporary fixtures; no game"
+}

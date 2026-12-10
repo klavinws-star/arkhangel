@@ -1,0 +1,1570 @@
+{
+  "missingCount": 131,
+  "byKind": {
+    "structure": 131
+  },
+  "bySourceJar": {
+    "1.21.1.jar": 1,
+    "dungeons-and-taverns-v4.4.4.jar": 112,
+    "minecolonies-1.1.1426-1.21.1-snapshot.jar": 1,
+    "t_and_t-fabric-neoforge-1.13.11.jar": 13,
+    "Terralith_1.21.1_v2.6.2_Neoforge.jar": 4
+  },
+  "aliasBindings": [
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/ranged",
+      "target": "minecraft:trial_chambers/spawner/ranged/skeleton",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
+      "target": "minecraft:trial_chambers/spawner/slow_ranged/skeleton",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/ranged",
+      "target": "minecraft:trial_chambers/spawner/ranged/stray",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
+      "target": "minecraft:trial_chambers/spawner/slow_ranged/stray",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/ranged",
+      "target": "minecraft:trial_chambers/spawner/ranged/poison_skeleton",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
+      "target": "minecraft:trial_chambers/spawner/slow_ranged/poison_skeleton",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/melee",
+      "target": "minecraft:trial_chambers/spawner/melee/zombie",
+      "type": "random"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/melee",
+      "target": "minecraft:trial_chambers/spawner/melee/husk",
+      "type": "random"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/melee",
+      "target": "minecraft:trial_chambers/spawner/melee/spider",
+      "type": "random"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/small_melee",
+      "target": "minecraft:trial_chambers/spawner/small_melee/slime",
+      "type": "random"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/small_melee",
+      "target": "minecraft:trial_chambers/spawner/small_melee/cave_spider",
+      "type": "random"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/small_melee",
+      "target": "minecraft:trial_chambers/spawner/small_melee/silverfish",
+      "type": "random"
+    },
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "alias": "minecraft:trial_chambers/spawner/contents/small_melee",
+      "target": "minecraft:trial_chambers/spawner/small_melee/baby_zombie",
+      "type": "random"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_1@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/ice_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_1@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/breeze_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_1@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/desert_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_1@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/forrest_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_1@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/dungeon_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_1@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/spider_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_2@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/ice_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_2@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/breeze_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_2@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/desert_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_2@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/forrest_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_2@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/dungeon_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_2@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/spider_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_3@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/ice_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_3@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/breeze_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_3@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/desert_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_3@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/forrest_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_3@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/dungeon_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_3@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/spider_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_4@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/ice_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_4@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/breeze_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_4@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/desert_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_4@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/forrest_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_4@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/dungeon_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_4@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/spider_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_5@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/ice_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_5@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/breeze_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_5@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/desert_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_5@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/forrest_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_5@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/dungeon_rooms",
+      "type": "direct"
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_5@dungeons-and-taverns-v4.4.4.jar",
+      "alias": "nova_structures:shrine/combat/room_content",
+      "target": "nova_structures:shrine/combat/spider_rooms",
+      "type": "direct"
+    }
+  ],
+  "possibleAliasEdges": 0,
+  "missing": [
+    {
+      "from": "worldgen/template_pool|minecraft:ancient_city/walls/no_corners@1.21.1.jar",
+      "to": "structure|minecraft:ancient_city/walls/intact_horizontal_wall_stairs_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "1.21.1.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_house_part@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:illager_mansion/mansion_house_2library_left_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_house_part@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:illager_mansion/mansion_house_2library_left_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_house_part_straight@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:illager_mansion/mansion_house_2library_left_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:minecraft/empty",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:jungle_village/jungle_path@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_jungle/jungle_village_path5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:nether_fortress/nether_fortress_bridge@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:nether_fortress/bridge/mini_arena_3",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:nether_fortress/nether_fortress_inside@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:nether_fortress/inside/nether_fortress_inside_long_room4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_big_house1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_big_house2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_big_house1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_path@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_path5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_big_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-crurve_big_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_path@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:birch_village/birch_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:village/birch/birch_village_armoursmith",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:birch_village/birch_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:village/birch/birch_village_sheperd",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_room_library",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_room_library_big",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room_hallway@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_hallway_21",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room_hallway_no_door@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_hallway_21",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room_hallway_not_stairs@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_hallway_21",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:conduit_ruin/road@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:conduit_ruin/road@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:desert_ruins/temple@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:desert_ruin/temple/desert_ruins_temple_main",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:donjon/donjon_coloseum@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:donjon/coloseum_part/deco_14",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:donjon/donjon_coloseum@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:donjon/coloseum_part/deco_15",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:donjon/donjon_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:donjon/room/donjon_room_3x3x3_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/bridge/bridge_a_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/bridge/bridge_b_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/house/house_8",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty_bridge_only@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/bridge/bridge_a_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/tower@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/tower/spiral2_curve_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:illager_hideout_hall@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:illager_hideout/illager_hideout_path_short_sb",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/big_tower_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_barrel",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/big_tower_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_cemter_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/big_tower_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_pffice",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_smoker",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room4@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room4@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room4@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room5@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room5@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room5@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_furnace_shelf",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_furnace_shelf",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:remnant/village_road@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:remnant/classic_village/small_path_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_house_small_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_tower_house_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town_not_center@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_house_small_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town_not_center@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_tower_house_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:skeleton_camp/event@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:skeleton_camp/skeleton_camp_warped_event_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:stray_fort_event@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:stray_fort/stray_fort_event_13b",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_spruce",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_acacia",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_birch",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_desert",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_mangrove",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_dark_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_cherry",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_swamp",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_jungle",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_snowy",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_spruce",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_spruce",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_birch",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_birch",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_desert",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_desert",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_acacia",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_acacia",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_mangrove",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_mangrove",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_swamp",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_swamp",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_cherry",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_cherry",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_jungle",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_jungle",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_snowy",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_snowy",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/main@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/spawner/spawner_boss_slime",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/main@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/spawner/spawner_boss_slime",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/underground_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/room/small_room_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/underground_room_no_door@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/room/small_room_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:trident_monument/small/room_parts@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_oof_wall4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "dungeons-and-taverns-v4.4.4.jar"
+    },
+    {
+      "from": "worldgen/template_pool|minecolonies:amazon_jungle_pyramid@minecolonies-1.1.1426-1.21.1-snapshot.jar",
+      "to": "structure|minecolonies:camps/amazon/amazon_jungle_ruined_shaft",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "minecolonies-1.1.1426-1.21.1-snapshot.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_3",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_7",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/exclusives/nilotic/houses@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/exclusives/nilotic/houses/nilotic_big_house_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/exclusives/nilotic/houses@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/exclusives/nilotic/houses/nilotic_letherworker_and_shepherd_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/exclusives/nilotic/houses@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/exclusives/nilotic/houses/nilotic_masons_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/swamp_boat/streets@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/swamp_boat/streets/crossroad_03",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/swamp_boat/streets@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/swamp_boat/streets/crossroad_05",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "t_and_t-fabric-neoforge-1.13.11.jar"
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/toolsmith1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "Terralith_1.21.1_v2.6.2_Neoforge.jar"
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/farmer",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "Terralith_1.21.1_v2.6.2_Neoforge.jar"
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses_extra@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/toolsmith1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "Terralith_1.21.1_v2.6.2_Neoforge.jar"
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses_extra@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/farmer",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1,
+      "possibleAliasBindings": [],
+      "sourceMod": "Terralith_1.21.1_v2.6.2_Neoforge.jar"
+    }
+  ],
+  "parser": [
+    {
+      "entry": "data/minecraft/worldgen/template_pool/illager_mansion/illager_mansion_room_basement.json",
+      "jar": "dungeons-and-taverns-v4.4.4.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/medieval_buildings/worldgen/structure_set/houses.json",
+      "jar": "medieval_buildings-1.21.1-1.1.1-neoforge.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/medieval_buildings/worldgen/structure_set/ship.json",
+      "jar": "medieval_buildings-1.21.1-1.1.1-neoforge.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/supplementaries/worldgen/template_pool/road_sign/feature_pool.json",
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/supplementaries/worldgen/template_pool/road_sign/start_pool.json",
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/betterjungletemples/worldgen/template_pool/floor_1_room.json",
+      "jar": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/betterjungletemples/worldgen/template_pool/floor_2_pit.json",
+      "jar": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/betterjungletemples/worldgen/template_pool/floor_2_room.json",
+      "jar": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/betterfortresses/worldgen/template_pool/bridge.json",
+      "jar": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/betterfortresses/worldgen/template_pool/halls.json",
+      "jar": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    },
+    {
+      "entry": "data/betterfortresses/worldgen/template_pool/halls_terminators.json",
+      "jar": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "strict": "JsonParseException",
+      "lenient": "accepted"
+    }
+  ],
+  "weightFindings": [
+    {
+      "source": "worldgen/template_pool|betterdeserttemples:hall_doorway@YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+      "invalid": [
+        {
+          "index": 20,
+          "weight": 5000
+        }
+      ]
+    },
+    {
+      "source": "worldgen/template_pool|betterjungletemples:prop_statue@YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "invalid": [
+        {
+          "index": 0,
+          "weight": 1000
+        },
+        {
+          "index": 1,
+          "weight": 1000
+        },
+        {
+          "index": 2,
+          "weight": 1000
+        }
+      ]
+    },
+    {
+      "source": "worldgen/template_pool|betterstrongholds:hall_doorway@YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "invalid": [
+        {
+          "index": 1,
+          "weight": 1100
+        },
+        {
+          "index": 4,
+          "weight": 200
+        },
+        {
+          "index": 5,
+          "weight": 250
+        }
+      ]
+    }
+  ],
+  "weightCount": 7,
+  "scope": "alias bindings are context-dependent possible targets, not global substitutions. All missing still candidate-union absent. GsonHelper lenient accepted syntax only; actual RegistryDataLoader calls JsonParser.parseReader then codec."
+}

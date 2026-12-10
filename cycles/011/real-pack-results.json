@@ -1,0 +1,20 @@
+{
+  "atlasSuppliersVanilla": 1684,
+  "atlasSuppliersWithStayTrue": 2379,
+  "blockTextureWinnerCounts": {
+    "stay_true": 1066,
+    "vanilla": 640
+  },
+  "acaciaStack": [
+    "vanilla",
+    "stay_true"
+  ],
+  "oakPlanksTranslation": "Oak Planks",
+  "assertions": 6,
+  "scope": "native ordered vanilla and Stay True ZIP resource manager, atlas supplier enumeration only, not decoding or baking",
+  "inputHashes": {
+    "1.21.1.jar": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+    "Stay_True_1.21.zip": "233057b737eb46f3a16c257d1fa0d5044aa2689a1be52d144e2bd46023dd12c7",
+    "vanilla-bootstrap-resources.zip": "9a32c7cd9da7deeb6b80fe5fad89ab1945a5b4b5be9e8f2c2cefcc87e480578c"
+  }
+}

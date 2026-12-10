@@ -1,0 +1,74 @@
+{
+  "mc": "1.20.1",
+  "format": 15,
+  "folder": "advancements",
+  "name": "Workshop: Mechanical Workshop",
+  "promise": "Learn mechanical processes by building useful machines, not by reading a giant questbook.",
+  "nodes": [
+    [
+      "root",
+      null,
+      "minecraft:crafting_table",
+      [
+        "minecraft:crafting_table"
+      ],
+      "Мастерская",
+      "Подготовь верстак и выдели место под первое производство."
+    ],
+    [
+      "power",
+      "root",
+      "create:water_wheel",
+      [
+        "create:water_wheel"
+      ],
+      "Сила воды",
+      "Получи водяное колесо. Установку и вращение проверь самостоятельно."
+    ],
+    [
+      "press",
+      "power",
+      "create:mechanical_press",
+      [
+        "create:mechanical_press"
+      ],
+      "Первый станок",
+      "Получи механический пресс; попробуй обработать металл."
+    ],
+    [
+      "transport",
+      "root",
+      "create:belt_connector",
+      [
+        "create:belt_connector"
+      ],
+      "Поток материалов",
+      "Подготовь ремни. Это независимая транспортная ветка."
+    ],
+    [
+      "precision",
+      "press",
+      "create:precision_mechanism",
+      [
+        "create:precision_mechanism"
+      ],
+      "Точная сборка",
+      "Получи механизм точной сборки; сравни ручное и автоматическое производство."
+    ],
+    [
+      "crafting",
+      "precision",
+      "create:mechanical_crafter",
+      [
+        "create:mechanical_crafter"
+      ],
+      "Сложный заказ",
+      "Получи механический сборщик; следующий эксперимент — автоматический заказ."
+    ]
+  ],
+  "playtest": [
+    "first 30 min: find required basic resources and plan wheel",
+    "first 2h: produce first useful part with press, observe downtime",
+    "later: precision assembly and belt routing; measure waiting vs meaningful choices"
+  ]
+}

@@ -1,0 +1,1 @@
+LabPBR material study, original Wisp atlas. _n = DirectX XY, AO, height; _s = perceptual smoothness, F0/metal, porosity, emission. Brass uses custom metal tint 255, glass uses dielectric F0=10, selected luminous palette has emission. No alpha blending or shader validation. Entity texture integration and actual visual evaluation are pending. Maps are not installed into any pack.

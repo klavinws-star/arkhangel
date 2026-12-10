@@ -1,0 +1,184 @@
+{
+	"format_version": "1.9.0",
+	"credit": "ARKHANGEL Mastery Lab original field seal",
+	"textures": {
+		"particle": "emberwatch:item/field_seal",
+		"seal": "emberwatch:item/field_seal"
+	},
+	"elements": [
+		{
+			"from": [
+				3,
+				3,
+				7
+			],
+			"to": [
+				13,
+				13,
+				9
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						0,
+						8,
+						8
+					],
+					"texture": "#seal"
+				},
+				"east": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": "#seal"
+				},
+				"south": {
+					"uv": [
+						0,
+						0,
+						8,
+						8
+					],
+					"texture": "#seal"
+				},
+				"west": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": "#seal"
+				},
+				"up": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": "#seal"
+				},
+				"down": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": "#seal"
+				}
+			}
+		},
+		{
+			"from": [
+				6.5,
+				13,
+				7.25
+			],
+			"to": [
+				9.5,
+				15,
+				8.75
+			],
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": "#seal"
+				},
+				"east": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": "#seal"
+				},
+				"south": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": "#seal"
+				},
+				"west": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": "#seal"
+				},
+				"up": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": "#seal"
+				},
+				"down": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": "#seal"
+				}
+			}
+		}
+	],
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [
+				0,
+				-20,
+				0
+			],
+			"scale": [
+				0.65,
+				0.65,
+				0.65
+			]
+		},
+		"ground": {
+			"translation": [
+				0,
+				2,
+				0
+			],
+			"scale": [
+				0.5,
+				0.5,
+				0.5
+			]
+		},
+		"gui": {
+			"rotation": [
+				15,
+				25,
+				0
+			],
+			"scale": [
+				0.9,
+				0.9,
+				0.9
+			]
+		}
+	}
+}

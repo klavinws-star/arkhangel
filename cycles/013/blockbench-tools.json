@@ -1,0 +1,3246 @@
+[
+  {
+    "name": "bbmodel_info",
+    "title": "Model Info",
+    "description": "Summarizes a .bbmodel file: format, version, resolution, node counts, world-space bounds and the current revision. Start here before editing.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Model Info",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_outline",
+    "title": "Model Outline",
+    "description": "Returns the group/element tree of a .bbmodel file. Set transforms to include origins, rotations and cube from/to.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "max_depth": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 64,
+          "default": 64,
+          "description": "Deeper groups are listed without children."
+        },
+        "transforms": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Model Outline",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_find_elements",
+    "title": "Find Elements",
+    "description": "Finds elements in a .bbmodel file by name, type, containing group or texture. Returns world-space bounds for each match.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Case-insensitive name filter. * matches any characters (leg_*, *_l); without * it matches as a substring."
+        },
+        "type": {
+          "type": "string",
+          "description": "Element type such as cube, mesh or locator."
+        },
+        "group": {
+          "type": "string",
+          "description": "Only elements inside this group (UUID or name), at any depth."
+        },
+        "texture": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "description": "Only cubes/meshes with a face using this texture (UUID, name or index)."
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000,
+          "default": 200
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Find Elements",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_get_node",
+    "title": "Get Node",
+    "description": "Returns the saved data of one group or element (by UUID or exact name), its parent, and its world-space bounds. Group results list their children.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1,
+          "description": "UUID or exact name."
+        }
+      },
+      "required": [
+        "file",
+        "target"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Get Node",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_list_textures",
+    "title": "List Textures",
+    "description": "Lists the textures of a .bbmodel file with their index, size, and whether the image is embedded. Image data is not returned.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "List Textures",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_list_animations",
+    "title": "List Animations",
+    "description": "Lists animation clips with length, loop mode and, per animated bone, how many keyframes each channel has.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "List Animations",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_sample_pose",
+    "title": "Sample Pose",
+    "description": "Evaluates an animation at a time and returns each animated bone's world pivot and offsets, plus the posed model bounds. Use it to check an animation numerically without rendering. Bezier keys are sampled linearly; Molang expressions other than plain numbers are skipped and listed.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "animation": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Animation name or UUID."
+        },
+        "time": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Seconds."
+        }
+      },
+      "required": [
+        "file",
+        "animation",
+        "time"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Sample Pose",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_validate",
+    "title": "Validate Model",
+    "description": "Runs geometry gates on a .bbmodel file in its rest pose and reports every violation by node name. Gates: outliner (broken references, duplicate UUIDs), unlisted_nodes, degenerate (slivers, inverted cubes), block_limits (Java or Bedrock block size), floating (parts touching nothing in the main body), interpenetration (deep overlaps across groups), mirror (left/right parts that are not mirror images). self_test plants each gate's defect into a copy and confirms the gate catches it; a gate that does not discriminate on this model should not be trusted. GeckoLib rules run automatically for geckolib_model files.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "gates": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "outliner",
+              "unlisted_nodes",
+              "degenerate",
+              "block_limits",
+              "floating",
+              "interpenetration",
+              "mirror"
+            ]
+          },
+          "description": "Defaults to all gates."
+        },
+        "block_limits": {
+          "type": "string",
+          "enum": [
+            "none",
+            "java_block",
+            "bedrock_block"
+          ],
+          "description": "Defaults to java_block for java_block models, bedrock_block for bedrock_block models, otherwise none."
+        },
+        "free_elements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Element names allowed to float (deliberately detached parts)."
+        },
+        "asymmetric": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Group or element names excluded from the mirror gate."
+        },
+        "mirror_x": {
+          "type": "number",
+          "description": "X of the symmetry plane; defaults to 8 for java_block and 0 otherwise."
+        },
+        "min_thickness": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 0.2
+        },
+        "allow_planes": {
+          "type": "boolean",
+          "default": true,
+          "description": "Zero-thickness planes are intentional (leaves, decals)."
+        },
+        "interpenetration_depth": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "default": 0.55
+        },
+        "material_key": {
+          "type": "string",
+          "enum": [
+            "none",
+            "color",
+            "texture"
+          ],
+          "default": "none",
+          "description": "Exempt overlapping parts that share this material key."
+        },
+        "self_test": {
+          "type": "boolean",
+          "default": false
+        },
+        "geckolib": {
+          "type": "boolean",
+          "description": "Force GeckoLib rules on or off."
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Validate Model",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_validate_animations",
+    "title": "Validate Animations",
+    "description": "Checks animation clips by sampling them densely and measuring the posed geometry. Gates: animated_bones_exist, keyframe_timing (out-of-range or colliding keys), ground_sink (parts dipping below the rest pose's lowest point), detachment (groups separating from the parent group they touch at rest). Bezier keys are sampled linearly and Molang expressions other than plain numbers are skipped; both are listed in the result.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "animations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Clip names or UUIDs; defaults to all."
+        },
+        "sample_rate": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 240,
+          "default": 20,
+          "description": "Samples per second."
+        },
+        "sink_tolerance": {
+          "type": "number",
+          "minimum": 0,
+          "default": 0.5
+        },
+        "ground_y": {
+          "type": "number",
+          "description": "Ground height; defaults to the lowest point of the rest pose."
+        },
+        "detach_gap": {
+          "type": "number",
+          "minimum": 0,
+          "default": 1
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Validate Animations",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_create",
+    "title": "Create Model",
+    "description": "Creates a new, empty .bbmodel file (format 5.0). Build it up with bbmodel_edit. Refuses to replace an existing file unless overwrite is true.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "format": {
+          "type": "string",
+          "default": "free",
+          "description": "Blockbench format ID: free, bedrock, bedrock_block, java_block, geckolib_model, modded_entity, ..."
+        },
+        "name": {
+          "type": "string",
+          "default": ""
+        },
+        "box_uv": {
+          "type": "boolean",
+          "description": "Defaults to true for entity formats (bedrock, geckolib_model, modded_entity, ...) and false otherwise."
+        },
+        "resolution": {
+          "type": "object",
+          "properties": {
+            "width": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            },
+            "height": {
+              "type": "integer",
+              "exclusiveMinimum": 0
+            }
+          },
+          "required": [
+            "width",
+            "height"
+          ],
+          "additionalProperties": false,
+          "default": {
+            "width": 16,
+            "height": 16
+          }
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Create Model",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_edit",
+    "title": "Edit Model",
+    "description": "Applies edit operations to a .bbmodel file in order, as one atomic write. If any operation fails, nothing is written and the error names the failing operation. Operations (field op): add_group {name, origin, rotation, parent}; add_cube {name, from, to, origin?, rotation?, inflate?, parent?, box_uv?, uv_offset?, mirror_uv?, texture?, faces?} (box-UV faces are laid out automatically); update_node {target, name?, origin?, rotation?, from?, to?, inflate?, uv_offset?, mirror_uv?, faces?, parent?} (parent moves the node; box UV is recomputed); remove_node {target} (groups are removed with their contents and animators); add_texture {name, source: PNG data URL, width, height, material?, channel?, wrap_mode?, render_mode?} (bbmodel_add_texture reads a PNG file for you); add_material {name, color_value?, mer_value?, subsurface_value?} (a PBR material; its textures fill the color, normal or height, and mer channels); update_material {target, name?, color_value?, mer_value?, subsurface_value?}; update_texture {target, name?, source?, width?, height?, material?, channel?, wrap_mode?, render_mode?} (material null removes it from its material); assign_texture {targets, texture, faces?, mesh_faces?} (cubes and meshes); add_animation {name, length, loop, snapping}; remove_animation {animation}; set_keyframe {animation, bone, channel, time, value, interpolation} (replaces a key at the same channel and time); remove_keyframe {animation, bone, channel, time}; set_model_properties {name?, model_identifier?, resolution?}; add_locator {name, parent?, position, rotation?, ignore_inherited_scale?} (a named point particle effects spawn at; position is absolute model units); set_particle_keyframe {animation, time, effect, file?, locator?, pre_effect_script?, bind_to_actor?} (file is the particle JSON path relative to the .bbmodel, from bbmodel_particle_effect; replaces the same effect at the same time); remove_particle_keyframe {animation, time, effect?}; add_mesh {name, vertices (key map or [x,y,z] list, relative to origin), faces [{vertices (3-4 keys or indices), uv?, texture?}], origin?, rotation?, parent?, texture?} (faces without uv get Blockbench's Auto UV); add_mesh_primitive {shape: cuboid|beveled_cuboid|pyramid|plane|circle|cylinder|tube|cone|sphere|icosphere|octahedron|dodecahedron|torus, diameter?, height?, sides?, align_edges?, detail?, minor_diameter?, minor_sides?, edge_size?, name?, origin?, rotation?, parent?, texture?} (Blockbench's Add Mesh dialog, same geometry and UVs); edit_mesh {target, actions: [set_vertices {vertices} | move_vertices {keys?, offset} | delete_vertices {keys} | transform {keys?, translate?, rotate?, scale?, pivot?} | add_faces {faces} | delete_faces {faces} | flip_faces {faces?} | merge_vertices {distance?, keys?, in_center?} | extrude_faces {faces, distance, direction?, even_extend?} | subdivide {faces?, cuts?} | loop_cut {face, direction?, cuts?, offset?, spacing?}]} (applied in order); map_mesh_uv {target, faces?, mode: auto|project_x|project_y|project_z|explicit, uv?, scale?, texture?}. Meshes are only allowed in the free (Generic) format. Nodes, textures and animations are addressed by UUID or exact name. Coordinates are absolute model units; rotations are degrees applied Z·Y·X about the origin. Format rules: a batch is refused when the nodes it adds or changes break the model format's limits, the way Blockbench would (meshes only in the free format; java_block cubes within -16..32 with rotations the model's java_block_version allows; no group rotation in java_block; box UV and integer sizes where forced). Softer problems come back as format_warnings.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "expected_revision": {
+          "type": "string",
+          "description": "Revision from an earlier read. The write is refused if another agent changed the file since then."
+        },
+        "operations": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_group"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "origin": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "default": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "description": "Pivot point."
+                  },
+                  "rotation": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "default": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "description": "Degrees, applied Z·Y·X about the origin."
+                  },
+                  "parent": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Parent group UUID or name; null or omitted places the node at the root."
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "name"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_cube"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "from": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                  },
+                  "to": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                  },
+                  "origin": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "description": "Rotation pivot; defaults to the cube center."
+                  },
+                  "rotation": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                  },
+                  "inflate": {
+                    "type": "number"
+                  },
+                  "parent": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/parent"
+                  },
+                  "box_uv": {
+                    "type": "boolean",
+                    "description": "Defaults to the model's box_uv setting."
+                  },
+                  "uv_offset": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "description": "Box-UV layout position."
+                  },
+                  "mirror_uv": {
+                    "type": "boolean"
+                  },
+                  "texture": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      }
+                    ],
+                    "description": "Texture for every face."
+                  },
+                  "faces": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "properties": {
+                        "uv": {
+                          "type": "array",
+                          "items": {
+                            "type": "number"
+                          },
+                          "minItems": 4,
+                          "maxItems": 4,
+                          "description": "[u1, v1, u2, v2] in project-resolution units (every texture spans 0..resolution whatever its pixel size); values past the resolution tile when the texture's wrap_mode is repeat. Ignored for box-UV cubes."
+                        },
+                        "texture": {
+                          "anyOf": [
+                            {
+                              "$ref": "#/properties/operations/items/anyOf/1/properties/texture"
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "Texture for this face; null disables the face."
+                        },
+                        "rotation": {
+                          "type": "number",
+                          "enum": [
+                            0,
+                            90,
+                            180,
+                            270
+                          ]
+                        }
+                      },
+                      "additionalProperties": false
+                    },
+                    "propertyNames": {
+                      "enum": [
+                        "north",
+                        "east",
+                        "south",
+                        "west",
+                        "up",
+                        "down"
+                      ]
+                    }
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "name",
+                  "from",
+                  "to"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "update_node"
+                  },
+                  "target": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "UUID or exact name."
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "origin": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                  },
+                  "rotation": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                  },
+                  "from": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "description": "Cubes only."
+                  },
+                  "to": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "description": "Cubes only."
+                  },
+                  "inflate": {
+                    "type": "number",
+                    "description": "Cubes only."
+                  },
+                  "uv_offset": {
+                    "$ref": "#/properties/operations/items/anyOf/1/properties/uv_offset",
+                    "description": "Cubes only."
+                  },
+                  "faces": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "$ref": "#/properties/operations/items/anyOf/1/properties/faces/additionalProperties"
+                    },
+                    "propertyNames": {
+                      "enum": [
+                        "north",
+                        "east",
+                        "south",
+                        "west",
+                        "up",
+                        "down"
+                      ]
+                    },
+                    "description": "Cubes only. Per-face UV, texture or rotation changes; unlisted faces are kept."
+                  },
+                  "mirror_uv": {
+                    "type": "boolean"
+                  },
+                  "parent": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Move under this group; null moves to the root."
+                  }
+                },
+                "required": [
+                  "op",
+                  "target"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "remove_node"
+                  },
+                  "target": {
+                    "$ref": "#/properties/operations/items/anyOf/2/properties/target"
+                  }
+                },
+                "required": [
+                  "op",
+                  "target"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_texture"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source": {
+                    "type": "string",
+                    "pattern": "^data\\:image\\/",
+                    "description": "PNG data URL."
+                  },
+                  "width": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0
+                  },
+                  "height": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0
+                  },
+                  "material": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Material (UUID or name) this texture belongs to."
+                  },
+                  "channel": {
+                    "type": "string",
+                    "enum": [
+                      "color",
+                      "normal",
+                      "height",
+                      "mer"
+                    ],
+                    "description": "PBR channel inside the material; defaults to color."
+                  },
+                  "wrap_mode": {
+                    "type": "string",
+                    "enum": [
+                      "limited",
+                      "repeat"
+                    ],
+                    "description": "repeat tiles the image when face UVs exceed the texture."
+                  },
+                  "render_mode": {
+                    "type": "string",
+                    "enum": [
+                      "default",
+                      "emissive",
+                      "additive",
+                      "layered"
+                    ],
+                    "description": "emissive makes the texture glow in Blockbench and bb-render (signs, light panels)."
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "name",
+                  "source",
+                  "width",
+                  "height"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_material"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "color_value": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4,
+                    "description": "Uniform RGBA 0-255, used when no color texture is assigned."
+                  },
+                  "mer_value": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "description": "Uniform metalness, emissive, roughness 0-255, used when no MER texture is assigned."
+                  },
+                  "subsurface_value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 255
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "name"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "update_material"
+                  },
+                  "target": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Material UUID or name."
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "color_value": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  },
+                  "mer_value": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  "subsurface_value": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 255
+                  }
+                },
+                "required": [
+                  "op",
+                  "target"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "update_texture"
+                  },
+                  "target": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "integer",
+                        "minimum": 0
+                      }
+                    ],
+                    "description": "Texture UUID, name, or index."
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source": {
+                    "type": "string",
+                    "pattern": "^data\\:image\\/",
+                    "description": "New PNG data URL; replaces the image, embeds it (dropping any link to a PNG file and any layers) and keeps every face and material assignment."
+                  },
+                  "width": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0,
+                    "description": "Pixel width of the new source (required with source)."
+                  },
+                  "height": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0,
+                    "description": "Pixel height of the new source (required with source)."
+                  },
+                  "material": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Material UUID or name; null removes the texture from its material."
+                  },
+                  "channel": {
+                    "type": "string",
+                    "enum": [
+                      "color",
+                      "normal",
+                      "height",
+                      "mer"
+                    ]
+                  },
+                  "wrap_mode": {
+                    "type": "string",
+                    "enum": [
+                      "limited",
+                      "repeat"
+                    ]
+                  },
+                  "render_mode": {
+                    "type": "string",
+                    "enum": [
+                      "default",
+                      "emissive",
+                      "additive",
+                      "layered"
+                    ],
+                    "description": "emissive makes the texture glow in Blockbench and bb-render (signs, light panels)."
+                  }
+                },
+                "required": [
+                  "op",
+                  "target"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "assign_texture"
+                  },
+                  "targets": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/properties/operations/items/anyOf/2/properties/target"
+                    },
+                    "minItems": 1,
+                    "description": "Cubes, meshes, or groups (every cube and mesh inside is assigned)."
+                  },
+                  "texture": {
+                    "anyOf": [
+                      {
+                        "$ref": "#/properties/operations/items/anyOf/1/properties/texture"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "null disables the faces."
+                  },
+                  "faces": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "north",
+                        "east",
+                        "south",
+                        "west",
+                        "up",
+                        "down"
+                      ]
+                    },
+                    "description": "Cube faces; defaults to all six."
+                  },
+                  "mesh_faces": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Mesh face keys; defaults to every face of each mesh."
+                  }
+                },
+                "required": [
+                  "op",
+                  "targets",
+                  "texture"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_animation"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Usually animation.<model>.<action>."
+                  },
+                  "length": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "loop": {
+                    "type": "string",
+                    "enum": [
+                      "once",
+                      "loop",
+                      "hold"
+                    ],
+                    "default": "once"
+                  },
+                  "snapping": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0,
+                    "default": 24
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "name",
+                  "length"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "remove_animation"
+                  },
+                  "animation": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Animation UUID or name."
+                  }
+                },
+                "required": [
+                  "op",
+                  "animation"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "set_keyframe"
+                  },
+                  "animation": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Animation UUID or name."
+                  },
+                  "bone": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Group UUID or name."
+                  },
+                  "channel": {
+                    "type": "string",
+                    "enum": [
+                      "rotation",
+                      "position",
+                      "scale"
+                    ]
+                  },
+                  "time": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "value": {
+                    "type": "array",
+                    "items": {
+                      "type": [
+                        "number",
+                        "string"
+                      ]
+                    },
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "description": "Numbers or Molang strings. Rotation in degrees, 5.0 sign convention."
+                  },
+                  "interpolation": {
+                    "type": "string",
+                    "enum": [
+                      "linear",
+                      "step",
+                      "catmullrom",
+                      "bezier"
+                    ],
+                    "default": "linear"
+                  }
+                },
+                "required": [
+                  "op",
+                  "animation",
+                  "bone",
+                  "channel",
+                  "time",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "remove_keyframe"
+                  },
+                  "animation": {
+                    "$ref": "#/properties/operations/items/anyOf/2/properties/target"
+                  },
+                  "bone": {
+                    "$ref": "#/properties/operations/items/anyOf/2/properties/target"
+                  },
+                  "channel": {
+                    "type": "string",
+                    "enum": [
+                      "rotation",
+                      "position",
+                      "scale"
+                    ]
+                  },
+                  "time": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "op",
+                  "animation",
+                  "bone",
+                  "channel",
+                  "time"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "set_model_properties"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "model_identifier": {
+                    "type": "string"
+                  },
+                  "resolution": {
+                    "type": "object",
+                    "properties": {
+                      "width": {
+                        "type": "integer",
+                        "exclusiveMinimum": 0
+                      },
+                      "height": {
+                        "type": "integer",
+                        "exclusiveMinimum": 0
+                      }
+                    },
+                    "required": [
+                      "width",
+                      "height"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "op"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_locator"
+                  },
+                  "name": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_]+$"
+                  },
+                  "parent": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Group UUID or name the locator follows; null or omitted places it at the root."
+                  },
+                  "position": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/properties/operations/items/anyOf/0/properties/origin/items"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "description": "Absolute model position (16 units per block), like a cube corner."
+                  },
+                  "rotation": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "description": "Degrees; orients effects that use local space."
+                  },
+                  "ignore_inherited_scale": {
+                    "type": "boolean"
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "name",
+                  "position"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "set_particle_keyframe"
+                  },
+                  "animation": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Animation UUID or name."
+                  },
+                  "time": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "effect": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Effect name; the client entity's particle_effects map turns it into a particle identifier."
+                  },
+                  "file": {
+                    "type": "string",
+                    "description": "Particle JSON path, relative to the .bbmodel's folder (particles/smoke.json), so Blockbench previews the effect."
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Locator name the effect spawns at; omit for the entity origin."
+                  },
+                  "pre_effect_script": {
+                    "type": "string",
+                    "description": "Molang run before the emitter starts."
+                  },
+                  "bind_to_actor": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Keep the emitter attached to the entity."
+                  }
+                },
+                "required": [
+                  "op",
+                  "animation",
+                  "time",
+                  "effect"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "remove_particle_keyframe"
+                  },
+                  "animation": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "time": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "effect": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Only this effect; omit to remove every effect at the time."
+                  }
+                },
+                "required": [
+                  "op",
+                  "animation",
+                  "time"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_mesh"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "origin": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "description": "Pivot and position; vertices are relative to it. Defaults to the parent group's origin (Blockbench bone rig), else [0, 0, 0]."
+                  },
+                  "rotation": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "description": "Degrees, Euler ZYX about origin."
+                  },
+                  "parent": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Parent group UUID or name; null or omitted places the mesh at the root."
+                  },
+                  "vertices": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "additionalProperties": {
+                          "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                        },
+                        "propertyNames": {
+                          "minLength": 1
+                        }
+                      },
+                      {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                        },
+                        "minItems": 3
+                      }
+                    ],
+                    "description": "{key: [x, y, z]} keeping your keys, or an array of [x, y, z] (4-character keys are generated). Positions are relative to origin."
+                  },
+                  "faces": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "vertices": {
+                          "type": "array",
+                          "items": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              {
+                                "type": "integer",
+                                "minimum": 0
+                              }
+                            ]
+                          },
+                          "minItems": 3,
+                          "maxItems": 4,
+                          "description": "3 or 4 distinct vertices, by key or by index (index into the vertex list/array; for edit_mesh, into the mesh's current vertex keys in saved order). Blockbench meshes do not support n-gons."
+                        },
+                        "uv": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "additionalProperties": {
+                                "$ref": "#/properties/operations/items/anyOf/1/properties/uv_offset"
+                              }
+                            },
+                            {
+                              "type": "array",
+                              "items": {
+                                "$ref": "#/properties/operations/items/anyOf/1/properties/uv_offset"
+                              }
+                            }
+                          ],
+                          "description": "Per-vertex [u, v] in project-resolution units: an object by vertex key, or an array aligned with vertices. Omit for Blockbench Auto UV."
+                        },
+                        "texture": {
+                          "anyOf": [
+                            {
+                              "anyOf": [
+                                {
+                                  "type": "string",
+                                  "minLength": 1
+                                },
+                                {
+                                  "type": "integer",
+                                  "minimum": 0
+                                }
+                              ],
+                              "description": "Texture UUID, name, or index in textures[]."
+                            },
+                            {
+                              "type": "null"
+                            }
+                          ],
+                          "description": "Texture for this face; null disables it; omitted uses the element-wide texture."
+                        }
+                      },
+                      "required": [
+                        "vertices"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1
+                  },
+                  "texture": {
+                    "$ref": "#/properties/operations/items/anyOf/17/properties/faces/items/properties/texture/anyOf/0",
+                    "description": "Texture for every face that does not name one."
+                  },
+                  "color": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 9,
+                    "description": "Marker color 0-9; Blockbench picks one at random when omitted."
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "name",
+                  "vertices",
+                  "faces"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "add_mesh_primitive"
+                  },
+                  "shape": {
+                    "type": "string",
+                    "enum": [
+                      "cuboid",
+                      "beveled_cuboid",
+                      "pyramid",
+                      "plane",
+                      "circle",
+                      "cylinder",
+                      "tube",
+                      "cone",
+                      "sphere",
+                      "icosphere",
+                      "octahedron",
+                      "dodecahedron",
+                      "torus"
+                    ]
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Defaults to Blockbench's name: the shape id, or mesh for cuboid."
+                  },
+                  "origin": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                    "description": "Defaults to the parent group's origin, else [0, 0, 0]. Shapes sit on it: round shapes and cuboids start at y = 0; sphere, torus and polyhedra are centered."
+                  },
+                  "rotation": {
+                    "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                  },
+                  "parent": {
+                    "$ref": "#/properties/operations/items/anyOf/17/properties/parent"
+                  },
+                  "diameter": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "default": 16,
+                    "description": "Default 16. For icosphere, octahedron and dodecahedron Blockbench uses this value as the radius."
+                  },
+                  "height": {
+                    "type": "number",
+                    "default": 8,
+                    "description": "cylinder, cone, cuboid, beveled_cuboid, pyramid, tube. Default 8."
+                  },
+                  "sides": {
+                    "type": "integer",
+                    "minimum": 3,
+                    "maximum": 48,
+                    "default": 12,
+                    "description": "cylinder, cone, circle, torus, sphere, tube. Default 12."
+                  },
+                  "align_edges": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Round shapes: rotate half a side and widen so flat sides face the axes. Default true."
+                  },
+                  "detail": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 6,
+                    "default": 1,
+                    "description": "icosphere, octahedron, dodecahedron subdivision. Default 1."
+                  },
+                  "minor_diameter": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "default": 4,
+                    "description": "torus tube diameter or tube wall (×2). Default 4."
+                  },
+                  "minor_sides": {
+                    "type": "integer",
+                    "minimum": 2,
+                    "maximum": 32,
+                    "default": 8,
+                    "description": "torus. Default 8."
+                  },
+                  "edge_size": {
+                    "type": "number",
+                    "minimum": 0,
+                    "default": 2,
+                    "description": "beveled_cuboid bevel. Default 2."
+                  },
+                  "texture": {
+                    "$ref": "#/properties/operations/items/anyOf/17/properties/faces/items/properties/texture/anyOf/0",
+                    "description": "Texture for every face."
+                  },
+                  "color": {
+                    "$ref": "#/properties/operations/items/anyOf/17/properties/color"
+                  },
+                  "uuid": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "op",
+                  "shape"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "edit_mesh"
+                  },
+                  "target": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Mesh UUID or exact name."
+                  },
+                  "actions": {
+                    "type": "array",
+                    "items": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "set_vertices"
+                            },
+                            "vertices": {
+                              "type": "object",
+                              "additionalProperties": {
+                                "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                              },
+                              "propertyNames": {
+                                "minLength": 1
+                              },
+                              "description": "Vertex key → [x, y, z] relative to the mesh origin; existing keys move, new keys are added."
+                            }
+                          },
+                          "required": [
+                            "action",
+                            "vertices"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "move_vertices"
+                            },
+                            "keys": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "description": "Vertices to move; omit for all."
+                            },
+                            "offset": {
+                              "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                            }
+                          },
+                          "required": [
+                            "action",
+                            "offset"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "delete_vertices"
+                            },
+                            "keys": {
+                              "type": "array",
+                              "items": {
+                                "$ref": "#/properties/operations/items/anyOf/19/properties/actions/items/anyOf/1/properties/keys/items"
+                              },
+                              "minItems": 1,
+                              "description": "Quads losing a vertex become triangles; faces left with fewer than 3 vertices are removed."
+                            }
+                          },
+                          "required": [
+                            "action",
+                            "keys"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "transform"
+                            },
+                            "keys": {
+                              "$ref": "#/properties/operations/items/anyOf/19/properties/actions/items/anyOf/1/properties/keys",
+                              "description": "Vertices to transform; omit for all."
+                            },
+                            "translate": {
+                              "$ref": "#/properties/operations/items/anyOf/0/properties/origin"
+                            },
+                            "rotate": {
+                              "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                              "description": "Degrees, Blockbench Euler order ZYX, about pivot."
+                            },
+                            "scale": {
+                              "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                              "description": "Per-axis factors about pivot."
+                            },
+                            "pivot": {
+                              "$ref": "#/properties/operations/items/anyOf/0/properties/origin",
+                              "description": "Local pivot; defaults to [0, 0, 0], the mesh origin."
+                            }
+                          },
+                          "required": [
+                            "action"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "add_faces"
+                            },
+                            "faces": {
+                              "type": "array",
+                              "items": {
+                                "$ref": "#/properties/operations/items/anyOf/17/properties/faces/items"
+                              },
+                              "minItems": 1,
+                              "description": "Faces over existing vertices; faces without uv get Blockbench Auto UV."
+                            }
+                          },
+                          "required": [
+                            "action",
+                            "faces"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "delete_faces"
+                            },
+                            "faces": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 1,
+                              "description": "Face keys; vertices no remaining face uses are deleted too."
+                            }
+                          },
+                          "required": [
+                            "action",
+                            "faces"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "flip_faces"
+                            },
+                            "faces": {
+                              "type": "array",
+                              "items": {
+                                "$ref": "#/properties/operations/items/anyOf/19/properties/actions/items/anyOf/5/properties/faces/items"
+                              },
+                              "description": "Face keys to invert (Blockbench invert_face); omit for all."
+                            }
+                          },
+                          "required": [
+                            "action"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "merge_vertices"
+                            },
+                            "distance": {
+                              "type": "number",
+                              "exclusiveMinimum": 0,
+                              "default": 0.1,
+                              "description": "Merge vertices closer than this (Blockbench setting vertex_merge_distance, default 0.1)."
+                            },
+                            "keys": {
+                              "$ref": "#/properties/operations/items/anyOf/19/properties/actions/items/anyOf/1/properties/keys",
+                              "description": "Candidate vertices; omit for all."
+                            },
+                            "in_center": {
+                              "type": "boolean",
+                              "default": false,
+                              "description": "Move each merged vertex to its group's center and average UVs."
+                            }
+                          },
+                          "required": [
+                            "action"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "extrude_faces"
+                            },
+                            "faces": {
+                              "type": "array",
+                              "items": {
+                                "$ref": "#/properties/operations/items/anyOf/19/properties/actions/items/anyOf/5/properties/faces/items"
+                              },
+                              "minItems": 1
+                            },
+                            "distance": {
+                              "type": "number",
+                              "description": "Extrusion length in model units (Blockbench extend)."
+                            },
+                            "direction": {
+                              "type": "string",
+                              "enum": [
+                                "outwards",
+                                "average",
+                                "x+",
+                                "x-",
+                                "y+",
+                                "y-",
+                                "z+",
+                                "z-"
+                              ],
+                              "default": "outwards",
+                              "description": "outwards follows face normals; average uses the mean normal; axis values push along that axis."
+                            },
+                            "even_extend": {
+                              "type": "boolean",
+                              "default": false,
+                              "description": "Keep wall thickness even at corners shared by two faces."
+                            }
+                          },
+                          "required": [
+                            "action",
+                            "faces",
+                            "distance"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "subdivide"
+                            },
+                            "faces": {
+                              "$ref": "#/properties/operations/items/anyOf/19/properties/actions/items/anyOf/6/properties/faces",
+                              "description": "Faces to split; omit for all."
+                            },
+                            "cuts": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 10,
+                              "default": 1,
+                              "description": "Cuts per edge; each face becomes (cuts + 1)² faces."
+                            }
+                          },
+                          "required": [
+                            "action"
+                          ],
+                          "additionalProperties": false
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "action": {
+                              "type": "string",
+                              "const": "loop_cut"
+                            },
+                            "face": {
+                              "type": "string",
+                              "minLength": 1,
+                              "description": "Start face key; the cut runs around the face loop through it."
+                            },
+                            "direction": {
+                              "type": "integer",
+                              "minimum": 0,
+                              "default": 0,
+                              "description": "Which edge of the start face is crossed (sorted corner direction → direction + 1)."
+                            },
+                            "cuts": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 16,
+                              "default": 1
+                            },
+                            "offset": {
+                              "type": "number",
+                              "minimum": 0,
+                              "description": "Cut position along the start edge in model units; default the middle."
+                            },
+                            "spacing": {
+                              "type": "string",
+                              "enum": [
+                                "proportional",
+                                "even_start",
+                                "even_end"
+                              ],
+                              "default": "proportional"
+                            }
+                          },
+                          "required": [
+                            "action",
+                            "face"
+                          ],
+                          "additionalProperties": false
+                        }
+                      ]
+                    },
+                    "minItems": 1
+                  }
+                },
+                "required": [
+                  "op",
+                  "target",
+                  "actions"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "op": {
+                    "type": "string",
+                    "const": "map_mesh_uv"
+                  },
+                  "target": {
+                    "$ref": "#/properties/operations/items/anyOf/19/properties/target"
+                  },
+                  "faces": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Face keys; omit for all faces."
+                  },
+                  "mode": {
+                    "type": "string",
+                    "enum": [
+                      "auto",
+                      "project_x",
+                      "project_y",
+                      "project_z",
+                      "explicit"
+                    ],
+                    "description": "auto: Blockbench Auto UV per face. project_*: one orthographic projection along the axis for all listed faces (x from +X, y from above, z from +Z), placed at [0, 0]. explicit: uv values as given."
+                  },
+                  "uv": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "$ref": "#/properties/operations/items/anyOf/1/properties/uv_offset"
+                      }
+                    },
+                    "description": "explicit mode: face key → vertex key → [u, v]."
+                  },
+                  "scale": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "description": "project_* modes: UV units per model unit (default 1)."
+                  },
+                  "texture": {
+                    "anyOf": [
+                      {
+                        "$ref": "#/properties/operations/items/anyOf/17/properties/faces/items/properties/texture/anyOf/0"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "description": "Also assign this texture to the faces (null disables them); auto mode then fits the texture's UV size."
+                  }
+                },
+                "required": [
+                  "op",
+                  "target",
+                  "mode"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 500
+        }
+      },
+      "required": [
+        "file",
+        "operations"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Edit Model",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_add_texture",
+    "title": "Add Texture",
+    "description": "Embeds a PNG into a .bbmodel file as a new texture, from a PNG file inside the workspace or a PNG data URL. Optionally puts it in a PBR material channel (create the material first with bbmodel_edit add_material) and assigns it to every face of some cubes or groups. Assign only color textures to faces; normal, height and MER textures reach the faces through their material.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "expected_revision": {
+          "type": "string",
+          "description": "Revision from an earlier read. The write is refused if another agent changed the file since then."
+        },
+        "image": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .png file inside the workspace, or a data:image/png;base64 URL."
+        },
+        "name": {
+          "type": "string",
+          "description": "Defaults to the PNG file name."
+        },
+        "material": {
+          "type": "string",
+          "minLength": 1,
+          "description": "PBR material (UUID or name) to put the texture in."
+        },
+        "channel": {
+          "type": "string",
+          "enum": [
+            "color",
+            "normal",
+            "height",
+            "mer"
+          ],
+          "description": "Channel inside the material: color, normal, height or mer (R metal, G emissive, B roughness). Defaults to color."
+        },
+        "wrap_mode": {
+          "type": "string",
+          "enum": [
+            "limited",
+            "repeat"
+          ],
+          "description": "repeat tiles the image on faces whose UVs exceed it."
+        },
+        "render_mode": {
+          "type": "string",
+          "enum": [
+            "default",
+            "emissive",
+            "additive",
+            "layered"
+          ],
+          "description": "emissive makes the texture glow (signs, light panels)."
+        },
+        "assign_to": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "default": [],
+          "description": "Cubes or groups (UUID or name) whose faces should use the texture."
+        }
+      },
+      "required": [
+        "file",
+        "image"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Add Texture",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_particle_effect",
+    "title": "Particle Effect",
+    "description": "Creates or updates a Bedrock particle effect file (the Snowstorm format Blockbench previews and Bedrock/GeckoLib use) at <pack_root>/particles/<name>.json. create builds it from a preset plus design knobs (units: blocks and seconds) or raw JSON; update applies design knobs to the existing file, rewriting only the components each knob owns. An optional workspace PNG is copied to textures/particle/. The file is validated before writing. Presets: smoke, campfire_smoke, fire, flame, embers, sparks, magic, sparkle, glow, dust, snow, drip, bubbles, hearts, poof, soul, portal, steam, electric. Then place it with bbmodel_edit: add_locator and set_particle_keyframe (use the returned keyframe_file when model is given).",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "identifier": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Particle identifier, lowercase namespace:name (for example mymod:chimney_smoke). Do not use the minecraft namespace for new effects."
+        },
+        "action": {
+          "type": "string",
+          "enum": [
+            "create",
+            "update"
+          ],
+          "default": "create"
+        },
+        "preset": {
+          "type": "string",
+          "enum": [
+            "smoke",
+            "campfire_smoke",
+            "fire",
+            "flame",
+            "embers",
+            "sparks",
+            "magic",
+            "sparkle",
+            "glow",
+            "dust",
+            "snow",
+            "drip",
+            "bubbles",
+            "hearts",
+            "poof",
+            "soul",
+            "portal",
+            "steam",
+            "electric"
+          ],
+          "description": "create only: starting point, overridden by design."
+        },
+        "design": {
+          "type": "object",
+          "properties": {
+            "material": {
+              "type": "string",
+              "enum": [
+                "particles_alpha",
+                "particles_blend",
+                "particles_add",
+                "particles_opaque"
+              ],
+              "description": "particles_alpha: cutout, cheapest. particles_blend: soft translucency (smoke, glow). particles_add: additive light (fire, magic, sparks). particles_opaque: solid."
+            },
+            "sprite": {
+              "type": "string",
+              "enum": [
+                "puff",
+                "dot",
+                "small_dot",
+                "bubble",
+                "flame",
+                "ember",
+                "note",
+                "heart",
+                "angry",
+                "happy",
+                "drop",
+                "star",
+                "glow",
+                "spell",
+                "crit",
+                "spark",
+                "twinkle",
+                "sparkler",
+                "fire",
+                "soul",
+                "campfire_smoke"
+              ],
+              "description": "Built-in sprite; sets the texture and UVs. See list_particle_presets for descriptions."
+            },
+            "texture": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Custom Bedrock texture path without .png, such as textures/particle/leaf. Overrides sprite."
+            },
+            "texture_size": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "exclusiveMinimum": 0
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Pixel size of the custom texture. Tools fill it from the PNG when they copy one."
+            },
+            "flipbook": {
+              "type": "object",
+              "properties": {
+                "frame_size": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer",
+                    "exclusiveMinimum": 0
+                  },
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "description": "Pixel width and height of one frame."
+                },
+                "frames": {
+                  "type": "integer",
+                  "minimum": 2,
+                  "description": "Frame count."
+                },
+                "axis": {
+                  "type": "string",
+                  "enum": [
+                    "vertical",
+                    "horizontal"
+                  ],
+                  "default": "vertical",
+                  "description": "Direction frames are stacked in the image; Blockbench flipbook textures are vertical."
+                },
+                "fps": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "description": "Playback rate. Omit to stretch the frames over each particle's lifetime."
+                },
+                "loop": {
+                  "type": "boolean",
+                  "description": "Loop the frames when fps is set."
+                }
+              },
+              "required": [
+                "frame_size",
+                "frames"
+              ],
+              "additionalProperties": false,
+              "description": "Animate a custom texture as a sprite sheet."
+            },
+            "rate": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Steady emission, particles per second. Mutually exclusive with burst."
+            },
+            "burst": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "description": "Emit this many particles at once when the emitter starts. Mutually exclusive with rate."
+            },
+            "max_particles": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "description": "Cap on live particles for a steady emitter."
+            },
+            "looping": {
+              "type": "boolean",
+              "description": "Emitter restarts after duration (+ sleep_time). An existing effect keeps its mode; a new one loops for rate and runs once for burst. Emitters fired from animation keyframes should not loop in Bedrock."
+            },
+            "duration": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Seconds the emitter is active per cycle. Loops default to 10: with no sleep_time the game emits continuously either way, and Blockbench's preview restarts a looping emitter every `duration` seconds, so keep it at least as long as the clip."
+            },
+            "sleep_time": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Pause between looping cycles, in seconds."
+            },
+            "shape": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "point",
+                    "sphere",
+                    "box",
+                    "disc",
+                    "entity_aabb"
+                  ],
+                  "description": "point: one spot. sphere/disc: radius around the emitter. box: half_dimensions. entity_aabb: the entity's hitbox (in-game only; Blockbench previews it as a point)."
+                },
+                "offset": {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    ]
+                  },
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "description": "Spawn center offset from the emitter, in blocks."
+                },
+                "radius": {
+                  "$ref": "#/properties/design/properties/shape/properties/offset/items",
+                  "description": "Sphere or disc radius in blocks."
+                },
+                "half_dimensions": {
+                  "$ref": "#/properties/design/properties/shape/properties/offset",
+                  "description": "Box half extents in blocks."
+                },
+                "plane_normal": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "enum": [
+                        "x",
+                        "y",
+                        "z"
+                      ]
+                    },
+                    {
+                      "$ref": "#/properties/design/properties/shape/properties/offset"
+                    }
+                  ],
+                  "description": "Disc facing; y (the default) lays it flat."
+                },
+                "surface_only": {
+                  "type": "boolean",
+                  "description": "Spawn on the surface/rim instead of throughout the volume."
+                }
+              },
+              "required": [
+                "type"
+              ],
+              "additionalProperties": false,
+              "description": "Emitter shape."
+            },
+            "direction": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": [
+                    "outwards",
+                    "inwards"
+                  ]
+                },
+                {
+                  "$ref": "#/properties/design/properties/shape/properties/offset"
+                }
+              ],
+              "description": "Initial direction: away from or toward the shape center, or a vector such as [0, 1, 0] (up). Molang allowed, e.g. ['math.random(-0.2,0.2)', 1, 0]."
+            },
+            "local_space": {
+              "type": "boolean",
+              "description": "Particles move with the emitter (auras, rings on a moving bone). False leaves them behind (smoke, trails)."
+            },
+            "lifetime": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                {
+                  "type": "string",
+                  "minLength": 1
+                }
+              ],
+              "description": "Particle lifetime in seconds; [min, max] picks a random value per particle."
+            },
+            "speed": {
+              "$ref": "#/properties/design/properties/lifetime",
+              "description": "Initial speed in blocks per second; [min, max] randomizes it."
+            },
+            "acceleration": {
+              "$ref": "#/properties/design/properties/shape/properties/offset",
+              "description": "Blocks per second squared, e.g. [0, -9.8, 0] for gravity or [0, 0.5, 0] for rising smoke."
+            },
+            "drag": {
+              "type": "number",
+              "minimum": 0,
+              "description": "Linear drag coefficient; 1-3 slows bursts naturally."
+            },
+            "size": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ],
+              "description": "Billboard half-width in blocks (Bedrock sizes are half extents: 0.5 spans a whole block), or [start, end] to grow or shrink over life. Vanilla smoke is 0.1."
+            },
+            "size_variation": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Random size spread per particle, 0-1 (0.3 means +/-15%)."
+            },
+            "spin": {
+              "type": "object",
+              "properties": {
+                "initial": {
+                  "$ref": "#/properties/design/properties/lifetime"
+                },
+                "rate": {
+                  "$ref": "#/properties/design/properties/lifetime"
+                }
+              },
+              "additionalProperties": false,
+              "description": "Billboard rotation in degrees and degrees per second."
+            },
+            "color": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/properties/design/properties/color/anyOf/0"
+                  },
+                  "minItems": 2,
+                  "maxItems": 8
+                }
+              ],
+              "description": "Tint as #RRGGBB/#RRGGBBAA, or 2-8 colors spread evenly over the particle's life. White keeps a sprite's own colors."
+            },
+            "fade_out": {
+              "type": "boolean",
+              "description": "true fades alpha to zero at the end of life; false makes the end opaque again. Without color it adjusts the current tint. Needs particles_blend or particles_add to look smooth."
+            },
+            "facing": {
+              "type": "string",
+              "enum": [
+                "lookat_xyz",
+                "lookat_y",
+                "rotate_xyz",
+                "rotate_y",
+                "direction_x",
+                "direction_y",
+                "direction_z",
+                "lookat_direction",
+                "emitter_transform_xy",
+                "emitter_transform_xz",
+                "emitter_transform_yz"
+              ],
+              "description": "Billboard orientation. lookat_xyz faces the camera; lookat_y stays upright; direction_* and lookat_direction stretch along velocity (sparks, rain)."
+            },
+            "lighting": {
+              "type": "boolean",
+              "description": "Shade the particle by world light. Leave off for glowing effects."
+            },
+            "collision": {
+              "type": "object",
+              "properties": {
+                "radius": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 0.5,
+                  "description": "Collision radius in blocks (Bedrock allows up to 0.5)."
+                },
+                "bounciness": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Coefficient of restitution; 0 stops dead, 0.5 bounces."
+                },
+                "drag": {
+                  "type": "number",
+                  "minimum": 0,
+                  "description": "Speed lost while sliding."
+                },
+                "expire_on_contact": {
+                  "type": "boolean",
+                  "description": "Remove the particle when it hits a block (drips, rain)."
+                }
+              },
+              "required": [
+                "radius"
+              ],
+              "additionalProperties": false,
+              "description": "Collide with world blocks. Blockbench's preview has no blocks, so collisions only show in game."
+            },
+            "components": {
+              "type": "object",
+              "additionalProperties": {},
+              "description": "Raw Bedrock components merged over the built effect, keyed like minecraft:particle_motion_dynamic. Objects merge; null deletes a component or field. Use for anything the knobs do not cover."
+            },
+            "curves": {
+              "type": "object",
+              "additionalProperties": {},
+              "description": "Raw Bedrock curves (variable.<name> keys), merged over the built effect."
+            },
+            "events": {
+              "type": "object",
+              "additionalProperties": {},
+              "description": "Raw Bedrock events, merged over the built effect."
+            }
+          },
+          "additionalProperties": false
+        },
+        "raw": {
+          "type": "object",
+          "additionalProperties": {},
+          "description": "A complete particle file instead of preset/design; its identifier is replaced."
+        },
+        "texture_image": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Workspace PNG to use as a custom texture; copied to <pack_root>/textures/particle/<effect name>.png."
+        },
+        "pack_root": {
+          "type": "string",
+          "default": ".",
+          "description": "Resource-pack-style folder inside the workspace (usually the model's folder or an RP root)."
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A .bbmodel the effect is for; the result then includes the keyframe file path relative to it."
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false,
+          "description": "Replace an existing effect file (create) or a texture PNG with different content (create and update)."
+        }
+      },
+      "required": [
+        "identifier"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Particle Effect",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_particle_pack",
+    "title": "Particle Pack",
+    "description": "Delivers the particle effects a .bbmodel's animations use into a Bedrock resource pack: writes particles/<name>.json, copies custom textures to textures/particle/, and returns the client entity particle_effects map. Reports keyframes with no effect file, missing locators and effect name conflicts. Refuses to overwrite files with different content unless overwrite is true.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "destination": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Resource pack root inside the workspace."
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file",
+        "destination"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Particle Pack",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_convert_legacy",
+    "title": "Convert to Blockbench 4",
+    "description": "Writes a copy of a .bbmodel in the 4.10 layout that Blockbench 4.x can open (a 5.0 file opens there as an empty scene). Mirrors Blockbench's Export Legacy Project: groups are inlined into the outliner and position/rotation X and rotation Y keyframes are negated.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Output .bbmodel path inside the workspace."
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file",
+        "output"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Convert to Blockbench 4",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_export_bedrock_geometry",
+    "title": "Export Bedrock Geometry",
+    "description": "Compiles a .bbmodel to Minecraft Bedrock geometry (.geo.json) using the same conventions as Blockbench's Bedrock codec: mirrored X, flipped up/down UVs, bb_main for root cubes, and visible bounds. Only cubes are exported; other element types are listed in skipped. Returns the JSON inline when no output path is given.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Output .json path inside the workspace; omit to return the geometry inline."
+        },
+        "identifier": {
+          "type": "string",
+          "description": "Geometry identifier; defaults to the model identifier or name."
+        },
+        "visible_bounds": {
+          "type": "boolean",
+          "default": true
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Export Bedrock Geometry",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_export_bedrock_animation",
+    "title": "Export Bedrock Animation",
+    "description": "Compiles .bbmodel animations to Bedrock animation JSON (format_version 1.8.0), mirroring position X and rotation X/Y like Blockbench's Bedrock animation codec. Select animations by name or UUID; defaults to all. Returns JSON inline when no output path is given.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Output .json path inside the workspace; omit to return the animation JSON inline."
+        },
+        "animations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "default": [],
+          "description": "Animation names or UUIDs; defaults to all animations."
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Export Bedrock Animation",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_export_java_block",
+    "title": "Export Java Block/Item Model",
+    "description": "Compiles a .bbmodel to a Minecraft Java Edition block/item model .json the way Blockbench's Java Block/Item codec does: format_version, textures map (#id → namespace:folder/name), elements with 16-scale UVs, rotation (single-axis angle/axis for older versions, x/y/z for 1.21.11+ and 26.3), cullface, tintindex, display, groups and ambientocclusion. Meshes and other non-cube elements are skipped and listed in notes. Returns the JSON inline when no output path is given.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Output .json path inside the workspace (usually assets/<namespace>/models/block/<name>.json); omit to return the model inline."
+        },
+        "version": {
+          "type": "string",
+          "enum": [
+            "1.9.0",
+            "1.21.6",
+            "1.21.11",
+            "26.3"
+          ],
+          "description": "Target java_block_version; defaults to the model's own, then 26.3."
+        },
+        "export_groups": {
+          "type": "boolean",
+          "description": "Write Blockbench's groups outliner export (default true, like Blockbench)."
+        },
+        "export_pivots": {
+          "type": "boolean",
+          "description": "Write zero-angle rotation blocks for cubes with a pivot (Blockbench's java_export_pivots, default true)."
+        },
+        "credit": {
+          "type": "string",
+          "description": "Credit line; defaults to Blockbench's."
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Export Java Block/Item Model",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_import_java_block",
+    "title": "Import Java Block/Item Model",
+    "description": "Converts a Minecraft Java Edition block/item model .json into a new java_block .bbmodel, porting Blockbench's Java Block/Item import: elements become cubes (UVs scaled to the project resolution), rotations, cullface, tintindex, display and groups are kept, and parent models are resolved and merged the way Blockbench's 'resolve parent' does. Textures are embedded when their PNGs are found in the model's resource pack or in resource_packs; otherwise they stay path-linked (namespace:folder/name).",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to the Java model .json inside the workspace, ideally inside a resource pack (…/assets/<namespace>/models/…)."
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "description": "New .bbmodel path inside the workspace."
+        },
+        "resource_packs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "default": [],
+          "description": "Extra resource pack folders (containing assets/) searched for textures and parent models, e.g. an extracted vanilla pack."
+        },
+        "resolve_parents": {
+          "type": "boolean",
+          "default": true,
+          "description": "Merge parent models found in the packs."
+        },
+        "default_version": {
+          "type": "string",
+          "enum": [
+            "1.9.0",
+            "1.21.6",
+            "1.21.11",
+            "26.3"
+          ],
+          "description": "java_block_version for files without format_version (Blockbench's default: 26.3)."
+        },
+        "name": {
+          "type": "string"
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "model",
+        "output"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Import Java Block/Item Model",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_export_modded_entity",
+    "title": "Export Modded Entity (Java)",
+    "description": "Compiles a .bbmodel to a Java entity model class with the same templates and code generation as Blockbench's Modded Entity exporter. Templates: 1.12 (Forge 1.7 - 1.13), 1.14 (Forge 1.14 (MCP)), 1.14_mojmaps (Forge 1.14 (Mojmaps)), 1.15 (Forge 1.15 - 1.16 (MCP)), 1.15_mojmaps (Forge 1.15 - 1.16 (Mojmaps)), 1.17 (Forge 1.17+ (Mojmaps)), 1.17_yarn (Fabric 1.17+ (Yarn)). Groups become bones, rotated cubes get _r1 rotation parts like Blockbench's, root cubes go in bb_main. Only cubes are exported; skipped elements, renamed bones and floored sizes are listed in notes. Returns the code inline when no output path is given.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "template": {
+          "type": "string",
+          "enum": [
+            "1.12",
+            "1.14",
+            "1.14_mojmaps",
+            "1.15",
+            "1.15_mojmaps",
+            "1.17",
+            "1.17_yarn"
+          ],
+          "default": "1.17",
+          "description": "Loader, mappings and Minecraft version of the generated class."
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Output .java path inside the workspace; omit to return the code inline."
+        },
+        "model_name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Class name source; defaults to the model identifier, then the model name."
+        },
+        "entity_class": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Entity type in the generated generics; defaults to the project's setting, then Entity."
+        },
+        "flip_y": {
+          "type": "boolean",
+          "description": "Blockbench's Flip Y option (default true): Y-down pivots, root bones offset by 24."
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Export Modded Entity (Java)",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_render",
+    "title": "Render Model",
+    "description": "Renders a .bbmodel file to a PNG with bb-render (headless three.js WebGPU), without Blockbench. Returns the image and its path. Optionally poses the model at a time in an animation clip. Views are relative to the model's front (-Z). The first render on a machine downloads and installs the render engine's packages with npm (three, three-blockbench and Dawn, about 130 MB) into a per-user cache folder; later renders reuse them.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "view": {
+          "type": "string",
+          "enum": [
+            "front",
+            "back",
+            "left",
+            "right",
+            "three-quarter",
+            "iso",
+            "top"
+          ],
+          "default": "three-quarter"
+        },
+        "preset": {
+          "type": "string",
+          "enum": [
+            "showcase",
+            "turntable",
+            "icon",
+            "sprite-sheet-frame"
+          ],
+          "description": "bb-render preset; icon is orthographic with a transparent background."
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 4096,
+          "default": 768
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 4096,
+          "default": 768
+        },
+        "transparent": {
+          "type": "boolean",
+          "default": false
+        },
+        "orthographic": {
+          "type": "boolean",
+          "default": false
+        },
+        "lighting": {
+          "type": "string",
+          "enum": [
+            "studio",
+            "outdoor",
+            "flat"
+          ]
+        },
+        "output": {
+          "type": "string",
+          "description": "PNG path inside the workspace; defaults to a scratch file outside it."
+        },
+        "overwrite": {
+          "type": "boolean",
+          "default": false,
+          "description": "Allow output to replace an existing PNG."
+        },
+        "clip": {
+          "type": "string",
+          "description": "Animation clip name or index; renders the pose at time."
+        },
+        "time": {
+          "type": "number",
+          "minimum": 0,
+          "default": 0,
+          "description": "Clip time in seconds."
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Render Model",
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "openWorldHint": true
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_contact_sheet",
+    "title": "Render Contact Sheet",
+    "description": "Renders several named views of a .bbmodel (front, right, back, left, three-quarter, top by default) with identical settings and returns every image, labeled. Use it to review a model from all sides in one call, for example after bbmodel_validate. Flat lighting and an orthographic camera make faces easy to compare. The first render on a machine downloads and installs the render engine's packages with npm (three, three-blockbench and Dawn, about 130 MB) into a per-user cache folder; later renders reuse them.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel file, absolute or relative to the first workspace root."
+        },
+        "views": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "front",
+              "back",
+              "left",
+              "right",
+              "three-quarter",
+              "iso",
+              "top"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 7,
+          "default": [
+            "front",
+            "right",
+            "back",
+            "left",
+            "three-quarter",
+            "top"
+          ]
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 2048,
+          "default": 384,
+          "description": "Width and height of each view."
+        },
+        "orthographic": {
+          "type": "boolean",
+          "default": true
+        },
+        "lighting": {
+          "type": "string",
+          "enum": [
+            "studio",
+            "outdoor",
+            "flat"
+          ],
+          "default": "flat"
+        },
+        "clip": {
+          "type": "string",
+          "description": "Animation clip name or index; renders the pose at time."
+        },
+        "time": {
+          "type": "number",
+          "minimum": 0,
+          "default": 0,
+          "description": "Clip time in seconds."
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Render Contact Sheet",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": true
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "bbmodel_web_url",
+    "title": "Blockbench Web App Link",
+    "description": "Makes a link that opens a .bbmodel (or a Bedrock/Java .json model) in the Blockbench web app, with the file carried in the URL's loaddata parameter, so nothing is uploaded. Returns tiers: url (the complete model) when it is short enough to paste; otherwise geometry_url (the model without texture images) when that fits, plus launcher, a local .html page that opens the complete model in a Chromium browser when its URL is under about 2 MB. Share the url, geometry_url or launcher.file_url with the user. Write tools already include these links as web_app.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path to a .bbmodel or model .json file, absolute or relative to the first workspace root."
+        },
+        "inline_max": {
+          "type": "integer",
+          "minimum": 200,
+          "maximum": 2000000,
+          "description": "Longest URL to return inline, in characters. Defaults to the server setting (8000); raise it to get the complete model's URL even when it is long."
+        }
+      },
+      "required": [
+        "file"
+      ],
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Blockbench Web App Link",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  },
+  {
+    "name": "blockbench_launch",
+    "title": "Launch Blockbench Desktop",
+    "description": "Starts the Blockbench desktop app, optionally opening a file from the workspace (.bbmodel, .json, .obj, .gltf, .glb or .png). If Blockbench is already running, the file opens as a new tab in that window. Set wait_for_mcp_ms to wait until the desktop Blockbench MCP plugin answers, before driving the app with that server. The app is found from --blockbench, $BLOCKBENCH_PATH, blockbench on PATH, or the standard install folders. On Linux it needs a display, and snap or flatpak builds may be unable to read folders outside your home.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1,
+          "description": "File to open, absolute or relative to the first workspace root."
+        },
+        "wait_for_mcp_ms": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 180000,
+          "default": 0,
+          "description": "Wait up to this long for the desktop plugin's MCP endpoint to answer; 0 returns right after launching."
+        }
+      },
+      "additionalProperties": false,
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "annotations": {
+      "title": "Launch Blockbench Desktop",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": true
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "scope": "ONLY three cached mapped NeoForge 21.1.251 Minecraft 1.21.1 source files; not vanilla full index or original mapping generation",
+  "sourceJar": "D:/MinecraftColony_1211/AI_Companion/jarvis-source/build/moddev/artifacts/neoforge-21.1.251-sources.jar",
+  "jarSHA256": "39f337736009e43cac97ceb43f6bc7127875668ea96f7d8fa6bc4893bf035721",
+  "sourceDir": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client",
+  "home": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home",
+  "files": [
+    {
+      "name": "net/minecraft/world/item/ItemStack.java",
+      "sha256": "ace64c8407e32e63183fca7ba7dff2523f3b01f300857c877ce8f2cb30ca9b6b"
+    },
+    {
+      "name": "net/minecraft/world/item/Item.java",
+      "sha256": "c4f2c7b6a36a100a2354f6c3024036b4a7608af69cf64473d1acba8bed766b56"
+    },
+    {
+      "name": "net/minecraft/core/BlockPos.java",
+      "sha256": "a30e8e979ab7a25808a06d4e0f4eae1bdb4b3349b28d624368e4bbb62b540fa4"
+    }
+  ],
+  "result": {
+    "minecraftPackages": [
+      "net.minecraft.core",
+      "net.minecraft.world.item"
+    ],
+    "fabricPackages": [],
+    "totalClasses": 3
+  }
+}

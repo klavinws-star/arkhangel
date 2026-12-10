@@ -1,0 +1,20 @@
+[
+  {
+    "pack": "harbor",
+    "version": "0.3.0",
+    "lockUnchanged": true
+  },
+  {
+    "pack": "workshop",
+    "version": "0.3.0",
+    "lockUnchanged": true
+  },
+  {
+    "pack": "emberwatch",
+    "version": "0.2.0",
+    "lockUnchanged": true,
+    "animatedTexture": "32x128, four 32x32 frames",
+    "resourcePackSHA256": "3ef8a5e68f90d4cfc8e8b825f6502c75a4861ec6c740c50f588b94c8afa95128",
+    "scope": "animation metadata and pixels, not in-game playback"
+  }
+]

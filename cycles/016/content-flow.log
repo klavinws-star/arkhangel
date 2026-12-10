@@ -1,0 +1,15 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS manager selects recipe for permuted inputs
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS manager rejects wrong inputs
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS crafted seal satisfies original advancement predicate
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS ordinary paper rejected
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS incorrect model data rejected
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS initial progress incomplete
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS criterion grant completes requirements
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS revocation clears completion
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS native item command parser produces expected component
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS native item predicate parser accepts exact component only
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS negative PackTest item predicate
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: PASS invalid component value rejected
+[09:47:16] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: RESULT 12
+

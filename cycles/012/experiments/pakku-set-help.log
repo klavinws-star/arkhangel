@@ -1,0 +1,11 @@
+
+Usage: pakku set [<options>]
+
+  Set properties of the lock file
+
+Options:
+  -t, --target=(curseforge|modrinth|multiplatform)
+                                  Change the target of the pack
+  -v, --mc-versions=<text>...     Change the minecraft versions
+  -l, --loaders=<name>=<version>  Change the mod loaders
+  -h, --help                      Show this message and exit

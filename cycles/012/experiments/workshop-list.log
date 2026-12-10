@@ -1,0 +1,11 @@
+
+1 dep   {mr=create-fabric} Create Fabric                             MOD BOTH  
+        {mr=emi}           EMI                                       MOD BOTH  
+        {mr=fabric-api}    Fabric API                                MOD BOTH  
+        {mr=jade}          Jade ?                                   MOD BOTH  
+        {mr=lithium}       Lithium                                   MOD BOTH  
+        {mr=sodium}        Sodium                                    MOD CLIENT
+
+Projects total: 6
+
+

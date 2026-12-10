@@ -1,0 +1,26 @@
+[
+  {
+    "pack": "harbor",
+    "version": "0.2.0",
+    "changes": [
+      "alternative meal based on actual fish stew recipe",
+      "native sleep criterion from vanilla 1.21.1"
+    ],
+    "advancements": 7,
+    "datapackSHA256": "80bcaf84de69692bc5e8c255a409f8ae8aa616da11b49d8a2691a5c4eb97bf55",
+    "lockIdentical": true,
+    "scope": "static upgrade; actual advancement triggers from source, not runtime verified"
+  },
+  {
+    "pack": "workshop",
+    "version": "0.2.0",
+    "changes": [
+      "reuse actual Create advancement trigger IDs and empty conditions; original texts",
+      "iron sheet outcome goal"
+    ],
+    "advancements": 7,
+    "datapackSHA256": "2841c95fb91dcda9ff2073c251637c9531ab716833efee194609c78d0b374979",
+    "lockIdentical": true,
+    "scope": "static upgrade; actual advancement triggers from source, not runtime verified"
+  }
+]

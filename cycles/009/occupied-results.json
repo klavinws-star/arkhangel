@@ -1,0 +1,1961 @@
+{
+  "assertions": 8,
+  "pairs": 34,
+  "exactOccupiedPairs": 0,
+  "exactNamePairs": 0,
+  "rows": [
+    {
+      "a": "data/kaisyn/structure/outpost/camps/savanna_plateau/side/tent_savanna_plateau_2.nbt",
+      "b": "data/kaisyn/structure/outpost/camps/savanna_plateau/side/tent_savanna_plateau_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 74,
+              "occupiedB": 89,
+              "intersection": 47,
+              "union": 116,
+              "jaccard": 0.4051724137931034,
+              "sameBlockNames": 30,
+              "sameRawStateOnly": 29,
+              "blockEntitiesA": 2,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/minecraft/structure/nether_fortress/inside/nether_fortress_inside_long_room3.nbt",
+      "b": "data/minecraft/structure/nether_fortress/inside/nether_fortress_inside_long_room2.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 304,
+              "occupiedB": 157,
+              "intersection": 157,
+              "union": 304,
+              "jaccard": 0.5164473684210527,
+              "sameBlockNames": 115,
+              "sameRawStateOnly": 115,
+              "blockEntitiesA": 2,
+              "blockEntitiesB": 1
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 304,
+              "occupiedB": 157,
+              "intersection": 157,
+              "union": 304,
+              "jaccard": 0.5164473684210527,
+              "sameBlockNames": 115,
+              "sameRawStateOnly": 108,
+              "blockEntitiesA": 2,
+              "blockEntitiesB": 1
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_10.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 7,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 13,
+              "jaccard": 0.3076923076923077,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 7,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 13,
+              "jaccard": 0.3076923076923077,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 7,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 13,
+              "jaccard": 0.3076923076923077,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 7,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 13,
+              "jaccard": 0.3076923076923077,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_11.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 24,
+              "jaccard": 0.16666666666666666,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 24,
+              "jaccard": 0.16666666666666666,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 24,
+              "jaccard": 0.16666666666666666,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 24,
+              "jaccard": 0.16666666666666666,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_11.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_10.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 7,
+              "intersection": 4,
+              "union": 21,
+              "jaccard": 0.19047619047619047,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 7,
+              "intersection": 4,
+              "union": 21,
+              "jaccard": 0.19047619047619047,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 7,
+              "intersection": 4,
+              "union": 21,
+              "jaccard": 0.19047619047619047,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 18,
+              "occupiedB": 7,
+              "intersection": 4,
+              "union": 21,
+              "jaccard": 0.19047619047619047,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_12.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 10,
+              "intersection": 7,
+              "union": 35,
+              "jaccard": 0.2,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 10,
+              "intersection": 7,
+              "union": 35,
+              "jaccard": 0.2,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 10,
+              "intersection": 7,
+              "union": 35,
+              "jaccard": 0.2,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 10,
+              "intersection": 7,
+              "union": 35,
+              "jaccard": 0.2,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_12.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_10.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 7,
+              "intersection": 7,
+              "union": 32,
+              "jaccard": 0.21875,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 7,
+              "intersection": 7,
+              "union": 32,
+              "jaccard": 0.21875,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 7,
+              "intersection": 7,
+              "union": 32,
+              "jaccard": 0.21875,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 7,
+              "intersection": 7,
+              "union": 32,
+              "jaccard": 0.21875,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_12.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_11.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 18,
+              "intersection": 11,
+              "union": 39,
+              "jaccard": 0.28205128205128205,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 18,
+              "intersection": 11,
+              "union": 39,
+              "jaccard": 0.28205128205128205,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 18,
+              "intersection": 11,
+              "union": 39,
+              "jaccard": 0.28205128205128205,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 32,
+              "occupiedB": 18,
+              "intersection": 11,
+              "union": 39,
+              "jaccard": 0.28205128205128205,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 8,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_13.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 17,
+              "jaccard": 0.23529411764705882,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 17,
+              "jaccard": 0.23529411764705882,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 17,
+              "jaccard": 0.23529411764705882,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 10,
+              "intersection": 4,
+              "union": 17,
+              "jaccard": 0.23529411764705882,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_13.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_10.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 7,
+              "intersection": 5,
+              "union": 13,
+              "jaccard": 0.38461538461538464,
+              "sameBlockNames": 5,
+              "sameRawStateOnly": 5,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 7,
+              "intersection": 6,
+              "union": 12,
+              "jaccard": 0.5,
+              "sameBlockNames": 6,
+              "sameRawStateOnly": 2,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 7,
+              "intersection": 6,
+              "union": 12,
+              "jaccard": 0.5,
+              "sameBlockNames": 6,
+              "sameRawStateOnly": 2,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 7,
+              "intersection": 5,
+              "union": 13,
+              "jaccard": 0.38461538461538464,
+              "sameBlockNames": 5,
+              "sameRawStateOnly": 1,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_13.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_11.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 18,
+              "intersection": 4,
+              "union": 25,
+              "jaccard": 0.16,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 18,
+              "intersection": 4,
+              "union": 25,
+              "jaccard": 0.16,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 18,
+              "intersection": 4,
+              "union": 25,
+              "jaccard": 0.16,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 18,
+              "intersection": 4,
+              "union": 25,
+              "jaccard": 0.16,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/donjon/coloseum_part/deco_13.nbt",
+      "b": "data/nova_structures/structure/donjon/coloseum_part/deco_12.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 32,
+              "intersection": 11,
+              "union": 32,
+              "jaccard": 0.34375,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 4,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 8
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 90,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 32,
+              "intersection": 11,
+              "union": 32,
+              "jaccard": 0.34375,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 8
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 32,
+              "intersection": 11,
+              "union": 32,
+              "jaccard": 0.34375,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 8
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 270,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 11,
+              "occupiedB": 32,
+              "intersection": 11,
+              "union": 32,
+              "jaccard": 0.34375,
+              "sameBlockNames": 4,
+              "sameRawStateOnly": 0,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 8
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/end_castle/tower/spiral2_curve_4.nbt",
+      "b": "data/nova_structures/structure/end_castle/tower/spiral2_curve_3.nbt",
+      "checks": [
+        {
+          "rotation": 180,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 140,
+              "occupiedB": 140,
+              "intersection": 130,
+              "union": 150,
+              "jaccard": 0.8666666666666667,
+              "sameBlockNames": 130,
+              "sameRawStateOnly": 121,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/end_castle/tower/spiral_curve_1.nbt",
+      "b": "data/nova_structures/structure/end_castle/tower/spiral_curve_2.nbt",
+      "checks": [
+        {
+          "rotation": 180,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 140,
+              "occupiedB": 140,
+              "intersection": 130,
+              "union": 150,
+              "jaccard": 0.8666666666666667,
+              "sameBlockNames": 130,
+              "sameRawStateOnly": 121,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_sc.nbt",
+      "b": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_sa.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 414,
+              "occupiedB": 398,
+              "intersection": 395,
+              "union": 417,
+              "jaccard": 0.947242206235012,
+              "sameBlockNames": 395,
+              "sameRawStateOnly": 395,
+              "blockEntitiesA": 2,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 414,
+              "occupiedB": 398,
+              "intersection": 397,
+              "union": 415,
+              "jaccard": 0.9566265060240964,
+              "sameBlockNames": 395,
+              "sameRawStateOnly": 383,
+              "blockEntitiesA": 2,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_srb.nbt",
+      "b": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_sa.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 406,
+              "occupiedB": 398,
+              "intersection": 395,
+              "union": 409,
+              "jaccard": 0.9657701711491442,
+              "sameBlockNames": 395,
+              "sameRawStateOnly": 391,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 406,
+              "occupiedB": 398,
+              "intersection": 398,
+              "union": 406,
+              "jaccard": 0.9802955665024631,
+              "sameBlockNames": 397,
+              "sameRawStateOnly": 389,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_srb.nbt",
+      "b": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_sc.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 406,
+              "occupiedB": 414,
+              "intersection": 397,
+              "union": 423,
+              "jaccard": 0.9385342789598109,
+              "sameBlockNames": 395,
+              "sameRawStateOnly": 391,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 2
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 406,
+              "occupiedB": 414,
+              "intersection": 396,
+              "union": 424,
+              "jaccard": 0.9339622641509434,
+              "sameBlockNames": 395,
+              "sameRawStateOnly": 387,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 2
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_a.nbt",
+      "b": "data/nova_structures/structure/illager_hideout/illager_hideout_path_short_b.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 205,
+              "occupiedB": 213,
+              "intersection": 204,
+              "union": 214,
+              "jaccard": 0.9532710280373832,
+              "sameBlockNames": 204,
+              "sameRawStateOnly": 204,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 205,
+              "occupiedB": 213,
+              "intersection": 203,
+              "union": 215,
+              "jaccard": 0.9441860465116279,
+              "sameBlockNames": 203,
+              "sameRawStateOnly": 199,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 205,
+              "occupiedB": 213,
+              "intersection": 203,
+              "union": 215,
+              "jaccard": 0.9441860465116279,
+              "sameBlockNames": 203,
+              "sameRawStateOnly": 201,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 205,
+              "occupiedB": 213,
+              "intersection": 205,
+              "union": 213,
+              "jaccard": 0.9624413145539906,
+              "sameBlockNames": 204,
+              "sameRawStateOnly": 202,
+              "blockEntitiesA": 3,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/lone_citadel/room_content/deko_berry.nbt",
+      "b": "data/nova_structures/structure/lone_citadel/room_content/deko_barrels.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 12,
+              "occupiedB": 7,
+              "intersection": 7,
+              "union": 12,
+              "jaccard": 0.5833333333333334,
+              "sameBlockNames": 1,
+              "sameRawStateOnly": 1,
+              "blockEntitiesA": 1,
+              "blockEntitiesB": 2
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/lone_citadel/room_content/deko_target.nbt",
+      "b": "data/nova_structures/structure/lone_citadel/room_content/deko_barrels.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 6,
+              "occupiedB": 7,
+              "intersection": 2,
+              "union": 11,
+              "jaccard": 0.18181818181818182,
+              "sameBlockNames": 1,
+              "sameRawStateOnly": 1,
+              "blockEntitiesA": 1,
+              "blockEntitiesB": 2
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/lone_citadel/room_content/deko_target.nbt",
+      "b": "data/nova_structures/structure/lone_citadel/room_content/deko_berry.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 6,
+              "occupiedB": 12,
+              "intersection": 2,
+              "union": 16,
+              "jaccard": 0.125,
+              "sameBlockNames": 1,
+              "sameRawStateOnly": 1,
+              "blockEntitiesA": 1,
+              "blockEntitiesB": 1
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_house_small_2.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_house_small_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 96,
+              "occupiedB": 134,
+              "intersection": 94,
+              "union": 136,
+              "jaccard": 0.6911764705882353,
+              "sameBlockNames": 82,
+              "sameRawStateOnly": 82,
+              "blockEntitiesA": 11,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 96,
+              "occupiedB": 134,
+              "intersection": 92,
+              "union": 138,
+              "jaccard": 0.6666666666666666,
+              "sameBlockNames": 43,
+              "sameRawStateOnly": 37,
+              "blockEntitiesA": 11,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_house_small_3.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_house_small_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 82,
+              "occupiedB": 134,
+              "intersection": 74,
+              "union": 142,
+              "jaccard": 0.5211267605633803,
+              "sameBlockNames": 64,
+              "sameRawStateOnly": 64,
+              "blockEntitiesA": 14,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 82,
+              "occupiedB": 134,
+              "intersection": 74,
+              "union": 142,
+              "jaccard": 0.5211267605633803,
+              "sameBlockNames": 34,
+              "sameRawStateOnly": 34,
+              "blockEntitiesA": 14,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_house_small_3.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_house_small_2.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 82,
+              "occupiedB": 96,
+              "intersection": 75,
+              "union": 103,
+              "jaccard": 0.7281553398058253,
+              "sameBlockNames": 70,
+              "sameRawStateOnly": 70,
+              "blockEntitiesA": 14,
+              "blockEntitiesB": 11
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 82,
+              "occupiedB": 96,
+              "intersection": 76,
+              "union": 102,
+              "jaccard": 0.7450980392156863,
+              "sameBlockNames": 36,
+              "sameRawStateOnly": 36,
+              "blockEntitiesA": 14,
+              "blockEntitiesB": 11
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_house_small_4.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_house_small_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 67,
+              "occupiedB": 134,
+              "intersection": 60,
+              "union": 141,
+              "jaccard": 0.425531914893617,
+              "sameBlockNames": 50,
+              "sameRawStateOnly": 50,
+              "blockEntitiesA": 13,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 67,
+              "occupiedB": 134,
+              "intersection": 59,
+              "union": 142,
+              "jaccard": 0.4154929577464789,
+              "sameBlockNames": 29,
+              "sameRawStateOnly": 29,
+              "blockEntitiesA": 13,
+              "blockEntitiesB": 3
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_house_small_4.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_house_small_2.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 67,
+              "occupiedB": 96,
+              "intersection": 61,
+              "union": 102,
+              "jaccard": 0.5980392156862745,
+              "sameBlockNames": 53,
+              "sameRawStateOnly": 53,
+              "blockEntitiesA": 13,
+              "blockEntitiesB": 11
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 67,
+              "occupiedB": 96,
+              "intersection": 61,
+              "union": 102,
+              "jaccard": 0.5980392156862745,
+              "sameBlockNames": 29,
+              "sameRawStateOnly": 29,
+              "blockEntitiesA": 13,
+              "blockEntitiesB": 11
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_house_small_4.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_house_small_3.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 67,
+              "occupiedB": 82,
+              "intersection": 67,
+              "union": 82,
+              "jaccard": 0.8170731707317073,
+              "sameBlockNames": 61,
+              "sameRawStateOnly": 61,
+              "blockEntitiesA": 13,
+              "blockEntitiesB": 14
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 67,
+              "occupiedB": 82,
+              "intersection": 64,
+              "union": 85,
+              "jaccard": 0.7529411764705882,
+              "sameBlockNames": 34,
+              "sameRawStateOnly": 34,
+              "blockEntitiesA": 13,
+              "blockEntitiesB": 14
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_2.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 420,
+              "occupiedB": 516,
+              "intersection": 402,
+              "union": 534,
+              "jaccard": 0.7528089887640449,
+              "sameBlockNames": 382,
+              "sameRawStateOnly": 382,
+              "blockEntitiesA": 29,
+              "blockEntitiesB": 9
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 420,
+              "occupiedB": 516,
+              "intersection": 193,
+              "union": 743,
+              "jaccard": 0.2597577388963661,
+              "sameBlockNames": 107,
+              "sameRawStateOnly": 105,
+              "blockEntitiesA": 29,
+              "blockEntitiesB": 9
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_3.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 360,
+              "occupiedB": 516,
+              "intersection": 319,
+              "union": 557,
+              "jaccard": 0.5727109515260324,
+              "sameBlockNames": 297,
+              "sameRawStateOnly": 296,
+              "blockEntitiesA": 54,
+              "blockEntitiesB": 9
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 360,
+              "occupiedB": 516,
+              "intersection": 174,
+              "union": 702,
+              "jaccard": 0.24786324786324787,
+              "sameBlockNames": 100,
+              "sameRawStateOnly": 99,
+              "blockEntitiesA": 54,
+              "blockEntitiesB": 9
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_3.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_2.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 360,
+              "occupiedB": 420,
+              "intersection": 336,
+              "union": 444,
+              "jaccard": 0.7567567567567568,
+              "sameBlockNames": 323,
+              "sameRawStateOnly": 322,
+              "blockEntitiesA": 54,
+              "blockEntitiesB": 29
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 360,
+              "occupiedB": 420,
+              "intersection": 166,
+              "union": 614,
+              "jaccard": 0.2703583061889251,
+              "sameBlockNames": 104,
+              "sameRawStateOnly": 104,
+              "blockEntitiesA": 54,
+              "blockEntitiesB": 29
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_4.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_1.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 249,
+              "occupiedB": 516,
+              "intersection": 207,
+              "union": 558,
+              "jaccard": 0.3709677419354839,
+              "sameBlockNames": 191,
+              "sameRawStateOnly": 190,
+              "blockEntitiesA": 56,
+              "blockEntitiesB": 9
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 249,
+              "occupiedB": 516,
+              "intersection": 154,
+              "union": 611,
+              "jaccard": 0.2520458265139116,
+              "sameBlockNames": 96,
+              "sameRawStateOnly": 95,
+              "blockEntitiesA": 56,
+              "blockEntitiesB": 9
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_4.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_2.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 249,
+              "occupiedB": 420,
+              "intersection": 225,
+              "union": 444,
+              "jaccard": 0.5067567567567568,
+              "sameBlockNames": 211,
+              "sameRawStateOnly": 210,
+              "blockEntitiesA": 56,
+              "blockEntitiesB": 29
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 249,
+              "occupiedB": 420,
+              "intersection": 158,
+              "union": 511,
+              "jaccard": 0.30919765166340507,
+              "sameBlockNames": 101,
+              "sameRawStateOnly": 101,
+              "blockEntitiesA": 56,
+              "blockEntitiesB": 29
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_4.nbt",
+      "b": "data/nova_structures/structure/ruin_town/ruin_town_tower_house_3.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 249,
+              "occupiedB": 360,
+              "intersection": 248,
+              "union": 361,
+              "jaccard": 0.6869806094182825,
+              "sameBlockNames": 238,
+              "sameRawStateOnly": 238,
+              "blockEntitiesA": 56,
+              "blockEntitiesB": 54
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 0,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 249,
+              "occupiedB": 360,
+              "intersection": 172,
+              "union": 437,
+              "jaccard": 0.39359267734553777,
+              "sameBlockNames": 112,
+              "sameRawStateOnly": 112,
+              "blockEntitiesA": 56,
+              "blockEntitiesB": 54
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    },
+    {
+      "a": "data/nova_structures/structure/stray_fort/stray_fort_event_12b.nbt",
+      "b": "data/nova_structures/structure/stray_fort/stray_fort_event_11b.nbt",
+      "checks": [
+        {
+          "rotation": 0,
+          "mirrorX": false,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 84,
+              "occupiedB": 85,
+              "intersection": 66,
+              "union": 103,
+              "jaccard": 0.6407766990291263,
+              "sameBlockNames": 32,
+              "sameRawStateOnly": 31,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        },
+        {
+          "rotation": 180,
+          "mirrorX": true,
+          "status": "compared",
+          "palettes": [
+            {
+              "occupiedA": 84,
+              "occupiedB": 85,
+              "intersection": 67,
+              "union": 102,
+              "jaccard": 0.6568627450980392,
+              "sameBlockNames": 32,
+              "sameRawStateOnly": 29,
+              "blockEntitiesA": 4,
+              "blockEntitiesB": 4
+            }
+          ],
+          "exactOccupied": false,
+          "exactNames": false
+        }
+      ],
+      "exactOccupied": false,
+      "exactNames": false
+    }
+  ],
+  "scope": "nonair nonvoid voxels, palette order matched, no rotated block properties, NBT entity content, voxel shapes, terrain or jigsaw runtime collision proof"
+}

@@ -1,0 +1,12 @@
+{
+  "acceptedEula": false,
+  "freeKiB": 7304604,
+  "productAndQAArtifactPinsVerified": true,
+  "executed": false,
+  "expectedTests": [
+    "registration",
+    "ownerAndPersistence",
+    "navigation"
+  ],
+  "blocked": "operator has not independently accepted Minecraft EULA in run-gametest"
+}

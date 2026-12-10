@@ -1,0 +1,11 @@
+{
+  "skillVersion": "0.20.0",
+  "sourceArchiveSHA256": "649a9ca62f97e6b4b7f258fa5f066b710744b9de6d71e71b18ff6ca0afe79e8f",
+  "allSkillAssetsPresent": true,
+  "skillAssets": 71,
+  "all20ResearchReportsPresent": true,
+  "evidenceNotPublished": [
+    "../cycles/012/upstream-index.json"
+  ],
+  "scope": "historical source pins may refer to original bytes; public export is not a full backup"
+}

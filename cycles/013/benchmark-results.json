@@ -1,0 +1,773 @@
+[
+  {
+    "id": "develop",
+    "task": "exact-jar",
+    "ms": 144,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Selected: candidate-1-mod_archive_content (mod_archive_content, context.query)\nRoute: mod_archive_content\nExecuted: candidate-1-mod_archive_content\nSummary: Read fabric.mod.json from selected mod archive."
+        }
+      ],
+      "structuredContent": {
+        "appId": "mcp-server",
+        "requestText": "Read the exact metadata of this local Fabric jar",
+        "workspace": {
+          "root": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+          "kind": "modpack",
+          "currentRuntime": {
+            "source": "unknown",
+            "confidence": "unknown",
+            "evidenceSources": [],
+            "candidates": [],
+            "evidence": []
+          },
+          "facts": {
+            "hasGradle": false,
+            "hasJavaSource": false,
+            "hasKubeJS": true,
+            "hasProbeJS": false,
+            "hasModArchives": true,
+            "hasDatapack": true,
+            "hasResourcePack": false,
+            "buildFileCount": 0,
+            "javaSourceRootCount": 0,
+            "datapackRootCount": 1,
+            "resourcePackRootCount": 0,
+            "logPathCount": 0
+          }
+        },
+        "trace": {
+          "routeSteps": [
+            "mod_archive_content"
+          ],
+          "candidateIds": [
+            "candidate-1-mod_archive_content"
+          ],
+          "executedCandidateIds": [
+            "candidate-1-mod_archive_content"
+          ],
+          "contextCandidateIds": [],
+          "failedCandidateIds": [],
+          "skippedCandidateIds": [],
+          "docsSelectionCandidateIds": [],
+          "selectedDocsPackageIds": [],
+          "selectedCandidateId": "candidate-1-mod_archive_content",
+          "fallbackUsed": false
+        },
+        "promptGuidance": {
+          "policy": "bounded_active_prompt_fragments",
+          "activeFragmentIds": [
+            "workspace_summary",
+            "route_policy",
+            "tool_policy",
+            "kubejs_authoring_policy",
+            "task_intent_summary",
+            "task_route_policy",
+            "task_tool_policy",
+            "task_evidence_policy",
+            "service_profile"
+          ],
+          "exposedFragments": [
+            {
+              "id": "kubejs_authoring_policy",
+              "text": "KubeJS authoring policy: treat KubeJS as Minecraft scripting infrastructure rather than generic JS, organize scripts by lifecycle and event domain, avoid arbitrary const sprawl when named functions or clear registrations read better, avoid persistent console.* logging in committed scripts, prefer explicit debug gating for temporary diagnostics, verify ForgeEvents/NativeEvents against runtime and ProbeJS: core KubeJS 1.20.1 ForgeEvents is startup_scripts-only; NativeEvents needs EventJS on 1.20.1 or core KubeJS 1.21.1+; never move native event handlers across scopes without evidence, treat global/Global usage as shared KubeJS state requiring existing-script ownership evidence, named keys/functions, and explicit lifecycle boundaries; avoid hidden mutable globals, Scope: treat KubeJS as Minecraft lifecycle scripting, not a generic JS project; keep startup_scripts, server_scripts, client_scripts, and config responsibilities separate; do not add imports, exports, bundler patterns, or broad const sprawl without workspace precedent. Evidence: prefer ProbeJS/d.ts quick info, snippets, item/fluid/tag/registry/recipe summaries, existing scripts, datapack/resource-pack files, and mod archive IDs before generic JavaScript or memory-based API guesses. Events: verify ForgeEvents, NativeEvents, StartupEvents, ServerEvents, ClientEvents, and addon-provided globals against runtime/addons before moving handlers across scopes. State: treat global/Global as shared lifecycle state requiring existing-script ownership evidence, named keys/functions, and explicit initialization/read/write boundaries. Debug: avoid persistent console.* output in committed scripts; if diagnostics are needed, gate them behind an explicit debug flag and remove or document the cleanup path. Resources: connect scripts to datapack and resource-pack evidence for generated recipes, tags, loot, assets, models, lang keys, textures, and custom registries; report unresolved IDs instead of inventing them. Migration: for version changes, compare runtime, ProbeJS surface, docs, datapack/resource-pack profiles, NeoForged primers, misode version changelogs, and existing scripts before prescribing API/event renames. and rely on ProbeJS, workspace facts, and modding docs before generic JavaScript guesses."
+            },
+            {
+              "id": "task_evidence_policy",
+              "text": "Evidence policy: follow workspace_source -> mod_archive_content -> docs_lookup in order; prefer local Gradle, LSP, ProbeJS, datapack/assets, logs, and JAR evidence before optional docs or remote lookup."
+            },
+            {
+              "id": "service_profile",
+              "text": "Workspace kind: modpack\nRuntime: unknown / unknown\nGradle: not_found, source archives=0, declared source archives=0, declared binary archives=0, gradle cache source archives=0, gradle cache binary archives=0\nJava LSP: not_java_workspace, implemented=definition,references,hover,workspaceSymbol,diagnostics\nProbeJS types: not_found, files=0\nDatapack: ready, data=1, namespaces=lab\nResource pack: ready, assets=1, kinds=none\nMod archives: ready, archives=1\nSource indexes: not_found, databases=0\nGuidance: Use datapack data namespaces and concrete JSON content before docs fallback.\nGuidance: Use resource-pack assets, model references, and pack metadata before docs fallback.\nGuidance: For client visual tasks, check assets/models/blockstates plus registry and renderer wiring before docs.\nGuidance: Use discovered mod jar data/assets/source content for external mod evidence before assuming it is absent.\nMDM resources: unavailable; registry=D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources.\nReason: ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'\nGuidance: do not assume required offline packages are present when the registry cannot be read."
+            }
+          ]
+        },
+        "budget": {
+          "payloadPolicy": "bounded",
+          "maxArrayItems": 20,
+          "maxStringLength": 4000,
+          "maxDepth": 8,
+          "truncatedExecutionIds": []
+        },
+        "executions": [
+          {
+            "candidateId": "candidate-1-mod_archive_content",
+            "routeStep": "mod_archive_content",
+            "preferredTool": "context.query",
+            "status": "selected",
+            "attempted": true,
+            "summary": "Read fabric.mod.json from selected mod archive.",
+            "pathHints": [
+              "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar"
+            ],
+            "queryHint": "FarmersDelight-1.21.1-3.3.6+refabricated.jar fabric.mod.json",
+            "payload": {
+              "source": "mod_archive_content",
+              "mode": "read",
+              "sourceArchive": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+              "archiveMetadata": {
+                "loader": "fabric",
+                "modId": "farmersdelight",
+                "name": "Farmer's Delight",
+                "version": "1.21.1-3.3.6+refabricated",
+                "metadataPath": "fabric.mod.json"
+              },
+              "requestedPath": "fabric.mod.json",
+              "entry": {
+                "relativePath": "fabric.mod.json",
+                "domain": "metadata",
+                "sizeBytes": 1486
+              },
+              "content": "{\n  \"schemaVersion\": 1,\n  \"id\": \"farmersdelight\",\n  \"version\": \"1.21.1-3.3.6+refabricated\",\n  \"name\": \"Farmer's Delight\",\n  \"description\": \"A cozy expansion to farming and cooking!\",\n  \"authors\": [\n    \"Vectorwing, ChrysanthCow, MehVahdJukaar, cassiancc\"\n  ],\n  \"contributors\": [\n    \"vectorwing\"\n  ],\n  \"contact\": {\n    \"homepage\": \"https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated\",\n    \"sources\": \"https://github.com/MehVahdJukaar/FarmersDelightRefabricated\"\n  },\n  \"license\": \"MIT License\",\n  \"icon\": \"icon.png\",\n  \"environment\": \"*\",\n  \"entrypoints\": {\n    \"main\": [\n      \"vectorwing.farmersdelight.FarmersDelight\"\n    ],\n    \"client\": [\n      \"vectorwing.farmersdelight.client.FarmersDelightClient\"\n    ],\n    \"fabric-datagen\": [\n      \"vectorwing.farmersdelight.data.DataGenerators\"\n    ],\n    \"jei_mod_plugin\": [\n      \"vectorwing.farmersdelight.integration.jei.JEIPlugin\"\n    ],\n    \"rei_client\": [\n      \"vectorwing.farmersdelight.integration.rei.ClientREIPlugin\"\n    ],\n    \"rei_server\": [\n      \"vectorwing.farmersdelight.integration.rei.ServerREIPlugin\"\n    ],\n    \"emi\": [\n      \"vectorwing.farmersdelight.integration.emi.EMIPlugin\"\n    ],\n    \"modmenu\": [\n      \"vectorwing.farmersdelight.integration.modmenu.ModMenuCompat\"\n    ]\n  },\n  \"mixins\": [\n    \"farmersdelight.mixins.json\"\n  ],\n  \"accessWidener\": \"farmersdelight.classtweaker\",\n  \"depends\": {\n    \"fabricloader\": \">=0.19\",\n    \"fabric-api\": \"*\",\n    \"minecraft\": \">=1.21 <=1.21.1\"\n  }\n}",
+              "cache": {
+                "centralDirectoryHit": false,
+                "textFileHit": false
+              }
+            }
+          }
+        ],
+        "selectedEvidence": {
+          "candidateId": "candidate-1-mod_archive_content",
+          "routeStep": "mod_archive_content",
+          "preferredTool": "context.query",
+          "status": "selected",
+          "attempted": true,
+          "summary": "Read fabric.mod.json from selected mod archive.",
+          "pathHints": [
+            "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar"
+          ],
+          "queryHint": "FarmersDelight-1.21.1-3.3.6+refabricated.jar fabric.mod.json",
+          "payload": {
+            "source": "mod_archive_content",
+            "mode": "read",
+            "sourceArchive": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+            "archiveMetadata": {
+              "loader": "fabric",
+              "modId": "farmersdelight",
+              "name": "Farmer's Delight",
+              "version": "1.21.1-3.3.6+refabricated",
+              "metadataPath": "fabric.mod.json"
+            },
+            "requestedPath": "fabric.mod.json",
+            "entry": {
+              "relativePath": "fabric.mod.json",
+              "domain": "metadata",
+              "sizeBytes": 1486
+            },
+            "content": "{\n  \"schemaVersion\": 1,\n  \"id\": \"farmersdelight\",\n  \"version\": \"1.21.1-3.3.6+refabricated\",\n  \"name\": \"Farmer's Delight\",\n  \"description\": \"A cozy expansion to farming and cooking!\",\n  \"authors\": [\n    \"Vectorwing, ChrysanthCow, MehVahdJukaar, cassiancc\"\n  ],\n  \"contributors\": [\n    \"vectorwing\"\n  ],\n  \"contact\": {\n    \"homepage\": \"https://www.curseforge.com/minecraft/mc-mods/farmers-delight-refabricated\",\n    \"sources\": \"https://github.com/MehVahdJukaar/FarmersDelightRefabricated\"\n  },\n  \"license\": \"MIT License\",\n  \"icon\": \"icon.png\",\n  \"environment\": \"*\",\n  \"entrypoints\": {\n    \"main\": [\n      \"vectorwing.farmersdelight.FarmersDelight\"\n    ],\n    \"client\": [\n      \"vectorwing.farmersdelight.client.FarmersDelightClient\"\n    ],\n    \"fabric-datagen\": [\n      \"vectorwing.farmersdelight.data.DataGenerators\"\n    ],\n    \"jei_mod_plugin\": [\n      \"vectorwing.farmersdelight.integration.jei.JEIPlugin\"\n    ],\n    \"rei_client\": [\n      \"vectorwing.farmersdelight.integration.rei.ClientREIPlugin\"\n    ],\n    \"rei_server\": [\n      \"vectorwing.farmersdelight.integration.rei.ServerREIPlugin\"\n    ],\n    \"emi\": [\n      \"vectorwing.farmersdelight.integration.emi.EMIPlugin\"\n    ],\n    \"modmenu\": [\n      \"vectorwing.farmersdelight.integration.modmenu.ModMenuCompat\"\n    ]\n  },\n  \"mixins\": [\n    \"farmersdelight.mixins.json\"\n  ],\n  \"accessWidener\": \"farmersdelight.classtweaker\",\n  \"depends\": {\n    \"fabricloader\": \">=0.19\",\n    \"fabric-api\": \"*\",\n    \"minecraft\": \">=1.21 <=1.21.1\"\n  }\n}",
+            "cache": {
+              "centralDirectoryHit": false,
+              "textFileHit": false
+            }
+          }
+        },
+        "runtimeEnvironment": {
+          "values": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "sources": {
+            "runtimeRoot": "process_env",
+            "workspaceRoot": "input",
+            "mdmSourcesRoot": "default"
+          },
+          "inputPatch": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "envPatch": {
+            "MC_DEVELOPING_MCP_RUNTIME_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "MC_DEVELOPING_MCP_WORKSPACE_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "MDM_SOURCES_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          }
+        },
+        "mdmResources": {
+          "status": "unavailable",
+          "registryRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources",
+          "cacheRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime\\mdm-resources",
+          "message": "Local MDM resource registry could not be loaded.",
+          "error": "ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'"
+        },
+        "mdmDocs": {
+          "status": "unavailable",
+          "artifactCount": 0,
+          "recordCount": 0,
+          "failedArtifactCount": 0,
+          "errors": []
+        },
+        "mdmPackageRecommendations": {
+          "policy": "recommend_before_download",
+          "status": "unavailable",
+          "suggestions": [],
+          "message": "Local MDM resource registry could not be loaded."
+        }
+      }
+    }
+  },
+  {
+    "id": "develop",
+    "task": "recipe",
+    "ms": 68,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Selected: candidate-1-datapack_files (datapack_files, source.bundle)\nRoute: datapack_files\nExecuted: candidate-1-datapack_files\nSummary: Resolved 1 local datapack evidence item(s)."
+        }
+      ],
+      "structuredContent": {
+        "appId": "mcp-server",
+        "requestText": "Read exact recipe file",
+        "workspace": {
+          "root": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+          "kind": "modpack",
+          "currentRuntime": {
+            "source": "unknown",
+            "confidence": "unknown",
+            "evidenceSources": [],
+            "candidates": [],
+            "evidence": []
+          },
+          "facts": {
+            "hasGradle": false,
+            "hasJavaSource": false,
+            "hasKubeJS": true,
+            "hasProbeJS": false,
+            "hasModArchives": true,
+            "hasDatapack": true,
+            "hasResourcePack": false,
+            "buildFileCount": 0,
+            "javaSourceRootCount": 0,
+            "datapackRootCount": 1,
+            "resourcePackRootCount": 0,
+            "logPathCount": 0
+          }
+        },
+        "trace": {
+          "routeSteps": [
+            "datapack_files"
+          ],
+          "candidateIds": [
+            "candidate-1-datapack_files"
+          ],
+          "executedCandidateIds": [
+            "candidate-1-datapack_files"
+          ],
+          "contextCandidateIds": [],
+          "failedCandidateIds": [],
+          "skippedCandidateIds": [],
+          "docsSelectionCandidateIds": [],
+          "selectedDocsPackageIds": [],
+          "selectedCandidateId": "candidate-1-datapack_files",
+          "fallbackUsed": false
+        },
+        "promptGuidance": {
+          "policy": "bounded_active_prompt_fragments",
+          "activeFragmentIds": [
+            "workspace_summary",
+            "route_policy",
+            "tool_policy",
+            "kubejs_authoring_policy",
+            "task_intent_summary",
+            "task_route_policy",
+            "task_tool_policy",
+            "task_evidence_policy",
+            "task_kubejs_scripting_policy",
+            "service_profile"
+          ],
+          "exposedFragments": [
+            {
+              "id": "kubejs_authoring_policy",
+              "text": "KubeJS authoring policy: treat KubeJS as Minecraft scripting infrastructure rather than generic JS, organize scripts by lifecycle and event domain, avoid arbitrary const sprawl when named functions or clear registrations read better, avoid persistent console.* logging in committed scripts, prefer explicit debug gating for temporary diagnostics, verify ForgeEvents/NativeEvents against runtime and ProbeJS: core KubeJS 1.20.1 ForgeEvents is startup_scripts-only; NativeEvents needs EventJS on 1.20.1 or core KubeJS 1.21.1+; never move native event handlers across scopes without evidence, treat global/Global usage as shared KubeJS state requiring existing-script ownership evidence, named keys/functions, and explicit lifecycle boundaries; avoid hidden mutable globals, Scope: treat KubeJS as Minecraft lifecycle scripting, not a generic JS project; keep startup_scripts, server_scripts, client_scripts, and config responsibilities separate; do not add imports, exports, bundler patterns, or broad const sprawl without workspace precedent. Evidence: prefer ProbeJS/d.ts quick info, snippets, item/fluid/tag/registry/recipe summaries, existing scripts, datapack/resource-pack files, and mod archive IDs before generic JavaScript or memory-based API guesses. Events: verify ForgeEvents, NativeEvents, StartupEvents, ServerEvents, ClientEvents, and addon-provided globals against runtime/addons before moving handlers across scopes. State: treat global/Global as shared lifecycle state requiring existing-script ownership evidence, named keys/functions, and explicit initialization/read/write boundaries. Debug: avoid persistent console.* output in committed scripts; if diagnostics are needed, gate them behind an explicit debug flag and remove or document the cleanup path. Resources: connect scripts to datapack and resource-pack evidence for generated recipes, tags, loot, assets, models, lang keys, textures, and custom registries; report unresolved IDs instead of inventing them. Migration: for version changes, compare runtime, ProbeJS surface, docs, datapack/resource-pack profiles, NeoForged primers, misode version changelogs, and existing scripts before prescribing API/event renames. and rely on ProbeJS, workspace facts, and modding docs before generic JavaScript guesses."
+            },
+            {
+              "id": "task_evidence_policy",
+              "text": "Evidence policy: follow probejs_types -> mod_archive_content -> docs_lookup in order; prefer local Gradle, LSP, ProbeJS, datapack/assets, logs, and JAR evidence before optional docs or remote lookup."
+            },
+            {
+              "id": "task_kubejs_scripting_policy",
+              "text": "KubeJS policy: Scope: treat KubeJS as Minecraft lifecycle scripting, not a generic JS project; keep startup_scripts, server_scripts, client_scripts, and config responsibilities separate; do not add imports, exports, bundler patterns, or broad const sprawl without workspace precedent. Evidence: prefer ProbeJS/d.ts quick info, snippets, item/fluid/tag/registry/recipe summaries, existing scripts, datapack/resource-pack files, and mod archive IDs before generic JavaScript or memory-based API guesses. Events: verify ForgeEvents, NativeEvents, StartupEvents, ServerEvents, ClientEvents, and addon-provided globals against runtime/addons before moving handlers across scopes. State: treat global/Global as shared lifecycle state requiring existing-script ownership evidence, named keys/functions, and explicit initialization/read/write boundaries. Debug: avoid persistent console.* output in committed scripts; if diagnostics are needed, gate them behind an explicit debug flag and remove or document the cleanup path. Resources: connect scripts to datapack and resource-pack evidence for generated recipes, tags, loot, assets, models, lang keys, textures, and custom registries; report unresolved IDs instead of inventing them. FTB integrations: for FTB XMod Compat or FTB Quests integration, inspect mod archive/decompiled evidence and quest data formats before writing compatibility KubeJS; treat quest files, rewards, tasks, events, and addon bridge behavior as runtime data that must be proven from the pack. Migration: for version changes, compare runtime, ProbeJS surface, docs, datapack/resource-pack profiles, NeoForged primers, misode version changelogs, and existing scripts before prescribing API/event renames."
+            },
+            {
+              "id": "service_profile",
+              "text": "Workspace kind: modpack\nRuntime: unknown / unknown\nGradle: not_found, source archives=0, declared source archives=0, declared binary archives=0, gradle cache source archives=0, gradle cache binary archives=0\nJava LSP: not_java_workspace, implemented=definition,references,hover,workspaceSymbol,diagnostics\nProbeJS types: not_found, files=0\nDatapack: ready, data=1, namespaces=lab\nResource pack: ready, assets=1, kinds=none\nMod archives: ready, archives=1\nSource indexes: not_found, databases=0\nGuidance: Use datapack data namespaces and concrete JSON content before docs fallback.\nGuidance: Use resource-pack assets, model references, and pack metadata before docs fallback.\nGuidance: For client visual tasks, check assets/models/blockstates plus registry and renderer wiring before docs.\nGuidance: Use discovered mod jar data/assets/source content for external mod evidence before assuming it is absent.\nMDM resources: unavailable; registry=D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources.\nReason: ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'\nGuidance: do not assume required offline packages are present when the registry cannot be read."
+            }
+          ]
+        },
+        "budget": {
+          "payloadPolicy": "bounded",
+          "maxArrayItems": 20,
+          "maxStringLength": 4000,
+          "maxDepth": 8,
+          "truncatedExecutionIds": []
+        },
+        "executions": [
+          {
+            "candidateId": "candidate-1-datapack_files",
+            "routeStep": "datapack_files",
+            "preferredTool": "source.bundle",
+            "status": "selected",
+            "attempted": true,
+            "summary": "Resolved 1 local datapack evidence item(s).",
+            "pathHints": [
+              "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture"
+            ],
+            "queryHint": "data/lab/recipe/test.json",
+            "payload": {
+              "source": "datapack_files",
+              "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+              "queries": [],
+              "requestedPaths": [
+                "data/lab/recipe/test.json"
+              ],
+              "discovery": {
+                "roots": [
+                  {
+                    "absolutePath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+                    "rootRelativePath": ".",
+                    "rootKind": "datapack_root",
+                    "provenance": "scan_root",
+                    "hasPackMcmeta": true,
+                    "hasData": true,
+                    "hasAssets": false
+                  }
+                ],
+                "namespaces": [
+                  "lab"
+                ],
+                "dataKinds": [
+                  "other"
+                ],
+                "assetKinds": []
+              },
+              "datapackVersionProfile": {
+                "tokenPolicy": "compact_profile",
+                "source": "pack_mcmeta",
+                "confidence": "medium",
+                "supportLevel": "known_profile",
+                "packFormatStatus": "known",
+                "minecraftVersion": "1.21.1",
+                "packFormat": 48,
+                "packFormatId": "48",
+                "packFormatVersion": {
+                  "major": 48,
+                  "minor": 0,
+                  "id": "48"
+                },
+                "compatibleMinecraftVersions": [],
+                "knownDataKinds": [
+                  "advancements",
+                  "damage_type",
+                  "functions",
+                  "item_modifiers",
+                  "loot_tables",
+                  "predicates",
+                  "recipes",
+                  "registry",
+                  "structures",
+                  "tags",
+                  "worldgen"
+                ],
+                "semanticValidation": "not_available",
+                "migrationAnalysis": "not_available",
+                "notes": [
+                  "profile describes version evidence and broad data kind support only",
+                  "deep per-file JSON schema validation is outside this compact profile",
+                  "pack-format migration evidence is reported separately when source and target versions are known"
+                ]
+              },
+              "resourceSummary": {
+                "tokenPolicy": "counts_only",
+                "rootCount": 1,
+                "entryCount": 2,
+                "byRootKind": {
+                  "datapack_root": 1
+                },
+                "byDomain": {
+                  "data": 1,
+                  "assets": 1
+                },
+                "byKind": {
+                  "other": 1,
+                  "pack_metadata": 1
+                },
+                "byNamespace": {
+                  "lab": 1,
+                  "": 1
+                },
+                "skippedCount": 0,
+                "truncated": false
+              },
+              "reads": [
+                {
+                  "file": {
+                    "absolutePath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\data\\lab\\recipe\\test.json",
+                    "rootKind": "datapack_root",
+                    "provenance": "scan_root",
+                    "rootRelativePath": ".",
+                    "relativePath": "data/lab/recipe/test.json",
+                    "namespace": "lab",
+                    "kind": "other",
+                    "domain": "data",
+                    "sizeBytes": 131
+                  },
+                  "content": "{\"type\":\"minecraft:crafting_shapeless\",\"ingredients\":[{\"item\":\"minecraft:oak_planks\"}],\"result\":{\"id\":\"minecraft:stick\",\"count\":2}}"
+                }
+              ],
+              "matches": [],
+              "skipped": [],
+              "truncated": false
+            }
+          }
+        ],
+        "selectedEvidence": {
+          "candidateId": "candidate-1-datapack_files",
+          "routeStep": "datapack_files",
+          "preferredTool": "source.bundle",
+          "status": "selected",
+          "attempted": true,
+          "summary": "Resolved 1 local datapack evidence item(s).",
+          "pathHints": [
+            "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture"
+          ],
+          "queryHint": "data/lab/recipe/test.json",
+          "payload": {
+            "source": "datapack_files",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "queries": [],
+            "requestedPaths": [
+              "data/lab/recipe/test.json"
+            ],
+            "discovery": {
+              "roots": [
+                {
+                  "absolutePath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+                  "rootRelativePath": ".",
+                  "rootKind": "datapack_root",
+                  "provenance": "scan_root",
+                  "hasPackMcmeta": true,
+                  "hasData": true,
+                  "hasAssets": false
+                }
+              ],
+              "namespaces": [
+                "lab"
+              ],
+              "dataKinds": [
+                "other"
+              ],
+              "assetKinds": []
+            },
+            "datapackVersionProfile": {
+              "tokenPolicy": "compact_profile",
+              "source": "pack_mcmeta",
+              "confidence": "medium",
+              "supportLevel": "known_profile",
+              "packFormatStatus": "known",
+              "minecraftVersion": "1.21.1",
+              "packFormat": 48,
+              "packFormatId": "48",
+              "packFormatVersion": {
+                "major": 48,
+                "minor": 0,
+                "id": "48"
+              },
+              "compatibleMinecraftVersions": [],
+              "knownDataKinds": [
+                "advancements",
+                "damage_type",
+                "functions",
+                "item_modifiers",
+                "loot_tables",
+                "predicates",
+                "recipes",
+                "registry",
+                "structures",
+                "tags",
+                "worldgen"
+              ],
+              "semanticValidation": "not_available",
+              "migrationAnalysis": "not_available",
+              "notes": [
+                "profile describes version evidence and broad data kind support only",
+                "deep per-file JSON schema validation is outside this compact profile",
+                "pack-format migration evidence is reported separately when source and target versions are known"
+              ]
+            },
+            "resourceSummary": {
+              "tokenPolicy": "counts_only",
+              "rootCount": 1,
+              "entryCount": 2,
+              "byRootKind": {
+                "datapack_root": 1
+              },
+              "byDomain": {
+                "data": 1,
+                "assets": 1
+              },
+              "byKind": {
+                "other": 1,
+                "pack_metadata": 1
+              },
+              "byNamespace": {
+                "lab": 1,
+                "": 1
+              },
+              "skippedCount": 0,
+              "truncated": false
+            },
+            "reads": [
+              {
+                "file": {
+                  "absolutePath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\data\\lab\\recipe\\test.json",
+                  "rootKind": "datapack_root",
+                  "provenance": "scan_root",
+                  "rootRelativePath": ".",
+                  "relativePath": "data/lab/recipe/test.json",
+                  "namespace": "lab",
+                  "kind": "other",
+                  "domain": "data",
+                  "sizeBytes": 131
+                },
+                "content": "{\"type\":\"minecraft:crafting_shapeless\",\"ingredients\":[{\"item\":\"minecraft:oak_planks\"}],\"result\":{\"id\":\"minecraft:stick\",\"count\":2}}"
+              }
+            ],
+            "matches": [],
+            "skipped": [],
+            "truncated": false
+          }
+        },
+        "runtimeEnvironment": {
+          "values": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "sources": {
+            "runtimeRoot": "process_env",
+            "workspaceRoot": "input",
+            "mdmSourcesRoot": "default"
+          },
+          "inputPatch": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "envPatch": {
+            "MC_DEVELOPING_MCP_RUNTIME_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "MC_DEVELOPING_MCP_WORKSPACE_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "MDM_SOURCES_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          }
+        },
+        "mdmResources": {
+          "status": "unavailable",
+          "registryRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources",
+          "cacheRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime\\mdm-resources",
+          "message": "Local MDM resource registry could not be loaded.",
+          "error": "ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'"
+        },
+        "mdmDocs": {
+          "status": "unavailable",
+          "artifactCount": 0,
+          "recordCount": 0,
+          "failedArtifactCount": 0,
+          "errors": []
+        },
+        "mdmPackageRecommendations": {
+          "policy": "recommend_before_download",
+          "status": "unavailable",
+          "suggestions": [],
+          "message": "Local MDM resource registry could not be loaded."
+        }
+      }
+    }
+  },
+  {
+    "id": "develop",
+    "task": "missing-probejs",
+    "ms": 60,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Selected: none\nRoute: probejs_types\nExecuted: candidate-1-probejs_types"
+        }
+      ],
+      "structuredContent": {
+        "appId": "mcp-server",
+        "requestText": "Check whether exact KubeJS type evidence is available",
+        "workspace": {
+          "root": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+          "kind": "modpack",
+          "currentRuntime": {
+            "source": "unknown",
+            "confidence": "unknown",
+            "evidenceSources": [],
+            "candidates": [],
+            "evidence": []
+          },
+          "facts": {
+            "hasGradle": false,
+            "hasJavaSource": false,
+            "hasKubeJS": true,
+            "hasProbeJS": false,
+            "hasModArchives": true,
+            "hasDatapack": true,
+            "hasResourcePack": false,
+            "buildFileCount": 0,
+            "javaSourceRootCount": 0,
+            "datapackRootCount": 1,
+            "resourcePackRootCount": 0,
+            "logPathCount": 0
+          }
+        },
+        "trace": {
+          "routeSteps": [
+            "probejs_types"
+          ],
+          "candidateIds": [
+            "candidate-1-probejs_types"
+          ],
+          "executedCandidateIds": [
+            "candidate-1-probejs_types"
+          ],
+          "contextCandidateIds": [],
+          "failedCandidateIds": [],
+          "skippedCandidateIds": [
+            "candidate-1-probejs_types"
+          ],
+          "docsSelectionCandidateIds": [],
+          "selectedDocsPackageIds": [],
+          "fallbackUsed": false
+        },
+        "promptGuidance": {
+          "policy": "bounded_active_prompt_fragments",
+          "activeFragmentIds": [
+            "workspace_summary",
+            "route_policy",
+            "tool_policy",
+            "kubejs_authoring_policy",
+            "task_intent_summary",
+            "task_route_policy",
+            "task_tool_policy",
+            "task_evidence_policy",
+            "task_kubejs_scripting_policy",
+            "service_profile"
+          ],
+          "exposedFragments": [
+            {
+              "id": "kubejs_authoring_policy",
+              "text": "KubeJS authoring policy: treat KubeJS as Minecraft scripting infrastructure rather than generic JS, organize scripts by lifecycle and event domain, avoid arbitrary const sprawl when named functions or clear registrations read better, avoid persistent console.* logging in committed scripts, prefer explicit debug gating for temporary diagnostics, verify ForgeEvents/NativeEvents against runtime and ProbeJS: core KubeJS 1.20.1 ForgeEvents is startup_scripts-only; NativeEvents needs EventJS on 1.20.1 or core KubeJS 1.21.1+; never move native event handlers across scopes without evidence, treat global/Global usage as shared KubeJS state requiring existing-script ownership evidence, named keys/functions, and explicit lifecycle boundaries; avoid hidden mutable globals, Scope: treat KubeJS as Minecraft lifecycle scripting, not a generic JS project; keep startup_scripts, server_scripts, client_scripts, and config responsibilities separate; do not add imports, exports, bundler patterns, or broad const sprawl without workspace precedent. Evidence: prefer ProbeJS/d.ts quick info, snippets, item/fluid/tag/registry/recipe summaries, existing scripts, datapack/resource-pack files, and mod archive IDs before generic JavaScript or memory-based API guesses. Events: verify ForgeEvents, NativeEvents, StartupEvents, ServerEvents, ClientEvents, and addon-provided globals against runtime/addons before moving handlers across scopes. State: treat global/Global as shared lifecycle state requiring existing-script ownership evidence, named keys/functions, and explicit initialization/read/write boundaries. Debug: avoid persistent console.* output in committed scripts; if diagnostics are needed, gate them behind an explicit debug flag and remove or document the cleanup path. Resources: connect scripts to datapack and resource-pack evidence for generated recipes, tags, loot, assets, models, lang keys, textures, and custom registries; report unresolved IDs instead of inventing them. Migration: for version changes, compare runtime, ProbeJS surface, docs, datapack/resource-pack profiles, NeoForged primers, misode version changelogs, and existing scripts before prescribing API/event renames. and rely on ProbeJS, workspace facts, and modding docs before generic JavaScript guesses."
+            },
+            {
+              "id": "task_evidence_policy",
+              "text": "Evidence policy: follow probejs_types -> mod_archive_content -> docs_lookup in order; prefer local Gradle, LSP, ProbeJS, datapack/assets, logs, and JAR evidence before optional docs or remote lookup."
+            },
+            {
+              "id": "task_kubejs_scripting_policy",
+              "text": "KubeJS policy: Scope: treat KubeJS as Minecraft lifecycle scripting, not a generic JS project; keep startup_scripts, server_scripts, client_scripts, and config responsibilities separate; do not add imports, exports, bundler patterns, or broad const sprawl without workspace precedent. Evidence: prefer ProbeJS/d.ts quick info, snippets, item/fluid/tag/registry/recipe summaries, existing scripts, datapack/resource-pack files, and mod archive IDs before generic JavaScript or memory-based API guesses. Events: verify ForgeEvents, NativeEvents, StartupEvents, ServerEvents, ClientEvents, and addon-provided globals against runtime/addons before moving handlers across scopes. State: treat global/Global as shared lifecycle state requiring existing-script ownership evidence, named keys/functions, and explicit initialization/read/write boundaries. Debug: avoid persistent console.* output in committed scripts; if diagnostics are needed, gate them behind an explicit debug flag and remove or document the cleanup path. Resources: connect scripts to datapack and resource-pack evidence for generated recipes, tags, loot, assets, models, lang keys, textures, and custom registries; report unresolved IDs instead of inventing them. FTB integrations: for FTB XMod Compat or FTB Quests integration, inspect mod archive/decompiled evidence and quest data formats before writing compatibility KubeJS; treat quest files, rewards, tasks, events, and addon bridge behavior as runtime data that must be proven from the pack. Migration: for version changes, compare runtime, ProbeJS surface, docs, datapack/resource-pack profiles, NeoForged primers, misode version changelogs, and existing scripts before prescribing API/event renames."
+            },
+            {
+              "id": "service_profile",
+              "text": "Workspace kind: modpack\nRuntime: unknown / unknown\nGradle: not_found, source archives=0, declared source archives=0, declared binary archives=0, gradle cache source archives=0, gradle cache binary archives=0\nJava LSP: not_java_workspace, implemented=definition,references,hover,workspaceSymbol,diagnostics\nProbeJS types: not_found, files=0\nDatapack: ready, data=1, namespaces=lab\nResource pack: ready, assets=1, kinds=none\nMod archives: ready, archives=1\nSource indexes: not_found, databases=0\nGuidance: Use datapack data namespaces and concrete JSON content before docs fallback.\nGuidance: Use resource-pack assets, model references, and pack metadata before docs fallback.\nGuidance: For client visual tasks, check assets/models/blockstates plus registry and renderer wiring before docs.\nGuidance: Use discovered mod jar data/assets/source content for external mod evidence before assuming it is absent.\nMDM resources: unavailable; registry=D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources.\nReason: ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'\nGuidance: do not assume required offline packages are present when the registry cannot be read."
+            }
+          ]
+        },
+        "budget": {
+          "payloadPolicy": "bounded",
+          "maxArrayItems": 20,
+          "maxStringLength": 4000,
+          "maxDepth": 8,
+          "truncatedExecutionIds": []
+        },
+        "executions": [
+          {
+            "candidateId": "candidate-1-probejs_types",
+            "routeStep": "probejs_types",
+            "preferredTool": "context.query",
+            "status": "skipped",
+            "attempted": true,
+            "summary": "No ProbeJS declarations were found for server scope.",
+            "pathHints": [
+              "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture/.probejs",
+              "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture/kubejs/probe"
+            ],
+            "queryHint": "event.recipes"
+          }
+        ],
+        "runtimeEnvironment": {
+          "values": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "sources": {
+            "runtimeRoot": "process_env",
+            "workspaceRoot": "input",
+            "mdmSourcesRoot": "default"
+          },
+          "inputPatch": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "envPatch": {
+            "MC_DEVELOPING_MCP_RUNTIME_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime",
+            "MC_DEVELOPING_MCP_WORKSPACE_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture",
+            "MDM_SOURCES_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          }
+        },
+        "mdmResources": {
+          "status": "unavailable",
+          "registryRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources",
+          "cacheRoot": "D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\runtime\\mdm-resources",
+          "message": "Local MDM resource registry could not be loaded.",
+          "error": "ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\013\\homes\\develop\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'"
+        },
+        "mdmDocs": {
+          "status": "unavailable",
+          "artifactCount": 0,
+          "recordCount": 0,
+          "failedArtifactCount": 0,
+          "errors": []
+        },
+        "mdmPackageRecommendations": {
+          "policy": "recommend_before_download",
+          "status": "unavailable",
+          "suggestions": [],
+          "message": "Local MDM resource registry could not be loaded."
+        }
+      }
+    }
+  },
+  {
+    "id": "mcdev-js",
+    "task": "source-version",
+    "ms": 11,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "No Minecraft versions found.\n\nRun this command to initialize a version:\n  npx mcdev-mcp init -v <version>\n\nExample:\n  npx mcdev-mcp init -v 1.21.11"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mcdev-js",
+    "task": "source-class",
+    "ms": 1,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Version 1.21.1 not initialized. STOP and ask the USER to run this command in their terminal:\n  node dist/cli.js init -v 1.21.1\n\nThis will download, decompile, and index Minecraft 1.21.1 sources (including callgraph)."
+        }
+      ]
+    }
+  }
+]

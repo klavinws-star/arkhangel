@@ -1,0 +1,23 @@
+'use strict';
+const {DatabaseSync}=require('node:sqlite'),{createHash,randomUUID}=require('node:crypto'),{TaskExecutor}=require('./task-executor.cjs');
+const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+// Fixture only: SQLite is a single local authority for simulated world mutations.
+class DurableExecutor{
+ constructor(file){this.db=new DatabaseSync(file);this.db.exec("PRAGMA busy_timeout=3000; PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL; CREATE TABLE IF NOT EXISTS jobs(id TEXT PRIMARY KEY,fp TEXT,plan TEXT,status TEXT,dispatch TEXT UNIQUE,baseline INTEGER,revision INTEGER,receipt TEXT); CREATE TABLE IF NOT EXISTS world(id INTEGER PRIMARY KEY CHECK(id=1),items INTEGER,rev INTEGER); INSERT OR IGNORE INTO world VALUES(1,0,0); CREATE TABLE IF NOT EXISTS effects(dispatch TEXT PRIMARY KEY,delta INTEGER,rev INTEGER); CREATE TABLE IF NOT EXISTS events(seq INTEGER PRIMARY KEY,id TEXT,state TEXT);");}
+ tx(fn){this.db.exec('BEGIN IMMEDIATE');try{const r=fn();this.db.exec('COMMIT');return r}catch(e){this.db.exec('ROLLBACK');throw e}}
+ get(id){return this.db.prepare('SELECT * FROM jobs WHERE id=?').get(id)}
+ world(){return this.db.prepare('SELECT items,rev FROM world WHERE id=1').get()}
+ event(id,s){this.db.prepare('INSERT INTO events(id,state) VALUES(?,?)').run(id,s)}
+ submit(plan){if(!plan||!/^[-a-zA-Z0-9_]{1,64}$/.test(plan.id)||!Number.isInteger(plan.target)||plan.target<1||plan.target>64||!Array.isArray(plan.steps)||plan.steps.length<1||plan.steps.length>12||plan.steps.some(s=>!Number.isInteger(s)||s<1||s>16))throw Error('invalid plan');
+ const fixed={id:plan.id,target:plan.target,steps:plan.steps.slice()},fp=digest(fixed);return this.tx(()=>{let t=this.get(plan.id);if(t){if(t.fp!==fp)throw Error('ID conflict');return t}this.db.prepare("INSERT INTO jobs(id,fp,plan,status) VALUES(?,?,?,'queued')").run(plan.id,fp,JSON.stringify(fixed));this.event(plan.id,'queued');return this.get(plan.id)})}
+ claim(id){return this.tx(()=>{let t=this.get(id);if(!t||t.status!=='queued')throw Error('not queued');if(this.db.prepare("SELECT id FROM jobs WHERE status IN ('running','unknown') LIMIT 1").get())throw Error('owner busy or unresolved');let w=this.world();this.db.prepare("UPDATE jobs SET status='running',dispatch=?,baseline=?,revision=? WHERE id=?").run(randomUUID(),w.items,w.rev,id);this.event(id,'running');return this.get(id)})}
+ async execute(id,prepare,{beforeEffect,afterEffect}={}){const t=this.claim(id),executor=new TaskExecutor(),r=await executor.start(JSON.parse(t.plan),prepare);if(r.status==='unknown'){this.markUnknown(id,t.dispatch);return this.get(id)}if(beforeEffect)beforeEffect(t,r);this.commitEffect(id,t.dispatch,r.delta);if(afterEffect)afterEffect(t,r);return this.reconcile(id,t.dispatch,this.observe(t.dispatch));}
+ markUnknown(id,dispatch){return this.tx(()=>{let t=this.get(id);if(!t||t.status!=='running'||t.dispatch!==dispatch)throw Error('stale claim');this.db.prepare("UPDATE jobs SET status='unknown' WHERE id=?").run(id);this.event(id,'unknown');return this.get(id)})}
+ commitEffect(id,dispatch,delta){if(!Number.isInteger(delta)||delta<0||delta>192)throw Error('delta');return this.tx(()=>{const t=this.get(id),w=this.world();if(!t||t.dispatch!==dispatch||t.status!=='running'||t.revision!==w.rev)throw Error('stale effect');this.db.prepare('INSERT INTO effects VALUES(?,?,?)').run(dispatch,delta,w.rev+1);this.db.prepare('UPDATE world SET items=items+?,rev=rev+1 WHERE id=1').run(delta);this.event(id,'effect');return this.world()})}
+ observe(dispatch){return {dispatch,...this.world(),effect:this.db.prepare('SELECT delta,rev FROM effects WHERE dispatch=?').get(dispatch)||null}}
+ reconcile(id,dispatch,obs){return this.tx(()=>{let t=this.get(id),fresh=this.observe(dispatch);if(!t||t.dispatch!==dispatch||!['running','unknown'].includes(t.status)||digest(obs)!==digest(fresh))throw Error('stale observation or terminal');if(!fresh.effect||fresh.effect.rev!==fresh.rev||fresh.rev!==t.revision+1||fresh.items-t.baseline!==fresh.effect.delta)throw Error('no attributable effect proof');const delta=fresh.effect.delta,status=delta>=JSON.parse(t.plan).target?'completed':delta?'partial':'blocked';this.db.prepare('UPDATE jobs SET status=?,receipt=? WHERE id=?').run(status,JSON.stringify(fresh),id);this.event(id,status);return this.get(id)})}
+ // Trusted exclusive fixture owner only, after independently verifying child exited.
+ recoverStopped(id,dispatch,exitCode){if(!Number.isInteger(exitCode))throw Error('stop proof required');return this.markUnknown(id,dispatch)}
+ close(){this.db.close()}
+}
+module.exports={DurableExecutor};

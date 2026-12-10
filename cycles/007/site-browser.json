@@ -1,0 +1,5 @@
+{
+  "browserTest": "PASS",
+  "assertions": 8,
+  "scope": "offline render/search/category/status/no matches/no page errors; mock clipboard verifies payload and status, real OS clipboard untouched"
+}

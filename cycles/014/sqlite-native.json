@@ -1,0 +1,7 @@
+{
+  "url": "https://github.com/WiseLibs/better-sqlite3/releases/download/v12.11.1/better-sqlite3-v12.11.1-node-v137-win32-x64.tar.gz",
+  "pin": "4ee5e653174d6ddd301605d351798cdae2613da06c4f37ecdce263021fcf1255",
+  "abi": 137,
+  "nativeSHA256": "e75b8c024a85179d8e0e51203a8b8867916e9a51327ce3953db5f8483cc9a91e",
+  "test": "PASS select 42"
+}

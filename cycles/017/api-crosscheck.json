@@ -1,0 +1,23 @@
+{
+  "scope": "actual javap on exact local obfuscated 1.21.1 client and pinned pre-patch named jar; only three primitive descriptor method pairs; no ProbeJS or new MCP execution",
+  "officialJarSHA256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+  "mappedJarSHA256": "d6b8c2ffbebefdb9b560e239a143af37c6fcf589efb288903657283e26ef4b47",
+  "checks": [
+    {
+      "official": "H()I",
+      "named": "getCount()I",
+      "confirmedBoth": true
+    },
+    {
+      "official": "e(I)V",
+      "named": "setCount(I)V",
+      "confirmedBoth": true
+    },
+    {
+      "official": "e()Z",
+      "named": "isEmpty()Z",
+      "confirmedBoth": true
+    }
+  ],
+  "negativeWrongDescriptorRejected": true
+}

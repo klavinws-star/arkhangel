@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checked": 125,
+  "inventoryMatchesCycle002": true,
+  "libraries": [
+    {
+      "path": "net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar",
+      "sha256": "8390398e67df23e72d85ed809685be2752c8ec545b7cbb6ad4b70fdc81e4dcd4"
+    },
+    {
+      "path": "net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar",
+      "sha256": "f34bab02a5e967650dc52b7cb37a200051a7078f7d1868597699d78697da2400"
+    },
+    {
+      "path": "net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar",
+      "sha256": "05d7b89f09c6de1a9b61d0e786c8fd808aed044babf321653e14abd6740d5546"
+    },
+    {
+      "path": "org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+      "sha256": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee"
+    }
+  ],
+  "profileSHA256": "e39f361564ef471debe36265267db481ee28d3c356edc609365583d5ee2bd2f7"
+}

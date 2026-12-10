@@ -1,0 +1,525 @@
+{
+  "recording": {
+    "events": [{
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:18.615805+03:00", 
+        "gcId": 0, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4294967296, 
+          "committedSize": 100663296, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 23068672
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:18.622968700+03:00", 
+        "gcId": 0, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4294967296, 
+          "committedSize": 100663296, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 2916352
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:18.615799800+03:00", 
+        "duration": "PT0.0071727S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 0, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:18.615799800+03:00", 
+        "duration": "PT0.0071727S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 0, 
+        "name": "G1New", 
+        "cause": "G1 Evacuation Pause", 
+        "sumOfPauses": "PT0.0071727S", 
+        "longestPause": "PT0.0071727S"
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.173899300+03:00", 
+        "gcId": 1, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4294967296, 
+          "committedSize": 100663296, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 36470784
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.182478300+03:00", 
+        "gcId": 1, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4294967296, 
+          "committedSize": 100663296, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 6524632
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.173897800+03:00", 
+        "duration": "PT0.0085849S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 1, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.173897800+03:00", 
+        "duration": "PT0.0085849S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 1, 
+        "name": "G1New", 
+        "cause": "G1 Evacuation Pause", 
+        "sumOfPauses": "PT0.0085849S", 
+        "longestPause": "PT0.0085849S"
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.360328300+03:00", 
+        "gcId": 2, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4294967296, 
+          "committedSize": 100663296, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 24350424
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.377145200+03:00", 
+        "gcId": 2, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 11193984
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.360326400+03:00", 
+        "duration": "PT0.0168219S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 2, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.360326400+03:00", 
+        "duration": "PT0.0168219S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 2, 
+        "name": "G1Full", 
+        "cause": "System.gc()", 
+        "sumOfPauses": "PT0.0168219S", 
+        "longestPause": "PT0.0168219S"
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.529357100+03:00", 
+        "gcId": 3, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 17485440
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.540637900+03:00", 
+        "gcId": 3, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 11189760
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.529355200+03:00", 
+        "duration": "PT0.011286S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 3, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.529355200+03:00", 
+        "duration": "PT0.011286S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 3, 
+        "name": "G1Full", 
+        "cause": "System.gc()", 
+        "sumOfPauses": "PT0.011286S", 
+        "longestPause": "PT0.011286S"
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.698993600+03:00", 
+        "gcId": 4, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 16432640
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.708527600+03:00", 
+        "gcId": 4, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 11189760
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.698991700+03:00", 
+        "duration": "PT0.0095392S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 4, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.698991700+03:00", 
+        "duration": "PT0.0095392S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 4, 
+        "name": "G1Full", 
+        "cause": "System.gc()", 
+        "sumOfPauses": "PT0.0095392S", 
+        "longestPause": "PT0.0095392S"
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.871495200+03:00", 
+        "gcId": 5, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 16432640
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.882326200+03:00", 
+        "gcId": 5, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 11189760
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.871493200+03:00", 
+        "duration": "PT0.0108362S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 5, 
+        "name": "G1Full", 
+        "cause": "System.gc()", 
+        "sumOfPauses": "PT0.0108362S", 
+        "longestPause": "PT0.0108362S"
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:19.871493200+03:00", 
+        "duration": "PT0.0108362S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 5, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.044066300+03:00", 
+        "gcId": 6, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 16432640
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.058736+03:00", 
+        "gcId": 6, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 11189760
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.044064300+03:00", 
+        "duration": "PT0.014677S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 6, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.044064300+03:00", 
+        "duration": "PT0.014677S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 6, 
+        "name": "G1Full", 
+        "cause": "System.gc()", 
+        "sumOfPauses": "PT0.014677S", 
+        "longestPause": "PT0.014677S"
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.215252700+03:00", 
+        "gcId": 7, 
+        "when": "Before GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 16432640
+      }
+    }, {
+      "type": "jdk.GCHeapSummary", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.228934100+03:00", 
+        "gcId": 7, 
+        "when": "After GC", 
+        "heapSpace": {
+          "start": 4194304000, 
+          "committedEnd": 4236247040, 
+          "committedSize": 41943040, 
+          "reservedEnd": 4294967296, 
+          "reservedSize": 100663296
+        }, 
+        "heapUsed": 11189760
+      }
+    }, {
+      "type": "jdk.GCPhasePause", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.215250+03:00", 
+        "duration": "PT0.0136883S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 7, 
+        "name": "GC Pause"
+      }
+    }, {
+      "type": "jdk.GarbageCollection", 
+      "values": {
+        "startTime": "2026-12-10T04:27:20.215250+03:00", 
+        "duration": "PT0.0136883S", 
+        "eventThread": {
+          "osName": "VM Thread", 
+          "osThreadId": 20620, 
+          "javaName": null, 
+          "javaThreadId": 0, 
+          "group": null, 
+          "virtual": false
+        }, 
+        "gcId": 7, 
+        "name": "G1Full", 
+        "cause": "System.gc()", 
+        "sumOfPauses": "PT0.0136883S", 
+        "longestPause": "PT0.0136883S"
+      }
+    }]
+  }
+}

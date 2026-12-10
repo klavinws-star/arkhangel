@@ -1,0 +1,1 @@
+Global mastery reset: broad AI tools, professional modpacks, game design, independent practical experiments, source reuse and quality benchmarking. Kingdoms is only a later transfer example; no working project edits.

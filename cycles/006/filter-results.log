@@ -1,0 +1,5 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[04:31:06] [main/WARN] [minecraft/FallbackResourceManager]: Resource lab:worldgen/template_pool/test.json not found, but was filtered by pack filter
+[04:31:06] [main/WARN] [minecraft/FallbackResourceManager]: Resource lab:worldgen/template_pool/test.json not found, but was filtered by pack filter
+RESULT {"assertions":3}
+

@@ -1,0 +1,62 @@
+[
+  {
+    "owner": "create",
+    "id": "sodium",
+    "range": "[0.6.9,)",
+    "type": "optional",
+    "source": "create-1.21.1-6.0.10.jar",
+    "status": "ambiguous_provider",
+    "selectedVersion": "0.8.13+mc1.21.1",
+    "sourceStatus": "ambiguous_provider"
+  },
+  {
+    "owner": "flywheel",
+    "id": "sodium",
+    "range": "[0.6.0-beta.2,)",
+    "type": "optional",
+    "source": "create-1.21.1-6.0.10.jar!META-INF/jarjar/flywheel-neoforge-1.21.1-1.0.6.jar",
+    "status": "ambiguous_provider",
+    "selectedVersion": "0.8.13+mc1.21.1",
+    "sourceStatus": "ambiguous_provider"
+  },
+  {
+    "owner": "kubejs",
+    "id": "betteradvancedtooltips",
+    "range": "[2101.1.0-build.1,)",
+    "type": "optional",
+    "source": "kubejs-neoforge-2101.7.2-build.381.jar",
+    "status": "ambiguous_provider",
+    "selectedVersion": "2101.1.0-build.5",
+    "sourceStatus": "ambiguous_provider"
+  },
+  {
+    "owner": "vinery",
+    "id": "foundation",
+    "range": "[1.0.7,)",
+    "type": "required",
+    "source": "letsdo-vinery-neoforge-1.5.6.jar",
+    "status": "ambiguous_provider",
+    "selectedVersion": "1.1.0",
+    "sourceStatus": "ambiguous_provider"
+  },
+  {
+    "owner": "lithostitched",
+    "id": "apollib",
+    "range": "[1.2.0,)",
+    "type": "required",
+    "source": "lithostitched-1.8.1-neoforge-21.1.jar",
+    "status": "ambiguous_provider",
+    "selectedVersion": "1.2.0",
+    "sourceStatus": "ambiguous_provider"
+  },
+  {
+    "owner": "supplementaries",
+    "id": "sodium",
+    "range": "[0,0.8.12-beta.1)",
+    "type": "incompatible",
+    "source": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+    "status": "ambiguous_provider",
+    "selectedVersion": "0.8.13+mc1.21.1",
+    "sourceStatus": "ambiguous_provider"
+  }
+]

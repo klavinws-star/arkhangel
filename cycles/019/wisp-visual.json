@@ -1,0 +1,15 @@
+{
+  "priorJarSHA256": "01c707898b7c5d8a6e536b18c2ea04badbb12fc6b998a04a92807e61ad0fea76",
+  "priorResourcePackSHA256": "3ef8a5e68f90d4cfc8e8b825f6502c75a4861ec6c740c50f588b94c8afa95128",
+  "vanillaSHA256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+  "resourcePackSHA256": "3db4696a986c20b61aeb3a1c5f2ab0b2681d257485cfbc23d0658ea5f0321d04",
+  "boundaryModel": {
+    "0": "minecraft:item/paper",
+    "13012": "minecraft:item/paper",
+    "13013": "masterywisp:item/field_seal",
+    "13014": "masterywisp:item/paper_fallback",
+    "13015": "masterywisp:item/paper_fallback",
+    "20000": "masterywisp:item/paper_fallback"
+  },
+  "scope": "static override threshold model, original existing texture/model reused. Dedicated lab only, global paper model conflict possible, no shader or game render"
+}

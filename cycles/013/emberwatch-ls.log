@@ -1,0 +1,19 @@
+
+1 dep   {mr=armor-model-api}    Armor Model API                      MOD BOTH  
+3 deps  {mr=better-combat}      Better Combat                        MOD BOTH  
+        {mr=bundle-api}         Bundle API                           MOD BOTH  
+        {mr=cloth-config}       Cloth Config API                     MOD BOTH  
+        {mr=fabric-api}         Fabric API                           MOD BOTH  
+        {mr=lithium}            Lithium                              MOD BOTH  
+2 deps  {mr=runes}              Runes                                MOD BOTH  
+        {mr=sodium}             Sodium                               MOD CLIENT
+5 deps  {mr=spell-engine}       Spell Engine                         MOD BOTH  
+1 dep   {mr=spell-power}        Spell Power Attributes               MOD BOTH  
+1 dep   {mr=structure-pool-api} Structure Pool API                   MOD BOTH  
+        {mr=trinkets}           Trinkets                             MOD BOTH  
+5 deps  {mr=wizards}            Wizards (RPG Series)                 MOD BOTH  
+        {mr=playeranimator}     playerAnimator                       MOD BOTH  
+
+Projects total: 14
+
+

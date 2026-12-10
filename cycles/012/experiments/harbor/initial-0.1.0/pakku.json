@@ -1,0 +1,7 @@
+{
+    "name": "Harbor - Coastal Living",
+    "version": "0.1.0",
+    "overrides": [
+        "config"
+    ]
+}

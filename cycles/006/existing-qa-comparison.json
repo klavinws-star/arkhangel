@@ -1,0 +1,4812 @@
+{
+  "scope": "compare historical lab findings to existing developer static reports; not installed repair or runtime validation",
+  "oldUnique": 100,
+  "developerCandidateCount": 102,
+  "developerUnresolvedCount": 76,
+  "overlapCandidate": 100,
+  "overlapUnresolved": 76,
+  "groups": {
+    "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION": 7,
+    "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS": 20,
+    "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS": 34,
+    "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER": 11,
+    "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC": 4
+  },
+  "notInDeveloperCandidate": [],
+  "notInDeveloperUnresolved": [
+    "kaisyn:village/exclusives/nilotic/houses/nilotic_letherworker_and_shepherd_1",
+    "kaisyn:village/exclusives/nilotic/houses/nilotic_masons_1",
+    "kaisyn:village/swamp_boat/streets/crossroad_03",
+    "kaisyn:village/swamp_boat/streets/crossroad_05",
+    "minecraft:illager_mansion/mansion_house_2library_left_1",
+    "minecraft:illager_mansion/mansion_house_2library_left_2",
+    "nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_1",
+    "nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_2",
+    "nova_structures:lone_citadel/room_content/deko_cemter_books",
+    "nova_structures:lone_citadel/room_content/deko_pffice",
+    "nova_structures:skeleton_camp/skeleton_camp_warped_event_6",
+    "nova_structures:tavern/tavern_event_bench_acacia",
+    "nova_structures:tavern/tavern_event_bench_birch",
+    "nova_structures:tavern/tavern_event_bench_cherry",
+    "nova_structures:tavern/tavern_event_bench_dark_oak",
+    "nova_structures:tavern/tavern_event_bench_desert",
+    "nova_structures:tavern/tavern_event_bench_jungle",
+    "nova_structures:tavern/tavern_event_bench_mangrove",
+    "nova_structures:tavern/tavern_event_bench_oak",
+    "nova_structures:tavern/tavern_event_bench_snowy",
+    "nova_structures:tavern/tavern_event_bench_spruce",
+    "nova_structures:tavern/tavern_event_bench_swamp",
+    "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_oof_wall4",
+    "nova_structures:village/birch/birch_village_sheperd"
+  ],
+  "rows": [
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_6",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_6",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_6",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tent_savanna_plateau.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_1",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_1",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_1",
+        "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_2",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_2",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_2",
+        "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_3",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_3",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_3",
+        "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_4",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_4",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_4",
+        "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_5",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_5",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_5",
+        "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_6",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_6",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_6",
+        "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_7",
+      "candidate": {
+        "missing": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_7",
+        "possibleRoots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_7",
+        "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+        "roots": [
+          "towns_and_towers:pillager_outpost_savanna_plateau"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:village/exclusives/nilotic/houses/nilotic_big_house_1",
+      "candidate": {
+        "missing": "kaisyn:village/exclusives/nilotic/houses/nilotic_big_house_1",
+        "possibleRoots": [
+          "towns_and_towers:exclusives/village_nilotic"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "kaisyn:village/exclusives/nilotic/houses/nilotic_big_house_1",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "towns_and_towers:exclusives/village_nilotic"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/kaisyn/worldgen/template_pool/village/exclusives/nilotic/houses.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "kaisyn:village/exclusives/nilotic/houses/nilotic_letherworker_and_shepherd_1",
+      "candidate": {
+        "missing": "kaisyn:village/exclusives/nilotic/houses/nilotic_letherworker_and_shepherd_1",
+        "possibleRoots": [
+          "towns_and_towers:exclusives/village_nilotic"
+        ],
+        "near": [
+          {
+            "id": "kaisyn:village/exclusives/nilotic/houses/nilotic_leatherworker_and_shepherd_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "kaisyn:village/exclusives/nilotic/houses/nilotic_masons_1",
+      "candidate": {
+        "missing": "kaisyn:village/exclusives/nilotic/houses/nilotic_masons_1",
+        "possibleRoots": [
+          "towns_and_towers:exclusives/village_nilotic"
+        ],
+        "near": [
+          {
+            "id": "kaisyn:village/exclusives/nilotic/houses/nilotic_mason_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "kaisyn:village/swamp_boat/streets/crossroad_03",
+      "candidate": {
+        "missing": "kaisyn:village/swamp_boat/streets/crossroad_03",
+        "possibleRoots": [
+          "towns_and_towers:village_swamp"
+        ],
+        "near": [
+          {
+            "id": "kaisyn:village/swamp_boat/streets/crossroad_01",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/crossroad_02",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/crossroad_04",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/corssroad_03",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/corssroad_04",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "kaisyn:village/swamp_boat/streets/crossroad_05",
+      "candidate": {
+        "missing": "kaisyn:village/swamp_boat/streets/crossroad_05",
+        "possibleRoots": [
+          "towns_and_towers:village_swamp"
+        ],
+        "near": [
+          {
+            "id": "kaisyn:village/swamp_boat/streets/crossroad_01",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/crossroad_02",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/crossroad_04",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/corssroad_05",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          },
+          {
+            "id": "kaisyn:village/swamp_boat/streets/corssroad_03",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "t_and_t-fabric-neoforge-1.13.11.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "minecolonies:camps/amazon/amazon_jungle_ruined_shaft",
+      "candidate": {
+        "missing": "minecolonies:camps/amazon/amazon_jungle_ruined_shaft",
+        "possibleRoots": [
+          "minecolonies:amazon_camp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecolonies:camps/amazon/amazon_jungle_ruined_shaft",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "minecolonies:amazon_camp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/minecolonies/worldgen/template_pool/amazon_jungle_pyramid.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_5",
+      "candidate": {
+        "missing": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_5",
+        "possibleRoots": [
+          "minecraft:ancient_city"
+        ],
+        "near": [
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          },
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          },
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          },
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_5",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "minecraft:ancient_city"
+        ],
+        "near": [
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          },
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          },
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          },
+          {
+            "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "1.21.1.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/minecraft/worldgen/template_pool/ancient_city/walls/no_corners.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:illager_mansion/mansion_house_2library_left_1",
+      "candidate": {
+        "missing": "minecraft:illager_mansion/mansion_house_2library_left_1",
+        "possibleRoots": [
+          "nova_structures:illager_manor"
+        ],
+        "near": [
+          {
+            "id": "minecraft:illager_mansion/mansion_house_library_left_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:illager_mansion/mansion_house_library_left_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:illager_mansion/mansion_house_library_left_3",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "minecraft:illager_mansion/mansion_house_2library_left_2",
+      "candidate": {
+        "missing": "minecraft:illager_mansion/mansion_house_2library_left_2",
+        "possibleRoots": [
+          "nova_structures:illager_manor"
+        ],
+        "near": [
+          {
+            "id": "minecraft:illager_mansion/mansion_house_library_left_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:illager_mansion/mansion_house_library_left_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:illager_mansion/mansion_house_library_left_3",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "minecraft:minecraft/empty",
+      "candidate": {
+        "missing": "minecraft:minecraft/empty",
+        "possibleRoots": [
+          "nova_structures:illager_manor"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:minecraft/empty",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:illager_manor"
+        ],
+        "near": [],
+        "reference_files": [],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:nether_fortress/bridge/mini_arena_3",
+      "candidate": {
+        "missing": "minecraft:nether_fortress/bridge/mini_arena_3",
+        "possibleRoots": [
+          "nova_structures:nether_keep"
+        ],
+        "near": [
+          {
+            "id": "minecraft:nether_fortress/bridge/mini_arena_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:nether_fortress/bridge/mini_arena_3",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:nether_keep"
+        ],
+        "near": [
+          {
+            "id": "minecraft:nether_fortress/bridge/mini_arena_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/minecraft/worldgen/template_pool/nether_fortress/nether_fortress_bridge.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room4",
+      "candidate": {
+        "missing": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room4",
+        "possibleRoots": [
+          "nova_structures:nether_keep"
+        ],
+        "near": [
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room4",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:nether_keep"
+        ],
+        "near": [
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/minecraft/worldgen/template_pool/nether_fortress/nether_fortress_inside.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:village_jungle/jungle_village_path5",
+      "candidate": {
+        "missing": "minecraft:village_jungle/jungle_village_path5",
+        "possibleRoots": [
+          "nova_structures:village_jungle"
+        ],
+        "near": [
+          {
+            "id": "minecraft:village_jungle/jungle_village_path1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:village_jungle/jungle_village_path5",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:village_jungle"
+        ],
+        "near": [
+          {
+            "id": "minecraft:village_jungle/jungle_village_path1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_jungle/jungle_village_path6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/minecraft/worldgen/template_pool/jungle_village/jungle_path.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:village_swamp/swamp_village_big_house1",
+      "candidate": {
+        "missing": "minecraft:village_swamp/swamp_village_big_house1",
+        "possibleRoots": [
+          "nova_structures:village_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:village_swamp/swamp_village_big_house1",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:village_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/minecraft/worldgen/template_pool/swamp_village/swamp_house.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:village_swamp/swamp_village_big_house2",
+      "candidate": {
+        "missing": "minecraft:village_swamp/swamp_village_big_house2",
+        "possibleRoots": [
+          "nova_structures:village_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:village_swamp/swamp_village_big_house2",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:village_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/minecraft/worldgen/template_pool/swamp_village/swamp_house.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "minecraft:village_swamp/swamp_village_path5",
+      "candidate": {
+        "missing": "minecraft:village_swamp/swamp_village_path5",
+        "possibleRoots": [
+          "nova_structures:village_swamp"
+        ],
+        "near": [
+          {
+            "id": "minecraft:village_swamp/swamp_village_path1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "minecraft:village_swamp/swamp_village_path5",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:village_swamp"
+        ],
+        "near": [
+          {
+            "id": "minecraft:village_swamp/swamp_village_path1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "minecraft:village_swamp/swamp_village_path6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+      "candidate": {
+        "missing": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+        "possibleRoots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+        "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+        "roots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_2",
+      "candidate": {
+        "missing": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_2",
+        "possibleRoots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_2",
+        "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+        "roots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_big_1",
+      "candidate": {
+        "missing": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_big_1",
+        "possibleRoots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_big_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-curve_big_1",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_big_1",
+        "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+        "roots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_big_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-curve_big_1",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-crurve_big_1",
+      "candidate": {
+        "missing": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-crurve_big_1",
+        "possibleRoots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-curve_big_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_big_1",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-crurve_big_1",
+        "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+        "roots": [],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-curve_big_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_curve_big_1",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+      "candidate": {
+        "missing": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+        "possibleRoots": [
+          "nova_structures:badlands_miner_outpost"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_curve_big",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:badlands_miner_outpost"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_curve_big",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json",
+          "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_path.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:bunker/bunker_underground_hallway_21",
+      "candidate": {
+        "missing": "nova_structures:bunker/bunker_underground_hallway_21",
+        "possibleRoots": [
+          "nova_structures:bunker"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_11",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_20",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_22",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:bunker/bunker_underground_hallway_21",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:bunker"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_11",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_20",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:bunker/bunker_underground_hallway_22",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/bunker_room_hallway.json",
+          "data/nova_structures/worldgen/template_pool/bunker_room_hallway_no_door.json",
+          "data/nova_structures/worldgen/template_pool/bunker_room_hallway_not_stairs.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:bunker/bunker_underground_room_library",
+      "candidate": {
+        "missing": "nova_structures:bunker/bunker_underground_room_library",
+        "possibleRoots": [
+          "nova_structures:bunker"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:bunker/bunker_underground_room_library",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:bunker"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/bunker_room.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:bunker/bunker_underground_room_library_big",
+      "candidate": {
+        "missing": "nova_structures:bunker/bunker_underground_room_library_big",
+        "possibleRoots": [
+          "nova_structures:bunker"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:bunker/bunker_underground_room_library_big",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:bunker"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/bunker_room.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_1",
+      "candidate": {
+        "missing": "nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_1",
+        "possibleRoots": [
+          "nova_structures:conduit_ruin"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:conduit_ruin/road/conduit_ruin_road_curve_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:conduit_ruin/road/conduit_ruin_road_curve_2",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_2",
+      "candidate": {
+        "missing": "nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_2",
+        "possibleRoots": [
+          "nova_structures:conduit_ruin"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:conduit_ruin/road/conduit_ruin_road_curve_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:conduit_ruin/road/conduit_ruin_road_curve_1",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:desert_ruin/temple/desert_ruins_temple_main",
+      "candidate": {
+        "missing": "nova_structures:desert_ruin/temple/desert_ruins_temple_main",
+        "possibleRoots": [
+          "nova_structures:desert_ruins"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:desert_ruin/temple/desert_ruins_temple_exit",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:desert_ruin/temple/desert_ruins_temple_main",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:desert_ruins"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:desert_ruin/temple/desert_ruins_temple_exit",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/desert_ruins/temple.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:donjon/coloseum_part/deco_14",
+      "candidate": {
+        "missing": "nova_structures:donjon/coloseum_part/deco_14",
+        "possibleRoots": [
+          "nova_structures:piglin_donjon"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_10",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_11",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_12",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_13",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:donjon/coloseum_part/deco_14",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:piglin_donjon"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_10",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_11",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_12",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_13",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/donjon/donjon_coloseum.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:donjon/coloseum_part/deco_15",
+      "candidate": {
+        "missing": "nova_structures:donjon/coloseum_part/deco_15",
+        "possibleRoots": [
+          "nova_structures:piglin_donjon"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_10",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_11",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_12",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_13",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:donjon/coloseum_part/deco_15",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:piglin_donjon"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_10",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_11",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_12",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/coloseum_part/deco_13",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/donjon/donjon_coloseum.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:donjon/room/donjon_room_3x3x3_1",
+      "candidate": {
+        "missing": "nova_structures:donjon/room/donjon_room_3x3x3_1",
+        "possibleRoots": [
+          "nova_structures:piglin_donjon"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:donjon/room/donjon_room_3x3x1_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_3x3x2_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_1x3x1_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_2x3x1_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_2x3x2_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:donjon/room/donjon_room_3x3x3_1",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:piglin_donjon"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:donjon/room/donjon_room_3x3x1_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_3x3x2_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_1x3x1_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_2x3x1_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:donjon/room/donjon_room_2x3x2_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/donjon/donjon_room.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:end_castle/bridge/bridge_a_4",
+      "candidate": {
+        "missing": "nova_structures:end_castle/bridge/bridge_a_4",
+        "possibleRoots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:end_castle/bridge/bridge_a_4",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/end_castle/citty.json",
+          "data/nova_structures/worldgen/template_pool/end_castle/citty_bridge_only.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:end_castle/bridge/bridge_b_4",
+      "candidate": {
+        "missing": "nova_structures:end_castle/bridge/bridge_b_4",
+        "possibleRoots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:end_castle/bridge/bridge_b_4",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_b_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/bridge/bridge_a_2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/end_castle/citty.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:end_castle/house/house_8",
+      "candidate": {
+        "missing": "nova_structures:end_castle/house/house_8",
+        "possibleRoots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/house/house_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_7",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_9",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:end_castle/house/house_8",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/house/house_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_7",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/house/house_9",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/end_castle/citty.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:end_castle/tower/spiral2_curve_2",
+      "candidate": {
+        "missing": "nova_structures:end_castle/tower/spiral2_curve_2",
+        "possibleRoots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/tower/spiral_curve_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral2_curve_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral2_curve_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral2_curve_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral_curve_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:end_castle/tower/spiral2_curve_2",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:end_castle"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:end_castle/tower/spiral_curve_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral2_curve_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral2_curve_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral2_curve_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:end_castle/tower/spiral_curve_1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/end_castle/tower.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:illager_hideout/illager_hideout_path_short_sb",
+      "candidate": {
+        "missing": "nova_structures:illager_hideout/illager_hideout_path_short_sb",
+        "possibleRoots": [
+          "nova_structures:illager_hideout"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_sa",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_sc",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_srb",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_a",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:illager_hideout/illager_hideout_path_short_sb",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:illager_hideout"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_sa",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_sc",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_srb",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:illager_hideout/illager_hideout_path_short_a",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/illager_hideout_hall.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_barrel",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_barrel",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_barrels",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_berry",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_target",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_barrel",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_barrels",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_berry",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_target",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/big_tower_room.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_cemter_books",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_cemter_books",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_center_books",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_furnace_shelf",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_furnace_shelf",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_furnace_shelf",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room5.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room4.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room5.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_smoker",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_smoker",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_smoker",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room4.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room4.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room5.json",
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_furnace_shelf",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_mirror_furnace_shelf",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:lone_citadel/room_content/deko_mirror_furnace_shelf",
+        "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+        "roots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_pffice",
+      "candidate": {
+        "missing": "nova_structures:lone_citadel/room_content/deko_pffice",
+        "possibleRoots": [
+          "nova_structures:lone_citadel"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_office",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:lone_citadel/room_content/deko_ice",
+            "edit": 3,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:remnant/classic_village/small_path_2",
+      "candidate": {
+        "missing": "nova_structures:remnant/classic_village/small_path_2",
+        "possibleRoots": [
+          "nova_structures:remnant_classic_village"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:remnant/classic_village/small_path_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:remnant/classic_village/small_path_2",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:remnant_classic_village"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:remnant/classic_village/small_path_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/remnant/village_road.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:ruin_town/ruin_town_house_small_5",
+      "candidate": {
+        "missing": "nova_structures:ruin_town/ruin_town_house_small_5",
+        "possibleRoots": [
+          "nova_structures:ruin_town"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:ruin_town/ruin_town_house_small_5",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:ruin_town"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_house_small_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/ruin_town.json",
+          "data/nova_structures/worldgen/template_pool/ruin_town_not_center.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:ruin_town/ruin_town_tower_house_5",
+      "candidate": {
+        "missing": "nova_structures:ruin_town/ruin_town_tower_house_5",
+        "possibleRoots": [
+          "nova_structures:ruin_town"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:ruin_town/ruin_town_tower_house_5",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:ruin_town"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:ruin_town/ruin_town_tower_house_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/ruin_town.json",
+          "data/nova_structures/worldgen/template_pool/ruin_town_not_center.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:skeleton_camp/skeleton_camp_warped_event_6",
+      "candidate": {
+        "missing": "nova_structures:skeleton_camp/skeleton_camp_warped_event_6",
+        "possibleRoots": [
+          "nova_structures:skeleton_camp_crimson",
+          "nova_structures:skeleton_camp_soul",
+          "nova_structures:skeleton_camp_warped",
+          "nova_structures:skeleton_camp_waste"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:skeleton_camp/skeleton_camp_waroed_event_6",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:skeleton_camp/skeleton_camp_warped_event_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:skeleton_camp/skeleton_camp_warped_event_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:skeleton_camp/skeleton_camp_warped_event_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:skeleton_camp/skeleton_camp_warped_event_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:stray_fort/stray_fort_event_13b",
+      "candidate": {
+        "missing": "nova_structures:stray_fort/stray_fort_event_13b",
+        "possibleRoots": [
+          "nova_structures:stray_fort"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_10b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_11b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_12b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_13",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_14b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:stray_fort/stray_fort_event_13b",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:stray_fort"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_10b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_11b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_12b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_13",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:stray_fort/stray_fort_event_14b",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/stray_fort_event.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_acacia",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_acacia",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_birch",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_birch",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_cherry",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_cherry",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_dark_oak",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_dark_oak",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_desert",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_desert",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_jungle",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_jungle",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_mangrove",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_mangrove",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_oak",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_oak",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_snowy",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_snowy",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_spruce",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_spruce",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_bench_swamp",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_bench_swamp",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_acacia",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_acacia",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_acacia",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_birch",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_birch",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_birch",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_cherry",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_cherry",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_cherry",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_desert",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_desert",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_desert",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_jungle",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_jungle",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_jungle",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_mangrove",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_mangrove",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_mangrove",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_oak",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_oak",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_oak",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_snowy",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_snowy",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_snowy",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_spruce",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_spruce",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_spruce",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_swamp",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cartographer_swamp",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_swamp",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_acacia",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_acacia",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_acacia",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_birch",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_birch",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_birch",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_cherry",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_cherry",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_cherry",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_desert",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_desert",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_desert",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_jungle",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_jungle",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_jungle",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_mangrove",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_mangrove",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_mangrove",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_oak",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_oak",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_oak",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_snowy",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_snowy",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_snowy",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_spruce",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_spruce",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_spruce",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_swamp",
+      "candidate": {
+        "missing": "nova_structures:tavern/tavern_event_trader_car_cleric_swamp",
+        "possibleRoots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:tavern/tavern_event_trader_car_cleric_swamp",
+        "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+        "roots": [
+          "nova_structures:tavern_acacia",
+          "nova_structures:tavern_birch",
+          "nova_structures:tavern_cherry",
+          "nova_structures:tavern_dark_oak",
+          "nova_structures:tavern_desert",
+          "nova_structures:tavern_jungle",
+          "nova_structures:tavern_mangrove",
+          "nova_structures:tavern_oak",
+          "nova_structures:tavern_snowy",
+          "nova_structures:tavern_spruce",
+          "nova_structures:tavern_swamp"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:toxic_lair/room/small_room_6",
+      "candidate": {
+        "missing": "nova_structures:toxic_lair/room/small_room_6",
+        "possibleRoots": [
+          "nova_structures:toxic_lair"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:toxic_lair/room/small_room_6",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:toxic_lair"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_1",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_2",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_3",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:toxic_lair/room/small_room_5",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/toxic_lair/underground_room.json",
+          "data/nova_structures/worldgen/template_pool/toxic_lair/underground_room_no_door.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:toxic_lair/spawner/spawner_boss_slime",
+      "candidate": {
+        "missing": "nova_structures:toxic_lair/spawner/spawner_boss_slime",
+        "possibleRoots": [
+          "nova_structures:toxic_lair"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:toxic_lair/spawner/spawner_boss_slime",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:toxic_lair"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/toxic_lair/main.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_oof_wall4",
+      "candidate": {
+        "missing": "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_oof_wall4",
+        "possibleRoots": [
+          "nova_structures:trident_trial_monument"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_roof_wall4",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_roof_wall1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_roof_wall2",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_roof_wall3",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          },
+          {
+            "id": "nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_roof_wall5",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "nova_structures:village/birch/birch_village_armoursmith",
+      "candidate": {
+        "missing": "nova_structures:village/birch/birch_village_armoursmith",
+        "possibleRoots": [
+          "nova_structures:village_birch"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "nova_structures:village/birch/birch_village_armoursmith",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "nova_structures:village_birch"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/nova_structures/worldgen/template_pool/birch_village/birch_house.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "nova_structures:village/birch/birch_village_sheperd",
+      "candidate": {
+        "missing": "nova_structures:village/birch/birch_village_sheperd",
+        "possibleRoots": [
+          "nova_structures:village_birch"
+        ],
+        "near": [
+          {
+            "id": "nova_structures:village/birch/birch_village_shepherd",
+            "edit": 1,
+            "normalizedEqual": false,
+            "sources": [
+              "dungeons-and-taverns-v4.4.4.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": null
+    },
+    {
+      "id": "terralith:village/desert/houses/farmer",
+      "candidate": {
+        "missing": "terralith:village/desert/houses/farmer",
+        "possibleRoots": [
+          "terralith:fortified_desert_village"
+        ],
+        "near": [
+          {
+            "id": "terralith:village/desert/houses/farm1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "Terralith_1.21.1_v2.6.2_Neoforge.jar"
+            ]
+          }
+        ],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "terralith:village/desert/houses/farmer",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "terralith:fortified_desert_village"
+        ],
+        "near": [
+          {
+            "id": "terralith:village/desert/houses/farm1",
+            "edit": 2,
+            "normalizedEqual": false,
+            "sources": [
+              "Terralith_1.21.1_v2.6.2_Neoforge.jar"
+            ]
+          }
+        ],
+        "reference_files": [
+          "data/terralith/worldgen/template_pool/village/desert/houses.json",
+          "data/terralith/worldgen/template_pool/village/desert/houses_extra.json"
+        ],
+        "status": "PENDING"
+      }
+    },
+    {
+      "id": "terralith:village/desert/houses/toolsmith1",
+      "candidate": {
+        "missing": "terralith:village/desert/houses/toolsmith1",
+        "possibleRoots": [
+          "terralith:fortified_desert_village"
+        ],
+        "near": [],
+        "action": "MANUAL_VERIFY_NO_AUTO_ALIAS"
+      },
+      "unresolved": {
+        "id": "terralith:village/desert/houses/toolsmith1",
+        "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+        "roots": [
+          "terralith:fortified_desert_village"
+        ],
+        "near": [],
+        "reference_files": [
+          "data/terralith/worldgen/template_pool/village/desert/houses.json",
+          "data/terralith/worldgen/template_pool/village/desert/houses_extra.json"
+        ],
+        "status": "PENDING"
+      }
+    }
+  ],
+  "eyeSourceReport": {
+    "rows": [
+      {
+        "eye_id": "endrem:black_eye",
+        "dimensions": "Overworld",
+        "source": "Buried treasure (30%); shipwreck treasure (5%)",
+        "resource_or_hook": "minecraft:chests/buried_treasure; minecraft:chests/shipwreck_treasure",
+        "primary_probability_per_eligible_attempt": "0.30",
+        "static_evidence": "vanilla loot injection + global modifier",
+        "runtime_acceptance": "Generate actual chests; verify buried treasure for 2 conduits",
+        "attempts_95pct_conditional": "9",
+        "attempts_99pct_conditional": "13",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:cold_eye",
+        "dimensions": "Overworld",
+        "source": "Igloo basement chest",
+        "resource_or_hook": "minecraft:chests/igloo_chest",
+        "primary_probability_per_eligible_attempt": "0.70",
+        "static_evidence": "Eyes/cold_eye.json; Terralith igloo uses different table",
+        "runtime_acceptance": "Locate actual basement; do not count Terralith hut as equivalent",
+        "attempts_95pct_conditional": "3",
+        "attempts_99pct_conditional": "4",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:corrupted_eye",
+        "dimensions": "Overworld",
+        "source": "Pillager outpost chest",
+        "resource_or_hook": "minecraft:chests/pillager_outpost",
+        "primary_probability_per_eligible_attempt": "0.30",
+        "static_evidence": "NBT audit found 36 Towns and Towers templates referencing vanilla table",
+        "runtime_acceptance": "Verify reachable outpost chests; separate armory tables not equivalent",
+        "attempts_95pct_conditional": "9",
+        "attempts_99pct_conditional": "13",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:cryptic_eye",
+        "dimensions": "Overworld",
+        "source": "Eligible enchanting event",
+        "resource_or_hook": "PlayerEnchantMixin",
+        "primary_probability_per_eligible_attempt": "0.008333333333333333",
+        "static_evidence": "bytecode nextInt(120); config enabled",
+        "runtime_acceptance": "Test eligible event conditions; optional rare path",
+        "attempts_95pct_conditional": "358",
+        "attempts_99pct_conditional": "551",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:cursed_eye",
+        "dimensions": "Nether",
+        "source": "Bastion treasure chest",
+        "resource_or_hook": "minecraft:chests/bastion_treasure",
+        "primary_probability_per_eligible_attempt": "0.70",
+        "static_evidence": "Eyes/cursed_eye.json and loot table",
+        "runtime_acceptance": "Locate treasure bastion; check actual chest",
+        "attempts_95pct_conditional": "3",
+        "attempts_99pct_conditional": "4",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:evil_eye",
+        "dimensions": "Overworld",
+        "source": "Cleric level 5; 12-15 emeralds + rabbit foot",
+        "resource_or_hook": "ERTrades$EREyeTrade; ERTrades",
+        "primary_probability_per_eligible_attempt": "1",
+        "static_evidence": "bytecode verified price/profession/level; config enabled",
+        "runtime_acceptance": "Verify offer selection and actual trade; conditional 100% once offer exists",
+        "attempts_95pct_conditional": "1",
+        "attempts_99pct_conditional": "1",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:exotic_eye",
+        "dimensions": "Overworld + Nether",
+        "source": "Craft: 4 coral types; 2 conduits; 2 glow ink sacs; eye of ender",
+        "resource_or_hook": "endrem:exotic_eye",
+        "primary_probability_per_eligible_attempt": "",
+        "static_evidence": "recipe JSON",
+        "runtime_acceptance": "Verify coral reefs, 2 hearts of sea, 16 shells, ender pearl, blaze powder; no End-only ingredient",
+        "attempts_95pct_conditional": "",
+        "attempts_99pct_conditional": "",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:guardian_eye",
+        "dimensions": "Overworld",
+        "source": "Elder guardian drop",
+        "resource_or_hook": "minecraft:entities/elder_guardian",
+        "primary_probability_per_eligible_attempt": "0.35",
+        "static_evidence": "Eyes/guardian_eye.json and loot table",
+        "runtime_acceptance": "Generate monuments; verify three elder guardians and drop",
+        "attempts_95pct_conditional": "7",
+        "attempts_99pct_conditional": "11",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:lost_eye",
+        "dimensions": "Overworld",
+        "source": "Mineshaft chest (20%); simple dungeon alternate",
+        "resource_or_hook": "minecraft:chests/abandoned_mineshaft; minecraft:chests/simple_dungeon",
+        "primary_probability_per_eligible_attempt": "0.20",
+        "static_evidence": "YUNG mineshafts bytecode uses vanilla abandoned mineshaft table",
+        "runtime_acceptance": "Verify actual minecart chests; staged dungeon correction 2.5%",
+        "attempts_95pct_conditional": "14",
+        "attempts_99pct_conditional": "21",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:magical_eye",
+        "dimensions": "Overworld",
+        "source": "Evoker drop",
+        "resource_or_hook": "minecraft:entities/evoker",
+        "primary_probability_per_eligible_attempt": "0.05",
+        "static_evidence": "active Eyes/magical_eye.json has only evoker; mansion loot resource exists but not configured",
+        "runtime_acceptance": "Verify raids/mansion evokers; do not count mansion chests",
+        "attempts_95pct_conditional": "59",
+        "attempts_99pct_conditional": "90",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:nether_eye",
+        "dimensions": "Nether",
+        "source": "YUNG fortress keep chest",
+        "resource_or_hook": "betterfortresses:chests/keep",
+        "primary_probability_per_eligible_attempt": "0.30",
+        "static_evidence": "RC5 KubeJS override includes eye_pool; vanilla fortresses disabled",
+        "runtime_acceptance": "Verify generated keep and loot",
+        "attempts_95pct_conditional": "9",
+        "attempts_99pct_conditional": "13",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:old_eye",
+        "dimensions": "Overworld",
+        "source": "YUNG desert temple pharaoh tomb (15%); simple dungeon alternate",
+        "resource_or_hook": "betterdeserttemples:chests/tomb_pharaoh; minecraft:chests/simple_dungeon",
+        "primary_probability_per_eligible_attempt": "0.15",
+        "static_evidence": "RC5 KubeJS override; vanilla pyramids disabled",
+        "runtime_acceptance": "Verify actual tomb; staged dungeon correction 2.5%",
+        "attempts_95pct_conditional": "19",
+        "attempts_99pct_conditional": "29",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:rogue_eye",
+        "dimensions": "Overworld",
+        "source": "YUNG jungle temple treasure chest",
+        "resource_or_hook": "betterjungletemples:chests/treasure",
+        "primary_probability_per_eligible_attempt": "0.40",
+        "static_evidence": "RC5 KubeJS override; vanilla jungle temples disabled",
+        "runtime_acceptance": "Verify temple and treasure chest",
+        "attempts_95pct_conditional": "6",
+        "attempts_99pct_conditional": "10",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:undead_eye",
+        "dimensions": "Overworld + Nether",
+        "source": "Craft: skeleton horse soul (25% drop), ghast tear, rotten flesh, bone, phantom membrane",
+        "resource_or_hook": "endrem:undead_eye; minecraft:entities/skeleton_horse",
+        "primary_probability_per_eligible_attempt": "0.25",
+        "static_evidence": "recipe JSON + global loot modifier",
+        "runtime_acceptance": "Verify skeleton trap/spawn and drop; no End-only ingredient",
+        "attempts_95pct_conditional": "11",
+        "attempts_99pct_conditional": "17",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:witch_eye",
+        "dimensions": "Overworld + Nether",
+        "source": "Craft: witch pupil (10% drop), eye of ender",
+        "resource_or_hook": "endrem:witch_eye; minecraft:entities/witch",
+        "primary_probability_per_eligible_attempt": "0.10",
+        "static_evidence": "recipe JSON + global loot modifier",
+        "runtime_acceptance": "Verify witches and drop; no End-only ingredient",
+        "attempts_95pct_conditional": "29",
+        "attempts_99pct_conditional": "44",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      },
+      {
+        "eye_id": "endrem:wither_eye",
+        "dimensions": "Overworld + Nether",
+        "source": "Wither boss: 2 rolls at 90% each",
+        "resource_or_hook": "minecraft:entities/wither",
+        "primary_probability_per_eligible_attempt": "0.99",
+        "static_evidence": "Eyes/wither_eye.json; two independent rolls",
+        "runtime_acceptance": "Verify skulls, soul sand and boss drop",
+        "attempts_95pct_conditional": "1",
+        "attempts_99pct_conditional": "1",
+        "status": "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING"
+      }
+    ],
+    "count": 16,
+    "sha256": "d9038075fa9d45b8e9396c31f7df4494f6c32f83cad69a7b033f0eb2fc9846ac",
+    "statusCounts": {
+      "STATIC_SOURCE_CONFIRMED_RUNTIME_PENDING": 16
+    }
+  },
+  "inputHashes": {
+    "missing_template_candidates.json": "2b2071cedcac51882a8ce3ec7ec2ccd59e4199bc225f3b53d664e36b0220f23b",
+    "unresolved_queue_after_26.json": "ded1f53040fd9e5cdb41292fa59b9d8a7bfe7f6864cec92d63b986e23fbc1cd1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "image": [
+    32,
+    128
+  ],
+  "frames": [
+    "0:8",
+    "1:8",
+    "2:8",
+    "3:8"
+  ],
+  "assertions": 3,
+  "scope": "native animation metadata parser + ImageIO, no game playback",
+  "interpolate": true,
+  "frameSize": "FrameSize[width=32, height=32]"
+}

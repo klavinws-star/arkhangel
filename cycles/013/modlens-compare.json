@@ -1,0 +1,77 @@
+{
+  "scope": "actual installed ModLens pure static processor, same local jar as mc_develop; full MCP blocked by Prisma. No decompilation or DB",
+  "ms": 192,
+  "metadata": {
+    "modId": "farmersdelight",
+    "displayName": "Farmer's Delight",
+    "version": "1.21.1-3.3.6+refabricated",
+    "mcVersion": ">=1.21 <=1.21.1",
+    "loader": "fabric",
+    "description": "A cozy expansion to farming and cooking!",
+    "sourceUrl": "https://github.com/MehVahdJukaar/FarmersDelightRefabricated",
+    "dependencies": [
+      {
+        "id": "fabricloader",
+        "version": ">=0.19",
+        "required": true
+      },
+      {
+        "id": "fabric-api",
+        "version": "*",
+        "required": true
+      },
+      {
+        "id": "minecraft",
+        "version": ">=1.21 <=1.21.1",
+        "required": true
+      }
+    ],
+    "mixinConfigs": [
+      "farmersdelight.mixins.json"
+    ],
+    "hasMixins": true,
+    "hasAt": false,
+    "hasAw": false,
+    "atEntries": [],
+    "awEntries": [],
+    "mixinTargets": [
+      "vectorwing.farmersdelight.common.mixin.CampfireBaleMixin",
+      "vectorwing.farmersdelight.common.mixin.CuttingBoardDispenserMixin",
+      "vectorwing.farmersdelight.common.mixin.KeepRichSoilGiantTreeMixin",
+      "vectorwing.farmersdelight.common.mixin.KeepRichSoilTreeMixin",
+      "vectorwing.farmersdelight.common.mixin.KeepRichSoilUntrampledMixin",
+      "vectorwing.farmersdelight.common.mixin.NourishmentAlwaysEatMixin",
+      "vectorwing.farmersdelight.common.mixin.PlacePumpkinPieMixin",
+      "vectorwing.farmersdelight.common.mixin.RopeFenceConnectionMixin",
+      "vectorwing.farmersdelight.common.mixin.VillagersTargetRichSoilMixin",
+      "vectorwing.farmersdelight.common.mixin.datafix.ItemStackComponentizationFixMixin",
+      "vectorwing.farmersdelight.common.mixin.datafix.V1460Mixin",
+      "vectorwing.farmersdelight.common.mixin.datafix.V3818_3Mixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.BushBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.CactusBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.CropBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.DoublePlantBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.FenceGateBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.ItemStackMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.LivingEntityMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.MushroomBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.PlayerMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.RecipeBookSettingsMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.RecipeBookTypeMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.ReloadableServerRegistriesMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.ServerRecipeBookMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.StemBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.SugarCaneBlockMixin",
+      "vectorwing.farmersdelight.common.mixin.CanvasSignEditScreenMixin",
+      "vectorwing.farmersdelight.common.mixin.HideBlockBreakProgressMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.ClientRecipeBookMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.GuiMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.HumanoidModelMixin",
+      "vectorwing.farmersdelight.common.mixin.refabricated.RecipeBookCategoriesMixin"
+    ],
+    "metadataSource": "fabric.mod.json"
+  },
+  "loaders": [
+    "fabric"
+  ]
+}

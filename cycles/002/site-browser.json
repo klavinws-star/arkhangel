@@ -1,0 +1,5 @@
+{
+  "browserTest": "PASS",
+  "assertions": 7,
+  "scope": "offline render/search/category/status/no matches/no page errors; clipboard not checked"
+}

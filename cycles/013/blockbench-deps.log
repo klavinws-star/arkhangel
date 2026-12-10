@@ -1,0 +1,8 @@
+bun install v1.4.5 (a7733435c)
+
++ @modelcontextprotocol/sdk@1.25.3
++ bun@1.4.2
++ zod@3.25.76
+
+94 packages installed [16.54s]
+

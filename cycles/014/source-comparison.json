@@ -1,0 +1,241 @@
+[
+  {
+    "id": "mcdev-js",
+    "task": "class",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "// class net.minecraft.world.item.ItemStack\n// Implements: DataComponentHolder, net, net\n// Fields: 4, Methods: 136\n\n// Methods:\npublic ItemStack decode(RegistryFriendlyByteBuf p_320491_);\nnew ItemStack();\npublic void encode(RegistryFriendlyByteBuf p_320527_, ItemStack p_320873_);\npublic ItemStack decode(RegistryFriendlyByteBuf p_330597_);\nnew DecoderException();\npublic void encode(RegistryFriendlyByteBuf p_331762_, ItemStack p_331138_);\nnew EncoderException();\nprivate static DataResult validateStrict(ItemStack stack);\npublic static final StreamCodec validatedStreamCodec(StreamCodec codec);\npublic ItemStack decode(RegistryFriendlyByteBuf p_341238_);\npublic void encode(RegistryFriendlyByteBuf p_341112_, ItemStack p_341358_);\npublic Optional getTooltipImage();\npublic DataComponentMap getComponents();\npublic DataComponentMap getPrototype();\npublic DataComponentPatch getComponentsPatch();\npublic boolean isComponentsPatchEmpty();\npublic public ItemStack(ItemLike item);\npublic public ItemStack(Holder tag);\npublic public ItemStack(Holder tag, int count, DataComponentPatch components);\npublic public ItemStack(Holder item, int count);\npublic public ItemStack(ItemLike item, int count);\nprivate private ItemStack(ItemLike item, int count, PatchedDataComponentMap components);\nprivate private ItemStack(Void unused);\nnew PatchedDataComponentMap();\npublic static DataResult validateComponents(DataComponentMap components);\npublic static Optional parse(Provider lookupProvider, Tag tag);\npublic static ItemStack parseOptional(Provider lookupProvider, CompoundTag tag);\npublic boolean isEmpty();\npublic boolean isItemEnabled(FeatureFlagSet enabledFlags);\npublic ItemStack split(int amount);\npublic ItemStack copyAndClear();\npublic Item getItem();\npublic Holder getItemHolder();\npublic boolean is(TagKey tag);\npublic boolean is(Item item);\npublic boolean is();\npublic boolean is(Holder item);\npublic boolean is(HolderSet item);\npublic InteractionResult useOn(UseOnContext context);\npublic InteractionResult onItemUseFirst(UseOnContext p_41662_);\nprivate InteractionResult onItemUse(UseOnContext p_41662_, Function callback);\npublic float getDestroySpeed(BlockState state);\npublic InteractionResultHolder use(Level level, Player player, InteractionHand usedHand);\npublic ItemStack finishUsingItem(Level level, LivingEntity livingEntity);\npublic Tag save(Provider levelRegistryAccess, Tag outputTag);\nnew IllegalStateException();\npublic Tag save(Provider levelRegistryAccess);\nnew IllegalStateException();\npublic Tag saveOptional(Provider levelRegistryAccess);\npublic int getMaxStackSize();\npublic boolean isStackable();\npublic boolean isDamageableItem();\npublic boolean isDamaged();\npublic int getDamageValue();\npublic void setDamageValue(int damage);\npublic int getMaxDamage();\npublic void hurtAndBreak(int damage, ServerLevel level, ServerPlayer player, Consumer onBreak);\npublic void hurtAndBreak(int p_220158_, ServerLevel p_346256_, LivingEntity p_220160_, Consumer p_348596_);\npublic void hurtAndBreak(int amount, LivingEntity entity, EquipmentSlot slot);\npublic ItemStack hurtAndConvertOnBreak(int amount, ItemLike item, LivingEntity entity, EquipmentSlot slot);\npublic boolean isBarVisible();\npublic int getBarWidth();\npublic int getBarColor();\npublic boolean overrideStackedOnOther(Slot slot, ClickAction action, Player player);\npublic boolean overrideOtherStackedOnMe(ItemStack stack, Slot slot, ClickAction action, Player player, SlotAccess access);\npublic boolean hurtEnemy(LivingEntity target, Player attacker);\npublic void postHurtEnemy(LivingEntity target, Player attacker);\npublic void mineBlock(Level level, BlockState state, BlockPos pos, Player player);\npublic boolean isCorrectToolForDrops(BlockState state);\npublic InteractionResult interactLivingEntity(Player player, LivingEntity entity, InteractionHand usedHand);\npublic ItemStack copy();\npublic ItemStack copyWithCount(int count);\npublic ItemStack transmuteCopy(ItemLike item);\npublic ItemStack transmuteCopy(ItemLike item, int count);\nprivate ItemStack transmuteCopyIgnoreEmpty(ItemLike item, int count);\npublic static boolean matches(ItemStack stack, ItemStack other);\npublic static boolean listMatches(List list, List other);\npublic static boolean isSameItem(ItemStack stack, ItemStack other);\npublic static boolean isSameItemSameComponents(ItemStack stack, ItemStack other);\npublic static MapCodec lenientOptionalFieldOf(String fieldName);\npublic static int hashItemAndComponents(ItemStack stack);\npublic static int hashStackList(List list);\npublic String getDescriptionId();\npublic String toString();\npublic void inventoryTick(Level level, Entity entity, int inventorySlot, boolean isCurrentItem);\npublic void onCraftedBy(Level level, Player player, int amount);\npublic void onCraftedBySystem(Level level);\npublic int getUseDuration(LivingEntity entity);\npublic UseAnim getUseAnimation();\npublic void releaseUsing(Level level, LivingEntity livingEntity, int timeLeft);\npublic boolean useOnRelease();\nT set(DataComponentType component, T value);\nT update(DataComponentType component, T defaultValue, U updateValue, BiFunction updater);\nT update(DataComponentType component, T defaultValue, UnaryOperator updater);\nT remove(DataComponentType component);\npublic void applyComponentsAndValidate(DataComponentPatch components);\npublic void applyComponents(DataComponentPatch components);\npublic void applyComponents(DataComponentMap components);\npublic Component getHoverName();\nvoid addToTooltip(DataComponentType component, TooltipContext context, Consumer tooltipAdder, TooltipFlag tooltipFlag);\npublic List getTooltipLines(TooltipContext tooltipContext, Player player, TooltipFlag tooltipFlag);\nprivate void addAttributeTooltips(Consumer tooltipAdder, Player player);\nnew MutableBoolean();\nprivate void addModifierTooltip(Consumer tooltipAdder, Player player, Holder attribute, AttributeModifier modifier);\npublic boolean hasFoil();\npublic Rarity getRarity();\npublic boolean isEnchantable();\npublic void enchant(Holder enchantment, int level);\npublic boolean isEnchanted();\npublic ItemEnchantments getTagEnchantments();\nreturn getEnchantments();\npublic ItemEnchantments getEnchantments();\npublic boolean isFramed();\npublic void setEntityRepresentation(Entity entity);\npublic ItemFrame getFrame();\npublic Entity getEntityRepresentation();\npublic void forEachModifier(EquipmentSlotGroup slotGroup);\npublic void forEachModifier(EquipmentSlot equipmentSLot);\npublic Component getDisplayName();\npublic boolean canPlaceOnBlockInAdventureMode(BlockInWorld block);\npublic boolean canBreakBlockInAdventureMode(BlockInWorld block);\npublic int getPopTime();\npublic void setPopTime(int popTime);\npublic int getCount();\npublic void setCount(int count);\npublic void limitSize(int maxSize);\npublic void grow(int increment);\npublic void shrink(int decrement);\npublic void consume(int amount, LivingEntity entity);\npublic ItemStack consumeAndReturn(int amount, LivingEntity entity);\npublic void onUseTick(Level level, LivingEntity livingEntity, int count);\npublic void onDestroyed(ItemEntity itemEntity);\npublic SoundEvent getDrinkingSound();\npublic SoundEvent getEatingSound();\npublic SoundEvent getBreakingSound();\npublic boolean canBeHurtBy(DamageSource damageSource);\n"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mcdev-js",
+    "task": "missing-class",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Class not found: net.minecraft.lab.NoSuchClass"
+        }
+      ]
+    }
+  },
+  {
+    "id": "develop",
+    "task": "class",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Selected: candidate-1-workspace_source (workspace_source, source.bundle)\nRoute: workspace_source\nExecuted: candidate-1-workspace_source\nSummary: Resolved 1 local workspace source file(s)."
+        }
+      ],
+      "structuredContent": {
+        "appId": "mcp-server",
+        "requestText": "Read exact local ItemStack source",
+        "workspace": {
+          "root": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client",
+          "kind": "unknown",
+          "currentRuntime": {
+            "source": "unknown",
+            "confidence": "unknown",
+            "evidenceSources": [],
+            "candidates": [],
+            "evidence": []
+          },
+          "facts": {
+            "hasGradle": false,
+            "hasJavaSource": false,
+            "hasKubeJS": false,
+            "hasProbeJS": false,
+            "hasModArchives": false,
+            "hasDatapack": false,
+            "hasResourcePack": false,
+            "buildFileCount": 0,
+            "javaSourceRootCount": 0,
+            "datapackRootCount": 0,
+            "resourcePackRootCount": 0,
+            "logPathCount": 0
+          }
+        },
+        "trace": {
+          "routeSteps": [
+            "workspace_source"
+          ],
+          "candidateIds": [
+            "candidate-1-workspace_source"
+          ],
+          "executedCandidateIds": [
+            "candidate-1-workspace_source"
+          ],
+          "contextCandidateIds": [],
+          "failedCandidateIds": [],
+          "skippedCandidateIds": [],
+          "docsSelectionCandidateIds": [],
+          "selectedDocsPackageIds": [],
+          "selectedCandidateId": "candidate-1-workspace_source",
+          "fallbackUsed": false
+        },
+        "promptGuidance": {
+          "policy": "bounded_active_prompt_fragments",
+          "activeFragmentIds": [
+            "workspace_summary",
+            "route_policy",
+            "tool_policy",
+            "task_intent_summary",
+            "task_route_policy",
+            "task_tool_policy",
+            "task_evidence_policy",
+            "service_profile"
+          ],
+          "exposedFragments": [
+            {
+              "id": "task_evidence_policy",
+              "text": "Evidence policy: follow  in order; prefer local Gradle, LSP, ProbeJS, datapack/assets, logs, and JAR evidence before optional docs or remote lookup."
+            },
+            {
+              "id": "service_profile",
+              "text": "Workspace kind: unknown\nRuntime: unknown / unknown\nGradle: not_found, source archives=0, declared source archives=0, declared binary archives=0, gradle cache source archives=0, gradle cache binary archives=0\nJava LSP: not_java_workspace, implemented=definition,references,hover,workspaceSymbol,diagnostics\nProbeJS types: not_found, files=0\nDatapack: not_found, data=0, namespaces=none\nResource pack: not_found, assets=0, kinds=none\nMod archives: not_found, archives=0\nSource indexes: not_found, databases=0\nMDM resources: unavailable; registry=D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\.local\\share\\mc-developing-mcp\\mdm-sources.\nReason: ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'\nGuidance: do not assume required offline packages are present when the registry cannot be read."
+            }
+          ]
+        },
+        "budget": {
+          "payloadPolicy": "bounded",
+          "maxArrayItems": 20,
+          "maxStringLength": 4000,
+          "maxDepth": 8,
+          "truncatedExecutionIds": [
+            "candidate-1-workspace_source"
+          ]
+        },
+        "executions": [
+          {
+            "candidateId": "candidate-1-workspace_source",
+            "routeStep": "workspace_source",
+            "preferredTool": "source.bundle",
+            "status": "selected",
+            "attempted": true,
+            "summary": "Resolved 1 local workspace source file(s).",
+            "pathHints": [
+              "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client"
+            ],
+            "queryHint": "net/minecraft/world/item/ItemStack.java",
+            "payload": {
+              "source": "workspace_source",
+              "mode": "local_files",
+              "references": [
+                {
+                  "kind": "java",
+                  "absolutePath": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client\\net\\minecraft\\world\\item\\ItemStack.java",
+                  "symbol": "ItemStack",
+                  "relativePath": "net/minecraft/world/item/ItemStack.java",
+                  "content": "package net.minecraft.world.item;\n\nimport com.google.common.collect.Lists;\nimport com.mojang.logging.LogUtils;\nimport com.mojang.serialization.Codec;\nimport com.mojang.serialization.DataResult;\nimport com.mojang.serialization.MapCodec;\nimport com.mojang.serialization.DataResult.Error;\nimport com.mojang.serialization.codecs.RecordCodecBuilder;\nimport com.mojang.serialization.codecs.RecordCodecBuilder.Instance;\nimport io.netty.handler.codec.DecoderException;\nimport io.netty.handler.codec.EncoderException;\nimport java.util.List;\nimport java.util.Objects;\nimport java.util.Optional;\nimport java.util.function.BiConsumer;\nimport java.util.function.BiFunction;\nimport java.util.function.Consumer;\nimport java.util.function.Predicate;\nimport java.util.function.UnaryOperator;\nimport java.util.stream.Stream;\nimport javax.annotation.Nullable;\nimport net.minecraft.ChatFormatting;\nimport net.minecraft.advancements.CriteriaTriggers;\nimport net.minecraft.core.BlockPos;\nimport net.minecraft.core.Holder;\nimport net.minecraft.core.HolderLookup;\nimport net.minecraft.core.HolderSet;\nimport net.minecraft.core.NonNullList;\nimport net.minecraft.core.component.DataComponentHolder;\nimport net.minecraft.core.component.DataComponentMap;\nimport net.minecraft.core.component.DataComponentPatch;\nimport net.minecraft.core.component.DataComponentType;\nimport net.minecraft.core.component.DataComponents;\nimport net.minecraft.core.component.PatchedDataComponentMap;\nimport net.minecraft.core.registries.BuiltInRegistries;\nimport net.minecraft.core.registries.Registries;\nimport net.minecraft.nbt.CompoundTag;\nimport net.minecraft.nbt.NbtOps;\nimport net.minecraft.nbt.Tag;\nimport net.minecraft.network.RegistryFriendlyByteBuf;\nimport net.minecraft.network.chat.CommonComponents;\nimport net.minecraft.network.chat.Component;\nimport net.minecraft.network.chat.ComponentUtils;\nimport net.minecraft.network.chat.HoverEvent;\nimport net.minecraft.network.chat.MutableComponent;\nimport net.minecraft.network.chat.Style;\nimport net.minecraft.network.codec.ByteBufCodecs;\nimport net.minecraft.network.codec.StreamCodec;\nimport net.minecraft.resources.RegistryOps;\nimport net.minecraft.server.level.ServerLevel;\nimport net.minecraft.server.level.ServerPlayer;\nimport net.minecraft.sounds.SoundEvent;\nimport net.minecraft.stats.Stats;\nimport net.minecraft.tags.DamageTypeTags;\nimport net.minecraft.tags.TagKey;\nimport net.minecraft.util.ExtraCodecs;\nimport net.minecraft.util.Mth;\nimport net.minecraft.util.NullOps;\nimport net.minecraft.util.Unit;\nimport net.minecraft.world.InteractionHand;\nimport net.minecraft.world.InteractionResult;\nimport net.minecraft.world.InteractionResultHolder;\nimport net.minecraft.world.damagesource.DamageSource;\nimport net.minecraft.world.entity.Entity;\nimport net.minecraft.world.entity.EquipmentSlot;\nimport net.minecraft.world.entity.EquipmentSlotGroup;\nimport net.minecraft.world.entity.LivingEntity;\nimport net.minecraft.world.entity.SlotAccess;\nimport net.minecraft.world.entity.ai.attributes.Attribute;\nimport net.minecraft.world.entity.ai.attributes.AttributeModifier;\nimport net.minecraft.world.entity.ai.attributes.Attributes;\nimport net.minecraft.world.entity.decoration.ItemFrame;\nimport net.minecraft.world.entity.item.ItemEntity;\nimport net.minecraft.world.entity.player.Player;\nimport net.minecraft.world.flag.FeatureFlagSet;\nimport net.minecraft.world.inventory.ClickAction;\nimport net.minecraft.world.inventory.Slot;\nimport net.minecraft.world.inventory.tooltip.TooltipComponent;\nimport net.minecraft.world.item.component.ItemAttributeModifiers;\nimport net.minecraft.world.item.component.ItemContainerContents;\nimport net.minecraft.world.item.component.TooltipProvider;\nimport net.minecraft.world.item.context.UseOnContext;\nimport net.minecraft.world.item.enchantment.Enchantment;\nimport net.minecraft.world.item.enchantment.EnchantmentHelper;\nimport net.minecraft.world.item.enchantment.ItemEnchantments;\nimport net.minecraft.world.level.ItemLike;\nimport net.minecraft.world.le...<truncated 42114 chars>",
+                  "startLine": 1,
+                  "endLine": 1136,
+                  "totalLines": 1136,
+                  "truncated": false,
+                  "nextReads": [
+                    "source.read net/minecraft/world/item/ItemStack.java:1-1136"
+                  ]
+                }
+              ],
+              "truncated": false
+            },
+            "payloadBudget": {
+              "truncated": true,
+              "omittedArrayItems": 0,
+              "truncatedStrings": 1,
+              "depthLimitHits": 0,
+              "circularReferences": 0
+            }
+          }
+        ],
+        "selectedEvidence": {
+          "candidateId": "candidate-1-workspace_source",
+          "routeStep": "workspace_source",
+          "preferredTool": "source.bundle",
+          "status": "selected",
+          "attempted": true,
+          "summary": "Resolved 1 local workspace source file(s).",
+          "pathHints": [
+            "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client"
+          ],
+          "queryHint": "net/minecraft/world/item/ItemStack.java",
+          "payload": {
+            "source": "workspace_source",
+            "mode": "local_files",
+            "references": [
+              {
+                "kind": "java",
+                "absolutePath": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client\\net\\minecraft\\world\\item\\ItemStack.java",
+                "symbol": "ItemStack",
+                "relativePath": "net/minecraft/world/item/ItemStack.java",
+                "content": "package net.minecraft.world.item;\n\nimport com.google.common.collect.Lists;\nimport com.mojang.logging.LogUtils;\nimport com.mojang.serialization.Codec;\nimport com.mojang.serialization.DataResult;\nimport com.mojang.serialization.MapCodec;\nimport com.mojang.serialization.DataResult.Error;\nimport com.mojang.serialization.codecs.RecordCodecBuilder;\nimport com.mojang.serialization.codecs.RecordCodecBuilder.Instance;\nimport io.netty.handler.codec.DecoderException;\nimport io.netty.handler.codec.EncoderException;\nimport java.util.List;\nimport java.util.Objects;\nimport java.util.Optional;\nimport java.util.function.BiConsumer;\nimport java.util.function.BiFunction;\nimport java.util.function.Consumer;\nimport java.util.function.Predicate;\nimport java.util.function.UnaryOperator;\nimport java.util.stream.Stream;\nimport javax.annotation.Nullable;\nimport net.minecraft.ChatFormatting;\nimport net.minecraft.advancements.CriteriaTriggers;\nimport net.minecraft.core.BlockPos;\nimport net.minecraft.core.Holder;\nimport net.minecraft.core.HolderLookup;\nimport net.minecraft.core.HolderSet;\nimport net.minecraft.core.NonNullList;\nimport net.minecraft.core.component.DataComponentHolder;\nimport net.minecraft.core.component.DataComponentMap;\nimport net.minecraft.core.component.DataComponentPatch;\nimport net.minecraft.core.component.DataComponentType;\nimport net.minecraft.core.component.DataComponents;\nimport net.minecraft.core.component.PatchedDataComponentMap;\nimport net.minecraft.core.registries.BuiltInRegistries;\nimport net.minecraft.core.registries.Registries;\nimport net.minecraft.nbt.CompoundTag;\nimport net.minecraft.nbt.NbtOps;\nimport net.minecraft.nbt.Tag;\nimport net.minecraft.network.RegistryFriendlyByteBuf;\nimport net.minecraft.network.chat.CommonComponents;\nimport net.minecraft.network.chat.Component;\nimport net.minecraft.network.chat.ComponentUtils;\nimport net.minecraft.network.chat.HoverEvent;\nimport net.minecraft.network.chat.MutableComponent;\nimport net.minecraft.network.chat.Style;\nimport net.minecraft.network.codec.ByteBufCodecs;\nimport net.minecraft.network.codec.StreamCodec;\nimport net.minecraft.resources.RegistryOps;\nimport net.minecraft.server.level.ServerLevel;\nimport net.minecraft.server.level.ServerPlayer;\nimport net.minecraft.sounds.SoundEvent;\nimport net.minecraft.stats.Stats;\nimport net.minecraft.tags.DamageTypeTags;\nimport net.minecraft.tags.TagKey;\nimport net.minecraft.util.ExtraCodecs;\nimport net.minecraft.util.Mth;\nimport net.minecraft.util.NullOps;\nimport net.minecraft.util.Unit;\nimport net.minecraft.world.InteractionHand;\nimport net.minecraft.world.InteractionResult;\nimport net.minecraft.world.InteractionResultHolder;\nimport net.minecraft.world.damagesource.DamageSource;\nimport net.minecraft.world.entity.Entity;\nimport net.minecraft.world.entity.EquipmentSlot;\nimport net.minecraft.world.entity.EquipmentSlotGroup;\nimport net.minecraft.world.entity.LivingEntity;\nimport net.minecraft.world.entity.SlotAccess;\nimport net.minecraft.world.entity.ai.attributes.Attribute;\nimport net.minecraft.world.entity.ai.attributes.AttributeModifier;\nimport net.minecraft.world.entity.ai.attributes.Attributes;\nimport net.minecraft.world.entity.decoration.ItemFrame;\nimport net.minecraft.world.entity.item.ItemEntity;\nimport net.minecraft.world.entity.player.Player;\nimport net.minecraft.world.flag.FeatureFlagSet;\nimport net.minecraft.world.inventory.ClickAction;\nimport net.minecraft.world.inventory.Slot;\nimport net.minecraft.world.inventory.tooltip.TooltipComponent;\nimport net.minecraft.world.item.component.ItemAttributeModifiers;\nimport net.minecraft.world.item.component.ItemContainerContents;\nimport net.minecraft.world.item.component.TooltipProvider;\nimport net.minecraft.world.item.context.UseOnContext;\nimport net.minecraft.world.item.enchantment.Enchantment;\nimport net.minecraft.world.item.enchantment.EnchantmentHelper;\nimport net.minecraft.world.item.enchantment.ItemEnchantments;\nimport net.minecraft.world.level.ItemLike;\nimport net.minecraft.world.le...<truncated 42114 chars>",
+                "startLine": 1,
+                "endLine": 1136,
+                "totalLines": 1136,
+                "truncated": false,
+                "nextReads": [
+                  "source.read net/minecraft/world/item/ItemStack.java:1-1136"
+                ]
+              }
+            ],
+            "truncated": false
+          },
+          "payloadBudget": {
+            "truncated": true,
+            "omittedArrayItems": 0,
+            "truncatedStrings": 1,
+            "depthLimitHits": 0,
+            "circularReferences": 0
+          }
+        },
+        "runtimeEnvironment": {
+          "values": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "sources": {
+            "runtimeRoot": "process_env",
+            "workspaceRoot": "input",
+            "mdmSourcesRoot": "default"
+          },
+          "inputPatch": {
+            "runtimeRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\runtime",
+            "workspaceRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client",
+            "mdmSourcesRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          },
+          "envPatch": {
+            "MC_DEVELOPING_MCP_RUNTIME_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\runtime",
+            "MC_DEVELOPING_MCP_WORKSPACE_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\014\\mcdev-home\\mcdev-mcp\\Cache\\cache\\1.21.1\\client",
+            "MDM_SOURCES_ROOT": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\.local\\share\\mc-developing-mcp\\mdm-sources"
+          }
+        },
+        "mdmResources": {
+          "status": "unavailable",
+          "registryRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\.local\\share\\mc-developing-mcp\\mdm-sources",
+          "cacheRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\runtime\\mdm-resources",
+          "message": "Local MDM resource registry could not be loaded.",
+          "error": "ENOENT: no such file or directory, open 'D:\\MinecraftEngineeringLab\\cycles\\014\\develop-home\\.local\\share\\mc-developing-mcp\\mdm-sources\\registry\\index.json'"
+        },
+        "mdmDocs": {
+          "status": "unavailable",
+          "artifactCount": 0,
+          "recordCount": 0,
+          "failedArtifactCount": 0,
+          "errors": []
+        },
+        "mdmPackageRecommendations": {
+          "policy": "recommend_before_download",
+          "status": "unavailable",
+          "suggestions": [],
+          "message": "Local MDM resource registry could not be loaded."
+        }
+      }
+    }
+  }
+]

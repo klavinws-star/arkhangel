@@ -1,0 +1,54 @@
+[
+  {
+    "repo": "simibubi/Above-and-Beyond",
+    "commit": "f551e984ee2a11c20b9aa3d10b670d4589fa34b2",
+    "license": "unknown",
+    "truncated": false,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "5631004645ed4bb80d80eb5a2677d72e576f166f487401a1a22ec1e67f658222"
+      },
+      {
+        "path": "kubejs/server_scripts/recipes.js",
+        "sha256": "c0cb8026cdb71f2f540a725c77fc17777e5e8a63bbd5213e0db5a90a4b7a4f7e"
+      }
+    ]
+  },
+  {
+    "repo": "TerraFirmaGreg-Team/Modpack-Modern",
+    "commit": "5102f30518219f7df8f7ca825329ee9b511efe17",
+    "license": "LGPL-3.0",
+    "truncated": false,
+    "files": [
+      {
+        "path": "kubejs/tsconfig.json",
+        "sha256": "aa0d1d81669570de420cfc20c35ebfd32948e370fe6007beb217507048192bf8"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "a5681bf9b05db14d86776930017c647ad9e6e56ff6bbcfdf21e5848288dfaf1b"
+      },
+      {
+        "path": "pakku.json",
+        "sha256": "c89b2c7cf6fe4e27b65aa61332095d2d4e664957f6571deca6b646942960e401"
+      },
+      {
+        "path": "kubejs/server_scripts/ad_astra/recipes.js",
+        "sha256": "40cd9ac21f896543acd761f4395247d3dff6cf0b81193fab8bf5a63835838c6f"
+      },
+      {
+        "path": "kubejs/server_scripts/advancedperipherals/recipes.js",
+        "sha256": "5f27be1d05c81cd449b1e1729cd529375d4d7cd2e71c75241fcf71724ad278d7"
+      },
+      {
+        "path": "kubejs/server_scripts/ae2/recipes.js",
+        "sha256": "4a3d607d9450c5ea16e034ef4dff63d87d16abcb33912662a18e0ac1839ab72f"
+      },
+      {
+        "path": "kubejs/server_scripts/ae2iec/recipes.js",
+        "sha256": "83e80eec8be146418442be477fa7e4c6406f7186deaf2a31d94fab335608027d"
+      }
+    ]
+  }
+]

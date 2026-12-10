@@ -1,0 +1,7 @@
+# Cycle 011 reproducibility
+Portable executor: cycles/011/portable-executor/run-tests.ps1 -JavaHome <JDK21>. Exact source pins in consolidated-results.json, Windows evidence-rerun and windows-test.log. Original full partial ZIP separate; only five core files copied. Do not deploy fixture or treat authority callback as host grant.
+Environment: stage-metadata.cjs reuses exact files and downloads only missing POM/.module with published hashes. Lab toolchain/maven is not yet a complete Gradle repository. Use official ModDevGradle, separate GRADLE_USER_HOME, read-only dependency cache, one worker; inspect actual missing transitive metadata. Gate >=6 GiB free before heavy build/game. Prior tasks succeeded, compile failed; no rerun after metadata. 
+Authority: authority-review.cjs exercises actual dispatch-contract with synthetic job; current backend denies minecraft. No live permission.
+Chunk: run-chunk-audit.cjs uses pinned local mapped libraries, read-only historical QA regions. Short files recorded, no loot roll. Full saved chunk table references do not prove availability of 12 distinct eyes.
+Processor: run-processor.cjs preserved native Bootstrap failure, requires genuine FML initialized environment. Do not simulate loader state and call it game proof.
+Visual: run-real-pack.cjs explicit vanilla/Stay True native pack stack, resource-only classpath ZIP derived from vanilla; six checks, no texture decode/stitching. 

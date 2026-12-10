@@ -1,0 +1,4272 @@
+{
+  "scope": "candidate union including all previously selected JarJar paths, not final dedup or effective order",
+  "selectedNested": 59,
+  "keys": 10469,
+  "missingReview": [
+    {
+      "from": "worldgen/template_pool|minecraft:ancient_city/walls/no_corners@1.21.1.jar",
+      "to": "structure|minecraft:ancient_city/walls/intact_horizontal_wall_stairs_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_house_part@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:illager_mansion/mansion_house_2library_left_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_house_part@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:illager_mansion/mansion_house_2library_left_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_house_part_straight@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:illager_mansion/mansion_house_2library_left_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:minecraft/empty",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:jungle_village/jungle_path@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_jungle/jungle_village_path5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:nether_fortress/nether_fortress_bridge@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:nether_fortress/bridge/mini_arena_3",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:nether_fortress/nether_fortress_inside@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:nether_fortress/inside/nether_fortress_inside_long_room4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_big_house1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_big_house2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_big_house1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecraft:swamp_village/swamp_path@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|minecraft:village_swamp/swamp_village_path5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_big_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-crurve_big_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_not_dirt@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:badlands_miner_outpost_path@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:birch_village/birch_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:village/birch/birch_village_armoursmith",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:birch_village/birch_house@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:village/birch/birch_village_sheperd",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_room_library",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_room_library_big",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room_hallway@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_hallway_21",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room_hallway_no_door@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_hallway_21",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:bunker_room_hallway_not_stairs@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:bunker/bunker_underground_hallway_21",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:conduit_ruin/road@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:conduit_ruin/road@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:conduit_ruin/road/conduit_ruin_road_cruve_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:desert_ruins/temple@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:desert_ruin/temple/desert_ruins_temple_main",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:donjon/donjon_coloseum@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:donjon/coloseum_part/deco_14",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:donjon/donjon_coloseum@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:donjon/coloseum_part/deco_15",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:donjon/donjon_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:donjon/room/donjon_room_3x3x3_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/bridge/bridge_a_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/bridge/bridge_b_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/house/house_8",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/citty_bridge_only@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/bridge/bridge_a_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:end_castle/tower@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:end_castle/tower/spiral2_curve_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:illager_hideout_hall@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:illager_hideout/illager_hideout_path_short_sb",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/big_tower_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_barrel",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/big_tower_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_cemter_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/big_tower_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_pffice",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room1@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room2@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_smoker",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room3@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room4@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room4@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room4@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room5@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room5@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room5@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_furnace_shelf",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:lone_citadel/room_content/room6@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:lone_citadel/room_content/deko_mirror_furnace_shelf",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:remnant/village_road@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:remnant/classic_village/small_path_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_house_small_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_tower_house_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town_not_center@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_house_small_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:ruin_town_not_center@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:ruin_town/ruin_town_tower_house_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:skeleton_camp/event@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:skeleton_camp/skeleton_camp_warped_event_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:stray_fort_event@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:stray_fort/stray_fort_event_13b",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_spruce",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_acacia",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_birch",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_desert",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_mangrove",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_dark_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_cherry",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_swamp",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_jungle",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_bench_snowy",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_oak",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_spruce",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_spruce",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_birch",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_birch",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_desert",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_desert",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_acacia",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_acacia",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_mangrove",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_mangrove",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_swamp",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_swamp",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_cherry",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_cherry",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_jungle",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_jungle",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cartographer_snowy",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:tavern_trader_car@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:tavern/tavern_event_trader_car_cleric_snowy",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/main@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/spawner/spawner_boss_slime",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/main@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/spawner/spawner_boss_slime",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/underground_room@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/room/small_room_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:toxic_lair/underground_room_no_door@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:toxic_lair/room/small_room_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|nova_structures:trident_monument/small/room_parts@dungeons-and-taverns-v4.4.4.jar",
+      "to": "structure|nova_structures:trident_trials_monument/small_monument/room_parts/small_monument_oof_wall4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|minecolonies:amazon_jungle_pyramid@minecolonies-1.1.1426-1.21.1-snapshot.jar",
+      "to": "structure|minecolonies:camps/amazon/amazon_jungle_ruined_shaft",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_2",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_3",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_4",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_5",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_6",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_7",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/exclusives/nilotic/houses@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/exclusives/nilotic/houses/nilotic_big_house_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/exclusives/nilotic/houses@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/exclusives/nilotic/houses/nilotic_letherworker_and_shepherd_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/exclusives/nilotic/houses@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/exclusives/nilotic/houses/nilotic_masons_1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/swamp_boat/streets@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/swamp_boat/streets/crossroad_03",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|kaisyn:village/swamp_boat/streets@t_and_t-fabric-neoforge-1.13.11.jar",
+      "to": "structure|kaisyn:village/swamp_boat/streets/crossroad_05",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/toolsmith1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/farmer",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses_extra@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/toolsmith1",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    },
+    {
+      "from": "worldgen/template_pool|terralith:village/desert/houses_extra@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "to": "structure|terralith:village/desert/houses/farmer",
+      "classification": "absent_in_expanded_union",
+      "targetCandidates": [],
+      "sourceVariants": 1
+    }
+  ],
+  "duplicateReview": [
+    {
+      "id": "worldgen/placed_feature|minecraft:amethyst_geode",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/amethyst_geode.json",
+          "sha256": "d386aab215a7fe9372a4811fcb9116b070e904aff54156ee9cfc01b65c86b70a"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/amethyst_geode.json",
+          "sha256": "6e048dd34ce05162385cd1f10300a5d9a7681daf95263164eebfb320b10680e4"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:basalt_blobs",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/basalt_blobs.json",
+          "sha256": "0f65277397a0ac51c3ca1f79a6170f5f42ec88432cf2e6debcb7be9c9016bd85"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/basalt_blobs.json",
+          "sha256": "278f67b137e98ac7f85306c54bdfdd223d2c3d83985be048730641592e5d1bde"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:basalt_pillar",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/basalt_pillar.json",
+          "sha256": "c5f612b4cbd3666fa65fe6a19a5f1322ea29a6e8562852b68470b6085106db82"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/basalt_pillar.json",
+          "sha256": "7e528e6997383f357f0c7675f18e1861cb5bd89d075253009fc98d13a33a2852"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:blackstone_blobs",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/blackstone_blobs.json",
+          "sha256": "aab15ad4f75429f06326ddabc8a35cbd8cedf36d576a3ea389813c50de345164"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/blackstone_blobs.json",
+          "sha256": "d18d24a6da2435d50aadb9b656f3bc2f41478f785c4d37eb80b3a855e75c0b2d"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:brown_mushroom_nether",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/brown_mushroom_nether.json",
+          "sha256": "6f878a443412c5e7fd67843e816f79c9e038704b4eee9418770000ad19bc0823"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/brown_mushroom_nether.json",
+          "sha256": "ff3a3d14812d7b80da97852c217753ced50ebaf60317af6f185834c69bfbd95d"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:brown_mushroom_swamp",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/brown_mushroom_swamp.json",
+          "sha256": "d020debe142e4f2b4dd4db44f031f4f7d2310282516eaabf43e85aecd8e82fbc"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/brown_mushroom_swamp.json",
+          "sha256": "b9f131a42267936c967a8c1e58c0abb2ef75590dfe69e4da739c58c7a7527024"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:disk_clay",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/disk_clay.json",
+          "sha256": "0c8225f6f56afb4a0682737f78d624deb80e5357ec6d4aee2fe2cc6b96bf26e3"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/disk_clay.json",
+          "sha256": "c93c9cbb4dc06a5fce8d4d6e82bd87b3f4bfa40e2f0159c14100dc2e8edc26f2"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:disk_gravel",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/disk_gravel.json",
+          "sha256": "ab8f6bd6cbcb5f47a9e167afae6a72c739ef64edba6f50b8d3a372c22d93a6e3"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/disk_gravel.json",
+          "sha256": "2afbb9453ee4b5e4a8780955e0ac86fa5841be797651c739dbf2a40167e48daa"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:disk_sand",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/disk_sand.json",
+          "sha256": "17b172392fb99850e4918ac9774b99d44c36185893feeb1aa0b7ed54a16b1acf"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/disk_sand.json",
+          "sha256": "1645e521ceedc657f4f212a36ec0649509353702985ff43493609cd660cc2e67"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:flower_cherry",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/flower_cherry.json",
+          "sha256": "db920ce724093d99e145b698e1beb5c0f6d14582a1e5e54995c667d247854351"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/flower_cherry.json",
+          "sha256": "c09588c3d398470c87b00c9936fa195333100799a6fdea7fad02ef5bf6be554f"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:flower_swamp",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/flower_swamp.json",
+          "sha256": "27ebf3bd2c777d556c7941bccbd14d8c429d23f3526ab48789ec05660dc9d714"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/flower_swamp.json",
+          "sha256": "cb436ecdf3d3f116873efd48ea172bf54af05934a91c1ea4da5a78087b582744"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:forest_rock",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/forest_rock.json",
+          "sha256": "eb502dd90da277d6c86c60574bb47a29f06f46ea49f4f97c95cde9bb853249b1"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/forest_rock.json",
+          "sha256": "bfcb037e24f4573dfdbf55cc2c986f0250148cba7e7634d55b77a2b85e69f09b"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:glowstone",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/glowstone.json",
+          "sha256": "2bd1fbda9fd8225d62c31e5e47a7bfa7320b3b7d46be15bef949d09c4fb3bbd4"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/glowstone.json",
+          "sha256": "9c5e4e2686f43315bed50a7eddfd453e4bed398dd2134ff728017266a0518e64"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:glowstone_extra",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/glowstone_extra.json",
+          "sha256": "9924d68bccc7cdeaf09934e551244d0acff7b6e670405b331e91b7e1c409bbd1"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/glowstone_extra.json",
+          "sha256": "c1737726e4efdf296fe740bdb76accdead662782aa07d2b1ca0c8b880048bb6e"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_andesite_lower",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_andesite_lower.json",
+          "sha256": "80acad3053cd03e871e36bff3e03e347abc2418a2beffa0bdf49fb39e38fe977"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_andesite_lower.json",
+          "sha256": "74525216a4ac81edd403238d37a8f0e064ca9e49a8db1018289986b6119e59dc"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_andesite_upper",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_andesite_upper.json",
+          "sha256": "ce18f7c52c3d10ad77e436c2185a6f9e7129f5d6be5f7725d7cc4b2e4f82fa1d"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_andesite_upper.json",
+          "sha256": "ea086896ba58d775ab44a035c56544c82b8ece1c973d9efa47f2cde59080eb6d"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_debris_small",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_debris_small.json",
+          "sha256": "d7364e42e123c0e02586563da6aa180cbb13df133b7c474894e918efa22cad23"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_debris_small.json",
+          "sha256": "636d6ad327ad610cb0bfa77dce2cd0e4738a21dc1698470f0b7b4d2753cce1e2"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_diamond_medium",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_diamond_medium.json",
+          "sha256": "975ce479dc5a84bcb40be8c1a5f2bf2db083ec4eec9f5e329d9512cb56ff197d"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_diamond_medium.json",
+          "sha256": "488fe983f2c5404bdabbc4aa0936e8d90426e0ea9d5f6b4a3a42b138462f1e89"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_diorite_lower",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_diorite_lower.json",
+          "sha256": "f509765632416a5ac760595d43d1fba011ab7dcbde1518f6219f31599b89cbcd"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_diorite_lower.json",
+          "sha256": "ae9d4fabd75b4769245592989280a30b5e4b2f81fb0e4f6fdca7b3bcb82fd2d8"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_diorite_upper",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_diorite_upper.json",
+          "sha256": "82a6fdc8a030f4652da4479eda19d0ce769a389645da747bab2727dd2c5ed6f4"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_diorite_upper.json",
+          "sha256": "9f03091c23c41f19c1081a26247cb959089a2a11e00204454ea9bde967a5990f"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_gold_deltas",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_gold_deltas.json",
+          "sha256": "da71f4001f0b026d346fddc7e7824266dad59cc634d57c021004dd73c6851c43"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_gold_deltas.json",
+          "sha256": "a28529465f3ecaeef9d16003b46479699b4461e59fe37b920cb3baa5ca80ec8b"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_gold_nether",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_gold_nether.json",
+          "sha256": "5d1f10bc245cf5d022a63025cde3f512d32aef9215a8f5a8526da407c418d3b2"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_gold_nether.json",
+          "sha256": "d6965fb0fb8b7977a7ac0c1a7417cf32c30671ae750587d0385c916415956da6"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_granite_lower",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_granite_lower.json",
+          "sha256": "55252dbf46a51ea5fef6e4ca0d4ab5391ed23e6759c8e102e4089d156f8c6367"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_granite_lower.json",
+          "sha256": "a15457a3489040c1b53565c64dede04d863aff2c5d4e75eb0c8b3f999003d881"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_granite_upper",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_granite_upper.json",
+          "sha256": "e7ba30ad82f524a524b83d97a156194c84885b11d9e5d695c24e0b817901f40f"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_granite_upper.json",
+          "sha256": "1dbd3d9b1be93bf85b430b163eb2e0dd7b00ab59c7178f00099883951e6fc84c"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_quartz_deltas",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_quartz_deltas.json",
+          "sha256": "3d5fbc9483e7344cea4cb5c0cf7e8c2e48b84a148db1f00d610f0bfd1eed8e83"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_quartz_deltas.json",
+          "sha256": "a08c39025cba0d5fa572165b9bdac4ebadb07b5a3ede7fade650e5b80592a42e"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:ore_quartz_nether",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_quartz_nether.json",
+          "sha256": "d5fbbc4c5e18932eda7dcfc7d99438ea7bb38878b6f7f46d8f0a34d79ac62cf1"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/ore_quartz_nether.json",
+          "sha256": "9e8b96d687aa9dc08b729e40e66763f93c831e13f6cf888dcc95d467ce0f8c38"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:patch_crimson_roots",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_crimson_roots.json",
+          "sha256": "4ebdf2c3998be445ad88dce7343e4c99c68a3e36eb651a6572ba5ae8f24932a6"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_crimson_roots.json",
+          "sha256": "f4e73336bdcedb9a92785e9afda9eb6e4ed57f33f7233ec4629edf6f9dbb92ea"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:patch_fire",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_fire.json",
+          "sha256": "e4262276e7cda1af9280905f65e873534fa37d67f28243d1777a282ca1f02423"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_fire.json",
+          "sha256": "78bc8bfc2649da08d9770bc91bd4ea9dca67052b7f93e63bcbaf0f55ac33ff9a"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:patch_grass_forest",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_grass_forest.json",
+          "sha256": "95b3b233e9bfd31504b5065b3881c0262e5cece344a5bd123fcd8146a7e9efef"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_grass_forest.json",
+          "sha256": "c45ad0581539e80c725f7872d3b0d1a9a4995179b2660e3deeacb8c1947b22ca"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:patch_soul_fire",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_soul_fire.json",
+          "sha256": "a4c2a58af3337de318b8366f28bdd4ef01fa879c0602e0a0cc62bf2019b0676b"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/patch_soul_fire.json",
+          "sha256": "f933acd76ddc63abe004bc196b1db299152b6295f96d7dbf5e0a07e722b7183c"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:red_mushroom_nether",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/red_mushroom_nether.json",
+          "sha256": "ebe4c829e384ea34a7c3da67cc228297362cfb4b60f37180fc5f1fcfffc24325"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/red_mushroom_nether.json",
+          "sha256": "61fc59886ad54a135fad0038e511c376346e4a2f25877cd8b8ea90812e12c02d"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:red_mushroom_swamp",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/red_mushroom_swamp.json",
+          "sha256": "f46739df1f8c7076cf19c6fd0c55085e78fdad0036b77a03905d8825ed6b434c"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/red_mushroom_swamp.json",
+          "sha256": "ad9eb0fa3119a984cbc0826bc4b80e4102994bd1ea18dc73dd6838b8c97b34b1"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:spring_closed",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_closed.json",
+          "sha256": "5013fa75aa91430f8149e9221400e08c5d00fe7135bd51b26cee0d3aa3839e94"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_closed.json",
+          "sha256": "44c9253376d21f80a4f92b18b44ffe664224572a44941f0f02ad918b45f549f4"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:spring_closed_double",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_closed_double.json",
+          "sha256": "d8536524c18a968c9669f4f310366439a5e6e11a4c5f3c55f88dcda91e7e0279"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_closed_double.json",
+          "sha256": "4b882e2ecd292a9ef153aee7002f45f3f095d8032d9baa8eed5e9710db937b35"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:spring_delta",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_delta.json",
+          "sha256": "152eb3e840c03facd346434ad8dfe33f20bc606b1b31c161c9189621ba556ca1"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_delta.json",
+          "sha256": "990a92ebe8bcba592fae96088f2ff1f0a42fcb00f8767f8d51cd5c12e497b1cd"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:spring_open",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_open.json",
+          "sha256": "ed0157fb82182958486848a98d1f07c15e32c0f599a2e0ee12db01f57511aaa8"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/spring_open.json",
+          "sha256": "fae91f58e4789f5d18536106b071577f33dc175bbfee42d904ab8d1101223881"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:trees_cherry",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/trees_cherry.json",
+          "sha256": "d640d746a9eba9c90921e33988f2af11585f74f629d049bb12bfb40904bfdcc4"
+        },
+        {
+          "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/trees_cherry.json",
+          "sha256": "a0f11fcdb76d6156900bc1b22d5c053db29c9f3dcc76b2b9df6d04cedc33ea5d"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:twisting_vines",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/twisting_vines.json",
+          "sha256": "039d8093ec0ac2e4d1ce97ff3175cd12fc77a2988c9c1ec29f09b0d820b68f08"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/twisting_vines.json",
+          "sha256": "6312845212c124beb5a0e0b7219cafb8d480d59220d86ec975f7e10ef39c5ed3"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/placed_feature|minecraft:weeping_vines",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/weeping_vines.json",
+          "sha256": "3de8dffb148a067744ce08deabd615e3217aa86347cabb9f6ee7806b7d3e1f62"
+        },
+        {
+          "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+          "entry": "data/minecraft/worldgen/placed_feature/weeping_vines.json",
+          "sha256": "fbb4228d0eca9548a0192c6af1b73a1dadfbbd3ee77bd74a44bbc9e1f1b48364"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/structure|minecraft:village_taiga",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/structure/village_taiga.json",
+          "sha256": "86ec8c3cfd7e547cb7db1d3bcf755391b68c51f29c3d6a93ced2618c9eef12e3"
+        },
+        {
+          "jar": "dungeons-and-taverns-v4.4.4.jar",
+          "entry": "data/minecraft/worldgen/structure/village_taiga.json",
+          "sha256": "40fd3a9bb63784e724399411f6de1e71b88a2e779b7c3f031e2cdb8a1201574e"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/structure_set|minecraft:end_cities",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/structure_set/end_cities.json",
+          "sha256": "90d03e904c3a1b7497530fd34c2bcf1ab0b21d46b16c3a03546309a92567aba6"
+        },
+        {
+          "jar": "Nullscape_1.21.x_v1.2.14.jar",
+          "entry": "data/minecraft/worldgen/structure_set/end_cities.json",
+          "sha256": "09cdfc003092938a0f813e38c433c305b06a9d787543c0bb063605b00084dfd4"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/structure_set|minecraft:woodland_mansions",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/structure_set/woodland_mansions.json",
+          "sha256": "c87ff6f203ec72bcb88e5f78c2c8cb08dc2615bc001f03cd52078afa79d8b7d3"
+        },
+        {
+          "jar": "dungeons-and-taverns-v4.4.4.jar",
+          "entry": "data/minecraft/worldgen/structure_set/woodland_mansions.json",
+          "sha256": "456192b56cd4cfb2f25aa0875c49659ca6eac671958a51989b1e1cb937aef906"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    },
+    {
+      "id": "worldgen/template_pool|minecraft:trial_chambers/chamber/entrance_cap",
+      "candidates": [
+        {
+          "jar": "1.21.1.jar",
+          "entry": "data/minecraft/worldgen/template_pool/trial_chambers/chamber/entrance_cap.json",
+          "sha256": "ff19519e33ef45592a7ea2811ff4f396385dcc1efa1e23bbd05169cd459dc9c2"
+        },
+        {
+          "jar": "lithostitched-1.8.1-neoforge-21.1.jar",
+          "entry": "data/minecraft/worldgen/template_pool/trial_chambers/chamber/entrance_cap.json",
+          "sha256": "7b2485c31822e3a218972a351eaa8224433736215461c7f0c2362c414a495d5e"
+        }
+      ],
+      "classification": "different_content_priority_unknown"
+    }
+  ],
+  "aliasDefinitions": [
+    {
+      "source": "worldgen/structure|minecraft:trial_chambers@1.21.1.jar",
+      "value": [
+        {
+          "type": "minecraft:random_group",
+          "groups": [
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "minecraft:trial_chambers/spawner/contents/ranged",
+                  "target": "minecraft:trial_chambers/spawner/ranged/skeleton"
+                },
+                {
+                  "type": "minecraft:direct",
+                  "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
+                  "target": "minecraft:trial_chambers/spawner/slow_ranged/skeleton"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "minecraft:trial_chambers/spawner/contents/ranged",
+                  "target": "minecraft:trial_chambers/spawner/ranged/stray"
+                },
+                {
+                  "type": "minecraft:direct",
+                  "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
+                  "target": "minecraft:trial_chambers/spawner/slow_ranged/stray"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "minecraft:trial_chambers/spawner/contents/ranged",
+                  "target": "minecraft:trial_chambers/spawner/ranged/poison_skeleton"
+                },
+                {
+                  "type": "minecraft:direct",
+                  "alias": "minecraft:trial_chambers/spawner/contents/slow_ranged",
+                  "target": "minecraft:trial_chambers/spawner/slow_ranged/poison_skeleton"
+                }
+              ],
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "type": "minecraft:random",
+          "alias": "minecraft:trial_chambers/spawner/contents/melee",
+          "targets": [
+            {
+              "data": "minecraft:trial_chambers/spawner/melee/zombie",
+              "weight": 1
+            },
+            {
+              "data": "minecraft:trial_chambers/spawner/melee/husk",
+              "weight": 1
+            },
+            {
+              "data": "minecraft:trial_chambers/spawner/melee/spider",
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "type": "minecraft:random",
+          "alias": "minecraft:trial_chambers/spawner/contents/small_melee",
+          "targets": [
+            {
+              "data": "minecraft:trial_chambers/spawner/small_melee/slime",
+              "weight": 1
+            },
+            {
+              "data": "minecraft:trial_chambers/spawner/small_melee/cave_spider",
+              "weight": 1
+            },
+            {
+              "data": "minecraft:trial_chambers/spawner/small_melee/silverfish",
+              "weight": 1
+            },
+            {
+              "data": "minecraft:trial_chambers/spawner/small_melee/baby_zombie",
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_1@dungeons-and-taverns-v4.4.4.jar",
+      "value": [
+        {
+          "type": "minecraft:random_group",
+          "groups": [
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/ice_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/breeze_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/desert_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/forrest_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/dungeon_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/spider_rooms"
+                }
+              ],
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_2@dungeons-and-taverns-v4.4.4.jar",
+      "value": [
+        {
+          "type": "minecraft:random_group",
+          "groups": [
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/ice_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/breeze_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/desert_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/forrest_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/dungeon_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/spider_rooms"
+                }
+              ],
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_3@dungeons-and-taverns-v4.4.4.jar",
+      "value": [
+        {
+          "type": "minecraft:random_group",
+          "groups": [
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/ice_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/breeze_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/desert_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/forrest_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/dungeon_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/spider_rooms"
+                }
+              ],
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_4@dungeons-and-taverns-v4.4.4.jar",
+      "value": [
+        {
+          "type": "minecraft:random_group",
+          "groups": [
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/ice_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/breeze_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/desert_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/forrest_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/dungeon_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/spider_rooms"
+                }
+              ],
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "worldgen/structure|nova_structures:shrine_combat_tier_5@dungeons-and-taverns-v4.4.4.jar",
+      "value": [
+        {
+          "type": "minecraft:random_group",
+          "groups": [
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/ice_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/breeze_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/desert_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/forrest_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/dungeon_rooms"
+                }
+              ],
+              "weight": 1
+            },
+            {
+              "data": [
+                {
+                  "type": "minecraft:direct",
+                  "alias": "nova_structures:shrine/combat/room_content",
+                  "target": "nova_structures:shrine/combat/spider_rooms"
+                }
+              ],
+              "weight": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "inlineReferences": [
+    {
+      "source": "worldgen/template_pool|minecraft:ancient_city/structures@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/blocks/gold@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/blocks/gold@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/hoglin@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/hoglin@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/piglin@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/piglin@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/piglin@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/piglin@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/piglin_melee@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/piglin_melee@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:bastion/mobs/piglin_melee@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/base_plates@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/feature_plates@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/features@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/features@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/features@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/features@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/features@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/features@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/features@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:pillager_outpost/towers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/atrium@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/atrium@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/atrium@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/atrium@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/atrium@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/atrium@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/atrium@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/addon@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/assembly@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/eruption@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/pedestal@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chamber/slanted@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chests/contents/supply@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/chests/supply@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/lower@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/lower@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/lower@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/lower@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/lower@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/middle@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/middle@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/middle_upper@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/middle_upper@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/middle_upper@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/middle_upper@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/corridors/addon/middle_upper@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/decor/chamber@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/dispensers/chamber@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/dispensers/chamber@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/dispensers/chamber@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/entrance@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/entrance@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/entrance@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/hallway@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/hallway@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/hallway/fallback@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/hallway/fallback@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/hallway/fallback@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/hallway/fallback@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/reward/all@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/reward/contents/default@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/reward/ominous_vault@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/all@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/all@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/all@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/breeze@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/contents/breeze@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/melee@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/melee/husk@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/melee/spider@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/melee/zombie@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/ranged@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/ranged/poison_skeleton@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/ranged/skeleton@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/ranged/stray@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/slow_ranged@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/slow_ranged/poison_skeleton@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/slow_ranged/skeleton@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/slow_ranged/stray@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/small_melee@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/small_melee/baby_zombie@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/small_melee/cave_spider@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/small_melee/silverfish@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:trial_chambers/spawner/small_melee/slime@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/butcher_animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/butcher_animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/butcher_animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/butcher_animals@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/cats@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/iron_golem@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/sheep@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/sheep@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/common/well_bottoms@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/camel@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/terminators@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/terminators@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/streets@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/terminators@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/terminators@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/desert/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/plains/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/savanna/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/houses@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/town_centers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/snowy/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/zombie/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/zombie/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/zombie/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/zombie/decor@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:village/taiga/zombie/villagers@1.21.1.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|minecraft:illager_mansion/illager_mansion_base@dungeons-and-taverns-v4.4.4.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/patch_bottom@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_patch@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:highland/glowstone_tree@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal2@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:crystal/crystal@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:shadow/pillars_coral@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:shadow/pillars_coral@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:shadow/pillars_coral@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:shadow/pillars_coral@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:shadow/pillars_coral@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:shadow/shadow_cut@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:shadow/shadow_cut@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:float/asteroid@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:float/asteroid@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:infested/tendril@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:infested/tendril@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:infested/tendril@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:infested/tendril@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:infested/tendril@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:infested/tendril@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|nullscape:infested/sculk@Nullscape_1.21.x_v1.2.14.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/boats@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/plunderer@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/plunderer@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/plunderer@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/plunderer@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|supplementaries:galleon/urns@supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|kaisyn:village/common/decor/decor_grass_patches@t_and_t-fabric-neoforge-1.13.11.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|kaisyn:village/common/decor/decor_grass_patches@t_and_t-fabric-neoforge-1.13.11.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:caldera/crater_fixer@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/andesite@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/blackstone@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/diorite@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/granite@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/split/andesite@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/split/diorite@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/split/granite@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fuck_art_just_need_performance/tuff@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fungal/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fungal/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/fungal/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/infested/cobble_vein@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/infested/hanging_cobwebs@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/jungle/mud_water@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/jungle/mud_water@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/jungle/mud_water@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/jungle/mud_water@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/jungle/mud_water@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/andesite_boulders@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/diorite_clearing@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/diorite_clearing@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/diorite_clearing@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/diorite_clearing_large@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/diorite_clearing_small@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/granite_pillar_large@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/granite_pillar_small@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/granite_roots@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/granite_roots@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/stone/granite_roots@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/dripstone@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/lichen_clay@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/sea_pickle@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/surface/ceiling@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/surface/ceiling_low@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/surface/clay@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/surface/clay_low@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/surface/floor@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:cave/thermal/surface/floor_low@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:dark/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:dark/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:dark/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/cacti@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/cacti@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/cacti@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/grass@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/grass@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/grass@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/grass_sand@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/grass_sand@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/lush/grass_sand@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:desert/spires/calcite_tip@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:erosion/cobble_line@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:erosion/moss_line@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:erosion/tuff_line@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:erosion/wind_line@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:erosion/wind_line_special@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:flower/blue/orange_tulips@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:flower/blue/orange_tulips@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:flower/blue/orange_tulips@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/bone_1@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/bone_2@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/cloud_shroom_brown@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/cloud_shroom_brown_2@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/cloud_shroom_red@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/cloud_shroom_red_2@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/destroy_cliff@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/huge_mushroom_scattered@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/patch_mushroom@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/patch_mushroom_small@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/patch_mushroom_small@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:mushroom/patch_mushroom_small@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/lichen@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/spring/lake@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/spring/lake@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/spring/lichen@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/cactus@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/cactus@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/cactus@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/dirt_lines@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/glowberries@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/grassy_tops@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/mud_lines@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/tall_flowers@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/tall_flowers@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/summer/tall_flowers@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/waterfall@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/waterfall@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:skylands/winter/lichen@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/azalea_rare@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/azalea_rare@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/azalea_rare@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/dripstone@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/patch_grass@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/patch_grass@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/patch_grass@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/spruce_trees@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/tall_foliage@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/tall_foliage@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/tall_foliage@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/tall_foliage@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/tall_foliage@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:spires/tall_foliage@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:swamp/orchid/flowers@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:swamp/orchid/flowers@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:swamp/orchid/flowers@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:taiga/mega/boulders@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:taiga/siberian/trees_new@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:taiga/siberian/trees_new_orange@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:volcano/crater_fixer@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:volcano/magma_barrier@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/placed_feature|terralith:volcano/magma_barrier@Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "field": "feature"
+    },
+    {
+      "source": "worldgen/template_pool|waystones:village/desert/waystones@waystones-neoforge-1.21.1-21.1.47.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|waystones:village/plains/waystones@waystones-neoforge-1.21.1-21.1.47.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|waystones:village/savanna/waystones@waystones-neoforge-1.21.1-21.1.47.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|waystones:village/snowy/waystones@waystones-neoforge-1.21.1-21.1.47.jar",
+      "field": "processors"
+    },
+    {
+      "source": "worldgen/template_pool|waystones:village/taiga/waystones@waystones-neoforge-1.21.1-21.1.47.jar",
+      "field": "processors"
+    }
+  ],
+  "errors": []
+}

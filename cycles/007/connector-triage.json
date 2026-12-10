@@ -1,0 +1,1468 @@
+{
+  "scope": "near alternatives only; absent original not comparable; exact geometry/connector signatures, no rotation matching or actual generation. Developer staged evidence independently summarized, not applied.",
+  "rows": [
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tent_savanna_plateau_6",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[9,5,9]",
+        "[9,21,9]",
+        "[13,21,13]"
+      ],
+      "connectorSignatureVariants": 4,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tent_savanna_plateau.json"
+      ]
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_1",
+      "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+      ]
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_2",
+      "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+      ]
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_3",
+      "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+      ]
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_4",
+      "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+      ]
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_5",
+      "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+      ]
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_6",
+      "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+      ]
+    },
+    {
+      "id": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_7",
+      "group": "MOVED_TOWER_PIECE_VERIFY_JIGSAW_ORIENTATION",
+      "roots": [
+        "towns_and_towers:pillager_outpost_savanna_plateau"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/outpost/camps/savanna_plateau/side/tower_pieces.json"
+      ]
+    },
+    {
+      "id": "kaisyn:village/exclusives/nilotic/houses/nilotic_big_house_1",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "towns_and_towers:exclusives/village_nilotic"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/kaisyn/worldgen/template_pool/village/exclusives/nilotic/houses.json"
+      ]
+    },
+    {
+      "id": "minecolonies:camps/amazon/amazon_jungle_ruined_shaft",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "minecolonies:amazon_camp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/minecolonies/worldgen/template_pool/amazon_jungle_pyramid.json"
+      ]
+    },
+    {
+      "id": "minecraft:ancient_city/walls/intact_horizontal_wall_stairs_5",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "minecraft:ancient_city"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/minecraft/worldgen/template_pool/ancient_city/walls/no_corners.json"
+      ]
+    },
+    {
+      "id": "minecraft:minecraft/empty",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:illager_manor"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": []
+    },
+    {
+      "id": "minecraft:nether_fortress/bridge/mini_arena_3",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:nether_keep"
+      ],
+      "candidateCount": 1,
+      "dimensions": [
+        "[18,13,15]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/minecraft/worldgen/template_pool/nether_fortress/nether_fortress_bridge.json"
+      ]
+    },
+    {
+      "id": "minecraft:nether_fortress/inside/nether_fortress_inside_long_room4",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:nether_keep"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[7,5,15]"
+      ],
+      "connectorSignatureVariants": 4,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/minecraft/worldgen/template_pool/nether_fortress/nether_fortress_inside.json"
+      ]
+    },
+    {
+      "id": "minecraft:village_jungle/jungle_village_path5",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:village_jungle"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[4,14,4]",
+        "[5,14,5]",
+        "[4,14,5]",
+        "[19,14,19]",
+        "[15,14,24]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/minecraft/worldgen/template_pool/jungle_village/jungle_path.json"
+      ]
+    },
+    {
+      "id": "minecraft:village_swamp/swamp_village_big_house1",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:village_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/minecraft/worldgen/template_pool/swamp_village/swamp_house.json"
+      ]
+    },
+    {
+      "id": "minecraft:village_swamp/swamp_village_big_house2",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:village_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/minecraft/worldgen/template_pool/swamp_village/swamp_house.json"
+      ]
+    },
+    {
+      "id": "minecraft:village_swamp/swamp_village_path5",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:village_swamp"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[4,14,4]",
+        "[5,14,5]",
+        "[4,14,5]",
+        "[19,17,19]",
+        "[15,17,24]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json"
+      ]
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_1",
+      "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+      "roots": [],
+      "candidateCount": 2,
+      "dimensions": [
+        "[3,6,15]"
+      ],
+      "connectorSignatureVariants": 2,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+      ]
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_2",
+      "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+      "roots": [],
+      "candidateCount": 2,
+      "dimensions": [
+        "[3,6,15]"
+      ],
+      "connectorSignatureVariants": 2,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+      ]
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_crurve_big_1",
+      "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+      "roots": [],
+      "candidateCount": 2,
+      "dimensions": [
+        "[8,6,9]",
+        "[13,6,9]"
+      ],
+      "connectorSignatureVariants": 2,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+      ]
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_mine_t-crurve_big_1",
+      "group": "NO_STATIC_ROOT_LEGACY_OR_DYNAMIC",
+      "roots": [],
+      "candidateCount": 2,
+      "dimensions": [
+        "[13,6,9]",
+        "[8,6,9]"
+      ],
+      "connectorSignatureVariants": 2,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json"
+      ]
+    },
+    {
+      "id": "nova_structures:badlands_miner_outpost/badlands_miner_outpost_path_t_curve_big",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:badlands_miner_outpost"
+      ],
+      "candidateCount": 1,
+      "dimensions": [
+        "[16,15,16]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_not_dirt.json",
+        "data/nova_structures/worldgen/template_pool/badlands_miner_outpost_path.json"
+      ]
+    },
+    {
+      "id": "nova_structures:bunker/bunker_underground_hallway_21",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:bunker"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[12,6,5]",
+        "[13,6,13]",
+        "[11,7,11]",
+        "[13,10,27]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/bunker_room_hallway.json",
+        "data/nova_structures/worldgen/template_pool/bunker_room_hallway_no_door.json",
+        "data/nova_structures/worldgen/template_pool/bunker_room_hallway_not_stairs.json"
+      ]
+    },
+    {
+      "id": "nova_structures:bunker/bunker_underground_room_library",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:bunker"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/bunker_room.json"
+      ]
+    },
+    {
+      "id": "nova_structures:bunker/bunker_underground_room_library_big",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:bunker"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/bunker_room.json"
+      ]
+    },
+    {
+      "id": "nova_structures:desert_ruin/temple/desert_ruins_temple_main",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:desert_ruins"
+      ],
+      "candidateCount": 1,
+      "dimensions": [
+        "[6,32,47]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/desert_ruins/temple.json"
+      ]
+    },
+    {
+      "id": "nova_structures:donjon/coloseum_part/deco_14",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:piglin_donjon"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[4,4,4]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/donjon/donjon_coloseum.json"
+      ]
+    },
+    {
+      "id": "nova_structures:donjon/coloseum_part/deco_15",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:piglin_donjon"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[4,4,4]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/donjon/donjon_coloseum.json"
+      ]
+    },
+    {
+      "id": "nova_structures:donjon/room/donjon_room_3x3x3_1",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:piglin_donjon"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[46,21,14]",
+        "[46,21,30]",
+        "[14,21,14]",
+        "[30,21,14]",
+        "[30,21,30]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/donjon/donjon_room.json"
+      ]
+    },
+    {
+      "id": "nova_structures:end_castle/bridge/bridge_a_4",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:end_castle"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[5,5,5]",
+        "[9,5,5]",
+        "[13,5,5]",
+        "[3,5,5]",
+        "[7,5,5]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/end_castle/citty.json",
+        "data/nova_structures/worldgen/template_pool/end_castle/citty_bridge_only.json"
+      ]
+    },
+    {
+      "id": "nova_structures:end_castle/bridge/bridge_b_4",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:end_castle"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[3,5,5]",
+        "[7,5,5]",
+        "[11,5,5]",
+        "[5,5,5]",
+        "[9,5,5]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/end_castle/citty.json"
+      ]
+    },
+    {
+      "id": "nova_structures:end_castle/house/house_8",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:end_castle"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[13,48,11]",
+        "[15,29,15]",
+        "[13,34,13]",
+        "[18,24,15]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/end_castle/citty.json"
+      ]
+    },
+    {
+      "id": "nova_structures:end_castle/tower/spiral2_curve_2",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:end_castle"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[7,8,7]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/end_castle/tower.json"
+      ]
+    },
+    {
+      "id": "nova_structures:illager_hideout/illager_hideout_path_short_sb",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:illager_hideout"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[11,6,5]",
+        "[21,6,5]"
+      ],
+      "connectorSignatureVariants": 3,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/illager_hideout_hall.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_barrel",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 3,
+      "dimensions": [
+        "[3,4,4]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/big_tower_room.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_furnace_shelf",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_bed",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_books",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room5.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_crafter",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room4.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_golem",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room5.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_group_table",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_office",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_smoker",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_table",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room1.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room4.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_center_vault",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room2.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room3.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room4.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room5.json",
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+      ]
+    },
+    {
+      "id": "nova_structures:lone_citadel/room_content/deko_mirror_furnace_shelf",
+      "group": "CITADEL_MIRROR_GEOMETRY_DO_NOT_SUBSTITUTE_CENTER",
+      "roots": [
+        "nova_structures:lone_citadel"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/lone_citadel/room_content/room6.json"
+      ]
+    },
+    {
+      "id": "nova_structures:remnant/classic_village/small_path_2",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:remnant_classic_village"
+      ],
+      "candidateCount": 1,
+      "dimensions": [
+        "[3,8,13]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/remnant/village_road.json"
+      ]
+    },
+    {
+      "id": "nova_structures:ruin_town/ruin_town_house_small_5",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:ruin_town"
+      ],
+      "candidateCount": 4,
+      "dimensions": [
+        "[5,7,6]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/ruin_town.json",
+        "data/nova_structures/worldgen/template_pool/ruin_town_not_center.json"
+      ]
+    },
+    {
+      "id": "nova_structures:ruin_town/ruin_town_tower_house_5",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:ruin_town"
+      ],
+      "candidateCount": 4,
+      "dimensions": [
+        "[15,12,7]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/ruin_town.json",
+        "data/nova_structures/worldgen/template_pool/ruin_town_not_center.json"
+      ]
+    },
+    {
+      "id": "nova_structures:stray_fort/stray_fort_event_13b",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:stray_fort"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[5,15,5]",
+        "[9,15,9]",
+        "[9,15,7]"
+      ],
+      "connectorSignatureVariants": 4,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/stray_fort_event.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_acacia",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_birch",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_cherry",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_desert",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_jungle",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_mangrove",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_oak",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_snowy",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_spruce",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cartographer_swamp",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_acacia",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_birch",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_cherry",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_desert",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_jungle",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_mangrove",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_oak",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_snowy",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_spruce",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:tavern/tavern_event_trader_car_cleric_swamp",
+      "group": "TRADER_CART_VARIANT_VERIFY_CONNECTORS_AND_WEIGHTS",
+      "roots": [
+        "nova_structures:tavern_acacia",
+        "nova_structures:tavern_birch",
+        "nova_structures:tavern_cherry",
+        "nova_structures:tavern_dark_oak",
+        "nova_structures:tavern_desert",
+        "nova_structures:tavern_jungle",
+        "nova_structures:tavern_mangrove",
+        "nova_structures:tavern_oak",
+        "nova_structures:tavern_snowy",
+        "nova_structures:tavern_spruce",
+        "nova_structures:tavern_swamp"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/tavern_trader_car.json"
+      ]
+    },
+    {
+      "id": "nova_structures:toxic_lair/room/small_room_6",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:toxic_lair"
+      ],
+      "candidateCount": 5,
+      "dimensions": [
+        "[13,7,13]"
+      ],
+      "connectorSignatureVariants": 5,
+      "decision": "distinct_geometry_or_connectors_review",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/toxic_lair/underground_room.json",
+        "data/nova_structures/worldgen/template_pool/toxic_lair/underground_room_no_door.json"
+      ]
+    },
+    {
+      "id": "nova_structures:toxic_lair/spawner/spawner_boss_slime",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:toxic_lair"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/toxic_lair/main.json"
+      ]
+    },
+    {
+      "id": "nova_structures:village/birch/birch_village_armoursmith",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "nova_structures:village_birch"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/nova_structures/worldgen/template_pool/birch_village/birch_house.json"
+      ]
+    },
+    {
+      "id": "terralith:village/desert/houses/farmer",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "terralith:fortified_desert_village"
+      ],
+      "candidateCount": 1,
+      "dimensions": [
+        "[34,12,15]"
+      ],
+      "connectorSignatureVariants": 1,
+      "decision": "candidate_similarity_only",
+      "sourceReferenceFiles": [
+        "data/terralith/worldgen/template_pool/village/desert/houses.json",
+        "data/terralith/worldgen/template_pool/village/desert/houses_extra.json"
+      ]
+    },
+    {
+      "id": "terralith:village/desert/houses/toolsmith1",
+      "group": "MANUAL_VERIFY_SAME_ROLE_AND_CONNECTORS",
+      "roots": [
+        "terralith:fortified_desert_village"
+      ],
+      "candidateCount": 0,
+      "dimensions": [],
+      "connectorSignatureVariants": 0,
+      "decision": "no_near_template",
+      "sourceReferenceFiles": [
+        "data/terralith/worldgen/template_pool/village/desert/houses.json",
+        "data/terralith/worldgen/template_pool/village/desert/houses_extra.json"
+      ]
+    }
+  ],
+  "counts": {
+    "distinct_geometry_or_connectors_review": 17,
+    "no_near_template": 49,
+    "candidate_similarity_only": 10
+  },
+  "developer": {
+    "status": "STAGED_ONLY_STATIC_CONNECTORS_NOT_GENERATED",
+    "tower": [
+      {
+        "old": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_1",
+        "new": "kaisyn:village/savanna_plateau_ramshackled/tower_pieces/savanna_plateau_tower_top_1",
+        "weight": [
+          2
+        ],
+        "matched": 11,
+        "total": 11
+      },
+      {
+        "old": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_2",
+        "new": "kaisyn:village/savanna_plateau_ramshackled/tower_pieces/savanna_plateau_tower_top_2",
+        "weight": [
+          2
+        ],
+        "matched": 11,
+        "total": 11
+      },
+      {
+        "old": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_3",
+        "new": "kaisyn:village/savanna_plateau_ramshackled/tower_pieces/savanna_plateau_tower_top_3",
+        "weight": [
+          1
+        ],
+        "matched": 11,
+        "total": 11
+      },
+      {
+        "old": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_4",
+        "new": "kaisyn:village/savanna_plateau_ramshackled/tower_pieces/savanna_plateau_tower_top_4",
+        "weight": [
+          2
+        ],
+        "matched": 11,
+        "total": 11
+      },
+      {
+        "old": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_5",
+        "new": "kaisyn:village/savanna_plateau_ramshackled/tower_pieces/savanna_plateau_tower_top_5",
+        "weight": [
+          1
+        ],
+        "matched": 11,
+        "total": 11
+      },
+      {
+        "old": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_6",
+        "new": "kaisyn:village/savanna_plateau_ramshackled/tower_pieces/savanna_plateau_tower_top_6",
+        "weight": [
+          2
+        ],
+        "matched": 11,
+        "total": 11
+      },
+      {
+        "old": "kaisyn:outpost/camps/savanna_plateau/side/tower_pieces/savanna_plateau_tower_top_7",
+        "new": "kaisyn:village/savanna_plateau_ramshackled/tower_pieces/savanna_plateau_tower_top_7",
+        "weight": [
+          1
+        ],
+        "matched": 11,
+        "total": 11
+      }
+    ],
+    "cartValidation": {
+      "status": "STATIC_REPARSE_PASS",
+      "checked": 20,
+      "perParent": {
+        "nova_structures:tavern/tavern_event_wandering_farmer_acacia": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_birch": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_cherry": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_desert": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_jungle": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_mangrove": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_oak": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_snowy": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_spruce": 2,
+        "nova_structures:tavern/tavern_event_wandering_farmer_swamp": 2
+      },
+      "note": "Each parent matches two profession variants, no other biome. Does not verify generated placement or entity behavior."
+    },
+    "hashes": {
+      "repair_manifest.json": "c289b843de2b7682b9d4af42d0d04e3bbb5ef61cb9cf3dd66ff0237dc3bb5206",
+      "connector_candidate_validation.json": "b42b29d5ddaeb8bc4e12528cecb0cccd7262a0d5359050611152051b2b06aad1"
+    }
+  },
+  "assertions": 3
+}

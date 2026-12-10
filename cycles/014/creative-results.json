@@ -1,0 +1,101 @@
+[
+  {
+    "name": "bbmodel_info",
+    "args": {
+      "file": "field_seal.bbmodel"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\014\\\\models\\\\field_seal.bbmodel\",\n  \"revision\": \"078c85f9d6423b6f\",\n  \"name\": \"Emberwatch Field Seal\",\n  \"model_identifier\": \"\",\n  \"format\": \"java_block\",\n  \"format_version\": \"5.0\",\n  \"box_uv\": false,\n  \"resolution\": {\n    \"width\": 16,\n    \"height\": 16\n  },\n  \"counts\": {\n    \"groups\": 0,\n    \"cubes\": 2,\n    \"meshes\": 0,\n    \"other_elements\": 0,\n    \"textures\": 1,\n    \"animations\": 0\n  },\n  \"bounds\": {\n    \"min\": [\n      3,\n      3,\n      7\n    ],\n    \"max\": [\n      13,\n      15,\n      9\n    ],\n    \"size\": [\n      10,\n      12,\n      2\n    ]\n  },\n  \"ai_used\": true,\n  \"notes\": []\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "bbmodel_edit",
+    "args": {
+      "file": "field_seal.bbmodel",
+      "expected_revision": "078c85f9d6423b6f",
+      "operations": [
+        {
+          "op": "update_node",
+          "target": "48077bac-0db3-42a2-a9ae-d2d5ff9da01e",
+          "name": "engraved brass plate"
+        }
+      ]
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\014\\\\models\\\\field_seal.bbmodel\",\n  \"revision\": \"972381760162a5a7\",\n  \"results\": [\n    {\n      \"op\": \"update_node\",\n      \"uuid\": \"48077bac-0db3-42a2-a9ae-d2d5ff9da01e\",\n      \"name\": \"engraved brass plate\"\n    }\n  ],\n  \"notes\": [],\n  \"web_app\": {\n    \"url\": \"https://web.blockbench.net/#loadtype=json&loadname=field_seal.bbmodel&loaddata=%7B%22meta%22:%7B%22format_version%22:%225.0%22,%22model_format%22:%22java_block%22,%22box_uv%22:false%7D,%22name%22:%22Emberwatch%20Field%20Seal%22,%22model_identifier%22:%22%22,%22visible_box%22:%5B1,1,0%5D,%22resolution%22:%7B%22width%22:16,%22height%22:16%7D,%22elements%22:%5B%7B%22uuid%22:%2248077bac-0db3-42a2-a9ae-d2d5ff9da01e%22,%22name%22:%22engraved%20brass%20plate%22,%22origin%22:%5B0,0,0%5D,%22color%22:0,%22type%22:%22cube%22,%22from%22:%5B3,3,7%5D,%22to%22:%5B13,13,9%5D,%22box_uv%22:false,%22faces%22:%7B%22north%22:%7B%22uv%22:%5B0,0,8,8%5D,%22texture%22:0%7D,%22east%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D,%22south%22:%7B%22uv%22:%5B0,0,8,8%5D,%22texture%22:0%7D,%22west%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D,%22up%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D,%22down%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D%7D,%22rescale%22:false,%22locked%22:false,%22render_order%22:%22default%22,%22allow_mirror_modeling%22:true,%22autouv%22:0%7D,%7B%22uuid%22:%22e54633ab-ef50-4248-bbbc-3c6866823735%22,%22name%22:%22cube%22,%22origin%22:%5B0,0,0%5D,%22color%22:1,%22type%22:%22cube%22,%22from%22:%5B6.5,13,7.25%5D,%22to%22:%5B9.5,15,8.75%5D,%22box_uv%22:false,%22faces%22:%7B%22north%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22east%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22south%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22west%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22up%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22down%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D%7D,%22rescale%22:false,%22locked%22:false,%22render_order%22:%22default%22,%22allow_mirror_modeling%22:true,%22autouv%22:0%7D%5D,%22groups%22:%5B%5D,%22outliner%22:%5B%2248077bac-0db3-42a2-a9ae-d2d5ff9da01e%22,%22e54633ab-ef50-4248-bbbc-3c6866823735%22%5D,%22textures%22:%5B%7B%22uuid%22:%2205736644-d35c-401b-934a-13d41761c820%22,%22name%22:%22field_seal.png%22,%22source%22:%22data:image/png%3Bbase64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA1UlEQVR42mPQUlH/P5CYAUREWGiShSnRC8NwB9xbHkIShjmAVH3oGMUBv%2B70/1%2BUYowXw9TAHEBIPSGM4gCQgK2ENByDLNtqJociBtNIcweALIY5ANkRdHEAzFKQA96ma6E4At0BVE2EIINhloEs/r/bD4yRHYHuAKplw0HjAOQoAFlM9yhAToTIGFcipGo5gJ4N0S2neS4YFAURsZjqDhjQymhAq2NKfUBxCIAIUMLCVt3CMC3lGXC1BZANoKX8qAMGhwMGPBeMOmC0HBh1wGg5MJAYADZoROTgAyV1AAAAAElFTkSuQmCC%22,%22width%22:32,%22height%22:32,%22uv_width%22:16,%22uv_height%22:16,%22folder%22:%22item%22,%22namespace%22:%22emberwatch%22,%22id%22:%22seal%22,%22particle%22:true,%22use_as_default%22:false,%22layers_enabled%22:false,%22sync_to_project%22:%22%22,%22render_mode%22:%22default%22,%22render_sides%22:%22auto%22,%22frame_time%22:1,%22frame_order_type%22:%22loop%22,%22frame_order%22:%22%22,%22frame_interpolate%22:false,%22visible%22:true,%22internal%22:true,%22saved%22:true%7D%5D,%22java_block_version%22:%221.9.0%22,%22credit%22:%22ARKHANGEL%20Mastery%20Lab%20original%20field%20seal%22,%22variable_placeholders%22:%22%22,%22variable_placeholder_buttons%22:%5B%5D,%22timeline_setups%22:%5B%5D,%22unhandled_root_fields%22:%7B%7D,%22display%22:%7B%22firstperson_righthand%22:%7B%22rotation%22:%5B0,-20,0%5D,%22scale%22:%5B0.65,0.65,0.65%5D%7D,%22ground%22:%7B%22translation%22:%5B0,2,0%5D,%22scale%22:%5B0.5,0.5,0.5%5D%7D,%22gui%22:%7B%22rotation%22:%5B15,25,0%5D,%22scale%22:%5B0.9,0.9,0.9%5D%7D%7D,%22ai_used%22:true,%22ai_agents%22:%22MasteryLab%22%7D\",\n    \"length\": 3462\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "bbmodel_edit",
+    "args": {
+      "file": "field_seal.bbmodel",
+      "expected_revision": "078c85f9d6423b6f",
+      "operations": [
+        {
+          "op": "update_node",
+          "target": "48077bac-0db3-42a2-a9ae-d2d5ff9da01e",
+          "name": "stale write"
+        }
+      ]
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Revision conflict on D:\\MinecraftEngineeringLab\\cycles\\014\\models\\field_seal.bbmodel: expected 078c85f9d6423b6f, found 972381760162a5a7. Another agent changed the file; read it again and retry."
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "name": "bbmodel_validate",
+    "args": {
+      "file": "field_seal.bbmodel",
+      "self_test": true
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"revision\": \"972381760162a5a7\",\n  \"format\": \"java_block\",\n  \"summary\": {\n    \"errors\": 0,\n    \"warnings\": 0,\n    \"passed\": true\n  },\n  \"gates\": [\n    {\n      \"id\": \"outliner\",\n      \"label\": \"Outliner references resolve and UUIDs are unique\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"unlisted_nodes\",\n      \"label\": \"Every group and element is placed in the outliner\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"degenerate\",\n      \"label\": \"No sliver or inverted cubes\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"block_limits\",\n      \"label\": \"Geometry stays inside the block-model limits\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"floating\",\n      \"label\": \"Every part touches the main body\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"interpenetration\",\n      \"label\": \"Parts of different groups do not pass through each other\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"mirror\",\n      \"label\": \"Left/right parts mirror each other\",\n      \"severity\": \"warning\",\n      \"ran\": false,\n      \"skipped_reason\": \"No node names carry a left/right token (l, r, left, right).\",\n      \"violations\": []\n    }\n  ],\n  \"self_test\": [\n    {\n      \"gate\": \"outliner\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"(outliner): added a reference to a node that does not exist\"\n    },\n    {\n      \"gate\": \"unlisted_nodes\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"engraved brass plate: removed it from the outliner\"\n    },\n    {\n      \"gate\": \"degenerate\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"engraved brass plate: made it 0.05 units thick\"\n    },\n    {\n      \"gate\": \"block_limits\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"engraved brass plate: moved it 200 units up\"\n    },\n    {\n      \"gate\": \"floating\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"engraved brass plate: moved it 1000 units away\"\n    },\n    {\n      \"gate\": \"interpenetration\",\n      \"discriminates\": null,\n      \"clean_violations\": 0,\n      \"injected_violations\": 0,\n      \"impossible\": \"Needs two unrotated cubes in different groups, one thicker than the penetration depth.\"\n    },\n    {\n      \"gate\": \"mirror\",\n      \"discriminates\": null,\n      \"clean_violations\": 0,\n      \"injected_violations\": 0,\n      \"impossible\": \"No placed cube has a left/right name or sits under a left/right group.\"\n    }\n  ],\n  \"notes\": []\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "bbmodel_render",
+    "args": {
+      "file": "field_seal.bbmodel",
+      "view": "three-quarter",
+      "preset": "icon",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "output": "field_seal-preview.png"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"path\":\"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\014\\\\models\\\\field_seal-preview.png\",\"view\":\"three-quarter\",\"milliseconds\":2699}"
+        },
+        {
+          "type": "image",
+          "data": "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",
+          "mimeType": "image/png"
+        }
+      ]
+    }
+  }
+]

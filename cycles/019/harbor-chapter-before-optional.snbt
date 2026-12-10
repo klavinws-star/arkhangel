@@ -1,0 +1,106 @@
+{
+	filename: "harbor_life"
+	id: "7B71020200000000"
+	quests: [
+		{
+			description: ["Найди место для дома и устрой безопасную ночёвку. Не нужен дорогой интерьер."]
+			id: "7B71020300010000"
+			tasks: [
+				{
+					advancement: "minecraft:adventure/sleep_in_bed"
+					id: "7B71020400010001"
+					type: "advancement"
+				}
+			]
+			title: "Дом, куда хочется вернуться"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Рыбалка даёт еду без обязательного выращивания культур. Попробуй у берега."]
+			id: "7B71020300020000"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/fishy_business"
+					id: "7B71020400020001"
+					type: "advancement"
+				}
+			]
+			title: "Первый улов"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7B71020300020000"]
+			description: ["Поймай рыбу ведром. Это начало собственного пруда; не обязательно для других занятий."]
+			id: "7B71020300030000"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/tactical_fishing"
+					id: "7B71020400030001"
+					type: "advancement"
+				}
+			]
+			title: "Живой пруд"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			description: ["Посади семена. Маленький участок уже даёт основу хозяйства."]
+			id: "7B71020300040000"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/plant_seed"
+					id: "7B71020400040001"
+					type: "advancement"
+				}
+			]
+			title: "Свой огород"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			description: ["Разведи животных, когда будет удобно. Огород может помочь с кормом, но не является условием."]
+			id: "7B71020300050000"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/breed_an_animal"
+					id: "7B71020400050001"
+					type: "advancement"
+				}
+			]
+			title: "Забота о животных"
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			description: ["Найди поселение и попробуй обмен с жителем. Торговля остаётся альтернативой добыче."]
+			id: "7B71020300060000"
+			tasks: [
+				{
+					advancement: "minecraft:adventure/trade"
+					id: "7B71020400060001"
+					type: "advancement"
+				}
+			]
+			title: "Соседи и обмен"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			description: ["Добудь мёд безопасно, используя костёр. Это дополнительное занятие, а не обязательный этап."]
+			id: "7B71020300070000"
+			tasks: [
+				{
+					advancement: "minecraft:husbandry/safely_harvest_honey"
+					id: "7B71020400070001"
+					type: "advancement"
+				}
+			]
+			title: "Пасека без спешки"
+			x: 3.0d
+			y: 9.0d
+		}
+	]
+	title: "Harbor: жизнь у берега"
+}

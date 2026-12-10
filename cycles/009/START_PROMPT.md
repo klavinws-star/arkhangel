@@ -1,0 +1,2 @@
+# Cycle 009 input
+Exact NeoForge environment, guarded Java actions, occupied geometry and collision candidates, multi-stage progression and independent transfer, visual infrastructure; update Skill/site/archive without changing working projects.

@@ -1,0 +1,5 @@
+{
+  "browserTest": "PASS",
+  "assertions": 7,
+  "scope": "headless offline Chrome, search, category/status, no matches, historical link, no JS errors"
+}

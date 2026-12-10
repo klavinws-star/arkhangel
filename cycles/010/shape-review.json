@@ -1,0 +1,391 @@
+{
+  "assertions": 4,
+  "tenCases": [
+    {
+      "id": 445,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "parentSize": [
+        19,
+        17,
+        19
+      ],
+      "childSize": [
+        19,
+        17,
+        19
+      ],
+      "offset": [
+        -3,
+        0,
+        0
+      ],
+      "inside": true,
+      "occupiedOverlap": 48,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 452,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "parentSize": [
+        19,
+        17,
+        19
+      ],
+      "childSize": [
+        24,
+        17,
+        15
+      ],
+      "offset": [
+        -16,
+        0,
+        -4
+      ],
+      "inside": true,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 453,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "parentSize": [
+        19,
+        17,
+        19
+      ],
+      "childSize": [
+        15,
+        17,
+        24
+      ],
+      "offset": [
+        -7,
+        0,
+        -13
+      ],
+      "inside": true,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 500,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "parentSize": [
+        19,
+        17,
+        19
+      ],
+      "childSize": [
+        19,
+        17,
+        19
+      ],
+      "offset": [
+        3,
+        0,
+        0
+      ],
+      "inside": true,
+      "occupiedOverlap": 48,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 506,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "parentSize": [
+        19,
+        17,
+        19
+      ],
+      "childSize": [
+        15,
+        17,
+        24
+      ],
+      "offset": [
+        11,
+        0,
+        -13
+      ],
+      "inside": true,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 507,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "parentSize": [
+        19,
+        17,
+        19
+      ],
+      "childSize": [
+        24,
+        17,
+        15
+      ],
+      "offset": [
+        11,
+        0,
+        -4
+      ],
+      "inside": true,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 539,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "parentSize": [
+        15,
+        17,
+        24
+      ],
+      "childSize": [
+        19,
+        17,
+        19
+      ],
+      "offset": [
+        -11,
+        0,
+        -8
+      ],
+      "inside": false,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 554,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "parentSize": [
+        15,
+        17,
+        24
+      ],
+      "childSize": [
+        19,
+        17,
+        19
+      ],
+      "offset": [
+        -8,
+        0,
+        -11
+      ],
+      "inside": false,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 558,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "parentSize": [
+        15,
+        17,
+        24
+      ],
+      "childSize": [
+        19,
+        17,
+        19
+      ],
+      "offset": [
+        4,
+        0,
+        -11
+      ],
+      "inside": false,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    },
+    {
+      "id": 574,
+      "parent": "data/minecraft/structure/village_swamp/swamp_village_path6.nbt",
+      "child": "data/minecraft/structure/village_swamp/swamp_village_path4.nbt",
+      "parentSize": [
+        15,
+        17,
+        24
+      ],
+      "childSize": [
+        19,
+        17,
+        19
+      ],
+      "offset": [
+        7,
+        0,
+        -8
+      ],
+      "inside": false,
+      "occupiedOverlap": 6,
+      "pool": "data/minecraft/worldgen/template_pool/swamp_village/swamp_path.json",
+      "rejects": true
+    }
+  ],
+  "poolSHA256": "56de90ff3151ae121476d4a777b2dcf709fe0226063c02c98fb6392086ff7365",
+  "elements": [
+    {
+      "location": "minecraft:village_swamp/swamp_village_path4",
+      "projection": "terrain_matching",
+      "processors": "minecraft:street_swamp",
+      "type": "minecraft:single_pool_element",
+      "weight": 2
+    },
+    {
+      "location": "minecraft:village_swamp/swamp_village_path6",
+      "projection": "terrain_matching",
+      "processors": "minecraft:street_swamp",
+      "type": "minecraft:single_pool_element",
+      "weight": 2
+    }
+  ],
+  "processorDefinitions": {
+    "minecraft:street_swamp": {
+      "source": "dungeons-and-taverns-v4.4.4.jar",
+      "sha256": "df2aa1ab2c5e0e654aab176d4e8f50bab56d5cc099461989d0c918146fab6001",
+      "definition": {
+        "processors": [
+          {
+            "processor_type": "minecraft:rule",
+            "rules": [
+              {
+                "input_predicate": {
+                  "block": "minecraft:dirt_path",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "location_predicate": {
+                  "block": "minecraft:water",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "output_state": {
+                  "Name": "minecraft:oak_planks"
+                }
+              },
+              {
+                "input_predicate": {
+                  "block": "minecraft:dirt",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "location_predicate": {
+                  "block": "minecraft:water",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "output_state": {
+                  "Name": "minecraft:oak_planks"
+                }
+              },
+              {
+                "input_predicate": {
+                  "block": "minecraft:dirt_path",
+                  "predicate_type": "minecraft:random_block_match",
+                  "probability": 0.1
+                },
+                "location_predicate": {
+                  "predicate_type": "minecraft:always_true"
+                },
+                "output_state": {
+                  "Name": "minecraft:grass_block",
+                  "Properties": {
+                    "snowy": "false"
+                  }
+                }
+              },
+              {
+                "input_predicate": {
+                  "block": "minecraft:dirt",
+                  "predicate_type": "minecraft:random_block_match",
+                  "probability": 0.1
+                },
+                "location_predicate": {
+                  "predicate_type": "minecraft:always_true"
+                },
+                "output_state": {
+                  "Name": "minecraft:grass_block",
+                  "Properties": {
+                    "snowy": "false"
+                  }
+                }
+              },
+              {
+                "input_predicate": {
+                  "block": "minecraft:grass_block",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "location_predicate": {
+                  "block": "minecraft:water",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "output_state": {
+                  "Name": "minecraft:water",
+                  "Properties": {
+                    "level": "0"
+                  }
+                }
+              },
+              {
+                "input_predicate": {
+                  "block": "minecraft:dirt",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "location_predicate": {
+                  "block": "minecraft:water",
+                  "predicate_type": "minecraft:block_match"
+                },
+                "output_state": {
+                  "Name": "minecraft:water",
+                  "Properties": {
+                    "level": "0"
+                  }
+                }
+              },
+              {
+                "input_predicate": {
+                  "block": "minecraft:dirt",
+                  "predicate_type": "minecraft:random_block_match",
+                  "probability": 1
+                },
+                "location_predicate": {
+                  "predicate_type": "minecraft:always_true"
+                },
+                "output_state": {
+                  "Name": "minecraft:dirt_path"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "developerRoadReport": {
+    "sha256": "d5c33372cb751b8600c88ae9ccc90d237fa5067a97d5d71425093fe3bcff09cc",
+    "status": "STATIC_COMPATIBLE_ROAD_REPAIR_NOT_INSTALLED",
+    "from": "minecolonies:infrastructure/roads",
+    "to": "minecolonies:desertoasis/roads",
+    "templatesParsed": 47,
+    "compatibleTargetTemplates": 12,
+    "changed": 9,
+    "limitations": "Road connector name/orientation checked against all 12 nonempty target elements and palettes. No generated-world placement, collision, or graph recomputation. Two strict gzip normalizations are not proof of game failure. Three building_entrance pool IDs remain unresolved; no arbitrary alias."
+  },
+  "scope": "raw pool projection and processor references, native shape checks use static offsets; actual terrain projection or processor execution not performed. Different namespace/road set than MineColonies candidate."
+}

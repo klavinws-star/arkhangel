@@ -1,0 +1,54 @@
+{
+	filename: "harbor_test"
+	id: "7B71010200000000"
+	quests: [
+		{
+			id: "7B71010300010000"
+			tasks: [
+				{
+					id: "7B71010400010001"
+					item: {
+						id: "minecraft:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			title: "A Place to Return"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B71010300010000"]
+			id: "7B71010300020000"
+			tasks: [
+				{
+					id: "7B71010400020001"
+					item: {
+						id: "minecraft:campfire"
+					}
+					type: "item"
+				}
+			]
+			title: "Warm Hearth"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7B71010300010000"]
+			id: "7B71010300030000"
+			tasks: [
+				{
+					id: "7B71010400030001"
+					item: {
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			title: "A Meal to Share"
+			x: 3.0d
+			y: 2.0d
+		}
+	]
+	title: "Harbor: homecoming"
+}

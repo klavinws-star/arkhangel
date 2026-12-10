@@ -1,0 +1,82 @@
+{
+  "java": {
+    "path": "D:/MinecraftColony_1211/TLauncher/game/runtime/java-runtime-delta/windows/java-runtime-delta/bin/java.exe",
+    "sha256": "0afb1170b83c156dfdb7f54bb34c9b058064175c329a5d80b782bcc9dbaa2164"
+  },
+  "loader": {
+    "path": "D:\\MinecraftEngineeringLab\\toolchain\\fabric-0.19.3\\fabric-loader.jar",
+    "sha256": "73eed8c34bbad0320a2a3cba5346351e822f74f82b3f3c060574068474132958"
+  },
+  "libs": [
+    {
+      "path": "D:\\MinecraftColony_1211\\TLauncher\\game\\libraries\\org\\ow2\\asm\\asm\\9.10.1\\asm-9.10.1.jar",
+      "sha256": "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"
+    },
+    {
+      "path": "D:\\MinecraftColony_1211\\TLauncher\\game\\libraries\\org\\ow2\\asm\\asm-analysis\\9.10.1\\asm-analysis-9.10.1.jar",
+      "sha256": "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"
+    },
+    {
+      "path": "D:\\MinecraftColony_1211\\TLauncher\\game\\libraries\\org\\ow2\\asm\\asm-commons\\9.10.1\\asm-commons-9.10.1.jar",
+      "sha256": "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"
+    },
+    {
+      "path": "D:\\MinecraftColony_1211\\TLauncher\\game\\libraries\\org\\ow2\\asm\\asm-tree\\9.10.1\\asm-tree-9.10.1.jar",
+      "sha256": "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"
+    },
+    {
+      "path": "D:\\MinecraftColony_1211\\TLauncher\\game\\libraries\\org\\ow2\\asm\\asm-util\\9.10.1\\asm-util-9.10.1.jar",
+      "sha256": "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\fabric-0.19.3\\sponge-mixin-0.17.3+mixin.0.8.7.jar",
+      "sha256": "9e90efec71d2bad5b96c9089f019d14a8603227d3c5f408d12f53fae89d99d41"
+    }
+  ],
+  "minecraft": "1.21.1",
+  "loaderVersion": "0.19.3",
+  "side": "SERVER",
+  "tempRoot": "D:\\MinecraftEngineeringLab\\cycles\\014\\portable-temp",
+  "mods": [
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\4be80c0bffabfc1299191b094d9d1455e2edefc040e2d5c107d5d80495bc3f3890304de1ee1fc97d74288e38b1fed24a0c6685ae5b01d46d7fbbedd00dce7e59.jar",
+      "name": "balm-fabric-1.21.1-21.0.68.jar",
+      "sha256": "a45f04cb12cc3e46018e8e06afb486b02a3672d9761304441a23ce167e940c24"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82.jar",
+      "name": "fabric-api-0.116.19+1.21.1.jar",
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\2667773f31494a1f3e8f6adf2308406fd35f5f05572ef23709fd5450489ff85f789a57b036c1650d1b4b292b9b5ca5c93d2d5d8dc0cb686a6c5831ef872b1f5b.jar",
+      "name": "FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "sha256": "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\6274aa51bec1076faf9eef9783c676ab2a12cd87eaf9beb72258c50bf0478d702d9ea6a21e8f1fa6e4ba5084698f0aa0f7edcfe631d64b683c23e4db884c187f.jar",
+      "name": "handcrafted-fabric-1.21.1-4.0.3.jar",
+      "sha256": "9609c27e2eeaed4c633ade2d68ad980cfbed0442a10239846a67e9c62bc1b230"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\182064b00e6315e2255b857eaab8eb759e6b042ebd4cc8b855ff0d93f875a5a7188fac49f878d7b29d4ef7e6b6341190ad7f6f6f39f4a6d2c62003468b08e4c6.jar",
+      "name": "lithium-fabric-0.15.4+mc1.21.1.jar",
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\df8a9586eaa0e2f8e1e6a5651ba79ff6c95327b0ab89cdab4708cc6ed51c3da6829d00e8f176e7e7b7b37d4af8c5bd9e3df047f3a8a04fd1af925d80c774185b.jar",
+      "name": "resourcefullib-fabric-1.21-3.0.12.jar",
+      "sha256": "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\461d691cb2569f0b32d340528b177e47438d66bfcaf8b5289b61ddcd429b9b9b0c8dbe40225cbda5321f90ae8719d92bee5c38c794377936540ae5820fb56716.jar",
+      "name": "waystones-fabric-1.21.1-21.1.48.jar",
+      "sha256": "f2a170b9171eaf48bff698a34c5b9c3f3483a8a2a79b0564f61098d94f1a4fd0"
+    },
+    {
+      "path": "D:\\MinecraftEngineeringLab\\toolchain\\modpack-mastery-cache\\54a0ee9044cc19df283186db3d039aa0ab5cac9641c14ea51f07120e445f74179656728b5f3fd990bc6f0c983397bdbe0ba244ac2cc5ca9bca54a45c9de93345.jar",
+      "name": "packtest-1.8-mc1.21.1.jar",
+      "sha256": "b4540eebee609454f3dad380a6b4b57f10277492415e818b258bef69b7fcfcec"
+    }
+  ]
+}

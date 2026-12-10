@@ -1,0 +1,3 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+RESULT [{"file":"sodium-neoforge-0.8.13+mc1.21.1.jar","mods":[{"version":"0.8.13+mc1.21.1","id":"sodium"}]},{"file":"apollib-1.2.0-neoforge-21.1.jar","mods":[{"version":"1.2.0","id":"apollib"}]},{"file":"better-advanced-tooltips-2101.1.0-build.5.jar","mods":[{"version":"2101.1.0-build.5","id":"betteradvancedtooltips"}]},{"file":"letsdo-foundation-neoforge-1.1.0.jar","mods":[{"version":"1.1.0","id":"foundation"}]}]
+

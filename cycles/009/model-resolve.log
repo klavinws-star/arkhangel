@@ -1,0 +1,3 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+RESULT {"particle":"minecraft:block/oak_planks","elements":1,"models":["minecraft:block/block","minecraft:block/cube","minecraft:block/cube_all","minecraft:block/oak_planks"],"assertions":4,"scope":"native vanilla BlockModel parse/resolveParents/material only, no atlas bake or rendering"}
+

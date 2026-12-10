@@ -1,0 +1,15 @@
+
+Usage: pakku add [<options>] [<projects>]... <command> [<args>]...
+
+  Add projects
+
+Options:
+  -D, --no-deps              Ignore resolving dependencies
+  -t, --type=<project type>  Project type of projects to add
+  -h, --help                 Show this message and exit
+
+Arguments:
+  <projects>  Projects to add
+
+Commands:
+  prj  Specify the project precisely

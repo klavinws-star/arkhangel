@@ -1,0 +1,17 @@
+{
+  "assertions": 5,
+  "classpathEntries": 107,
+  "result": {
+    "particle": "minecraft:block/oak_planks",
+    "elements": 1,
+    "models": [
+      "minecraft:block/block",
+      "minecraft:block/cube",
+      "minecraft:block/cube_all",
+      "minecraft:block/oak_planks"
+    ],
+    "assertions": 4,
+    "scope": "native vanilla BlockModel parse/resolveParents/material only, no atlas bake or rendering"
+  },
+  "scope": "explicit pinned runner tested on actual vanilla JAR using existing mapped Minecraft libraries; not independent installed modpack/runtime"
+}

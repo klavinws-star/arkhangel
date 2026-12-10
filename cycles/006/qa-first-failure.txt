@@ -1,0 +1,1 @@
+Initial comparison keyed missing_template_candidates rows by id/template, but actual key is missing. Count collapsed to 1; detected before final reporting. Preserve original comparison JSON then correct keys and assert uniqueness.

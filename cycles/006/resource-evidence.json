@@ -1,0 +1,964 @@
+{
+  "scope": "historical log and saved chunk report evidence; current top-level archives and loose KubeJS, not full runtime stack or visual inspection",
+  "logs": [
+    {
+      "file": "debug-1.log.gz",
+      "sha256": "1f77f5f3254dbbf07bb68bb20002bb567fe5401f149a98c012eb51e2657815a6",
+      "mixin": [
+        "[10дек.2026 02:09:57.007] [pool-15-thread-1/DEBUG] [mixin/]: Mixing IncreaseStructureWeightLimitMixinNeoForge from yungsapi_neoforge.mixins.json into net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool",
+        "[10дек.2026 02:09:57.007] [pool-15-thread-1/DEBUG] [mixin/]: yungsapi_neoforge.mixins.json:IncreaseStructureWeightLimitMixinNeoForge from mod yungsapi: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)"
+      ],
+      "structureWarnings": [],
+      "warningCount": 0
+    },
+    {
+      "file": "debug-2.log.gz",
+      "sha256": "fafe2dca062a3f0151b28eb58634e3b384eff81e7644ea3102feeedb2e18d680",
+      "mixin": [
+        "[10дек.2026 01:15:45.482] [pool-15-thread-1/DEBUG] [mixin/]: Mixing IncreaseStructureWeightLimitMixinNeoForge from yungsapi_neoforge.mixins.json into net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool",
+        "[10дек.2026 01:15:45.482] [pool-15-thread-1/DEBUG] [mixin/]: yungsapi_neoforge.mixins.json:IncreaseStructureWeightLimitMixinNeoForge from mod yungsapi: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)"
+      ],
+      "structureWarnings": [],
+      "warningCount": 0
+    },
+    {
+      "file": "debug.log",
+      "sha256": "b94a8a14f9a120b933188db8bd7351d5366e8430baa74f73952cfdfc28714ac2",
+      "mixin": [
+        "[10дек.2026 02:54:37.236] [pool-15-thread-1/DEBUG] [mixin/]: Mixing IncreaseStructureWeightLimitMixinNeoForge from yungsapi_neoforge.mixins.json into net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool",
+        "[10дек.2026 02:54:37.236] [pool-15-thread-1/DEBUG] [mixin/]: yungsapi_neoforge.mixins.json:IncreaseStructureWeightLimitMixinNeoForge from mod yungsapi: Class version 65 required is higher than the class version supported by the current version of Mixin (JAVA_17 supports class version 61)"
+      ],
+      "structureWarnings": [],
+      "warningCount": 0
+    }
+  ],
+  "savedChunkReports": [
+    {
+      "source": "gameplay_2x_A\\actual_generated_structures.json",
+      "sha256": "161018656f7188deab98b72451050cfa606b36d7a657e6662062364284a621f3",
+      "status": "ACTUAL_SAVED_CHUNK_NBT_NOT_LOOT_OR_VISUAL_CHECK",
+      "starts": 33,
+      "fullStarts": 2,
+      "byId": {
+        "mvs:haystack": 1,
+        "explorify:watchtower/savanna": 1,
+        "mvs:small_tower_well": 1,
+        "betterdungeons:small_dungeon": 1,
+        "mvs:wheat_grain_bin": 1,
+        "mvs:windmill": 1,
+        "mvs:acacia_tree": 1,
+        "minecraft:village_savanna": 1,
+        "terralith:underground/old_refinery": 5,
+        "nova_structures:ruin_town": 1,
+        "mvs:small_oak_lantern": 1,
+        "mvs:pile": 3,
+        "minecraft:ruined_portal": 1,
+        "minecraft:trial_chambers": 1,
+        "mvs:wooden_wheat_farm": 1,
+        "mvs:paths": 1,
+        "nova_structures:illager_camp": 1,
+        "supplementaries:road_sign": 1,
+        "nova_structures:wild_ruin": 2,
+        "mvs:oak_tree": 1,
+        "minecraft:buried_treasure": 1,
+        "explorify:farmstead": 1,
+        "mvs:small_copper_well": 1,
+        "terralith:rubble_mesa": 1,
+        "betterdungeons:spider_dungeon": 1,
+        "mvs:large_warped_tower": 1
+      },
+      "fullById": {
+        "minecraft:trial_chambers": 1,
+        "supplementaries:road_sign": 1
+      }
+    },
+    {
+      "source": "gameplay_4x_A\\actual_generated_structures.json",
+      "sha256": "109d384f9c23157f35e4ea65cbe62bcb9411039451a951a463b04b00c0da5a58",
+      "status": "ACTUAL_SAVED_CHUNK_NBT_NOT_LOOT_OR_VISUAL_CHECK",
+      "starts": 38,
+      "fullStarts": 8,
+      "byId": {
+        "mvs:haystack": 2,
+        "explorify:watchtower/savanna": 1,
+        "mvs:small_tower_well": 1,
+        "mvs:wheat_grain_bin": 1,
+        "mvs:windmill": 1,
+        "mvs:acacia_tree": 1,
+        "minecraft:village_savanna": 1,
+        "nova_structures:ruin_town": 1,
+        "mvs:small_oak_lantern": 1,
+        "mvs:pile": 4,
+        "minecraft:ruined_portal": 1,
+        "minecraft:trial_chambers": 1,
+        "mvs:wooden_wheat_farm": 1,
+        "mvs:paths": 1,
+        "nova_structures:illager_camp": 1,
+        "terralith:underground/old_refinery": 3,
+        "nova_structures:wild_ruin": 3,
+        "mvs:oak_tree": 1,
+        "explorify:farmstead": 1,
+        "mvs:shed": 1,
+        "medieval_buildings:house_1": 1,
+        "supplementaries:road_sign": 2,
+        "mvs:small_copper_well": 1,
+        "mvs:dead_tree_acacia": 1,
+        "towns_and_towers:village_badlands": 1,
+        "terralith:underground/mining_outpost": 1,
+        "terralith:rubble_mesa": 1,
+        "betterdungeons:spider_dungeon": 1,
+        "mvs:large_warped_tower": 1
+      },
+      "fullById": {
+        "nova_structures:ruin_town": 1,
+        "mvs:small_oak_lantern": 1,
+        "mvs:pile": 1,
+        "minecraft:ruined_portal": 1,
+        "minecraft:trial_chambers": 1,
+        "mvs:wooden_wheat_farm": 1,
+        "mvs:paths": 1,
+        "nova_structures:illager_camp": 1
+      }
+    },
+    {
+      "source": "gameplay_baseline_A\\actual_generated_structures.json",
+      "sha256": "561c2aff102fc4218819c2ed2173c9a43a36792d9427eab564cdabb9d5151673",
+      "status": "ACTUAL_SAVED_CHUNK_NBT_NOT_LOOT_OR_VISUAL_CHECK",
+      "starts": 47,
+      "fullStarts": 11,
+      "byId": {
+        "minecraft:ocean_ruin_warm": 1,
+        "terralith:underground/old_refinery": 4,
+        "minecraft:ruined_portal_ocean": 2,
+        "mvs:haystack": 3,
+        "minecraft:buried_treasure": 4,
+        "betterdungeons:small_dungeon": 3,
+        "nova_structures:illager_camp": 1,
+        "terralith:underground/mining_outpost": 4,
+        "mvs:pile": 2,
+        "minecraft:village_savanna": 2,
+        "explorify:watchtower/savanna": 1,
+        "mvs:small_tower_well": 1,
+        "minecraft:shipwreck": 1,
+        "minecraft:trial_chambers": 1,
+        "towns_and_towers:wreckage_ocean": 1,
+        "mvs:small_copper_well": 1,
+        "towns_and_towers:village_beach": 1,
+        "minecolonies:ship": 1,
+        "minecraft:ruined_portal_desert": 1,
+        "explorify:supply_cache/desert": 1,
+        "nova_structures:firewatch_tower_savanna": 1,
+        "nova_structures:wild_ruin": 2,
+        "terralith:rubble_mesa": 1,
+        "bosses_of_mass_destruction:void_blossom": 1,
+        "mvs:large_cart_1": 1,
+        "nova_structures:shrine_combat_tier_4": 1,
+        "mvs:lil_house": 1,
+        "mvs:windmill": 1,
+        "mvs:cart": 1,
+        "mvs:villager_statue": 1
+      },
+      "fullById": {
+        "terralith:underground/mining_outpost": 2,
+        "mvs:pile": 2,
+        "minecraft:village_savanna": 2,
+        "mvs:haystack": 1,
+        "explorify:watchtower/savanna": 1,
+        "terralith:underground/old_refinery": 1,
+        "nova_structures:firewatch_tower_savanna": 1,
+        "terralith:rubble_mesa": 1
+      }
+    }
+  ],
+  "packRoots": [
+    {
+      "jar": "AmbientEnvironment-neoforge-1.21.1-18.0.0.2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Amplified_Nether_1.21_v1.2.5.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": {
+        "entries": [
+          {
+            "formats": 41,
+            "directory": "1-20-5-overlay"
+          }
+        ]
+      }
+    },
+    {
+      "jar": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Aquaculture-1.21.1-2.7.22.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "architectury-13.0.12-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "balm-neoforge-1.21.1-21.0.67.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "bettercaravans-neoforge-1.21.1-1.3.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "betterhorses-neoforge-1.21.1-1.0.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "biomespawnpoint-1.21.1-4.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "BOMD-NeoForge-1.21-1.3.3.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "castleshift-0.3.0+1.21.1-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "CerbonsAPI-NeoForge-1.21-1.3.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Chunky-NeoForge-1.4.23.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "cloth-config-15.0.140-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "collective-1.21.1-8.88.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "comforts-neoforge-9.0.5+1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "common-networking-neoforge-1.0.21-1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Continents_1.21.x_v1.1.12.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Controlling-neoforge-1.21.1-19.0.5.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "corpse-neoforge-1.21.1-1.1.22.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "create-1.21.1-6.0.10.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "CreativeCore_NEOFORGE_v2.13.55_mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
+      "entry": "resourcepacks/friendlyart/pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "dungeons-and-taverns-v4.4.4.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "endrem-neoforge-1.21.1-6.3.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "entity_model_features-3.3.15-1.21-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "entity_texture_features-7.2.8-1.21-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "entityculling-neoforge-1.12.1-mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "epic-knights-1.21.1-neoforge-10.17.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Explorify v1.6.6.mod.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": {
+        "entries": [
+          {
+            "formats": [
+              15,
+              512
+            ],
+            "min_format": 15,
+            "max_format": 512,
+            "directory": "f15"
+          },
+          {
+            "formats": [
+              41,
+              512
+            ],
+            "min_format": 41,
+            "max_format": 512,
+            "directory": "f41"
+          },
+          {
+            "formats": [
+              121,
+              512
+            ],
+            "min_format": 121,
+            "max_format": 512,
+            "directory": "f121"
+          }
+        ]
+      }
+    },
+    {
+      "jar": "fallingleaves-1.21.1-2.6.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "fallingtrees-neoforge-1.21.1-0.14.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "ferritecore-7.0.3-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "fruitsdelight-1.2.14+2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "ftb-library-neoforge-2101.1.40.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "ftb-quests-neoforge-2101.1.39.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "ftb-teams-neoforge-2101.1.11.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "ftb-xmod-compat-neoforge-21.1.14.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "guardvillagers-2.4.12-1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "HorseExpert-v21.1.0-1.21.1-NeoForge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "immersive_melodies-neoforge-0.8.5+1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "jei-1.21.1-neoforge-19.64.0.455.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "letsdo-foundation-neoforge-1.1.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "letsdo-vinery-neoforge-1.5.6.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "letsdo-vinery-neoforge-1.5.6.jar",
+      "entry": "resourcepacks/bushy_leaves/pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "lithostitched-1.8.1-neoforge-21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "mcw-bridges-3.1.2-mc1.21.1neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "medieval_buildings-1.21.1-1.1.1-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "melody_neoforge_1.0.10_MC_1.21.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "millenaire-9.1.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "MoogsStructureLib-neoforge-1.21.1-4.1.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "naturalist-2.0.7-neoforge-1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "naturalist-2.0.7-neoforge-1.21.1.jar",
+      "entry": "resourcepacks/custom_spawn_eggs/pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "noisium-neoforge-2.3.0+mc1.21-1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Nullscape_1.21.x_v1.2.14.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": {
+        "entries": [
+          {
+            "formats": [
+              57,
+              88
+            ],
+            "min_format": 57,
+            "max_format": 88,
+            "directory": "1-21-2-overlay"
+          },
+          {
+            "formats": [
+              61,
+              88
+            ],
+            "min_format": 61,
+            "max_format": 88,
+            "directory": "1-21-4-overlay"
+          },
+          {
+            "formats": 88,
+            "min_format": 88,
+            "max_format": 88,
+            "directory": "1-21-9-overlay"
+          }
+        ]
+      }
+    },
+    {
+      "jar": "ObsidianUI-neoforge-0.2.9+mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "pandalib-neoforge-1.21.1-0.6.2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "particular-1.21.1-NeoForge-1.6.2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "RyoamicLights-neoforge-0.2.11+mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Searchables-neoforge-1.21.1-1.0.2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "sophisticatedbackpacks-1.21.1-3.26.22.2257.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "sophisticatedcore-1.21.1-1.5.39.2489.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "sophisticatedstorage-1.21.1-1.6.20.2239.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "spark-1.10.124-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "entry": "resourcepacks/darker_ropes/pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "entry": "resources/t_and_t_waystones_patch/pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": {
+        "entries": []
+      }
+    },
+    {
+      "jar": "waystones-neoforge-1.21.1-21.1.47.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsBetterCaves-1.21.1-NeoForge-3.1.4.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    },
+    {
+      "jar": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "entry": "pack.mcmeta",
+      "filter": null,
+      "overlays": null
+    }
+  ],
+  "filters": [],
+  "conditionalWorldgen": [
+    {
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "entry": "data/supplementaries/tags/worldgen/biome/has_barnacles.json"
+    },
+    {
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "entry": "data/supplementaries/tags/worldgen/biome/has_basalt_ash.json"
+    },
+    {
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "entry": "data/supplementaries/tags/worldgen/biome/has_cave_urns.json"
+    },
+    {
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "entry": "data/supplementaries/tags/worldgen/biome/has_galleons.json"
+    },
+    {
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "entry": "data/supplementaries/tags/worldgen/biome/has_road_signs.json"
+    },
+    {
+      "jar": "supplementaries-1.21.1-4.1.3-neoforge.jar",
+      "entry": "data/supplementaries/tags/worldgen/biome/has_wild_flax.json"
+    }
+  ],
+  "looseWorldgen": [
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/bunker.json",
+      "sha256": "35d15a2b8f5251364758fad9f7f2d07d600966484baada52f30e3dc90d45ea61"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/creeping_crypt.json",
+      "sha256": "725bd3936587b5ea009d86f70a6ce0319ce3f1f404c68c31df80ef37b4d91ec6"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/deepslate_camp.json",
+      "sha256": "1ddf04772af4beb9fd8309195212605dcd41c90ac90b234b64530edc1ecc58d7"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/desert_ruins.json",
+      "sha256": "27d05d2bfa163c41594bd9e417522ef8f18aa179cabe51b509bb89d81da3cc71"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/firewatch_towers.json",
+      "sha256": "dfb1214e69e57ad36b58039720758bece6d9bcc36cf286cd2918e59f052c8547"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/illager_camp.json",
+      "sha256": "b5b8949929f87438f3266c2a10414f9c6f6f8f31b3e66ebaa8858d5b2b8b2794"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/illager_hideout.json",
+      "sha256": "08e8473f9c6f45a1744849401c2defb54895d0e8a633f73267ba8d9737ea805e"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/jungle_ruins.json",
+      "sha256": "9f0892df1c6f84049b9f08478d0131739fedd73a61749edd4b75d7b84c062306"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/nether_camps.json",
+      "sha256": "29b8e4e91f602e26591ee2cd6a60a2ed7ad5eb67118e5a6f0faf19d02edb6a7e"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/ruin_town.json",
+      "sha256": "f587b820271a1327fcad5297566670f3fcc0408649149bf030ba45a27ff0966b"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/stray_fort.json",
+      "sha256": "6e40255d1112067bc38e9c672d6a0ef5e18f69ee0dd79cf0bb1c6fb417b993d8"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/taverns.json",
+      "sha256": "9b2149720a3c3145aa1f7e878c9df27c910457a8600c82bac626f9378da3766e"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/undead_crypt.json",
+      "sha256": "144f530745bb2ddc3a919d8494917ae448b121cef906f9de42cf0c39e1fc1119"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/underground_house.json",
+      "sha256": "ac5aa6102d25dc1d1396bfabfc54bb5b7b5a8af704083ba41f1184d6ee9625e3"
+    },
+    {
+      "path": "kubejs/data/nova_structures/worldgen/structure_set/wild_ruin.json",
+      "sha256": "c159fb2ce49a95e03882a30eb082dc3cea5bb51c27cfff8a341e2c42e2685c71"
+    },
+    {
+      "path": "kubejs/data/medieval_buildings/worldgen/structure_set/houses.json",
+      "sha256": "b612df7fb7503a860f86accbe6914a462af239596a8aa13be6f17cacaeb116e7"
+    },
+    {
+      "path": "kubejs/data/medieval_buildings/tags/worldgen/biome/has_structure/fort.json",
+      "sha256": "0ead75821ac012d83b8af0ed4577b73fa986dba00462ae884cf130618e6c7fbb"
+    },
+    {
+      "path": "kubejs/data/medieval_buildings/tags/worldgen/biome/has_structure/house_1.json",
+      "sha256": "f9d0327a57edb0f5644446e96f920bcd8646710709b247c5256121241b652202"
+    },
+    {
+      "path": "kubejs/data/medieval_buildings/tags/worldgen/biome/has_structure/house_2.json",
+      "sha256": "f9d0327a57edb0f5644446e96f920bcd8646710709b247c5256121241b652202"
+    },
+    {
+      "path": "kubejs/data/medieval_buildings/tags/worldgen/biome/has_structure/tower.json",
+      "sha256": "f9d0327a57edb0f5644446e96f920bcd8646710709b247c5256121241b652202"
+    },
+    {
+      "path": "kubejs/data/kingdoms/tags/worldgen/structure/crypts.json",
+      "sha256": "e4c5d9da3f8b5706b3134de0b7c31ff062a45d35e1baba84a57b3c995265820c"
+    },
+    {
+      "path": "kubejs/data/kingdoms/tags/worldgen/structure/ruins.json",
+      "sha256": "785eed9585828bd88925e97984354a11d384ba5340ec438c1e2cd86b63192aa3"
+    },
+    {
+      "path": "kubejs/data/kingdoms/tags/worldgen/structure/taverns.json",
+      "sha256": "a7bfb99c88a466abe624aed62951bab89e01c62835a8347d1cc61e5fec1ef039"
+    },
+    {
+      "path": "kubejs/data/explorify/worldgen/structure_set/farmsteads.json",
+      "sha256": "32784bf86fc555d9a562519a434ca5e17ad80472159bfdac837c86753a80443b"
+    },
+    {
+      "path": "kubejs/data/explorify/worldgen/structure_set/ruins.json",
+      "sha256": "e10e35acdd67cc84b064e390661672fee2231ae7f13ed3015193abec0a675b04"
+    },
+    {
+      "path": "kubejs/data/explorify/worldgen/structure_set/watchtowers.json",
+      "sha256": "0661d87167f6006791e7b8227f8b62e6abfc2c48da98a8a8069ea9a50a3f106c"
+    }
+  ],
+  "missingTargetMatches": {},
+  "uniqueMissingTargets": 100
+}

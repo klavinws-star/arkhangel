@@ -1,0 +1,6 @@
+{
+  "exit": 0,
+  "sha256": "6b266d2475ecce5fcb6a8efc96eb9b970a642b2512866908e4d880f8eb9f2d07",
+  "scope": "native StructureTemplate load/save/filter/transform, no world placement",
+  "logTail": "WARN StatusConsoleListener Advanced terminal features are not available in this environment\r\n[09:32:03] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: ROT BlockPos{x=-3, y=2, z=1}\r\n[09:32:03] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: ROT BlockPos{x=-5, y=4, z=7}\r\n[09:32:03] [main/INFO] [minecraft/LoggedPrintStream]: [STDOUT]: RESULT 161 blocks, 6 checks\r\n\n"
+}

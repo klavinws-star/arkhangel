@@ -1,0 +1,199 @@
+{
+  "files": [
+    {
+      "name": "minecraft_1.21.1_client.jar",
+      "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+      "officialSHA1": "30c73b1c5da787909b2f73340419fdf13b9def88",
+      "bytes": 26836906
+    },
+    {
+      "name": "minecraft_1.21.1_server.jar",
+      "sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+      "officialSHA1": "59353fb40c36d304f2035d51e7d6e6baa98dc05c",
+      "bytes": 51627615
+    },
+    {
+      "name": "minecraft_1.21.1_client_mappings.txt",
+      "sha256": "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec",
+      "officialSHA1": "2244b6f072256667bcd9a73df124d6c58de77992",
+      "bytes": 9598610
+    },
+    {
+      "name": "intermediate_results/applyNeoforgePatches_6d94fec7d54060dc5b1892f9c85aabe43faf98d6.txt",
+      "sha256": "353b15fec7cd6e19d0a95b4e534d2bb3619711e56a717db19e3bc5b6d1429bde",
+      "bytes": 1082
+    },
+    {
+      "name": "intermediate_results/applyNeoforgePatches_6d94fec7d54060dc5b1892f9c85aabe43faf98d6_output.zip",
+      "sha256": "8a16b7b44bead84ac194a42901d5c8e662ccd48076f801bea43b1caccb05acb6",
+      "bytes": 7488503
+    },
+    {
+      "name": "intermediate_results/applyNeoforgePatches_6d94fec7d54060dc5b1892f9c85aabe43faf98d6_outputRejects.zip",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+      "bytes": 22
+    },
+    {
+      "name": "intermediate_results/compiledWithNeoForge_e7d1d1f9ba784015399c86f77b0247c340ca47dd.txt",
+      "sha256": "0b05c482c4e0da8205ff95af42ec45ea4827d42fe05b8eea194da5287d4d0520",
+      "bytes": 1136
+    },
+    {
+      "name": "intermediate_results/compiledWithNeoForge_e7d1d1f9ba784015399c86f77b0247c340ca47dd_output.jar",
+      "sha256": "60d3a4559211430f49fdb1258d0773a831e898e74a2acb5e2130b84365debc92",
+      "bytes": 23343780
+    },
+    {
+      "name": "intermediate_results/decompile_11199807088dedeadb59631f624b168271a4b6c2.txt",
+      "sha256": "90f5925cf12cf3b58c54e9e9e33d5db26e3cd9a6d9645d0cdafd3f5898fbc257",
+      "bytes": 1535
+    },
+    {
+      "name": "intermediate_results/decompile_11199807088dedeadb59631f624b168271a4b6c2_output.jar",
+      "sha256": "b8587e98894325296eac9064c1417ad78e55aeb6f7dceb390ebe49a31c8cff4a",
+      "bytes": 9260241
+    },
+    {
+      "name": "intermediate_results/extractServer_3708c41639d60b56739a2bf9df29858932d3099a.txt",
+      "sha256": "6992eed5b3615629596b5b3f4ccb3ab8ea32d957890c197fb1a3aec29f30cc4b",
+      "bytes": 608
+    },
+    {
+      "name": "intermediate_results/extractServer_3708c41639d60b56739a2bf9df29858932d3099a_output.jar",
+      "sha256": "c301de10f575027d13eac18c7f34409d60648cf56a35d566aa1f530ff617840a",
+      "bytes": 17635929
+    },
+    {
+      "name": "intermediate_results/inject_2365da9e601f9741bcad0c103693ab02b1692bb8.txt",
+      "sha256": "b8ce1beea328b3a0ee95910f21b65325d2799077b9b285369b536aa0f6bc29c9",
+      "bytes": 1152
+    },
+    {
+      "name": "intermediate_results/inject_2365da9e601f9741bcad0c103693ab02b1692bb8_output.jar",
+      "sha256": "e5a07810064671969269e9fe46efdb668b88d898e561eabb6016b8e0cf2b8e3e",
+      "bytes": 9261273
+    },
+    {
+      "name": "intermediate_results/mergeMappings_2100ae7c755bb34ac4545c9eeec4a90c42ad48c4.txt",
+      "sha256": "7294d8fc5d1004636ed0f34581e11ce11e75c722fef471d7a0e6be1fc4dc2b46",
+      "bytes": 1014
+    },
+    {
+      "name": "intermediate_results/mergeMappings_2100ae7c755bb34ac4545c9eeec4a90c42ad48c4_output.tsrg",
+      "sha256": "7bd3e2be95fa246778b90b078dbb78b5d1a7a98853baea5e1321a6c3d5383929",
+      "bytes": 5636727
+    },
+    {
+      "name": "intermediate_results/merge_8503fda02cff83cf4896f8b254e4fde2d657ec61.txt",
+      "sha256": "6098a6e0098984cd612aca58215ee52aef030dee03da3c0bb75fbe4e4b086569",
+      "bytes": 910
+    },
+    {
+      "name": "intermediate_results/merge_8503fda02cff83cf4896f8b254e4fde2d657ec61_output.jar",
+      "sha256": "090f5aaaa93765c9bb76454e34fde0b526a92aaa30bd8e0efae58ea6788fb9fa",
+      "bytes": 14636772
+    },
+    {
+      "name": "intermediate_results/patch_8e5ddb97091a8d918ece03387c1f2b5ec4095751.txt",
+      "sha256": "7ce9388be0ad1cbbac8bb614466c32ba7a284c5ff2aa17a61329f363d1b19a54",
+      "bytes": 1070
+    },
+    {
+      "name": "intermediate_results/patch_8e5ddb97091a8d918ece03387c1f2b5ec4095751_output.zip",
+      "sha256": "418b65a273f51d7cf4d4d8be12c249827d833e8f6f68e96bc9c581ad19f299bd",
+      "bytes": 7333754
+    },
+    {
+      "name": "intermediate_results/patch_8e5ddb97091a8d918ece03387c1f2b5ec4095751_outputRejects.zip",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+      "bytes": 22
+    },
+    {
+      "name": "intermediate_results/recompile_7fd3a23ca54d1063af9cef3a146ec1cc95ba6ffc.txt",
+      "sha256": "3c6fc24ab00b871eb1c3d789dd30d8c2b168e58f963ccce4144e3fbac3eafacb",
+      "bytes": 7031
+    },
+    {
+      "name": "intermediate_results/recompile_7fd3a23ca54d1063af9cef3a146ec1cc95ba6ffc_output.jar",
+      "sha256": "9107b1e61906ca402aea00b236789d91d304bf0e924531d523698fb79ce3b8ad",
+      "bytes": 19527871
+    },
+    {
+      "name": "intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36.txt",
+      "sha256": "5cdfd1efef80181f3599915642185bea93453013e829b7606790f682635642ab",
+      "bytes": 1972
+    },
+    {
+      "name": "intermediate_results/rename_a150dee939e110bd0cdaab31cdefdf404a967c36_output.jar",
+      "sha256": "d6b8c2ffbebefdb9b560e239a143af37c6fcf589efb288903657283e26ef4b47",
+      "bytes": 18887912
+    },
+    {
+      "name": "intermediate_results/sourcesAndCompiledWithNeoForge_9909b2c674059101f1bc24607c8f7ecc862f799f.txt",
+      "sha256": "80c5ed5588c294f77977b1c1aabcadd6dc340a11fa84e384aa96c708a6788fbb",
+      "bytes": 998
+    },
+    {
+      "name": "intermediate_results/sourcesAndCompiledWithNeoForge_9909b2c674059101f1bc24607c8f7ecc862f799f_output.jar",
+      "sha256": "f5ef014f56583e3bf231412303a95bf34e3b426a063696acfea6b4c71cbafdc3",
+      "bytes": 32218351
+    },
+    {
+      "name": "intermediate_results/sourcesWithNeoForge_d8754069ea4092e20b62fbce1f2cd0b01a4d182f.txt",
+      "sha256": "5b2b360dde99550f30ea4dca838f1d24e77d2a11da6a78baafdc1760ec7f8e4a",
+      "bytes": 1140
+    },
+    {
+      "name": "intermediate_results/sourcesWithNeoForge_d8754069ea4092e20b62fbce1f2cd0b01a4d182f_output.zip",
+      "sha256": "39f337736009e43cac97ceb43f6bc7127875668ea96f7d8fa6bc4893bf035721",
+      "bytes": 9401906
+    },
+    {
+      "name": "intermediate_results/stripClient_2d7e78755d8b28f5d42c07f6d2b44b7f333acb44.txt",
+      "sha256": "afa77cb0c8ac5c1a2e10436b0c7ffa433f728b2a89dfcd8df8619c65471cfacc",
+      "bytes": 706
+    },
+    {
+      "name": "intermediate_results/stripClient_2d7e78755d8b28f5d42c07f6d2b44b7f333acb44_output.jar",
+      "sha256": "13e85711464bfe9a5b7dff21d484ccfa817526072356ab8cd2c6c7185d0d7af3",
+      "bytes": 14464643
+    },
+    {
+      "name": "intermediate_results/stripClient_2d7e78755d8b28f5d42c07f6d2b44b7f333acb44_resourcesOutput.jar",
+      "sha256": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+      "bytes": 9361844
+    },
+    {
+      "name": "intermediate_results/stripServer_8bb3d3745bd6f4ac9d34d27c8a1809cf14c56fdd.txt",
+      "sha256": "40eed3aabd8b50134397606bbe070dcdf7f4e446e7fed71da7ae655a2d73e1c2",
+      "bytes": 755
+    },
+    {
+      "name": "intermediate_results/stripServer_8bb3d3745bd6f4ac9d34d27c8a1809cf14c56fdd_output.jar",
+      "sha256": "b3077c3f9d67e8ad43b1db34b7b3db0e3668fd896eb43e1d57a8249ab0504307",
+      "bytes": 11044908
+    },
+    {
+      "name": "intermediate_results/stripServer_8bb3d3745bd6f4ac9d34d27c8a1809cf14c56fdd_resourcesOutput.jar",
+      "sha256": "40fd171da75b9e4ab0011c8dacc047ab09704f2d4c5377b69271772bb11ba536",
+      "bytes": 4957857
+    },
+    {
+      "name": "intermediate_results/transformSources_b34c455bd84a4cd46ceeb522143f715b79c7fba4.txt",
+      "sha256": "dd822c214ed9842ddd2847207e03c864e79c9517b9a888fe3b6aeedfd27df664",
+      "bytes": 2009
+    },
+    {
+      "name": "intermediate_results/transformSources_b34c455bd84a4cd46ceeb522143f715b79c7fba4_output.zip",
+      "sha256": "18ac78348471f2e52cd24f5a7164f55d80d81a1515ec1ae92d4b1d15a6a151ba",
+      "bytes": 7573332
+    },
+    {
+      "name": "intermediate_results/transformSources_b34c455bd84a4cd46ceeb522143f715b79c7fba4_stubs.jar",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+      "bytes": 22
+    }
+  ],
+  "totalBytes": 310121918,
+  "scope": "official three downloads SHA1/size checked; copied previous intermediate cache candidates with SHA256 readback, not production edits"
+}

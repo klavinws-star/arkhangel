@@ -1,0 +1,260 @@
+[
+  {
+    "name": "bbmodel_info",
+    "args": {
+      "file": "lantern_wisp_refined.bbmodel"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp_refined.bbmodel\",\n  \"revision\": \"64ef6d7f4eadadca\",\n  \"name\": \"Lantern Wisp\",\n  \"model_identifier\": \"\",\n  \"format\": \"geckolib_model\",\n  \"format_version\": \"5.0\",\n  \"box_uv\": false,\n  \"resolution\": {\n    \"width\": 32,\n    \"height\": 32\n  },\n  \"counts\": {\n    \"groups\": 4,\n    \"cubes\": 10,\n    \"meshes\": 0,\n    \"other_elements\": 0,\n    \"textures\": 1,\n    \"animations\": 1\n  },\n  \"bounds\": {\n    \"min\": [\n      0,\n      5,\n      4\n    ],\n    \"max\": [\n      16,\n      17,\n      12\n    ],\n    \"size\": [\n      16,\n      12,\n      8\n    ]\n  },\n  \"ai_used\": true,\n  \"notes\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_edit",
+    "args": {
+      "file": "lantern_wisp_refined.bbmodel",
+      "expected_revision": "64ef6d7f4eadadca",
+      "operations": [
+        {
+          "op": "set_model_properties",
+          "model_identifier": "geometry.lantern_wisp"
+        },
+        {
+          "op": "add_cube",
+          "name": "left_hinge",
+          "from": [
+            4,
+            8.5,
+            7.5
+          ],
+          "to": [
+            5,
+            10.5,
+            8.5
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        },
+        {
+          "op": "add_cube",
+          "name": "right_hinge",
+          "from": [
+            11,
+            8.5,
+            7.5
+          ],
+          "to": [
+            12,
+            10.5,
+            8.5
+          ],
+          "parent": "lantern",
+          "box_uv": false,
+          "texture": 0,
+          "faces": {
+            "north": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "east": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "south": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "west": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "up": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            },
+            "down": {
+              "uv": [
+                8,
+                0,
+                16,
+                8
+              ],
+              "texture": 0
+            }
+          }
+        }
+      ]
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp_refined.bbmodel\",\n  \"revision\": \"944bf15defa0b124\",\n  \"results\": [\n    {\n      \"op\": \"set_model_properties\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"459b1b94-78c7-4096-995e-5d27bdbc8553\",\n      \"name\": \"left_hinge\"\n    },\n    {\n      \"op\": \"add_cube\",\n      \"uuid\": \"7f755347-0eb9-4166-8ba9-b8b3449ff090\",\n      \"name\": \"right_hinge\"\n    }\n  ],\n  \"notes\": [],\n  \"web_app\": {\n    \"geometry_length\": 16097,\n    \"launcher\": {\n      \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\bb-home\\\\blockbench-mcp-headless-72116005-b204-4032-8704-6cd525f68856\\\\web-app\\\\lantern_wisp_refined.bbmodel-8f3432c4.html\",\n      \"file_url\": \"file:///D:/MinecraftEngineeringLab/cycles/015/bb-home/blockbench-mcp-headless-72116005-b204-4032-8704-6cd525f68856/web-app/lantern_wisp_refined.bbmodel-8f3432c4.html\"\n    },\n    \"length\": 16421,\n    \"note\": \"The full model's URL is 16 KB, too long to paste. Open launcher.file_url in a Chromium browser to load the complete model; a geometry-only URL (no texture images) is 16097 characters, returned by bbmodel_web_url with inline_max 16097.\"\n  }\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_validate",
+    "args": {
+      "file": "lantern_wisp_refined.bbmodel",
+      "gates": [
+        "outliner",
+        "unlisted_nodes",
+        "degenerate",
+        "floating",
+        "interpenetration",
+        "mirror"
+      ],
+      "mirror_x": 8
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"revision\": \"944bf15defa0b124\",\n  \"format\": \"geckolib_model\",\n  \"summary\": {\n    \"errors\": 0,\n    \"warnings\": 0,\n    \"passed\": true\n  },\n  \"gates\": [\n    {\n      \"id\": \"outliner\",\n      \"label\": \"Outliner references resolve and UUIDs are unique\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"unlisted_nodes\",\n      \"label\": \"Every group and element is placed in the outliner\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"degenerate\",\n      \"label\": \"No sliver or inverted cubes\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"floating\",\n      \"label\": \"Every part touches the main body\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"interpenetration\",\n      \"label\": \"Parts of different groups do not pass through each other\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"mirror\",\n      \"label\": \"Left/right parts mirror each other\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    }\n  ],\n  \"geckolib\": {\n    \"diagnostics\": [\n      {\n        \"severity\": \"warning\",\n        \"check_id\": \"geckolib_modid\",\n        \"message\": \"The project has no geckolib_modid; the GeckoLib plugin's export dialog uses it for paths, but the exported files load without it.\"\n      }\n    ],\n    \"summary\": {\n      \"valid\": true,\n      \"errors\": 0,\n      \"warnings\": 1\n    }\n  },\n  \"notes\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_validate_animations",
+    "args": {
+      "file": "lantern_wisp_refined.bbmodel",
+      "ground_y": -4,
+      "sample_rate": 20
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"revision\": \"944bf15defa0b124\",\n  \"checked\": [\n    \"animation.lantern_wisp.idle\"\n  ],\n  \"summary\": {\n    \"errors\": 0,\n    \"warnings\": 0,\n    \"passed\": true\n  },\n  \"gates\": [\n    {\n      \"id\": \"animated_bones_exist\",\n      \"label\": \"Animators target groups that exist\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"keyframe_timing\",\n      \"label\": \"Keyframes lie inside the clip and do not collide\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"ground_sink\",\n      \"label\": \"No part sinks below the ground during a clip\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"detachment\",\n      \"label\": \"Attached groups stay attached to their parent during a clip\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    }\n  ],\n  \"skipped_channels\": [],\n  \"approximated_bezier\": [],\n  \"capped_clips\": []\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_export_bedrock_geometry",
+    "args": {
+      "file": "lantern_wisp_refined.bbmodel",
+      "output": "lantern_wisp_refined.geo.json",
+      "identifier": "geometry.lantern_wisp"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp_refined.geo.json\",\n  \"skipped\": [],\n  \"web_app\": {\n    \"url\": \"https://web.blockbench.net/#loadtype=json&loadname=lantern_wisp_refined.geo.json&loaddata=%7B%22format_version%22:%221.12.0%22,%22minecraft:geometry%22:%5B%7B%22description%22:%7B%22identifier%22:%22geometry.lantern_wisp%22,%22texture_width%22:32,%22texture_height%22:32,%22visible_bounds_width%22:3,%22visible_bounds_height%22:2.5,%22visible_bounds_offset%22:%5B0,0.75,0%5D%7D,%22bones%22:%5B%7B%22name%22:%22root%22,%22pivot%22:%5B-8,0,8%5D%7D,%7B%22name%22:%22lantern%22,%22parent%22:%22root%22,%22pivot%22:%5B-8,9,8%5D,%22cubes%22:%5B%7B%22origin%22:%5B-12,5,4%5D,%22size%22:%5B8,2,8%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B0,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-11,7,5%5D,%22size%22:%5B6,6,6%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B24,16%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B24,16%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-12,13,4%5D,%22size%22:%5B8,2,8%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-10,15,6%5D,%22size%22:%5B4,2,4%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B16,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B24,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B24,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-5,7,4%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-12,7,4%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-5,7,11%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-12,7,11%5D,%22size%22:%5B1,6,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-5,8.5,7.5%5D,%22size%22:%5B1,2,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D,%7B%22origin%22:%5B-12,8.5,7.5%5D,%22size%22:%5B1,2,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,0%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,8%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D%5D%7D,%7B%22name%22:%22wing_left%22,%22parent%22:%22lantern%22,%22pivot%22:%5B-4,9,8%5D,%22cubes%22:%5B%7B%22origin%22:%5B-4,8,7.5%5D,%22size%22:%5B4,4,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D%5D%7D,%7B%22name%22:%22wing_right%22,%22parent%22:%22lantern%22,%22pivot%22:%5B-12,9,8%5D,%22cubes%22:%5B%7B%22origin%22:%5B-16,8,7.5%5D,%22size%22:%5B4,4,1%5D,%22uv%22:%7B%22north%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22east%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22south%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22west%22:%7B%22uv%22:%5B8,8%5D,%22uv_size%22:%5B8,8%5D%7D,%22up%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D,%22down%22:%7B%22uv%22:%5B16,16%5D,%22uv_size%22:%5B-8,-8%5D%7D%7D%7D%5D%7D%5D%7D%5D%7D\",\n    \"length\": 6031\n  }\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_export_bedrock_animation",
+    "args": {
+      "file": "lantern_wisp_refined.bbmodel",
+      "output": "lantern_wisp_refined.animation.json"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\lantern_wisp_refined.animation.json\",\n  \"animations\": [\n    \"animation.lantern_wisp.idle\"\n  ]\n}"
+      }
+    ]
+  },
+  {
+    "name": "bbmodel_render",
+    "args": {
+      "file": "lantern_wisp_refined.bbmodel",
+      "view": "three-quarter",
+      "width": 320,
+      "height": 320,
+      "transparent": true,
+      "clip": "animation.lantern_wisp.idle",
+      "time": 0.5,
+      "output": "wisp-refined-preview.png"
+    },
+    "result": [
+      {
+        "type": "text",
+        "text": "{\"path\":\"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\015\\\\models\\\\wisp-refined-preview.png\",\"view\":\"three-quarter\",\"milliseconds\":2113}"
+      }
+    ]
+  }
+]

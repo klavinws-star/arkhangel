@@ -1,0 +1,9 @@
+
+Exception in thread "main" java.lang.IllegalStateException: JarJar resolution failed: [ResolutionFailureInformation{failureReason=VERSION_RESOLUTION_FAILED, identifier=ContainedJarIdentifier[group=lab, artifact=fixture], sources=[SourceWithRequestedVersionRange{source=[b.jar], requestedVersionRange=[2,3), includedVersion=2.0}, SourceWithRequestedVersionRange{source=[a.jar], requestedVersionRange=[1,2), includedVersion=1.0}]}]
+	at LoaderProbe.lambda$select$4(LoaderProbe.java:25)
+	at net.neoforged.jarjar.selection.JarSelector.detectAndSelect(JarSelector.java:59)
+	at LoaderProbe.select(LoaderProbe.java:25)
+	at LoaderProbe.main(LoaderProbe.java:43)
+ WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[03:47:55] [main/ERROR] [ne.ne.ja.se.JarSelector/]: Failed to select jars for [ResolutionFailureInformation{failureReason=VERSION_RESOLUTION_FAILED, identifier=ContainedJarIdentifier[group=lab, artifact=fixture], sources=[SourceWithRequestedVersionRange{source=[b.jar], requestedVersionRange=[2,3), includedVersion=2.0}, SourceWithRequestedVersionRange{source=[a.jar], requestedVersionRange=[1,2), includedVersion=1.0}]}]
+

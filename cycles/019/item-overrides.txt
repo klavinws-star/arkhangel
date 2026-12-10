@@ -1,0 +1,295 @@
+Compiled from "ItemOverrides.java"
+public class net.minecraft.client.renderer.block.model.ItemOverrides {
+  public static final net.minecraft.client.renderer.block.model.ItemOverrides EMPTY;
+
+  public static final float NO_OVERRIDE;
+
+  private final net.minecraft.client.renderer.block.model.ItemOverrides$BakedOverride[] overrides;
+
+  private final net.minecraft.resources.ResourceLocation[] properties;
+
+  private net.minecraft.client.renderer.block.model.ItemOverrides();
+    Code:
+       0: aload_0
+       1: invokespecial #38                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: iconst_0
+       6: anewarray     #11                 // class net/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride
+       9: putfield      #40                 // Field overrides:[Lnet/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride;
+      12: aload_0
+      13: iconst_0
+      14: anewarray     #42                 // class net/minecraft/resources/ResourceLocation
+      17: putfield      #44                 // Field properties:[Lnet/minecraft/resources/ResourceLocation;
+      20: return
+
+  public net.minecraft.client.renderer.block.model.ItemOverrides(net.minecraft.client.resources.model.ModelBaker, net.minecraft.client.renderer.block.model.BlockModel, java.util.List<net.minecraft.client.renderer.block.model.ItemOverride>);
+    Code:
+       0: aload_0
+       1: invokespecial #38                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_3
+       6: invokeinterface #53,  1           // InterfaceMethod java/util/List.stream:()Ljava/util/stream/Stream;
+      11: invokedynamic #72,  0             // InvokeDynamic #0:apply:()Ljava/util/function/Function;
+      16: invokeinterface #78,  2           // InterfaceMethod java/util/stream/Stream.flatMap:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      21: invokedynamic #86,  0             // InvokeDynamic #1:apply:()Ljava/util/function/Function;
+      26: invokeinterface #89,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+      31: invokeinterface #92,  1           // InterfaceMethod java/util/stream/Stream.distinct:()Ljava/util/stream/Stream;
+      36: invokedynamic #103,  0            // InvokeDynamic #2:apply:()Ljava/util/function/IntFunction;
+      41: invokeinterface #107,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+      46: checkcast     #108                // class "[Lnet/minecraft/resources/ResourceLocation;"
+      49: putfield      #44                 // Field properties:[Lnet/minecraft/resources/ResourceLocation;
+      52: new           #110                // class it/unimi/dsi/fastutil/objects/Object2IntOpenHashMap
+      55: dup
+      56: invokespecial #111                // Method it/unimi/dsi/fastutil/objects/Object2IntOpenHashMap."<init>":()V
+      59: astore        4
+      61: iconst_0
+      62: istore        5
+      64: iload         5
+      66: aload_0
+      67: getfield      #44                 // Field properties:[Lnet/minecraft/resources/ResourceLocation;
+      70: arraylength
+      71: if_icmpge     97
+      74: aload         4
+      76: aload_0
+      77: getfield      #44                 // Field properties:[Lnet/minecraft/resources/ResourceLocation;
+      80: iload         5
+      82: aaload
+      83: iload         5
+      85: invokeinterface #121,  3          // InterfaceMethod it/unimi/dsi/fastutil/objects/Object2IntMap.put:(Ljava/lang/Object;I)I
+      90: pop
+      91: iinc          5, 1
+      94: goto          64
+      97: invokestatic  #127                // Method com/google/common/collect/Lists.newArrayList:()Ljava/util/ArrayList;
+     100: astore        5
+     102: aload_3
+     103: invokeinterface #131,  1          // InterfaceMethod java/util/List.size:()I
+     108: iconst_1
+     109: isub
+     110: istore        6
+     112: iload         6
+     114: iflt          197
+     117: aload_3
+     118: iload         6
+     120: invokeinterface #136,  2          // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+     125: checkcast     #19                 // class net/minecraft/client/renderer/block/model/ItemOverride
+     128: astore        7
+     130: aload_0
+     131: aload_1
+     132: aload_2
+     133: aload         7
+     135: invokevirtual #140                // Method bakeModel:(Lnet/minecraft/client/resources/model/ModelBaker;Lnet/minecraft/client/renderer/block/model/BlockModel;Lnet/minecraft/client/renderer/block/model/ItemOverride;)Lnet/minecraft/client/resources/model/BakedModel;
+     138: astore        8
+     140: aload         7
+     142: invokevirtual #58                 // Method net/minecraft/client/renderer/block/model/ItemOverride.getPredicates:()Ljava/util/stream/Stream;
+     145: aload         4
+     147: invokedynamic #150,  0            // InvokeDynamic #3:apply:(Lit/unimi/dsi/fastutil/objects/Object2IntMap;)Ljava/util/function/Function;
+     152: invokeinterface #89,  2           // InterfaceMethod java/util/stream/Stream.map:(Ljava/util/function/Function;)Ljava/util/stream/Stream;
+     157: invokedynamic #157,  0            // InvokeDynamic #4:apply:()Ljava/util/function/IntFunction;
+     162: invokeinterface #107,  2          // InterfaceMethod java/util/stream/Stream.toArray:(Ljava/util/function/IntFunction;)[Ljava/lang/Object;
+     167: checkcast     #159                // class "[Lnet/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher;"
+     170: astore        9
+     172: aload         5
+     174: new           #11                 // class net/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride
+     177: dup
+     178: aload         9
+     180: aload         8
+     182: invokespecial #162                // Method net/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride."<init>":([Lnet/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher;Lnet/minecraft/client/resources/model/BakedModel;)V
+     185: invokeinterface #166,  2          // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+     190: pop
+     191: iinc          6, -1
+     194: goto          112
+     197: aload_0
+     198: aload         5
+     200: iconst_0
+     201: anewarray     #11                 // class net/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride
+     204: invokeinterface #169,  2          // InterfaceMethod java/util/List.toArray:([Ljava/lang/Object;)[Ljava/lang/Object;
+     209: checkcast     #170                // class "[Lnet/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride;"
+     212: putfield      #40                 // Field overrides:[Lnet/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride;
+     215: return
+
+  private net.minecraft.client.resources.model.BakedModel bakeModel(net.minecraft.client.resources.model.ModelBaker, net.minecraft.client.renderer.block.model.BlockModel, net.minecraft.client.renderer.block.model.ItemOverride);
+    Code:
+       0: aload_1
+       1: aload_3
+       2: invokevirtual #194                // Method net/minecraft/client/renderer/block/model/ItemOverride.getModel:()Lnet/minecraft/resources/ResourceLocation;
+       5: invokeinterface #197,  2          // InterfaceMethod net/minecraft/client/resources/model/ModelBaker.getModel:(Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/resources/model/UnbakedModel;
+      10: astore        4
+      12: aload         4
+      14: aload_2
+      15: invokestatic  #203                // Method java/util/Objects.equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+      18: ifeq          23
+      21: aconst_null
+      22: areturn
+      23: aload_1
+      24: aload_3
+      25: invokevirtual #194                // Method net/minecraft/client/renderer/block/model/ItemOverride.getModel:()Lnet/minecraft/resources/ResourceLocation;
+      28: getstatic     #209                // Field net/minecraft/client/resources/model/BlockModelRotation.X0_Y0:Lnet/minecraft/client/resources/model/BlockModelRotation;
+      31: invokeinterface #213,  3          // InterfaceMethod net/minecraft/client/resources/model/ModelBaker.bake:(Lnet/minecraft/resources/ResourceLocation;Lnet/minecraft/client/resources/model/ModelState;)Lnet/minecraft/client/resources/model/BakedModel;
+      36: areturn
+
+  public net.minecraft.client.resources.model.BakedModel resolve(net.minecraft.client.resources.model.BakedModel, net.minecraft.world.item.ItemStack, net.minecraft.client.multiplayer.ClientLevel, net.minecraft.world.entity.LivingEntity, int);
+    Code:
+       0: aload_0
+       1: getfield      #40                 // Field overrides:[Lnet/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride;
+       4: arraylength
+       5: ifeq          148
+       8: aload_0
+       9: getfield      #44                 // Field properties:[Lnet/minecraft/resources/ResourceLocation;
+      12: arraylength
+      13: istore        6
+      15: iload         6
+      17: newarray       float
+      19: astore        7
+      21: iconst_0
+      22: istore        8
+      24: iload         8
+      26: iload         6
+      28: if_icmpge     87
+      31: aload_0
+      32: getfield      #44                 // Field properties:[Lnet/minecraft/resources/ResourceLocation;
+      35: iload         8
+      37: aaload
+      38: astore        9
+      40: aload_2
+      41: aload         9
+      43: invokestatic  #226                // Method net/minecraft/client/renderer/item/ItemProperties.getProperty:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/resources/ResourceLocation;)Lnet/minecraft/client/renderer/item/ItemPropertyFunction;
+      46: astore        10
+      48: aload         10
+      50: ifnull        74
+      53: aload         7
+      55: iload         8
+      57: aload         10
+      59: aload_2
+      60: aload_3
+      61: aload         4
+      63: iload         5
+      65: invokeinterface #232,  5          // InterfaceMethod net/minecraft/client/renderer/item/ItemPropertyFunction.call:(Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/client/multiplayer/ClientLevel;Lnet/minecraft/world/entity/LivingEntity;I)F
+      70: fastore
+      71: goto          81
+      74: aload         7
+      76: iload         8
+      78: ldc           #30                 // float -Infinityf
+      80: fastore
+      81: iinc          8, 1
+      84: goto          24
+      87: aload_0
+      88: getfield      #40                 // Field overrides:[Lnet/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride;
+      91: astore        8
+      93: aload         8
+      95: arraylength
+      96: istore        9
+      98: iconst_0
+      99: istore        10
+     101: iload         10
+     103: iload         9
+     105: if_icmpge     148
+     108: aload         8
+     110: iload         10
+     112: aaload
+     113: astore        11
+     115: aload         11
+     117: aload         7
+     119: invokevirtual #238                // Method net/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride.test:([F)Z
+     122: ifeq          142
+     125: aload         11
+     127: getfield      #241                // Field net/minecraft/client/renderer/block/model/ItemOverrides$BakedOverride.model:Lnet/minecraft/client/resources/model/BakedModel;
+     130: astore        12
+     132: aload         12
+     134: ifnonnull     139
+     137: aload_1
+     138: areturn
+     139: aload         12
+     141: areturn
+     142: iinc          10, 1
+     145: goto          101
+     148: aload_1
+     149: areturn
+
+  private static net.minecraft.client.renderer.block.model.ItemOverrides$PropertyMatcher[] lambda$new$2(int);
+    Code:
+       0: iload_0
+       1: anewarray     #13                 // class net/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher
+       4: areturn
+
+  private static net.minecraft.client.renderer.block.model.ItemOverrides$PropertyMatcher lambda$new$1(it.unimi.dsi.fastutil.objects.Object2IntMap, net.minecraft.client.renderer.block.model.ItemOverride$Predicate);
+    Code:
+       0: aload_0
+       1: aload_1
+       2: invokevirtual #82                 // Method net/minecraft/client/renderer/block/model/ItemOverride$Predicate.getProperty:()Lnet/minecraft/resources/ResourceLocation;
+       5: invokeinterface #259,  2          // InterfaceMethod it/unimi/dsi/fastutil/objects/Object2IntMap.getInt:(Ljava/lang/Object;)I
+      10: istore_2
+      11: new           #13                 // class net/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher
+      14: dup
+      15: iload_2
+      16: aload_1
+      17: invokevirtual #263                // Method net/minecraft/client/renderer/block/model/ItemOverride$Predicate.getValue:()F
+      20: invokespecial #266                // Method net/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher."<init>":(IF)V
+      23: areturn
+
+  private static net.minecraft.resources.ResourceLocation[] lambda$new$0(int);
+    Code:
+       0: iload_0
+       1: anewarray     #42                 // class net/minecraft/resources/ResourceLocation
+       4: areturn
+
+  static {};
+    Code:
+       0: new           #2                  // class net/minecraft/client/renderer/block/model/ItemOverrides
+       3: dup
+       4: invokespecial #273                // Method "<init>":()V
+       7: putstatic     #275                // Field EMPTY:Lnet/minecraft/client/renderer/block/model/ItemOverrides;
+      10: return
+}
+Compiled from "ItemOverrides.java"
+class net.minecraft.client.renderer.block.model.ItemOverrides$BakedOverride {
+  private final net.minecraft.client.renderer.block.model.ItemOverrides$PropertyMatcher[] matchers;
+
+  final net.minecraft.client.resources.model.BakedModel model;
+
+  net.minecraft.client.renderer.block.model.ItemOverrides$BakedOverride(net.minecraft.client.renderer.block.model.ItemOverrides$PropertyMatcher[], net.minecraft.client.resources.model.BakedModel);
+    Code:
+       0: aload_0
+       1: invokespecial #25                 // Method java/lang/Object."<init>":()V
+       4: aload_0
+       5: aload_1
+       6: putfield      #27                 // Field matchers:[Lnet/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher;
+       9: aload_0
+      10: aload_2
+      11: putfield      #29                 // Field model:Lnet/minecraft/client/resources/model/BakedModel;
+      14: return
+
+  boolean test(float[]);
+    Code:
+       0: aload_0
+       1: getfield      #27                 // Field matchers:[Lnet/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher;
+       4: astore_2
+       5: aload_2
+       6: arraylength
+       7: istore_3
+       8: iconst_0
+       9: istore        4
+      11: iload         4
+      13: iload_3
+      14: if_icmpge     51
+      17: aload_2
+      18: iload         4
+      20: aaload
+      21: astore        5
+      23: aload_1
+      24: aload         5
+      26: getfield      #42                 // Field net/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher.index:I
+      29: faload
+      30: fstore        6
+      32: fload         6
+      34: aload         5
+      36: getfield      #45                 // Field net/minecraft/client/renderer/block/model/ItemOverrides$PropertyMatcher.value:F
+      39: fcmpg
+      40: ifge          45
+      43: iconst_0
+      44: ireturn
+      45: iinc          4, 1
+      48: goto          11
+      51: iconst_1
+      52: ireturn
+}
+

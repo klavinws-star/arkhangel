@@ -1,0 +1,13 @@
+{
+  "exit": 0,
+  "passes": [
+    "PASS getCount()I -> H",
+    "PASS setCount(I)V -> e",
+    "PASS isEmpty()Z -> e",
+    "PASS wrong descriptor rejected"
+  ],
+  "mappingSHA256": "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec",
+  "loaderSHA256": "73eed8c34bbad0320a2a3cba5346351e822f74f82b3f3c060574068474132958",
+  "scope": "actual MappingIO relocated in pinned Fabric Loader 0.19.3; reads whole official Mojang mapping, exact owner/primitive descriptor, no game or decompile",
+  "tail": "PASS getCount()I -> H\nPASS setCount(I)V -> e\nPASS isEmpty()Z -> e\nPASS wrong descriptor rejected\nCLASSES 8269\n\n"
+}

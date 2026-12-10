@@ -1,0 +1,132 @@
+{
+  "scope": "candidate rules plus real quest/skill gates, actual eye config and documented source capabilities. Craft inputs assumed in conditional scenario; source capabilities not independently proven. Boolean only, no quantities/XP probabilities/registry availability",
+  "rules": 9838,
+  "questRules": 154,
+  "useGateRules": 195,
+  "eyeConfigCount": 16,
+  "eyeCraftRules": {
+    "item:endrem:exotic_eye": [
+      [
+        "item:minecraft:horn_coral"
+      ],
+      [
+        "item:minecraft:ender_eye"
+      ],
+      [
+        "item:minecraft:fire_coral"
+      ],
+      [
+        "item:minecraft:tube_coral"
+      ],
+      [
+        "item:minecraft:conduit"
+      ],
+      [
+        "item:minecraft:bubble_coral"
+      ],
+      [
+        "item:minecraft:glow_ink_sac"
+      ],
+      [
+        "station:crafting"
+      ]
+    ],
+    "item:endrem:undead_eye": [
+      [
+        "item:minecraft:phantom_membrane"
+      ],
+      [
+        "item:minecraft:rotten_flesh"
+      ],
+      [
+        "item:endrem:undead_soul"
+      ],
+      [
+        "item:minecraft:bone"
+      ],
+      [
+        "item:minecraft:ghast_tear"
+      ],
+      [
+        "station:crafting"
+      ]
+    ],
+    "item:endrem:witch_eye": [
+      [
+        "item:minecraft:ender_eye"
+      ],
+      [
+        "item:endrem:witch_pupil"
+      ],
+      [
+        "station:crafting"
+      ]
+    ]
+  },
+  "missingCraftRules": [],
+  "conditionalEyeIds": [
+    "endrem:black_eye",
+    "endrem:cold_eye",
+    "endrem:corrupted_eye",
+    "endrem:cryptic_eye",
+    "endrem:cursed_eye",
+    "endrem:evil_eye",
+    "endrem:exotic_eye",
+    "endrem:guardian_eye",
+    "endrem:lost_eye",
+    "endrem:magical_eye",
+    "endrem:nether_eye",
+    "endrem:old_eye",
+    "endrem:rogue_eye",
+    "endrem:undead_eye",
+    "endrem:witch_eye",
+    "endrem:wither_eye"
+  ],
+  "overworldOnlyConditionalIds": [
+    "endrem:black_eye",
+    "endrem:cold_eye",
+    "endrem:corrupted_eye",
+    "endrem:cryptic_eye",
+    "endrem:evil_eye",
+    "endrem:guardian_eye",
+    "endrem:lost_eye",
+    "endrem:magical_eye",
+    "endrem:old_eye",
+    "endrem:rogue_eye"
+  ],
+  "strictEyeIds": [],
+  "sourceCapabilities": [
+    "source:endrem:black_eye",
+    "source:endrem:cold_eye",
+    "source:endrem:corrupted_eye",
+    "source:endrem:cryptic_eye",
+    "source:endrem:cursed_eye",
+    "source:endrem:evil_eye",
+    "source:endrem:guardian_eye",
+    "source:endrem:lost_eye",
+    "source:endrem:magical_eye",
+    "source:endrem:nether_eye",
+    "source:endrem:old_eye",
+    "source:endrem:rogue_eye",
+    "source:endrem:wither_eye"
+  ],
+  "assumedCraftCapabilities": [
+    "item:endrem:undead_soul",
+    "item:endrem:witch_pupil",
+    "item:minecraft:bone",
+    "item:minecraft:bubble_coral",
+    "item:minecraft:conduit",
+    "item:minecraft:ender_eye",
+    "item:minecraft:fire_coral",
+    "item:minecraft:ghast_tear",
+    "item:minecraft:glow_ink_sac",
+    "item:minecraft:horn_coral",
+    "item:minecraft:phantom_membrane",
+    "item:minecraft:rotten_flesh",
+    "item:minecraft:tube_coral",
+    "station:crafting"
+  ],
+  "questReachableStrict": 0,
+  "questReachableConditional": 16,
+  "assertions": 6
+}

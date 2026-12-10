@@ -1,0 +1,129 @@
+[
+  {
+    "repo": "Maddest-Lad/Minecraft-Tools",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "f89ad6e560e4980f89e98423099149480a22ff1c1614656a5d008691d1629a27",
+        "bytes": 3176
+      },
+      {
+        "path": ".claude/skills/minecraft-jar-inspect/SKILL.md",
+        "sha256": "f53883c6993ef3d9e3a1f6fff77ebc70905c0d1e13da04046ff76e2d482a275e",
+        "bytes": 2650
+      },
+      {
+        "path": ".claude/skills/minecraft-jar-inspect/scripts/inspect_jars.py",
+        "sha256": "fb5d01321023f152bb21be6c51416d72d53b5b579b621a5929112932787fcbf0",
+        "bytes": 9669
+      },
+      {
+        "path": ".claude/skills/minecraft-log-debug/SKILL.md",
+        "sha256": "c0217f30816d069f552252ae67f6d6f5a137b48568305906ac493a20d1d326a4",
+        "bytes": 9423
+      },
+      {
+        "path": ".claude/skills/minecraft-log-debug/scripts/parse_log.py",
+        "sha256": "9a95fcccdf89c54409408764b0278aed7e2286766c6c5efbb71cc9b819285673",
+        "bytes": 45955
+      }
+    ],
+    "commit": "bc8839f5f83ca0157b61d6b3b41a7d52f0b40ca2",
+    "license": "unknown",
+    "truncated": false
+  },
+  {
+    "repo": "Boyan253/minemind",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "2ea2b1f9def76cfd4d2ea8494ae10d457d15152b3cc4b31c604af509164553ba",
+        "bytes": 7797
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "bb57e02a5a0d692b60d8dbc602c0eea277751fd441eac7d7f8f2ad26a9d59f61",
+        "bytes": 1078
+      },
+      {
+        "path": "agent/planner.py",
+        "sha256": "5bc8b813c37e156760a743c2351a51fd831e67ca3bff4be15111a495bafb424d",
+        "bytes": 2927
+      },
+      {
+        "path": "tools/build_quest_graph.py",
+        "sha256": "885f1b7c05d214ed20adc5e2275ddd10eadd34720a0e17a5edfcfc44da96470a",
+        "bytes": 6141
+      },
+      {
+        "path": "tools/mark_quests.py",
+        "sha256": "81eacae0053451324ad457d3f4c7537eb1132a7cb77356af459900e2e33459b0",
+        "bytes": 2518
+      }
+    ],
+    "commit": "8b9a1a309158f561222d1b746df09c500d6d957f",
+    "license": "MIT",
+    "truncated": false
+  },
+  {
+    "repo": "Antidqrk/AutoQuestGen",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "6b8e868094c2cf21132c77f38e94ace8773c1806946d4f28ced49bd74b9b2f6f",
+        "bytes": 8542
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "211bdc82a529c2164aa65dcfcdfdabdca34401df8bdbfde94b38920b442e30e1",
+        "bytes": 1599
+      },
+      {
+        "path": "mod_progression.py",
+        "sha256": "0f2f53958e23cf11bd6f734dbf1ddc0160de8271d4a8a1ab618fa19bc44c330a",
+        "bytes": 18907
+      },
+      {
+        "path": "moddb/test_campaign.py",
+        "sha256": "10e960a14efbd938a78d7304f043531a1723404bcf4fa644b5d16c409b759011",
+        "bytes": 9613
+      },
+      {
+        "path": "moddb/test_campaign_navigation.py",
+        "sha256": "ae0491a8196fe55d1850416d5472a26666e67f1d5f9b7fed215a7e56ff7ca752",
+        "bytes": 2123
+      }
+    ],
+    "commit": "e03fc55639ab8bdeaf7ba9ec936fd2b5a5f8bce6",
+    "license": "NOASSERTION",
+    "truncated": false
+  },
+  {
+    "repo": "cyork95/arcane-frontiers",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "bb6234b3a0821fdabd0573683eb54f24bff4997b3fdd98e459eaf027faf8663f",
+        "bytes": 4796
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/0_frontier.snbt",
+        "sha256": "eb7e93d26ea76354829c86557664eb70e46dd83f45840c9e4017cd517f3e9951",
+        "bytes": 36222
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/1_arcane_path.snbt",
+        "sha256": "ae95c821d5ce89724ed32ce90f1db2d1930a010923709ec7cf8459310b9a2dea",
+        "bytes": 64034
+      },
+      {
+        "path": "config/ftbquests/quests/chapters/3_wide_world.snbt",
+        "sha256": "9986421dac86224133699e0b98f6d779e9c5504aaa5f18f002e9d9aedcd8b170",
+        "bytes": 50307
+      }
+    ],
+    "commit": "d1d30017383889a46503c5f9aa75a77a1c938cd8",
+    "license": "unknown",
+    "truncated": false
+  }
+]

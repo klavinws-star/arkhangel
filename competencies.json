@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Java и загрузчики",
+    "priority": "P0",
+    "status": "Компиляция проверена",
+    "detail": "8/8 missing artifacts verified, Gradle tasks success, exact compile failed before metadata staging."
+  },
+  {
+    "title": "Зависимости и релизы",
+    "priority": "P0",
+    "status": "Библиотечно проверено",
+    "detail": "Actual native Fabric discovery/resolution, positive and negative cases; game entrypoints not executed."
+  },
+  {
+    "title": "Диагностика и краши",
+    "priority": "P0",
+    "status": "Практически проверено",
+    "detail": "External mc-modpack-mcp actual 23 tests and 6 MCP calls; compare with native metadata."
+  },
+  {
+    "title": "NPC и агенты",
+    "priority": "P0",
+    "status": "Прототип проверен",
+    "detail": "45 distinct cross-platform fixture checks, actual host denies minecraft backend; no real actions."
+  },
+  {
+    "title": "Генерация мира",
+    "priority": "P0",
+    "status": "Библиотечно проверено",
+    "detail": "Differentiated Deepslate ensemble, four connected zones; no terrain placement."
+  },
+  {
+    "title": "Автотесты",
+    "priority": "P0",
+    "status": "Компиляция проверена",
+    "detail": "GameTest and observer mixed-classpath javac pass; exact Gradle/game pending."
+  },
+  {
+    "title": "KubeJS и прогрессия",
+    "priority": "P1",
+    "status": "Прототип проверен",
+    "detail": "428 historical unopened containers, 89 shared alternate table refs, no actual 12-eye proof."
+  },
+  {
+    "title": "Производительность",
+    "priority": "P1",
+    "status": "Прототип проверен",
+    "detail": "Real isolated JVM ABBA JFR/GC, no game benchmark; spark and PresentMon fixtures."
+  },
+  {
+    "title": "Графика и UI",
+    "priority": "P1",
+    "status": "Библиотечно проверено",
+    "detail": "Actual vanilla/Stay True native pack stack six checks; no rendering."
+  },
+  {
+    "title": "Геймдизайн и баланс",
+    "priority": "P1",
+    "status": "Прототип проверен",
+    "detail": "Two genre-specific concepts, 12 optional milestones, quality rubric; no playtest."
+  },
+  {
+    "title": "Skill и перенос",
+    "priority": "P0",
+    "status": "Прототип проверен",
+    "detail": "Exact Java fixture Linux and Windows; real independent resource pack input, no full second game pack."
+  },
+  {
+    "title": "Forge/Fabric",
+    "priority": "P2",
+    "status": "Библиотечно проверено",
+    "detail": "Fabric 1.20.1 and 1.21.1, exact 0.19.3 VersionPredicate; actual full loading pending."
+  },
+  {
+    "title": "Архитектура игровых продуктов",
+    "priority": "P0",
+    "status": "Прототип проверен",
+    "detail": "Official MDG product and QA JAR built, isolated PackTest profiles staged; runtime EULA gate."
+  },
+  {
+    "title": "Специализированные ИИ и MCP",
+    "priority": "P0",
+    "status": "Практически проверено",
+    "detail": "Actual MineMind graph and AutoQuestGen chain comparisons; HeadlessMC and FTB bridge source review."
+  },
+  {
+    "title": "Творческое производство",
+    "priority": "P1",
+    "status": "Практически проверено",
+    "detail": "Wisp own model and animation integrated into actual MDG-built mod, no game render."
+  },
+  {
+    "title": "Сравнительная оценка сборок",
+    "priority": "P0",
+    "status": "Исходники изучены",
+    "detail": "Exact external sources and independent tool comparison; no actual player experience proof."
+  }
+]

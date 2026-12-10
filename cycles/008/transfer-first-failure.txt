@@ -1,0 +1,1 @@
+First run import failed because hyphenated module name; second run asserted unique resolved textures but same final sprite appears twice via face and particle. Deduplicate by resolved sprite ID, not source variable. Preserve failure notes.

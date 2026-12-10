@@ -1,0 +1,209 @@
+{
+  "scope": "candidate unambiguous raw recipe/tag subset; conditions, collisions, dynamic changes and custom types excluded. Boolean reachability not quantities or XP. Eye source scenario conditional on unverified capabilities.",
+  "recipeKeys": 7636,
+  "tagKeys": 722,
+  "rules": 9476,
+  "skipped": {
+    "unknown_result": 601,
+    "recipe_collision": 4,
+    "unsupported_type": 175,
+    "tag_collision": 142,
+    "conditional": 1654,
+    "unsupported_ingredient": 3
+  },
+  "parseErrors": [],
+  "eyeConditionalCount": 16,
+  "eyeRuntimeProvenCount": 0,
+  "eyeStrictCount": 0,
+  "eyeRules": [
+    {
+      "out": "item:endrem:black_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:black_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:cold_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:cold_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:corrupted_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:corrupted_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:cryptic_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:cryptic_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:cursed_eye",
+      "groups": [
+        [
+          "dimension:nether"
+        ],
+        [
+          "source:endrem:cursed_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:evil_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:evil_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:exotic_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "dimension:nether"
+        ],
+        [
+          "source:endrem:exotic_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:guardian_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:guardian_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:lost_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:lost_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:magical_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:magical_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:nether_eye",
+      "groups": [
+        [
+          "dimension:nether"
+        ],
+        [
+          "source:endrem:nether_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:old_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:old_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:rogue_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "source:endrem:rogue_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:undead_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "dimension:nether"
+        ],
+        [
+          "source:endrem:undead_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:witch_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "dimension:nether"
+        ],
+        [
+          "source:endrem:witch_eye"
+        ]
+      ]
+    },
+    {
+      "out": "item:endrem:wither_eye",
+      "groups": [
+        [
+          "dimension:overworld"
+        ],
+        [
+          "dimension:nether"
+        ],
+        [
+          "source:endrem:wither_eye"
+        ]
+      ]
+    }
+  ],
+  "assertions": 8
+}

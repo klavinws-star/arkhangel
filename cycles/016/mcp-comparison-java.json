@@ -1,0 +1,96 @@
+[
+  {
+    "id": "metadata",
+    "args": {
+      "jarPath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "includeClasses": false
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"result\":{\"loader\":\"fabric\",\"jarKind\":\"binary\",\"modId\":\"farmersdelight\",\"modName\":\"Farmer's Delight\",\"modVersion\":\"1.21.1-3.3.6+refabricated\",\"description\":\"A cozy expansion to farming and cooking!\",\"entrypoints\":{\"main\":[\"vectorwing.farmersdelight.FarmersDelight\"],\"client\":[\"vectorwing.farmersdelight.client.FarmersDelightClient\"],\"fabric-datagen\":[\"vectorwing.farmersdelight.data.DataGenerators\"],\"jei_mod_plugin\":[\"vectorwing.farmersdelight.integration.jei.JEIPlugin\"],\"rei_client\":[\"vectorwing.farmersdelight.integration.rei.ClientREIPlugin\"],\"rei_server\":[\"vectorwing.farmersdelight.integration.rei.ServerREIPlugin\"],\"emi\":[\"vectorwing.farmersdelight.integration.emi.EMIPlugin\"],\"modmenu\":[\"vectorwing.farmersdelight.integration.modmenu.ModMenuCompat\"]},\"mixinConfigs\":[\"farmersdelight.mixins.json\"],\"accessWidener\":\"farmersdelight.classtweaker\",\"dependencies\":[{\"modId\":\"fabricloader\",\"versionRange\":\">=0.19\",\"kind\":\"required\"},{\"modId\":\"fabric-api\",\"versionRange\":\"*\",\"kind\":\"required\"},{\"modId\":\"minecraft\",\"versionRange\":\">=1.21 <=1.21.1\",\"kind\":\"required\"}],\"classCount\":362},\"meta\":{\"requestId\":\"mxh79weh-b1ddlati\",\"tool\":\"analyze-mod-jar\",\"durationMs\":124}}"
+        }
+      ],
+      "structuredContent": {
+        "result": {
+          "loader": "fabric",
+          "jarKind": "binary",
+          "modId": "farmersdelight",
+          "modName": "Farmer's Delight",
+          "modVersion": "1.21.1-3.3.6+refabricated",
+          "description": "A cozy expansion to farming and cooking!",
+          "entrypoints": {
+            "main": [
+              "vectorwing.farmersdelight.FarmersDelight"
+            ],
+            "client": [
+              "vectorwing.farmersdelight.client.FarmersDelightClient"
+            ],
+            "fabric-datagen": [
+              "vectorwing.farmersdelight.data.DataGenerators"
+            ],
+            "jei_mod_plugin": [
+              "vectorwing.farmersdelight.integration.jei.JEIPlugin"
+            ],
+            "rei_client": [
+              "vectorwing.farmersdelight.integration.rei.ClientREIPlugin"
+            ],
+            "rei_server": [
+              "vectorwing.farmersdelight.integration.rei.ServerREIPlugin"
+            ],
+            "emi": [
+              "vectorwing.farmersdelight.integration.emi.EMIPlugin"
+            ],
+            "modmenu": [
+              "vectorwing.farmersdelight.integration.modmenu.ModMenuCompat"
+            ]
+          },
+          "mixinConfigs": [
+            "farmersdelight.mixins.json"
+          ],
+          "accessWidener": "farmersdelight.classtweaker",
+          "dependencies": [
+            {
+              "modId": "fabricloader",
+              "versionRange": ">=0.19",
+              "kind": "required"
+            },
+            {
+              "modId": "fabric-api",
+              "versionRange": "*",
+              "kind": "required"
+            },
+            {
+              "modId": "minecraft",
+              "versionRange": ">=1.21 <=1.21.1",
+              "kind": "required"
+            }
+          ],
+          "classCount": 362
+        },
+        "meta": {
+          "requestId": "mxh79weh-b1ddlati",
+          "tool": "analyze-mod-jar",
+          "durationMs": 124
+        }
+      }
+    }
+  },
+  {
+    "id": "getCount",
+    "error": "McpError: MCP error -32001: Request timed out"
+  },
+  {
+    "id": "setCount",
+    "error": "McpError: MCP error -32001: Request timed out"
+  },
+  {
+    "id": "isEmpty",
+    "error": "McpError: MCP error -32001: Request timed out"
+  },
+  {
+    "id": "negative-descriptor",
+    "error": "McpError: MCP error -32001: Request timed out"
+  }
+]

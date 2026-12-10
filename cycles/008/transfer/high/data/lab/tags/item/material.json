@@ -1,0 +1,1 @@
+{"replace": true, "values": ["lab:c", "#lab:extra", {"id": "#lab:absent", "required": false}]}

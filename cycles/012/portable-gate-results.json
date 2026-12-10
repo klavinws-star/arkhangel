@@ -1,0 +1,88 @@
+{
+  "assertions": 6,
+  "initial": {
+    "pass": false,
+    "findings": [
+      {
+        "pack": "harbor",
+        "mod": "farmersdelight",
+        "kind": "depends",
+        "dependency": "fabricloader",
+        "predicate": ">=0.19",
+        "providers": [
+          {
+            "version": "0.16.14",
+            "source": "target"
+          }
+        ],
+        "comparisons": [
+          {
+            "id": 158,
+            "provider": {
+              "version": "0.16.14",
+              "source": "target"
+            },
+            "predicate": ">=0.19",
+            "result": "no"
+          }
+        ],
+        "status": "unsatisfied_candidate"
+      },
+      {
+        "pack": "harbor",
+        "mod": "waystones",
+        "kind": "depends",
+        "dependency": "fabricloader",
+        "predicate": ">=0.17.3",
+        "providers": [
+          {
+            "version": "0.16.14",
+            "source": "target"
+          }
+        ],
+        "comparisons": [
+          {
+            "id": 195,
+            "provider": {
+              "version": "0.16.14",
+              "source": "target"
+            },
+            "predicate": ">=0.17.3",
+            "result": "no"
+          }
+        ],
+        "status": "unsatisfied_candidate"
+      },
+      {
+        "pack": "workshop",
+        "mod": "create",
+        "kind": "depends",
+        "dependency": "fabricloader",
+        "predicate": ">=0.17.2",
+        "providers": [
+          {
+            "version": "0.16.14",
+            "source": "target"
+          }
+        ],
+        "comparisons": [
+          {
+            "id": 201,
+            "provider": {
+              "version": "0.16.14",
+              "source": "target"
+            },
+            "predicate": ">=0.17.2",
+            "result": "no"
+          }
+        ],
+        "status": "unsatisfied_candidate"
+      }
+    ]
+  },
+  "final": {
+    "pass": true,
+    "comparisons": 484
+  },
+  "scope": "explicit pinned reusable gate; previous candidate model only"
+}

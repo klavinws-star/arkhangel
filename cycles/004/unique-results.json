@@ -1,0 +1,103 @@
+{
+  "directFirst": {
+    "exit": 0,
+    "selected": [
+      {
+        "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+        "mods": [
+          {
+            "version": "0.8.13+mc1.21.1",
+            "id": "sodium"
+          }
+        ]
+      },
+      {
+        "file": "apollib-1.2.0-neoforge-21.1.jar",
+        "mods": [
+          {
+            "version": "1.2.0",
+            "id": "apollib"
+          }
+        ]
+      },
+      {
+        "file": "better-advanced-tooltips-2101.1.0-build.5.jar",
+        "mods": [
+          {
+            "version": "2101.1.0-build.5",
+            "id": "betteradvancedtooltips"
+          }
+        ]
+      },
+      {
+        "file": "letsdo-foundation-neoforge-1.1.0.jar",
+        "mods": [
+          {
+            "version": "1.1.0",
+            "id": "foundation"
+          }
+        ]
+      }
+    ]
+  },
+  "nestedFirst": {
+    "exit": 0,
+    "selected": [
+      {
+        "mods": [
+          {
+            "id": "sodium",
+            "version": "0.8.13+mc1.21.1"
+          }
+        ],
+        "file": "net.caffeinemc.sodium-neoforge-0.8.13+mc1.21.1-mod.jar"
+      },
+      {
+        "mods": [
+          {
+            "id": "apollib",
+            "version": "1.2.0"
+          }
+        ],
+        "file": "apollib-1.2.0-neoforge-21.1.jar"
+      },
+      {
+        "mods": [
+          {
+            "id": "betteradvancedtooltips",
+            "version": "2101.1.0-build.5"
+          }
+        ],
+        "file": "better-advanced-tooltips-2101.1.0-build.5.jar"
+      },
+      {
+        "mods": [
+          {
+            "id": "foundation",
+            "version": "1.1.0"
+          }
+        ],
+        "file": "letsdo-foundation-neoforge-1.1.0.jar"
+      }
+    ]
+  },
+  "newestFixture": {
+    "exit": 0,
+    "selected": [
+      {
+        "file": "alpha-two.jar",
+        "mods": [
+          {
+            "id": "labalpha",
+            "version": "2.0"
+          }
+        ]
+      }
+    ]
+  },
+  "overlapFixture": {
+    "exit": 1,
+    "error": "Exception in thread \"main\" net.neoforged.fml.ModLoadingException: Loading errors encountered:\n\t- Mod labalpha is present in multiple files: beta.jar, alpha-one.jar\n\n\tat net.neoforged.fml.loading.UniqueModListBuilder.buildUniqueList(UniqueModListBuilder.java:85)\n\tat UniqueProbe.main(UniqueProbe.java:13)\n WARN StatusConsoleListener Advanced terminal features are not available in this environment\n[03:59:18] [main/ERROR] [ne.ne.fm.lo.UniqueModListBuilder/LOADING]: Found duplicate mods:\nERROR: fml.modloadingissue.duplicate_mod [labalpha; beta.jar, alpha-one.jar]\n\n"
+  },
+  "scope": "actual UniqueModListBuilder on four candidate pairs, ordered input; not full discovery pipeline"
+}

@@ -1,0 +1,24 @@
+WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[09:22:42] [main/WARN] [minecraft/DetectedVersion]: Missing version information!
+
+Exception in thread "main" java.lang.ExceptionInInitializerError
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.<init>(BlockBehaviour.java:1089)
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.of(BlockBehaviour.java:1097)
+	at net.minecraft.world.level.block.Blocks.<clinit>(Blocks.java:46)
+	at net.minecraft.world.level.block.FireBlock.bootStrap(FireBlock.java:350)
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:48)
+	at RecipeProbe.main(RecipeProbe.java:6)
+Caused by: java.lang.NullPointerException: Cannot invoke "net.neoforged.fml.loading.LoadingModList.getModFiles()" because the return value of "net.neoforged.fml.loading.LoadingModList.get()" is null
+	at net.neoforged.neoforge.common.util.flag.FeatureFlagLoader.loadModdedFlags(FeatureFlagLoader.java:38)
+	at net.minecraft.world.flag.FeatureFlags.<clinit>(FeatureFlags.java:36)
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.<init>(BlockBehaviour.java:1089)
+	at net.minecraft.world.level.block.state.BlockBehaviour$Properties.of(BlockBehaviour.java:1097)
+	at net.minecraft.world.level.block.Blocks.<clinit>(Blocks.java:46)
+	at net.minecraft.world.level.block.FireBlock.bootStrap(FireBlock.java:350)
+	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:48)
+	at RecipeProbe.main(RecipeProbe.java:6)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.execute(Main.java:484)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.run(Main.java:208)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.main(Main.java:135)

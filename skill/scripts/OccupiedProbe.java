@@ -1,0 +1,14 @@
+import java.nio.file.*;import java.util.*;import java.util.zip.*;import java.security.*;import com.google.gson.*;import net.minecraft.nbt.*;
+public class OccupiedProbe{
+ public static void main(String[] args)throws Exception{
+ Path out=Path.of(args[1]);Files.createDirectories(out);var summary=new ArrayList<Map<String,Object>>();
+ for(String line:Files.readAllLines(Path.of(args[0]))){if(line.isBlank())continue;var a=line.split("\\t",2);var row=new LinkedHashMap<String,Object>();row.put("jar",Path.of(a[0]).getFileName().toString());row.put("entry",a[1]);try(var z=new ZipFile(a[0]);var in=z.getInputStream(z.getEntry(a[1]))){
+ byte[] raw=in.readNBytes(16*1024*1024+1);if(raw.length>16*1024*1024)throw new IllegalArgumentException("compressed limit");var t=NbtIo.readCompressed(new java.io.ByteArrayInputStream(raw),NbtAccounter.create(32L*1024*1024));var size=t.getList("size",3);int w=size.getInt(0),h=size.getInt(1),l=size.getInt(2);if(w<=0||h<=0||l<=0||(long)w*h*l>2000000)throw new IllegalArgumentException("volume");
+ var ps=new ArrayList<ListTag>();if(t.contains("palettes")){var p=t.getList("palettes",9);for(int i=0;i<p.size();i++)ps.add(p.getList(i));}else ps.add(t.getList("palette",10));
+ var blocks=t.getList("blocks",10);var palettes=new ArrayList<Object>();for(var pal:ps){var cells=new ArrayList<Object>();var seen=new HashSet<Integer>();var names=new TreeMap<String,Integer>();for(int k=0;k<blocks.size();k++){var b=blocks.getCompound(k);int state=b.getInt("state");var pos=b.getList("pos",3);int x=pos.getInt(0),y=pos.getInt(1),zz=pos.getInt(2);if(state<0||state>=pal.size()||x<0||x>=w||y<0||y>=h||zz<0||zz>=l)throw new IllegalArgumentException("index");int index=(y*l+zz)*w+x;if(!seen.add(index))throw new IllegalArgumentException("duplicate pos");var block=pal.getCompound(state);String name=block.getString("Name");if(name.isEmpty())throw new IllegalArgumentException("empty name");names.merge(name,1,Integer::sum);
+ if(!Set.of("minecraft:air","minecraft:cave_air","minecraft:void_air","minecraft:structure_void").contains(name))cells.add(List.of(x,y,zz,name,block.getCompound("Properties").toString(),b.contains("nbt")));
+ }palettes.add(Map.of("cells",cells,"counts",names));}
+ String id=HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(raw));String name=summary.size()+".json";Files.writeString(out.resolve(name),new Gson().toJson(Map.of("size",List.of(w,h,l),"palettes",palettes)),StandardOpenOption.CREATE_NEW);row.put("file",name);row.put("sha256",id);row.put("palettes",ps.size());row.put("blocks",blocks.size());
+ }catch(Exception e){row.put("error",e.toString());}summary.add(row);}
+ System.out.println("RESULT "+new Gson().toJson(summary));}
+}

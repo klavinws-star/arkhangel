@@ -1,0 +1,137 @@
+{
+  "sourceArchiveSHA256": "623ecf0bd1011be9d6b6e857f7787c0d93bc0faa2ad9c4e50bd8ccb6fbee3ac8",
+  "transferredFiles": {
+    "java-adapter/AsyncFence.java": "f7890adfe63a119dd9e72778c2cf20fb7f80b2a22e32697bafc2318ceda86b35",
+    "java-adapter/AsyncFenceTest.java": "fbad931a1e9ccc3ae7b420ce71ac730745f86f19f08d0b32a8a1c75d9ae9899c",
+    "run-tests.ps1": "1f92b9cb968bad4f506a4a18f469c5267f88fba6c6097e9d0977af2d48b5c6bd",
+    "test.log": "dce611366e368ef66117f9f10c0f87ccb7218f43ec4d9794b6bda4f9dc251272",
+    "test-repeat.log": "c8f83e241d99694a88e4764b53e03e90bbade5dfbab250d00eb4994c1da37246"
+  },
+  "sourceArchiveScope": "5 exact files copied; full original Linux evidence remains in attached ZIP; Windows evidence generated independently",
+  "windowsChecks": 45,
+  "artifactRechecks": 8,
+  "metadataVerified": 5,
+  "gradleTasks": "PASS",
+  "gradleCompile": "FAILED createMinecraftArtifacts; offline metadata unavailable at time of build; metadata staged afterward, build not rerun",
+  "worlds": 4,
+  "chunks": 8139,
+  "fullChunks": 2044,
+  "unopenedContainers": 428,
+  "shortRegionFiles": 15,
+  "joinedEyeSources": [
+    {
+      "eye": "endrem:black_eye",
+      "source": "Buried treasure (30%); shipwreck treasure (5%)",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:cold_eye",
+      "source": "Igloo basement chest",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:corrupted_eye",
+      "source": "Pillager outpost chest",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:cryptic_eye",
+      "source": "Eligible enchanting event",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:cursed_eye",
+      "source": "Bastion treasure chest",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:evil_eye",
+      "source": "Cleric level 5; 12-15 emeralds + rabbit foot",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:exotic_eye",
+      "source": "Craft: 4 coral types; 2 conduits; 2 glow ink sacs; eye of ender",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:guardian_eye",
+      "source": "Elder guardian drop",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:lost_eye",
+      "source": "Mineshaft chest (20%); simple dungeon alternate",
+      "savedTableReferences": [
+        {
+          "table": "minecraft:chests/simple_dungeon",
+          "count": 89
+        }
+      ],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:magical_eye",
+      "source": "Evoker drop",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:nether_eye",
+      "source": "YUNG fortress keep chest",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:old_eye",
+      "source": "YUNG desert temple pharaoh tomb (15%); simple dungeon alternate",
+      "savedTableReferences": [
+        {
+          "table": "minecraft:chests/simple_dungeon",
+          "count": 89
+        }
+      ],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:rogue_eye",
+      "source": "YUNG jungle temple treasure chest",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:undead_eye",
+      "source": "Craft: skeleton horse soul (25% drop), ghast tear, rotten flesh, bone, phantom membrane",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:witch_eye",
+      "source": "Craft: witch pupil (10% drop), eye of ender",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    },
+    {
+      "eye": "endrem:wither_eye",
+      "source": "Wither boss: 2 rolls at 90% each",
+      "savedTableReferences": [],
+      "status": "NOT_ACQUISITION_PROOF"
+    }
+  ],
+  "actualContainerEyeItems": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "countedNewChecks": 65,
+  "cumulative": 475
+}

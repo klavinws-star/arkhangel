@@ -1,0 +1,1 @@
+{"sources": [{"type": "single", "resource": "lab:block/b", "sprite": "lab:renamed"}, {"type": "directory", "source": "block", "prefix": "dir/"}, {"type": "filter", "pattern": {"namespace": "lab", "path": "dir/a"}}]}

@@ -1,0 +1,10 @@
+{
+  "datapack": "b4a20f3d69bf9956a8e4e34978d78690f3a71fdf839216a0ab801c141d8d3907",
+  "resourcepack": "cc54835035aaf3dcc8f05997e0f3240ebdbc3631ae5a7f4557846cec17dddecb",
+  "advancements": 8,
+  "recipeCount": 1,
+  "originalTexture": "32x32 RGBA, hand-authored palette",
+  "originalModelElements": 2,
+  "vanillaItemRegistryCount": 1333,
+  "scope": "static assets and pinned mcmeta IDs; not runtime codec/registry/render/playtest"
+}

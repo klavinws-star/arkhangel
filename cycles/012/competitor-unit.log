@@ -1,0 +1,42 @@
+▶ parseJavaVersion
+  ✔ parses '17.0.15' correctly (2.0946ms)
+  ✔ parses '21.0.7' correctly (0.5388ms)
+  ✔ returns null for non-numeric strings (0.3481ms)
+  ✔ returns null for empty string (0.2211ms)
+  ✔ handles version with pre-release suffix (0.419ms)
+✔ parseJavaVersion (6.0502ms)
+▶ detectConflicts
+  ✔ returns empty array when no conflict jars exist (7.7058ms)
+  ✔ detects sodium + embeddium conflict (single-pattern rule) (7.9644ms)
+  ✔ detects iris + sodium conflict (multi-pattern rule) (7.0858ms)
+  ✔ does not trigger single-pattern rules with only one match (9.1863ms)
+  ✔ returns empty array for missing mods dir (1.5873ms)
+✔ detectConflicts (36.5559ms)
+▶ scanCleanliness
+  ✔ returns empty when only valid jars exist (11.4834ms)
+  ✔ detects .ps1 script files as issue (7.8529ms)
+  ✔ detects source jars as issue (6.4445ms)
+  ✔ ignores .jar.lock files (6.8516ms)
+  ✔ returns empty array for missing mods dir (1.281ms)
+✔ scanCleanliness (34.4691ms)
+▶ resolveJavaForMC
+  ✔ returns correct Java for MC 1.20.1 (0.4194ms)
+  ✔ returns correct Java for MC 1.21 (0.1401ms)
+  ✔ returns null for unknown version (0.1515ms)
+✔ resolveJavaForMC (0.9292ms)
+▶ generateSummary
+  ✔ identifies NoSuchMethodError (0.3759ms)
+  ✔ identifies ClassNotFoundException (0.1417ms)
+  ✔ identifies OutOfMemoryError (0.1327ms)
+  ✔ handles exit code 1 without exception (0.1452ms)
+  ✔ returns default message for unknown exception (0.1823ms)
+✔ generateSummary (1.2817ms)
+ℹ tests 23
+ℹ suites 5
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 950.6529
+

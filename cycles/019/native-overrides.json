@@ -1,0 +1,14 @@
+{
+  "scope": "native private BakedOverride predicate via reflection; no renderer/model baking",
+  "freeKiB": 5654336,
+  "exit": 0,
+  "passes": [
+    "PASS 0 lower=false upper=false",
+    "PASS 13012 lower=false upper=false",
+    "PASS 13013 lower=true upper=false",
+    "PASS 13014 lower=true upper=true",
+    "PASS 13015 lower=true upper=true",
+    "PASS 20000 lower=true upper=true"
+  ],
+  "tail": "PASS 0 lower=false upper=false\nPASS 13012 lower=false upper=false\nPASS 13013 lower=true upper=false\nPASS 13014 lower=true upper=true\nPASS 13015 lower=true upper=true\nPASS 20000 lower=true upper=true\n\n"
+}

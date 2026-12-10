@@ -1,0 +1,10 @@
+
+Exception in thread "main" net.neoforged.fml.ModLoadingException: Loading errors encountered:
+	- Mod labalpha is present in multiple files: beta.jar, alpha-one.jar
+
+	at net.neoforged.fml.loading.UniqueModListBuilder.buildUniqueList(UniqueModListBuilder.java:85)
+	at UniqueProbe.main(UniqueProbe.java:13)
+ WARN StatusConsoleListener Advanced terminal features are not available in this environment
+[03:59:18] [main/ERROR] [ne.ne.fm.lo.UniqueModListBuilder/LOADING]: Found duplicate mods:
+ERROR: fml.modloadingissue.duplicate_mod [labalpha; beta.jar, alpha-one.jar]
+

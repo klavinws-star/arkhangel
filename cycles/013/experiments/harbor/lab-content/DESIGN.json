@@ -1,0 +1,75 @@
+{
+  "mc": "1.21.1",
+  "format": 48,
+  "folder": "advancement",
+  "name": "Harbor: Coastal Living",
+  "promise": "A quiet home that grows through cooking, furnishing and travel. No forced linear grind.",
+  "nodes": [
+    [
+      "root",
+      null,
+      "minecraft:crafting_table",
+      [
+        "minecraft:crafting_table"
+      ],
+      "Пристань",
+      "Сделай верстак. Начни с маленького дома, а не с огромной базы."
+    ],
+    [
+      "hearth",
+      "root",
+      "minecraft:campfire",
+      [
+        "minecraft:campfire"
+      ],
+      "Тёплый очаг",
+      "Подготовь костёр для первой стоянки."
+    ],
+    [
+      "meal",
+      "hearth",
+      "farmersdelight:vegetable_soup",
+      [
+        "farmersdelight:vegetable_soup"
+      ],
+      "Домашний обед",
+      "Приготовь или найди овощной суп. Обустрой кухню."
+    ],
+    [
+      "home",
+      "root",
+      "handcrafted:oak_table",
+      [
+        "handcrafted:oak_table",
+        "handcrafted:oak_chair"
+      ],
+      "Место для гостя",
+      "Собери дубовый стол и стул; оформи уголок для отдыха."
+    ],
+    [
+      "journey",
+      "root",
+      "minecraft:compass",
+      [
+        "minecraft:compass"
+      ],
+      "За горизонт",
+      "Подготовь компас перед путешествием."
+    ],
+    [
+      "connection",
+      "journey",
+      "waystones:waystone",
+      [
+        "waystones:waystone"
+      ],
+      "Дорога домой",
+      "Получи путевой камень. Это необязательная долгосрочная цель."
+    ]
+  ],
+  "playtest": [
+    "first 15 min: choose one branch without menu overload",
+    "first hour: make meal or furnish room, no required teleportation",
+    "late: connect exploration and home through waystones; record resource friction"
+  ]
+}

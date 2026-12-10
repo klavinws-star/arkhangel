@@ -1,0 +1,47 @@
+{
+  "siteScript": "PASS",
+  "catalog": 25,
+  "competencies": 12,
+  "inventoryHashesIdentical": true,
+  "jars": 125,
+  "libraries": [
+    {
+      "path": "com/electronwill/night-config/core/3.8.3/core-3.8.3.jar",
+      "sha256": "971dc88c1c22085611ee1c300f5bbf8595938178e819befbb5e98c3cbd272b79"
+    },
+    {
+      "path": "com/electronwill/night-config/toml/3.8.3/toml-3.8.3.jar",
+      "sha256": "ccb92882264bf071e3916ab122fe5ea3e211b8ebf199201698a1324f151f928f"
+    },
+    {
+      "path": "org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+      "sha256": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee"
+    },
+    {
+      "path": "org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar",
+      "sha256": "7b96bf3ee68949abb5bc465559ac270e0551596fa34523fddf890ec418dde13c"
+    },
+    {
+      "path": "com/google/code/gson/gson/2.10.1/gson-2.10.1.jar",
+      "sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593"
+    }
+  ],
+  "skillAssetPins": [
+    {
+      "path": "SKILL.md",
+      "sha256": "f3f80b5eb5767fe085528ad5bdcac49be9a135bbcf3874b3d59d069419e63f5b"
+    },
+    {
+      "path": "scripts/worldgen-audit.cjs",
+      "sha256": "3131af3cf85779e98e063f921eaff55e13cc34ae393dbed237b66ade66426dd3"
+    },
+    {
+      "path": "scripts/JarAudit.java",
+      "sha256": "4b0e4d4885e3888c7d1b98cb05a0bd69cbbb19e7736c6264354e10d4a7390233"
+    },
+    {
+      "path": "scripts/jar-audit.cjs",
+      "sha256": "8dcbae194413471f7f8c5d6c57bcda7b816d5cb876084936b049ac045e7204c1"
+    }
+  ]
+}

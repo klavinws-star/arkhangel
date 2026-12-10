@@ -1,0 +1,59 @@
+[
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.world.structure.jigsaw.element.MaxCountSinglePoolElement",
+    "matches": [
+      "StructureTemplatePool"
+    ]
+  },
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.world.structure.jigsaw.element.MaxCountListPoolElement",
+    "matches": [
+      "StructureTemplatePool"
+    ]
+  },
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.world.structure.jigsaw.element.MaxCountLegacySinglePoolElement",
+    "matches": [
+      "StructureTemplatePool"
+    ]
+  },
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.world.structure.jigsaw.element.YungJigsawSinglePoolElement",
+    "matches": [
+      "StructureTemplatePool"
+    ]
+  },
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.world.structure.jigsaw.element.MaxCountFeaturePoolElement",
+    "matches": [
+      "StructureTemplatePool"
+    ]
+  },
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.world.structure.jigsaw.element.YungJigsawPoolElement",
+    "matches": [
+      "StructureTemplatePool"
+    ]
+  },
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.mixin.IncreaseStructureWeightLimitMixinNeoForge",
+    "matches": [
+      "StructureTemplatePool",
+      "intRange"
+    ]
+  },
+  {
+    "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "class": "com.yungnickyoung.minecraft.yungsapi.mixin.accessor.StructureTemplatePoolAccessor",
+    "matches": [
+      "StructureTemplatePool"
+    ]
+  }
+]

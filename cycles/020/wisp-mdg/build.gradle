@@ -1,0 +1,27 @@
+plugins { id 'java-library'; id 'net.neoforged.moddev' version '2.0.147' }
+group = 'lab.wisp'
+version = '0.1.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+repositories { mavenCentral() }
+dependencies { implementation files('libs/geckolib-neoforge-1.21.1-4.9.6.jar') }
+neoForge {
+ enable { version = '21.1.251'; disableRecompilation = true }
+ runs {
+  server { server(); gameDirectory = project.file('run-server'); programArgument '--nogui'; jvmArguments = ['-Xmx2G','-XX:ActiveProcessorCount=2'] }
+  client { client(); gameDirectory = project.file('run-client'); jvmArguments = ['-Xmx3G','-XX:ActiveProcessorCount=2'] }
+ }
+ mods { masterywisp { sourceSet sourceSets.main } }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+if (providers.gradleProperty('includeGameTests').isPresent()) {
+ sourceSets.main.java.srcDir('qa-src/java')
+ sourceSets.main.resources.srcDir('qa-src/resources')
+ tasks.named('jar') { archiveClassifier.set('qa') }
+ neoForge { runs { gameTestServer {
+  type = 'gameTestServer'
+  gameDirectory = project.file('run-gametest')
+  systemProperty 'neoforge.enabledGameTestNamespaces', 'masterywisp'
+  jvmArguments = ['-Xmx2G','-XX:ActiveProcessorCount=2']
+ } } }
+}

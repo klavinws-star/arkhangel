@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "assertions": 10,
+  "scope": "pure deterministic Boolean solver and same real candidate-rule set, seed assumptions unchanged",
+  "conditionalEyeProofs": {
+    "item:endrem:black_eye": {
+      "ruleIndex": 9822,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:black_eye"
+      ]
+    },
+    "item:endrem:cold_eye": {
+      "ruleIndex": 9823,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:cold_eye"
+      ]
+    },
+    "item:endrem:corrupted_eye": {
+      "ruleIndex": 9824,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:corrupted_eye"
+      ]
+    },
+    "item:endrem:cryptic_eye": {
+      "ruleIndex": 9825,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:cryptic_eye"
+      ]
+    },
+    "item:endrem:cursed_eye": {
+      "ruleIndex": 9826,
+      "witnesses": [
+        "dimension:nether",
+        "source:endrem:cursed_eye"
+      ]
+    },
+    "item:endrem:evil_eye": {
+      "ruleIndex": 9827,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:evil_eye"
+      ]
+    },
+    "item:endrem:exotic_eye": {
+      "ruleIndex": 9828,
+      "witnesses": [
+        "dimension:overworld",
+        "dimension:nether",
+        "item:minecraft:horn_coral",
+        "item:minecraft:ender_eye",
+        "item:minecraft:fire_coral",
+        "item:minecraft:tube_coral",
+        "item:minecraft:conduit",
+        "item:minecraft:bubble_coral",
+        "item:minecraft:glow_ink_sac",
+        "station:crafting"
+      ]
+    },
+    "item:endrem:guardian_eye": {
+      "ruleIndex": 9829,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:guardian_eye"
+      ]
+    },
+    "item:endrem:lost_eye": {
+      "ruleIndex": 9830,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:lost_eye"
+      ]
+    },
+    "item:endrem:magical_eye": {
+      "ruleIndex": 9831,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:magical_eye"
+      ]
+    },
+    "item:endrem:nether_eye": {
+      "ruleIndex": 9832,
+      "witnesses": [
+        "dimension:nether",
+        "source:endrem:nether_eye"
+      ]
+    },
+    "item:endrem:old_eye": {
+      "ruleIndex": 9833,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:old_eye"
+      ]
+    },
+    "item:endrem:rogue_eye": {
+      "ruleIndex": 9834,
+      "witnesses": [
+        "dimension:overworld",
+        "source:endrem:rogue_eye"
+      ]
+    },
+    "item:endrem:undead_eye": {
+      "ruleIndex": 9835,
+      "witnesses": [
+        "dimension:overworld",
+        "dimension:nether",
+        "item:minecraft:phantom_membrane",
+        "item:minecraft:rotten_flesh",
+        "item:endrem:undead_soul",
+        "item:minecraft:bone",
+        "item:minecraft:ghast_tear",
+        "station:crafting"
+      ]
+    },
+    "item:endrem:witch_eye": {
+      "ruleIndex": 9836,
+      "witnesses": [
+        "dimension:overworld",
+        "dimension:nether",
+        "item:minecraft:ender_eye",
+        "item:endrem:witch_pupil",
+        "station:crafting"
+      ]
+    },
+    "item:endrem:wither_eye": {
+      "ruleIndex": 9837,
+      "witnesses": [
+        "dimension:overworld",
+        "dimension:nether",
+        "source:endrem:wither_eye"
+      ]
+    }
+  },
+  "unreachableWithoutNether": {
+    "item:endrem:cursed_eye": [
+      {
+        "ruleIndex": 9826,
+        "missingGroups": [
+          [
+            "dimension:nether"
+          ]
+        ]
+      }
+    ],
+    "item:endrem:exotic_eye": [
+      {
+        "ruleIndex": 9828,
+        "missingGroups": [
+          [
+            "dimension:nether"
+          ]
+        ]
+      }
+    ],
+    "item:endrem:nether_eye": [
+      {
+        "ruleIndex": 9832,
+        "missingGroups": [
+          [
+            "dimension:nether"
+          ]
+        ]
+      }
+    ],
+    "item:endrem:undead_eye": [
+      {
+        "ruleIndex": 9835,
+        "missingGroups": [
+          [
+            "dimension:nether"
+          ]
+        ]
+      }
+    ],
+    "item:endrem:witch_eye": [
+      {
+        "ruleIndex": 9836,
+        "missingGroups": [
+          [
+            "dimension:nether"
+          ]
+        ]
+      }
+    ],
+    "item:endrem:wither_eye": [
+      {
+        "ruleIndex": 9837,
+        "missingGroups": [
+          [
+            "dimension:nether"
+          ]
+        ]
+      }
+    ]
+  }
+}

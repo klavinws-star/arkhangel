@@ -1,0 +1,10 @@
+import java.nio.file.*;import java.util.*;import java.util.zip.*;import java.nio.charset.StandardCharsets;import com.google.gson.Gson;
+import net.minecraft.client.renderer.block.model.BlockModel;import net.minecraft.resources.ResourceLocation;
+public class ModelResolveProbe{
+ static BlockModel model(ZipFile z,ResourceLocation id){try(var in=z.getInputStream(z.getEntry("assets/"+id.getNamespace()+"/models/"+id.getPath()+".json"))){byte[] b=in.readNBytes(1048577);if(b.length>1048576)throw new IllegalArgumentException("size");return BlockModel.fromString(new String(b,StandardCharsets.UTF_8));}catch(Exception e){throw new IllegalArgumentException(id.toString(),e);}}
+ public static void main(String[] args)throws Exception{int n=0;var out=new LinkedHashMap<String,Object>();
+ try(var z=new ZipFile(args[0])){var cache=new HashMap<ResourceLocation,BlockModel>();var id=ResourceLocation.parse("minecraft:block/oak_planks");var m=cache.computeIfAbsent(id,x->model(z,x));m.resolveParents(x->cache.computeIfAbsent(x,k->model(z,k)));String particle=m.getMaterial("particle").texture().toString();String all=m.getMaterial("all").texture().toString();if(!particle.equals("minecraft:block/oak_planks"))throw new AssertionError(particle);n++;if(!all.equals(particle))throw new AssertionError(all);n++;if(m.getElements().isEmpty())throw new AssertionError("no inherited elements");n++;out.put("particle",particle);out.put("elements",m.getElements().size());out.put("models",cache.keySet().stream().map(Object::toString).sorted().toList());}
+ try{BlockModel.fromString("{\"elements\":[{\"from\":[1,2],\"to\":[1,2,3],\"faces\":{}}]}");throw new AssertionError("invalid vector accepted");}catch(com.google.gson.JsonParseException expected){n++;}
+ out.put("assertions",n);out.put("scope","native vanilla BlockModel parse/resolveParents/material only, no atlas bake or rendering");System.out.println("RESULT "+new Gson().toJson(out));
+ }
+}

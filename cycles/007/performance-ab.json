@@ -1,0 +1,311 @@
+{
+  "scope": "actual separate small Java JVM processes with artificial forced GC, ABBA order, two trials each; not Minecraft, no general GC recommendation",
+  "fixtureSHA256": "a0b327a6817aa86d01348b13c523a5e7334023bcc8e791d07a0282db8a10269d",
+  "trials": [
+    {
+      "prefix": "trial-1-G1",
+      "gc": "G1",
+      "elapsedSeconds": 3.1479609,
+      "checksum": "7488",
+      "jfr": {
+        "eventCounts": {
+          "jdk.GCHeapSummary": 16,
+          "jdk.GCPhasePause": 8,
+          "jdk.GarbageCollection": 8
+        },
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 14.319212499999999,
+          "p50Ms": 12.7025,
+          "p95Ms": 23.7637,
+          "p99Ms": 23.7637,
+          "maxMs": 23.7637
+        },
+        "gcIds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "beforeHeapBytes": [
+          23068672,
+          36344560,
+          24880592,
+          17455848,
+          16402952,
+          16402952,
+          16402952,
+          16402952
+        ],
+        "afterHeapBytes": [
+          2790128,
+          6006224,
+          11164392,
+          11160072,
+          11160072,
+          11160072,
+          11160072,
+          11160072
+        ]
+      },
+      "gcLog": {
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 14.41225,
+          "p50Ms": 12.791,
+          "p95Ms": 23.87,
+          "p99Ms": 23.87,
+          "maxMs": 23.87
+        }
+      },
+      "rawHashes": {
+        ".jfr": "0a6c84eda79e6d29a7bd81b23d40462b71a0b45fc34ce6fd781d3f37bff2d42f",
+        ".gc.log": "776481e4d53ae05dfeefd18fcbb9e318c7fcca521564e5f3fb97d3832fa41500",
+        ".json": "ae291666e2f3b602537cc031667bd889f9c3f218e9774c150094eaf7d63ca795"
+      }
+    },
+    {
+      "prefix": "trial-2-Serial",
+      "gc": "Serial",
+      "elapsedSeconds": 3.1017051,
+      "checksum": "7488",
+      "jfr": {
+        "eventCounts": {
+          "jdk.GCHeapSummary": 16,
+          "jdk.GCPhasePause": 8,
+          "jdk.GarbageCollection": 8
+        },
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 18.8043,
+          "p50Ms": 18.5985,
+          "p95Ms": 28.6497,
+          "p99Ms": 28.6497,
+          "maxMs": 28.6497
+        },
+        "gcIds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "beforeHeapBytes": [
+          26869760,
+          29856656,
+          29297864,
+          17892400,
+          17604208,
+          17997680,
+          17570512,
+          17570512
+        ],
+        "afterHeapBytes": [
+          2986896,
+          4526768,
+          11196440,
+          11196472,
+          11589944,
+          11162776,
+          11162776,
+          11162776
+        ]
+      },
+      "gcLog": {
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 19.2065,
+          "p50Ms": 18.851,
+          "p95Ms": 29.401,
+          "p99Ms": 29.401,
+          "maxMs": 29.401
+        }
+      },
+      "rawHashes": {
+        ".jfr": "1190121b362f3f6bea1cf59f90eea055f85f0ea5edd013b89ad695d583fa8004",
+        ".gc.log": "fa8bd7ed00011041beebdbe35f3179a84b8e5cf2178725c93c593854fc12b25d",
+        ".json": "fd3a02e065277eec7a5c837db1bad9d3280a64765cc402bfd549aef533d98f7f"
+      }
+    },
+    {
+      "prefix": "trial-3-Serial",
+      "gc": "Serial",
+      "elapsedSeconds": 2.9199423,
+      "checksum": "7488",
+      "jfr": {
+        "eventCounts": {
+          "jdk.GCHeapSummary": 16,
+          "jdk.GCPhasePause": 8,
+          "jdk.GarbageCollection": 8
+        },
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 13.6237625,
+          "p50Ms": 13.6131,
+          "p95Ms": 22.9566,
+          "p99Ms": 22.9566,
+          "maxMs": 22.9566
+        },
+        "gcIds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "beforeHeapBytes": [
+          26869760,
+          29858776,
+          29135696,
+          17986816,
+          17604640,
+          17998112,
+          17570944,
+          17570944
+        ],
+        "afterHeapBytes": [
+          2989016,
+          4532176,
+          11195848,
+          11195944,
+          11589416,
+          11162248,
+          11162248,
+          11162248
+        ]
+      },
+      "gcLog": {
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 13.986375,
+          "p50Ms": 13.79,
+          "p95Ms": 23.602,
+          "p99Ms": 23.602,
+          "maxMs": 23.602
+        }
+      },
+      "rawHashes": {
+        ".jfr": "b2922ca5a1533350523ef8c8bd71b9d65ad22b2d1a2d1dae60f5a40462d94cda",
+        ".gc.log": "37a8ae309446e3a4938e65df2a7682ac3d5bebcca10ea7e9745fb14e759e3f89",
+        ".json": "c23637c7daa13e3fe122778d45d13baed1d1d7234a6978f442105b4cb5be98a1"
+      }
+    },
+    {
+      "prefix": "trial-4-G1",
+      "gc": "G1",
+      "elapsedSeconds": 3.3773157,
+      "checksum": "7488",
+      "jfr": {
+        "eventCounts": {
+          "jdk.GCHeapSummary": 16,
+          "jdk.GCPhasePause": 8,
+          "jdk.GarbageCollection": 8
+        },
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 75.49244999999999,
+          "p50Ms": 12.6928,
+          "p95Ms": 508.89399999999995,
+          "p99Ms": 508.89399999999995,
+          "maxMs": 508.89399999999995
+        },
+        "gcIds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "beforeHeapBytes": [
+          23068672,
+          36306944,
+          23667696,
+          17456496,
+          16403696,
+          16403696,
+          17452272,
+          16403688
+        ],
+        "afterHeapBytes": [
+          2752512,
+          5841904,
+          11165040,
+          11160816,
+          11160816,
+          11160816,
+          11160808,
+          11160808
+        ]
+      },
+      "gcLog": {
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "pauseMs": {
+          "samples": 8,
+          "meanMs": 75.586125,
+          "p50Ms": 12.772,
+          "p95Ms": 508.979,
+          "p99Ms": 508.979,
+          "maxMs": 508.979
+        }
+      },
+      "rawHashes": {
+        ".jfr": "6e29762126d8b781bd7101619baf337a3a40186a77f629cd131df26c659fc312",
+        ".gc.log": "1b49b39c87f5a73380ff76b741f25b2bbfc5272530903e1ced19d5226b722aaa",
+        ".json": "eff9a7313764baaf8c7c7e00887872af5212192f7b98bb829399f28037717edc"
+      }
+    }
+  ],
+  "assertions": 9
+}

@@ -1,0 +1,5 @@
+{
+  "browserTest": "PASS",
+  "assertions": 7,
+  "scope": "offline headless Chrome: search/category/status, real entity render, no JS errors"
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "name": "bbmodel_import_java_block",
+    "args": {
+      "model": "original-pack/assets/emberwatch/models/item/field_seal.json",
+      "output": "field_seal.bbmodel",
+      "resource_packs": [
+        "original-pack"
+      ],
+      "default_version": "1.9.0",
+      "name": "Emberwatch Field Seal"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\models\\\\field_seal.bbmodel\",\n  \"revision\": \"078c85f9d6423b6f\",\n  \"counts\": {\n    \"cubes\": 2,\n    \"groups\": 0,\n    \"textures\": 1,\n    \"embedded_textures\": 1\n  },\n  \"notes\": [],\n  \"web_app\": {\n    \"url\": \"https://web.blockbench.net/#loadtype=json&loadname=field_seal.bbmodel&loaddata=%7B%22meta%22:%7B%22format_version%22:%225.0%22,%22model_format%22:%22java_block%22,%22box_uv%22:false%7D,%22name%22:%22Emberwatch%20Field%20Seal%22,%22model_identifier%22:%22%22,%22visible_box%22:%5B1,1,0%5D,%22resolution%22:%7B%22width%22:16,%22height%22:16%7D,%22elements%22:%5B%7B%22uuid%22:%2248077bac-0db3-42a2-a9ae-d2d5ff9da01e%22,%22name%22:%22cube%22,%22origin%22:%5B0,0,0%5D,%22color%22:0,%22type%22:%22cube%22,%22from%22:%5B3,3,7%5D,%22to%22:%5B13,13,9%5D,%22box_uv%22:false,%22faces%22:%7B%22north%22:%7B%22uv%22:%5B0,0,8,8%5D,%22texture%22:0%7D,%22east%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D,%22south%22:%7B%22uv%22:%5B0,0,8,8%5D,%22texture%22:0%7D,%22west%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D,%22up%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D,%22down%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:0%7D%7D,%22rescale%22:false,%22locked%22:false,%22render_order%22:%22default%22,%22allow_mirror_modeling%22:true,%22autouv%22:0%7D,%7B%22uuid%22:%22e54633ab-ef50-4248-bbbc-3c6866823735%22,%22name%22:%22cube%22,%22origin%22:%5B0,0,0%5D,%22color%22:1,%22type%22:%22cube%22,%22from%22:%5B6.5,13,7.25%5D,%22to%22:%5B9.5,15,8.75%5D,%22box_uv%22:false,%22faces%22:%7B%22north%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22east%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22south%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22west%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22up%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D,%22down%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:0%7D%7D,%22rescale%22:false,%22locked%22:false,%22render_order%22:%22default%22,%22allow_mirror_modeling%22:true,%22autouv%22:0%7D%5D,%22groups%22:%5B%5D,%22outliner%22:%5B%2248077bac-0db3-42a2-a9ae-d2d5ff9da01e%22,%22e54633ab-ef50-4248-bbbc-3c6866823735%22%5D,%22textures%22:%5B%7B%22uuid%22:%2205736644-d35c-401b-934a-13d41761c820%22,%22name%22:%22field_seal.png%22,%22source%22:%22data:image/png%3Bbase64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA1UlEQVR42mPQUlH/P5CYAUREWGiShSnRC8NwB9xbHkIShjmAVH3oGMUBv%2B70/1%2BUYowXw9TAHEBIPSGM4gCQgK2ENByDLNtqJociBtNIcweALIY5ANkRdHEAzFKQA96ma6E4At0BVE2EIINhloEs/r/bD4yRHYHuAKplw0HjAOQoAFlM9yhAToTIGFcipGo5gJ4N0S2neS4YFAURsZjqDhjQymhAq2NKfUBxCIAIUMLCVt3CMC3lGXC1BZANoKX8qAMGhwMGPBeMOmC0HBh1wGg5MJAYADZoROTgAyV1AAAAAElFTkSuQmCC%22,%22width%22:32,%22height%22:32,%22uv_width%22:16,%22uv_height%22:16,%22folder%22:%22item%22,%22namespace%22:%22emberwatch%22,%22id%22:%22seal%22,%22particle%22:true,%22use_as_default%22:false,%22layers_enabled%22:false,%22sync_to_project%22:%22%22,%22render_mode%22:%22default%22,%22render_sides%22:%22auto%22,%22frame_time%22:1,%22frame_order_type%22:%22loop%22,%22frame_order%22:%22%22,%22frame_interpolate%22:false,%22visible%22:true,%22internal%22:true,%22saved%22:true%7D%5D,%22java_block_version%22:%221.9.0%22,%22credit%22:%22ARKHANGEL%20Mastery%20Lab%20original%20field%20seal%22,%22variable_placeholders%22:%22%22,%22variable_placeholder_buttons%22:%5B%5D,%22timeline_setups%22:%5B%5D,%22unhandled_root_fields%22:%7B%7D,%22display%22:%7B%22firstperson_righthand%22:%7B%22rotation%22:%5B0,-20,0%5D,%22scale%22:%5B0.65,0.65,0.65%5D%7D,%22ground%22:%7B%22translation%22:%5B0,2,0%5D,%22scale%22:%5B0.5,0.5,0.5%5D%7D,%22gui%22:%7B%22rotation%22:%5B15,25,0%5D,%22scale%22:%5B0.9,0.9,0.9%5D%7D%7D,%22ai_used%22:true,%22ai_agents%22:%22MasteryLab%22%7D\",\n    \"length\": 3442\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "bbmodel_info",
+    "args": {
+      "file": "field_seal.bbmodel"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\models\\\\field_seal.bbmodel\",\n  \"revision\": \"078c85f9d6423b6f\",\n  \"name\": \"Emberwatch Field Seal\",\n  \"model_identifier\": \"\",\n  \"format\": \"java_block\",\n  \"format_version\": \"5.0\",\n  \"box_uv\": false,\n  \"resolution\": {\n    \"width\": 16,\n    \"height\": 16\n  },\n  \"counts\": {\n    \"groups\": 0,\n    \"cubes\": 2,\n    \"meshes\": 0,\n    \"other_elements\": 0,\n    \"textures\": 1,\n    \"animations\": 0\n  },\n  \"bounds\": {\n    \"min\": [\n      3,\n      3,\n      7\n    ],\n    \"max\": [\n      13,\n      15,\n      9\n    ],\n    \"size\": [\n      10,\n      12,\n      2\n    ]\n  },\n  \"ai_used\": true,\n  \"notes\": []\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "bbmodel_validate",
+    "args": {
+      "file": "field_seal.bbmodel",
+      "gates": [
+        "outliner",
+        "unlisted_nodes",
+        "degenerate",
+        "block_limits",
+        "floating",
+        "interpenetration",
+        "mirror"
+      ],
+      "self_test": true
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"revision\": \"078c85f9d6423b6f\",\n  \"format\": \"java_block\",\n  \"summary\": {\n    \"errors\": 0,\n    \"warnings\": 0,\n    \"passed\": true\n  },\n  \"gates\": [\n    {\n      \"id\": \"outliner\",\n      \"label\": \"Outliner references resolve and UUIDs are unique\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"unlisted_nodes\",\n      \"label\": \"Every group and element is placed in the outliner\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"degenerate\",\n      \"label\": \"No sliver or inverted cubes\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"block_limits\",\n      \"label\": \"Geometry stays inside the block-model limits\",\n      \"severity\": \"error\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"floating\",\n      \"label\": \"Every part touches the main body\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"interpenetration\",\n      \"label\": \"Parts of different groups do not pass through each other\",\n      \"severity\": \"warning\",\n      \"ran\": true,\n      \"violations\": []\n    },\n    {\n      \"id\": \"mirror\",\n      \"label\": \"Left/right parts mirror each other\",\n      \"severity\": \"warning\",\n      \"ran\": false,\n      \"skipped_reason\": \"No node names carry a left/right token (l, r, left, right).\",\n      \"violations\": []\n    }\n  ],\n  \"self_test\": [\n    {\n      \"gate\": \"outliner\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"(outliner): added a reference to a node that does not exist\"\n    },\n    {\n      \"gate\": \"unlisted_nodes\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"cube: removed it from the outliner\"\n    },\n    {\n      \"gate\": \"degenerate\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"cube: made it 0.05 units thick\"\n    },\n    {\n      \"gate\": \"block_limits\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"cube: moved it 200 units up\"\n    },\n    {\n      \"gate\": \"floating\",\n      \"discriminates\": true,\n      \"clean_violations\": 0,\n      \"injected_violations\": 1,\n      \"injected\": \"cube: moved it 1000 units away\"\n    },\n    {\n      \"gate\": \"interpenetration\",\n      \"discriminates\": null,\n      \"clean_violations\": 0,\n      \"injected_violations\": 0,\n      \"impossible\": \"Needs two unrotated cubes in different groups, one thicker than the penetration depth.\"\n    },\n    {\n      \"gate\": \"mirror\",\n      \"discriminates\": null,\n      \"clean_violations\": 0,\n      \"injected_violations\": 0,\n      \"impossible\": \"No placed cube has a left/right name or sits under a left/right group.\"\n    }\n  ],\n  \"notes\": []\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "bbmodel_export_java_block",
+    "args": {
+      "file": "field_seal.bbmodel",
+      "output": "field_seal-roundtrip.json",
+      "version": "1.9.0",
+      "export_groups": false,
+      "export_pivots": false
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"path\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\models\\\\field_seal-roundtrip.json\",\n  \"notes\": [],\n  \"web_app\": {\n    \"url\": \"https://web.blockbench.net/#loadtype=json&loadname=field_seal-roundtrip.json&loaddata=%7B%22format_version%22:%221.9.0%22,%22credit%22:%22ARKHANGEL%20Mastery%20Lab%20original%20field%20seal%22,%22textures%22:%7B%22particle%22:%22emberwatch:item/field_seal%22,%22seal%22:%22emberwatch:item/field_seal%22%7D,%22elements%22:%5B%7B%22from%22:%5B3,3,7%5D,%22to%22:%5B13,13,9%5D,%22faces%22:%7B%22north%22:%7B%22uv%22:%5B0,0,8,8%5D,%22texture%22:%22%23seal%22%7D,%22east%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:%22%23seal%22%7D,%22south%22:%7B%22uv%22:%5B0,0,8,8%5D,%22texture%22:%22%23seal%22%7D,%22west%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:%22%23seal%22%7D,%22up%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:%22%23seal%22%7D,%22down%22:%7B%22uv%22:%5B8,0,16,4%5D,%22texture%22:%22%23seal%22%7D%7D%7D,%7B%22from%22:%5B6.5,13,7.25%5D,%22to%22:%5B9.5,15,8.75%5D,%22faces%22:%7B%22north%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:%22%23seal%22%7D,%22east%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:%22%23seal%22%7D,%22south%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:%22%23seal%22%7D,%22west%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:%22%23seal%22%7D,%22up%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:%22%23seal%22%7D,%22down%22:%7B%22uv%22:%5B0,8,4,12%5D,%22texture%22:%22%23seal%22%7D%7D%7D%5D,%22display%22:%7B%22firstperson_righthand%22:%7B%22rotation%22:%5B0,-20,0%5D,%22scale%22:%5B0.65,0.65,0.65%5D%7D,%22ground%22:%7B%22translation%22:%5B0,2,0%5D,%22scale%22:%5B0.5,0.5,0.5%5D%7D,%22gui%22:%7B%22rotation%22:%5B15,25,0%5D,%22scale%22:%5B0.9,0.9,0.9%5D%7D%7D%7D\",\n    \"length\": 1575\n  }\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "bbmodel_info",
+    "args": {
+      "file": "../outside.bbmodel"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Path D:\\MinecraftEngineeringLab\\cycles\\013\\outside.bbmodel is outside the workspace roots: D:\\MinecraftEngineeringLab\\cycles\\013\\models."
+        }
+      ],
+      "isError": true
+    }
+  }
+]

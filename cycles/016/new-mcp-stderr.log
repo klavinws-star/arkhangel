@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-10T06:50:51.078Z","level":"info","event":"supervisor.worker_spawn","pid":9556}
+{"timestamp":"2026-12-10T06:50:52.161Z","level":"info","event":"server.start","version":"8.2.0","cacheDir":"D:\\MinecraftEngineeringLab\\cycles\\016\\mcp-home\\.cache\\minecraft-modding-mcp","sqlitePath":"D:\\MinecraftEngineeringLab\\cycles\\016\\mcp-home\\.cache\\minecraft-modding-mcp\\source-cache.db","sourceRepos":4}

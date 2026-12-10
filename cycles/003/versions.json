@@ -1,0 +1,68 @@
+{
+  "scope": "actual FML version adapter/matrix and JarJarSelector; simulated loader versionInfo, no game launch or top-level loader resolution",
+  "versions": [
+    {
+      "id": "minecraft",
+      "range": "[1.21]",
+      "actual": "1.21.1",
+      "rawMaven": false,
+      "fmlMatrix": true
+    },
+    {
+      "id": "minecraft",
+      "range": "[1.21,1.21.1)",
+      "actual": "1.21.1",
+      "rawMaven": false,
+      "fmlMatrix": true
+    },
+    {
+      "id": "minecraft",
+      "range": "[1.21.2,)",
+      "actual": "1.21.1",
+      "rawMaven": false,
+      "fmlMatrix": false
+    },
+    {
+      "id": "minecraft",
+      "range": "[1.21.1]",
+      "actual": "1.21.1",
+      "rawMaven": true,
+      "fmlMatrix": true
+    },
+    {
+      "id": "minecraft",
+      "range": "1.21.1",
+      "actual": "1.21.1",
+      "rawMaven": true,
+      "fmlMatrix": true
+    },
+    {
+      "id": "minecraft",
+      "range": "*",
+      "actual": "1.21.1",
+      "rawMaven": true,
+      "fmlMatrix": true
+    },
+    {
+      "id": "minecraft",
+      "range": ">=1.21 <=1.21.1",
+      "actual": "1.21.1",
+      "rawMaven": true,
+      "fmlMatrix": true
+    },
+    {
+      "id": "neoforge",
+      "range": "[21.0.166]",
+      "actual": "21.1.266",
+      "rawMaven": false,
+      "fmlMatrix": true
+    },
+    {
+      "id": "other",
+      "range": "[1.21]",
+      "actual": "1.21.1",
+      "rawMaven": false,
+      "fmlMatrix": false
+    }
+  ]
+}

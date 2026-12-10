@@ -1,0 +1,86 @@
+[
+  {
+    "name": "mod",
+    "args": {
+      "action": "stats"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Could not locate the bindings file. Tried:\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\out\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\out\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\default\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\compiled\\24.20.0\\win32\\x64\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\release\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\debug\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\default\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\lib\\binding\\node-v137-win32-x64\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Release\\better_sqlite3.node"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "name": "mod",
+    "args": {
+      "action": "ingest",
+      "jarPath": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\mods\\FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "skipSource": true,
+      "indexClasses": false,
+      "autoEmbed": false,
+      "autoGraph": false
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Could not locate the bindings file. Tried:\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\out\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\out\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\default\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\compiled\\24.20.0\\win32\\x64\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\release\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\debug\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\default\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\lib\\binding\\node-v137-win32-x64\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Release\\better_sqlite3.node"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "name": "mod_jar",
+    "args": {
+      "action": "get_file",
+      "modId": "farmersdelight",
+      "path": "fabric.mod.json"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Could not locate the bindings file. Tried:\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\out\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\out\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\Release\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\default\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\compiled\\24.20.0\\win32\\x64\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\release\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\debug\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\addon-build\\default\\install-root\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\lib\\binding\\node-v137-win32-x64\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Debug\\better_sqlite3.node\n → D:\\MinecraftEngineeringLab\\cycles\\013\\tools\\modlens\\node_modules\\better-sqlite3\\build\\Release\\better_sqlite3.node"
+        }
+      ],
+      "isError": true
+    }
+  },
+  {
+    "name": "kubejs",
+    "args": {
+      "action": "index",
+      "scriptsDir": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\kubejs"
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"scriptsDir\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\fixture\\\\kubejs\",\n  \"fileCount\": 1,\n  \"activeScripts\": 1,\n  \"totalLines\": 2,\n  \"categorySummary\": {\n    \"recipe_add\": 1\n  },\n  \"scripts\": [\n    {\n      \"path\": \"server_scripts/test.js\",\n      \"lineCount\": 2,\n      \"byteSize\": 111,\n      \"categories\": [\n        \"recipe_add\"\n      ],\n      \"snippets\": {\n        \"recipe_add\": [\n          \"ServerEvents.recipes(event => { event.shapeless('minecraft:stick',['minecraft:oak_planks']).id('lab:stick') })\"\n        ]\n      }\n    }\n  ],\n  \"inertScripts\": []\n}"
+        }
+      ]
+    }
+  },
+  {
+    "name": "kubejs",
+    "args": {
+      "action": "search",
+      "scriptsDir": "D:\\MinecraftEngineeringLab\\cycles\\013\\fixture\\kubejs",
+      "query": "stick",
+      "limit": 5
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"scriptsDir\": \"D:\\\\MinecraftEngineeringLab\\\\cycles\\\\013\\\\fixture\\\\kubejs\",\n  \"query\": \"stick\",\n  \"totalMatches\": 1,\n  \"capped\": false,\n  \"results\": [\n    {\n      \"file\": \"server_scripts/test.js\",\n      \"line\": 1,\n      \"content\": \"ServerEvents.recipes(event => { event.shapeless('minecraft:stick',['minecraft:oak_planks']).id('lab:stick') })\"\n    }\n  ]\n}"
+        }
+      ]
+    }
+  }
+]

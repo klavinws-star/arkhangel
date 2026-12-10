@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "assertions": 31,
+  "tests": [
+    "before worker identity",
+    "before OS lease excludes contender",
+    "before witnessed exit",
+    "before lease released by death",
+    "before external state",
+    "wrong exit pid denied before",
+    "stale observation denied before",
+    "before reconcile",
+    "before replay denied",
+    "before no duplicate effect",
+    "after worker identity",
+    "after OS lease excludes contender",
+    "after witnessed exit",
+    "after lease released by death",
+    "after external state",
+    "wrong exit pid denied after",
+    "stale observation denied after",
+    "after reconcile",
+    "after replay denied",
+    "after no duplicate effect",
+    "cancel worker identity",
+    "cancel OS lease excludes contender",
+    "cancellation durable",
+    "cancel witnessed exit",
+    "cancel final state",
+    "cancel no duplicate effect",
+    "pause-after worker identity",
+    "pause-after OS lease excludes contender",
+    "pause-after witnessed exit",
+    "pause-after final state",
+    "pause-after no duplicate effect"
+  ],
+  "events": [
+    {
+      "mode": "before",
+      "code": 73,
+      "signal": null,
+      "pid": 22520,
+      "err": ""
+    },
+    {
+      "mode": "after",
+      "code": 74,
+      "signal": null,
+      "pid": 5640,
+      "err": ""
+    },
+    {
+      "mode": "cancel",
+      "code": 0,
+      "signal": null,
+      "pid": 18336,
+      "err": ""
+    },
+    {
+      "mode": "pause-after",
+      "code": 0,
+      "signal": null,
+      "pid": 21204,
+      "err": ""
+    }
+  ],
+  "ownerLeaseSHA256": "af1e65194966445a1f4b4b9f8cf3df72c30d9c7e6f0e7f28e8002e2aa9ac5ed0",
+  "scope": "separate SQLite files and transactions, actual child handles/exits, actual ARKHANGEL lease implementation; trusted local fixture only, no Minecraft mutation or process proof after manager restart"
+}

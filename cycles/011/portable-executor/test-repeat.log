@@ -1,0 +1,47 @@
+EVIDENCE /mnt/data/MinecraftEngineeringLab_011_portable/evidence/evidence-16196531250168574548
+PASS 1 second journal owner denied
+PASS 2 ungranted action refused
+PASS 3 unsafe action refused
+PASS 4 stale expected inventory refused
+PASS 5 exact attributed log-break fixture observed
+PASS 6 exact item delta
+PASS 7 durable receipt contains full evidence
+PASS 8 replay denied after owner recreation
+PASS 9 valid terminal evidence releases next dispatch step
+PASS 10 bounded two-slot queue
+PASS 11 caller can cancel its detached future
+PASS 12 caller cancellation retains internal ownership
+PASS 13 cannot release owner with work pending
+PASS 14 queued revoked grant denied
+PASS 15 revocation between reserve and effect durably recorded
+PASS 16 cancel preserved fixture world
+PASS 17 state changed during off-thread preparation
+PASS 18 no extra effect after stale state
+PASS 19 correct delta with wrong nonce is not success
+PASS 20 unattributed effect blocks subsequent tasks
+PASS 21 exception after simulated effect remains unknown
+PASS 22 external effect persisted despite exception
+PASS 23 separate child holds actual journal lease
+PASS 24 actual cross-process journal lease excludes second owner
+PASS 25 live process cannot yield stopped witness
+PASS 26 actual child exit 0
+PASS 27 owner lease reusable after actual child exit
+PASS 28 actual child exit 74
+PASS 29 crash after effect before final receipt
+PASS 30 independent file preserves effect across process exit
+PASS 31 no PID-only recovery
+PASS 32 wrong launched worker identity rejected
+PASS 33 actual Process handle exit witness persisted
+PASS 34 wrong attributed observation blocks recovery
+PASS 35 actual child exit 0
+PASS 36 separate restarted coordinator recovered exact effect
+PASS 37 recovery did not repeat effect
+PASS 38 recovery is terminal and idempotent
+PASS 39 terminal dispatch not replayable
+PASS 40 actual child exit 73
+PASS 41 no effect proof does not authorize replay
+PASS 42 unresolved crash blocks next task
+PASS 43 crash-before fixture unchanged
+PASS 44 create evidence for corruption test
+PASS 45 corrupt receipt fails closed
+RESULT 45

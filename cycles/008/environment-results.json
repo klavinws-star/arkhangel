@@ -1,0 +1,24 @@
+{
+  "assertions": 3,
+  "version": "21.1.266",
+  "officialRepository": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.266/",
+  "metadataSHA256": "ed684bd728db88f49af3e653c10a6219adf988df6ad238daa36564cf64017efe",
+  "localUniversalSHA256": "5bea2a49d1d661159ad966c983543c21531a94760dd3db13544752a25e54dd14",
+  "expectedUserdevSHA256": "676e4a006b2864a611bbf6f5a0a447061ac0f2cad76ce29484764b71e7da6111",
+  "configKeys": [
+    "spec",
+    "mcp",
+    "ats",
+    "binpatches",
+    "binpatcher",
+    "patches",
+    "sources",
+    "universal",
+    "libraries",
+    "testLibraries",
+    "runs",
+    "modules"
+  ],
+  "neoForm": "net.neoforged:neoform:1.21.1-20240808.144430@zip",
+  "scope": "publisher HTTPS hash verification (not signature verification), metadata and local universal only; userdev not downloaded, exact Gradle dependencies not resolved"
+}

@@ -1,0 +1,3 @@
+Archive integrity checked in ChatGPT container. Full original ZIP not present on Windows; only verified source subset planned. First inline encoded PowerShell transfer rejected as incorrect command. No source was installed from that attempt.
+
+Continuation: exact five core files transferred via text-encoded tar.xz and verified against original ZIP source hashes (consolidated-results.json). Windows reproduction 45/45, fresh local evidence retained. Full original ZIP with Linux fixture directories remains attached separately; not claimed copied in full. Earlier long command rejection retained above.

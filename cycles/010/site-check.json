@@ -1,0 +1,220 @@
+{
+  "siteScript": "PASS",
+  "catalog": 110,
+  "competencies": 12,
+  "skillAssetPins": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7a97ba09f18cb7be7555bd6765a1b2b528cf141121b35be1b0989be7f0b423aa"
+    },
+    {
+      "path": "scripts/worldgen-audit.cjs",
+      "sha256": "3131af3cf85779e98e063f921eaff55e13cc34ae393dbed237b66ade66426dd3"
+    },
+    {
+      "path": "scripts/JarAudit.java",
+      "sha256": "4b0e4d4885e3888c7d1b98cb05a0bd69cbbb19e7736c6264354e10d4a7390233"
+    },
+    {
+      "path": "scripts/jar-audit.cjs",
+      "sha256": "8dcbae194413471f7f8c5d6c57bcda7b816d5cb876084936b049ac045e7204c1"
+    },
+    {
+      "path": "scripts/LoaderProbe.java",
+      "sha256": "0578a59b1964f92304ca6d4b34be4f01633a71069bf0af55c9ee89c7ee1ef635"
+    },
+    {
+      "path": "scripts/loader-probe.cjs",
+      "sha256": "105bf9ab67ad34a5348222238063adeae5fc172ca3f1d823db94ff6d1607c996"
+    },
+    {
+      "path": "scripts/task-executor.cjs",
+      "sha256": "68133983be78722102e7fbe305bef5b390e181a954cf36bf2b9fc6165a6dcbfa"
+    },
+    {
+      "path": "scripts/UniqueProbe.java",
+      "sha256": "8efdaa1cc096a7aa0ec01b225db16020aabfcbf88ace9d13f0df3c79489d889e"
+    },
+    {
+      "path": "scripts/unique-probe.cjs",
+      "sha256": "a724396ae40a05b9f1c1b2e14297e8795f4b638c06c98102c853947b864665f8"
+    },
+    {
+      "path": "scripts/ResolveRanges.java",
+      "sha256": "ed1b85e0d335861cd2e646c92ecd5a7a03e08b348e7faf689c79320bf225d8b8"
+    },
+    {
+      "path": "scripts/resolve-ranges.cjs",
+      "sha256": "2c09ed0614ad56c6780b0ab9d7fd7b566ca6d66bf8dcca94e909af42850ba7e6"
+    },
+    {
+      "path": "scripts/NbtProbe.java",
+      "sha256": "094339f473e35ef28d55df4aa01741a536d5c3ed8e8905aa6aaaf2f541fab705"
+    },
+    {
+      "path": "scripts/nbt-probe.cjs",
+      "sha256": "54ebc02ab9584a8d9d2a20711f3ab0a2f1feabece5d44482550841527c79a031"
+    },
+    {
+      "path": "scripts/task-journal.cjs",
+      "sha256": "c894c7e0516ffa9ca2fb12d62e85af9e555b7b51ea4b7f8f84192fc571bf6301"
+    },
+    {
+      "path": "scripts/ResourceProbe.java",
+      "sha256": "65b34495e2defd78b3566214df767ac62cf2459ea28874a7f103df1779faf4a6"
+    },
+    {
+      "path": "scripts/resource-probe.cjs",
+      "sha256": "bcafa01796de83204a7655e78d14cc49671ed148f55c99df082c5bfac5d7413b"
+    },
+    {
+      "path": "scripts/PaletteProbe.java",
+      "sha256": "31950269fe46ea634846aadbed8b731a7f3fe4b62cfcd5cbd3594de3046f7413"
+    },
+    {
+      "path": "scripts/palette-probe.cjs",
+      "sha256": "f1114f083dbbf8216bb3ed511b1a4466e38fd9e0ba58dbae5d7ca354ab4b6451"
+    },
+    {
+      "path": "scripts/durable-executor.cjs",
+      "sha256": "c9734614c13a0b6477dfe776a7ef4b325dacae9ff0f43f9c442bcd5a3c530ea9"
+    },
+    {
+      "path": "scripts/external-executor.cjs",
+      "sha256": "3113ee47ac53efd57f2afabcb804aa9095560728adca92f4c9a24a043dc13005"
+    },
+    {
+      "path": "scripts/QuestProbe.java",
+      "sha256": "bad2ddc7e8a36d33c7410640afb6d31e3716242ab00f0467844931010bb88622"
+    },
+    {
+      "path": "scripts/quest-probe.cjs",
+      "sha256": "5b3eb4d90378c957d3d1bbaf4a5f1ab66b20cb454768125b9f9f398708a59935"
+    },
+    {
+      "path": "scripts/SparkProbe.java",
+      "sha256": "91f11cb96fa2f1c2cc4abdcfa64580d890b905745717b0475a0f8b1753f9a213"
+    },
+    {
+      "path": "scripts/spark-probe.cjs",
+      "sha256": "9d6b3e01c604b0cad2aedced92530da86e7ef02d9bc4dfe7922564d05b71fd48"
+    },
+    {
+      "path": "scripts/PackFilterProbe.java",
+      "sha256": "8999e734d8e5cd14f905bf320b3d809b2e6a0c874bf18b25f092d66a64db17c7"
+    },
+    {
+      "path": "scripts/pack-filter-probe.cjs",
+      "sha256": "a33d44b5107e6bff6f9ddcbe3c399e8199045fab5bdd71d7802e55170443b1e2"
+    },
+    {
+      "path": "scripts/perf-readback.py",
+      "sha256": "9fd266849b0dbe3852aeb8f61b4b1df1325c93b5437e1f9524f7ebe6a7280e7a"
+    },
+    {
+      "path": "scripts/ConnectorProbe.java",
+      "sha256": "39e727ead8ae82e9a9ccfe2457e3908bad6275725f7440e2640d0395650252e3"
+    },
+    {
+      "path": "scripts/connector-probe.cjs",
+      "sha256": "da1d1314acb0d7cf34ac716bb5cec63491ebf62d5b4003b729ab916092d40b31"
+    },
+    {
+      "path": "scripts/leased-executor.cjs",
+      "sha256": "864d3f022d49dc00a3c6d5c9798d88f63d859998ecaf3350d624cc0478b148ee"
+    },
+    {
+      "path": "scripts/progression-core.py",
+      "sha256": "40d7f9e1386f23c2f6a8f2122ffc9e633af2cffc9aaaf050a298041056b7664f"
+    },
+    {
+      "path": "scripts/AnimationProbe.java",
+      "sha256": "9d8f6a51285c2f99fe8e57c66a8770adb1cfc3410f99bc6b18338386774928a1"
+    },
+    {
+      "path": "scripts/animation-probe.cjs",
+      "sha256": "40bf4f35df1e4daf1cea905130434dffea72e7ebe350b84edc2cc2c016036dc1"
+    },
+    {
+      "path": "scripts/geometry.py",
+      "sha256": "b28d59c70045d610cc021d5704b9cd6a210da692d587472ed0153f44796b4016"
+    },
+    {
+      "path": "scripts/GeometryProbe.java",
+      "sha256": "bbe7f389851c05fbcfc17db8351b753430bbe659e1f0f29a166efe5b8d150006"
+    },
+    {
+      "path": "scripts/geometry-probe.cjs",
+      "sha256": "a9f8ed742738b210f2ec98b0ea06ccc2b05906e5ab16ca4cfc42762297b80c33"
+    },
+    {
+      "path": "scripts/jigsaw-geometry.py",
+      "sha256": "309870fb5b5f59f5e91c83f727c05495e39b836d747345111dd4d997d5af70d0"
+    },
+    {
+      "path": "scripts/asset_resolver.py",
+      "sha256": "089304f2ff294ba655336375cb5d693add8f025e0a642bc38ed6a5f5a8d7a839"
+    },
+    {
+      "path": "scripts/pack-resolver.py",
+      "sha256": "371e13d4341a1e9a81d237cea14ebc0cceeb881a921096b024fe9f0f7f07c523"
+    },
+    {
+      "path": "scripts/quantity-planner.py",
+      "sha256": "aabee426daf7494142ed7c514aa15bf84371a43a822af8bad7ed03d495b9e8e7"
+    },
+    {
+      "path": "scripts/OccupiedProbe.java",
+      "sha256": "f5c00d691b28ba9715b17478f82313d90cfa30699ea4d7b340136ca11f603bed"
+    },
+    {
+      "path": "scripts/occupied-probe.cjs",
+      "sha256": "620e60ba6dadf97c830c74aa01f75e6639c312b41fe4f1b7fa3795e13df04316"
+    },
+    {
+      "path": "scripts/occupied-geometry.py",
+      "sha256": "3b8f9b7b59e78ccea6259be2bd6f1e5dfbd7a276ba4225b1b5a11daa67384dce"
+    },
+    {
+      "path": "scripts/route-planner.py",
+      "sha256": "ca2119dd5b0c6be57e8056633b1e995821ff57e69f627aa8b4e4baea3aab9a4d"
+    },
+    {
+      "path": "scripts/ModelSyntaxProbe.java",
+      "sha256": "f8a5fff3decec8390e152290e7b9588633a5ed496efdfea2a49ea550941af05e"
+    },
+    {
+      "path": "scripts/model-syntax-probe.cjs",
+      "sha256": "ee6edd1e80a68e935ddaf86d791afff5c9d7916903cd0f5cbb220c325bd372a3"
+    },
+    {
+      "path": "scripts/ModelResolveProbe.java",
+      "sha256": "4f24b7b7551d7936a6d20bff4af2becec735beba7f10daefc35daaf85507406e"
+    },
+    {
+      "path": "scripts/model-resolve-probe.cjs",
+      "sha256": "246c6b544c281acb7cf140d041ef334b7284df68b81aba7a7f9e6c637551ec00"
+    },
+    {
+      "path": "scripts/ShapeProbe.java",
+      "sha256": "3fc731ff101a74a88a7aa393950d78a38dcd328bad5665b1bc9bd29b1158395f"
+    },
+    {
+      "path": "scripts/shape-probe.cjs",
+      "sha256": "5b559c9905c1a90321610e464b73275e9c45911124a20337a442fe3d89f944a1"
+    },
+    {
+      "path": "scripts/AtlasProbe.java",
+      "sha256": "12379e960e9c1725e8eee06f03b210bf164f38406acf316f366c23ac23be2344"
+    },
+    {
+      "path": "scripts/atlas-probe.cjs",
+      "sha256": "9a421d6db0ba37b53cd608034276b2ab4f4a3c7ab634743fe558bb36a8a86497"
+    },
+    {
+      "path": "scripts/native-probe-runner.cjs",
+      "sha256": "b653c06cae54a0cfe1b1d21bc6e694f369d54c736683c2d54064434fd3908761"
+    }
+  ],
+  "browser": "not rerun due memory pressure"
+}

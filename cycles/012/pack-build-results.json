@@ -1,0 +1,44 @@
+[
+  {
+    "pack": "harbor",
+    "stage": "add",
+    "exit": 0,
+    "tail": "\r\n??? MOD {mr=lithium} added\r\n\r\n??? Resolving dependencies...\r\n??? {mr=fabric-api} added\r\n??? MOD {mr=farmers-delight-refabricated} added\r\n\r\n??? Resolving dependencies...\r\n??? Resolving dependencies...\r\n??? {mr=resourceful-lib} added\r\n??? MOD {mr=handcrafted} added\r\n\r\n??? Resolving dependencies...\r\n??? Resolving dependencies...\r\n??? {mr=balm} added\r\n??? MOD {mr=waystones} added\r\n\r\n"
+  },
+  {
+    "pack": "harbor",
+    "stage": "list",
+    "exit": 0,
+    "tail": "\r\n1 dep   {mr=balm}                         Balm                       MOD BOTH  \n        {mr=fabric-api}                   Fabric API                 MOD BOTH  \n1 dep   {mr=farmers-delight-refabricated} Farmer's Delight Refabrica MOD BOTH  \n2 deps  {mr=handcrafted}                  Handcrafted                MOD BOTH  \n        {mr=lithium}                      Lithium                    MOD BOTH  \n1 dep   {mr=resourceful-lib}              Resourceful Lib            MOD BOTH  \n        {mr=sodium}                       Sodium                     MOD CLIENT\n2 deps  {mr=waystones}                    Waystones                  MOD BOTH  \r\n\r\nProjects total: 8\r\n\r\n"
+  },
+  {
+    "pack": "harbor",
+    "stage": "export",
+    "exit": 0,
+    "tail": "\r\n??? [modrinth profile] exported to '.\\build\\modrinth\\Harbor - Coastal Living-0.1.0.mrpack' (2 kB) in 213ms\r\n\r\n"
+  },
+  {
+    "pack": "workshop",
+    "stage": "init",
+    "exit": 0,
+    "tail": "\r\n'name' set to 'Workshop - Mechanical Workshop'\r\n'mc_version' set to [1.20.1]\r\n'target' set to 'modrinth'\r\n\r\n??? Modpack successfully initialized\r\n\r\n"
+  },
+  {
+    "pack": "workshop",
+    "stage": "add",
+    "exit": 0,
+    "tail": "\r\n??? Resolving dependencies...\r\n??? {mr=fabric-api} added\r\n??? MOD {mr=create-fabric} added\r\n\r\n??? MOD {mr=emi} added\r\n\r\n??? MOD {mr=jade} added\r\n\r\n??? MOD {mr=sodium} added\r\n\r\n??? MOD {mr=lithium} added\r\n\r\n"
+  },
+  {
+    "pack": "workshop",
+    "stage": "list",
+    "exit": 0,
+    "tail": "\r\n1 dep   {mr=create-fabric} Create Fabric                             MOD BOTH  \n        {mr=emi}           EMI                                       MOD BOTH  \n        {mr=fabric-api}    Fabric API                                MOD BOTH  \n        {mr=jade}          Jade ?                                   MOD BOTH  \n        {mr=lithium}       Lithium                                   MOD BOTH  \n        {mr=sodium}        Sodium                                    MOD CLIENT\r\n\r\nProjects total: 6\r\n\r\n"
+  },
+  {
+    "pack": "workshop",
+    "stage": "export",
+    "exit": 0,
+    "tail": "\r\n??? [modrinth profile] exported to '.\\build\\modrinth\\Workshop - Mechanical Workshop-0.1.0.mrpack' (1 kB) in 189ms\r\n\r\n"
+  }
+]

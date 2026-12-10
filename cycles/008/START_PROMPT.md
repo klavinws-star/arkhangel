@@ -1,0 +1,2 @@
+# Cycle 008 input
+Exact environment and observer/GameTest if safe; geometry and real Java adapter contract; quantities, tags, professions, trade, probabilities and 12 eyes; visual inheritance/atlases/lang; profiling and independent transfer. No working project edits.

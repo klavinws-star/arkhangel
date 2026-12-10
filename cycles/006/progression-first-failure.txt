@@ -1,0 +1,1 @@
+Initial run failed on LookupError: unknown encoding utf8-sig while reading Reskillable JSON. Correct standard encoding name utf-8-sig; no output claimed from failed run.

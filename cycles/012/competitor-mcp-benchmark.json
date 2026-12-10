@@ -1,0 +1,308 @@
+{
+  "scope": "actual MCP stdio protocol; real copied JARs in lab fixture and synthetic conflicting names; no external model or production profile",
+  "tools": [
+    {
+      "name": "get_java_versions",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "mc_version": {
+            "type": "string"
+          }
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "get_version_info",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "instance_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mc_dir",
+          "instance_id"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "list_mods",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "instance_id": {
+            "type": "string"
+          },
+          "filter": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mc_dir",
+          "instance_id"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "detect_conflicts",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "instance_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mc_dir",
+          "instance_id"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "ai_diagnose",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "instance_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mc_dir",
+          "instance_id"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "get_replacement_recommendations",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "conflict_id": {
+            "type": "string"
+          },
+          "keyword": {
+            "type": "string"
+          },
+          "mc_version": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string",
+            "enum": [
+              "fabric",
+              "forge",
+              "neoforge"
+            ]
+          }
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "scan_cleanliness",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "instance_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mc_dir",
+          "instance_id"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "read_log",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "instance_id": {
+            "type": "string"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "INFO",
+              "WARN",
+              "ERROR",
+              "FATAL"
+            ]
+          },
+          "keyword": {
+            "type": "string"
+          },
+          "tail": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "mc_dir",
+          "instance_id"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "find_crash_reports",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mc_dir"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "analyze_crash",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mc_dir": {
+            "type": "string"
+          },
+          "crash_file": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mc_dir",
+          "crash_file"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "check_mod_dependencies",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "project_id": {
+            "type": "string"
+          },
+          "mc_version": {
+            "type": "string"
+          },
+          "loader": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "project_id",
+          "mc_version"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    }
+  ],
+  "calls": [
+    {
+      "id": "harbor",
+      "name": "list_mods",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "📦 实例 harbor：共 8 个模组\n\n  balm-fabric-1.21.1-21.0.68.jar (789KB)\n  fabric-api-0.116.19+1.21.1.jar (2396KB)\n  FarmersDelight-1.21.1-3.3.6+refabricated.jar (3167KB)\n  handcrafted-fabric-1.21.1-4.0.3.jar (6960KB)\n  lithium-fabric-0.15.4+mc1.21.1.jar (779KB)\n  resourcefullib-fabric-1.21-3.0.12.jar (474KB)\n  sodium-fabric-0.8.15+mc1.21.1.jar (1541KB)\n  waystones-fabric-1.21.1-21.1.48.jar (1255KB)\n\n--- JSON ---\n{\n  \"instance\": \"harbor\",\n  \"total_jars\": 8,\n  \"filtered_count\": 8,\n  \"mods\": [\n    {\n      \"filename\": \"balm-fabric-1.21.1-21.0.68.jar\",\n      \"size_bytes\": 808195,\n      \"size_kb\": 789,\n      \"modified\": \"2026-12-10T05:01:40.474Z\"\n    },\n    {\n      \"filename\": \"fabric-api-0.116.19+1.21.1.jar\",\n      \"size_bytes\": 2453994,\n      \"size_kb\": 2396,\n      \"modified\": \"2026-12-10T05:01:41.157Z\"\n    },\n    {\n      \"filename\": \"FarmersDelight-1.21.1-3.3.6+refabricated.jar\",\n      \"size_bytes\": 3243316,\n      \"size_kb\": 3167,\n      \"modified\": \"2026-12-10T05:01:41.690Z\"\n    },\n    {\n      \"filename\": \"handcrafted-fabric-1.21.1-4.0.3.jar\",\n      \"size_bytes\": 7127377,\n      \"size_kb\": 6960,\n      \"modified\": \"2026-12-10T05:01:42.553Z\"\n    },\n    {\n      \"filename\": \"lithium-fabric-0.15.4+mc1.21.1.jar\",\n      \"size_bytes\": 797454,\n      \"size_kb\": 779,\n      \"modified\": \"2026-12-10T05:01:42.785Z\"\n    },\n    {\n      \"filename\": \"resourcefullib-fabric-1.21-3.0.12.jar\",\n      \"size_bytes\": 485586,\n      \"size_kb\": 474,\n      \"modified\": \"2026-12-10T05:01:42.974Z\"\n    },\n    {\n      \"filename\": \"sodium-fabric-0.8.15+mc1.21.1.jar\",\n      \"size_bytes\": 1578370,\n      \"size_kb\": 1541,\n      \"modified\": \"2026-12-10T05:01:43.618Z\"\n    },\n    {\n      \"filename\": \"waystones-fabric-1.21.1-21.1.48.jar\",\n      \"size_bytes\": 1284831,\n      \"size_kb\": 1255,\n      \"modified\": \"2026-12-10T05:01:44.050Z\"\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "harbor",
+      "name": "detect_conflicts",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "✅ 模组检查通过！共扫描 8 个模组，未发现已知冲突。\n\n--- JSON ---\n{\n  \"instance\": \"harbor\",\n  \"total_mods\": 8,\n  \"conflicts_found\": 0,\n  \"findings\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "workshop",
+      "name": "list_mods",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "📦 实例 workshop：共 6 个模组\n\n  create-fabric-6.0.8.1+build.1744-mc1.20.1.jar (31435KB)\n  emi-1.1.24+1.20.1+fabric.jar (1098KB)\n  fabric-api-0.92.13+1.20.1.jar (2087KB)\n  Jade-1.20-Fabric-11.13.3.jar (541KB)\n  lithium-fabric-mc1.20.1-0.11.4.jar (675KB)\n  sodium-fabric-0.5.13+mc1.20.1.jar (949KB)\n\n--- JSON ---\n{\n  \"instance\": \"workshop\",\n  \"total_jars\": 6,\n  \"filtered_count\": 6,\n  \"mods\": [\n    {\n      \"filename\": \"create-fabric-6.0.8.1+build.1744-mc1.20.1.jar\",\n      \"size_bytes\": 32189889,\n      \"size_kb\": 31435,\n      \"modified\": \"2026-12-10T05:01:48.470Z\"\n    },\n    {\n      \"filename\": \"emi-1.1.24+1.20.1+fabric.jar\",\n      \"size_bytes\": 1124008,\n      \"size_kb\": 1098,\n      \"modified\": \"2026-12-10T05:01:49.134Z\"\n    },\n    {\n      \"filename\": \"fabric-api-0.92.13+1.20.1.jar\",\n      \"size_bytes\": 2137259,\n      \"size_kb\": 2087,\n      \"modified\": \"2026-12-10T05:01:49.702Z\"\n    },\n    {\n      \"filename\": \"Jade-1.20-Fabric-11.13.3.jar\",\n      \"size_bytes\": 553868,\n      \"size_kb\": 541,\n      \"modified\": \"2026-12-10T05:01:49.913Z\"\n    },\n    {\n      \"filename\": \"lithium-fabric-mc1.20.1-0.11.4.jar\",\n      \"size_bytes\": 691483,\n      \"size_kb\": 675,\n      \"modified\": \"2026-12-10T05:01:50.234Z\"\n    },\n    {\n      \"filename\": \"sodium-fabric-0.5.13+mc1.20.1.jar\",\n      \"size_bytes\": 971552,\n      \"size_kb\": 949,\n      \"modified\": \"2026-12-10T05:01:50.599Z\"\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "workshop",
+      "name": "detect_conflicts",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "✅ 模组检查通过！共扫描 6 个模组，未发现已知冲突。\n\n--- JSON ---\n{\n  \"instance\": \"workshop\",\n  \"total_mods\": 6,\n  \"conflicts_found\": 0,\n  \"findings\": []\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "synthetic-conflict",
+      "name": "list_mods",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "📦 实例 synthetic-conflict：共 2 个模组\n\n  embeddium.jar (0KB)\n  sodium.jar (0KB)\n\n--- JSON ---\n{\n  \"instance\": \"synthetic-conflict\",\n  \"total_jars\": 2,\n  \"filtered_count\": 2,\n  \"mods\": [\n    {\n      \"filename\": \"embeddium.jar\",\n      \"size_bytes\": 22,\n      \"size_kb\": 0,\n      \"modified\": \"2026-12-10T05:08:01.848Z\"\n    },\n    {\n      \"filename\": \"sodium.jar\",\n      \"size_bytes\": 22,\n      \"size_kb\": 0,\n      \"modified\": \"2026-12-10T05:08:01.847Z\"\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "synthetic-conflict",
+      "name": "detect_conflicts",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "⚠️  发现 1 个问题（共 2 个模组）：\n\n🔴 [渲染器冲突：Sodium 与 Embeddium]\n   涉及文件：embeddium、sodium\n   建议：Sodium 和 Embeddium 是同类渲染优化模组，不能同时安装。推荐保留 Embeddium（更现代，支持更多现代 MC 特性）。\n💡 [渲染器冲突：Sodium 与 Embeddium] 推荐替换方案：\n  1. Embeddium — 当前主流渲染器，性能优秀，Embeddium 是 Sodium 的现代替代（fabric）\n  2. Sodium — Sodium 经典渲染器，性能极强（fabric）\n\n--- JSON ---\n{\n  \"instance\": \"synthetic-conflict\",\n  \"total_mods\": 2,\n  \"conflicts_found\": 1,\n  \"findings\": [\n    {\n      \"id\": \"renderer-sodium-embeddium\",\n      \"name\": \"渲染器冲突：Sodium 与 Embeddium\",\n      \"patterns\": [\n        \"sodium\",\n        \"embeddium\"\n      ],\n      \"severity\": \"error\",\n      \"solution\": \"Sodium 和 Embeddium 是同类渲染优化模组，不能同时安装。推荐保留 Embeddium（更现代，支持更多现代 MC 特性）。\",\n      \"emoji\": \"🔴\",\n      \"replacements\": [\n        {\n          \"project_id\": \"sk9rgfiA\",\n          \"priority\": 1,\n          \"loader\": \"fabric\",\n          \"note\": \"当前主流渲染器，性能优秀，Embeddium 是 Sodium 的现代替代\"\n        },\n        {\n          \"project_id\": \"AANobbMI\",\n          \"priority\": 2,\n          \"loader\": \"fabric\",\n          \"note\": \"Sodium 经典渲染器，性能极强\"\n        }\n      ],\n      \"matches\": [\n        {\n          \"file\": \"embeddium.jar\"\n        },\n        {\n          \"file\": \"sodium.jar\"\n        }\n      ],\n      \"replacement_details\": [\n        {\n          \"project_id\": \"sk9rgfiA\",\n          \"title\": \"Embeddium\",\n          \"priority\": 1,\n          \"loader\": \"fabric\",\n          \"note\": \"当前主流渲染器，性能优秀，Embeddium 是 Sodium 的现代替代\"\n        },\n        {\n          \"project_id\": \"AANobbMI\",\n          \"title\": \"Sodium\",\n          \"priority\": 2,\n          \"loader\": \"fabric\",\n          \"note\": \"Sodium 经典渲染器，性能极强\"\n        }\n      ]\n    }\n  ]\n}"
+          }
+        ]
+      }
+    }
+  ]
+}

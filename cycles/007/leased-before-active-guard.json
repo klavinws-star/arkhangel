@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "assertions": 18,
+  "tests": [
+    "claim without lease rejected",
+    "concurrent owner excluded",
+    "cancel during pending second step",
+    "first effect preserved",
+    "late prepare cannot commit",
+    "replay denied",
+    "resolve without lease rejected",
+    "actual supervisor exits after persisted worker witness",
+    "worker exit witness survives process restart",
+    "external effect survives worker and supervisor exit",
+    "wrong nonce rejected",
+    "stale observation rejected",
+    "reconcile without replay",
+    "terminal replay rejected",
+    "unattributed effect remains unknown",
+    "unknown blocks next job",
+    "all three steps finish",
+    "exact external total"
+  ],
+  "scope": "trusted local fixture, real worker and supervisor exits, persisted actual child-handle witness, separate DBs; no hostile local authentication or recovery when witness lost"
+}

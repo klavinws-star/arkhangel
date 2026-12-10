@@ -1,0 +1,62 @@
+{
+  "scope": "actual upstream chain_for, static exact recipe outputs in pinned Farmer Delight Refabricated JAR; no registry or reachability proof, no copied guide text",
+  "sourceSHA256": "0f2f53958e23cf11bd6f734dbf1ddc0160de8271d4a8a1ab618fa19bc44c330a",
+  "modSHA256": "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc",
+  "steps": [
+    {
+      "candidateIDs": [
+        "farmersdelight:cooking_pot"
+      ],
+      "title": "The Cooking Pot",
+      "recipeOutputEvidence": [
+        {
+          "id": "farmersdelight:cooking_pot",
+          "recipe": "data/farmersdelight/recipe/cooking_pot.json"
+        }
+      ]
+    },
+    {
+      "candidateIDs": [
+        "farmersdelight:skillet"
+      ],
+      "title": "The Skillet",
+      "recipeOutputEvidence": [
+        {
+          "id": "farmersdelight:skillet",
+          "recipe": "data/farmersdelight/recipe/skillet.json"
+        }
+      ]
+    },
+    {
+      "candidateIDs": [
+        "farmersdelight:cutting_board"
+      ],
+      "title": "Cutting Board",
+      "recipeOutputEvidence": [
+        {
+          "id": "farmersdelight:cutting_board",
+          "recipe": "data/farmersdelight/recipe/cutting_board.json"
+        }
+      ]
+    },
+    {
+      "candidateIDs": [
+        "farmersdelight:stove"
+      ],
+      "title": "The Stove",
+      "recipeOutputEvidence": [
+        {
+          "id": "farmersdelight:stove",
+          "recipe": "data/farmersdelight/recipe/stove.json"
+        }
+      ]
+    },
+    {
+      "candidateIDs": [
+        "farmersdelight:rich_soil"
+      ],
+      "title": "Rich Soil",
+      "recipeOutputEvidence": []
+    }
+  ]
+}

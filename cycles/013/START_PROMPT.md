@@ -1,0 +1,2 @@
+# Cycle 013
+Accelerate specialized AI comparison, independent Harbor/Workshop vertical slices, third genre prototype, professional creative tools, broad source study and evidence-based skill accumulation. No production edits.

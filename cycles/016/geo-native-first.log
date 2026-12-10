@@ -1,0 +1,8 @@
+
+D:\MinecraftEngineeringLab\cycles\016\GeoProbe.java:7: error: cannot find symbol
+ var p=new PathPackResources(new PackLocationInfo("lab",Component.literal("Lab"),PackSource.DEFAULT,Optional.empty()),Path.of(args[0]));
+                                                                                 ^
+  symbol:   variable PackSource
+  location: class GeoProbe
+1 error
+error: compilation failed

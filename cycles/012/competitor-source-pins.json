@@ -1,0 +1,44 @@
+{
+  "repo": "dcd887/mc-modpack-mcp",
+  "commit": "22262c5f10ece1b5b8f4096a44dc3d4aef3c87ec",
+  "pins": [
+    {
+      "file": "LICENSE",
+      "sha256": "506b87401a2b1584532859effb9d74ffd0e99a3d3d5c568700391c83b75e0f3a"
+    },
+    {
+      "file": "__tests__/unit.test.ts",
+      "sha256": "e907b3552250bc9e8bb702525fb091a5a865b51d1df86af54c99b82fbafee7f6"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "7c119da2047ebb882aed226de358e2d1cd2d5b72b23f8fd25316c1b13a6e3e04"
+    },
+    {
+      "file": "package.json",
+      "sha256": "55a5dcf2708daf85b006535bdbd2f5b1afbe0b21e75cac3dc12e7d63f13480d2"
+    },
+    {
+      "file": "src/ai.ts",
+      "sha256": "a8d7d9a1b87a3fdf7106602f7e440d129ffd67b6b8694560d6ee6d107c949b72"
+    },
+    {
+      "file": "src/cli.ts",
+      "sha256": "1e0f68ed2916693c0f9a5e7c6dcfb1ad9225b40d381d078fb1563fd256290fe6"
+    },
+    {
+      "file": "src/index.ts",
+      "sha256": "076ed5c1af41b0f245408fb34180f4f0ca204afb57e9146b57f002ee3d14f377"
+    },
+    {
+      "file": "src/rules.json",
+      "sha256": "acb7e81bfd11a136342f095fd4c41c04605b8e64b465da91287a59dcdd2ed719"
+    },
+    {
+      "file": "tsconfig.json",
+      "sha256": "3846e2ea11bfaf7eadc75d7619295178d5e48d1da098fc2394d0e4988c83a560"
+    }
+  ],
+  "dependencyCount": 97,
+  "installPolicy": "npm ci --ignore-scripts; no external model credentials; tests only"
+}

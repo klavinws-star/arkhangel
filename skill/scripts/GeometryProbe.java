@@ -1,0 +1,4 @@
+import net.minecraft.core.BlockPos;import net.minecraft.world.level.block.Mirror;import net.minecraft.world.level.block.Rotation;import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
+public class GeometryProbe{
+ public static void main(String[] args){int n=0;for(var m:new Mirror[]{Mirror.NONE,Mirror.FRONT_BACK})for(var r:Rotation.values())for(int x=-2;x<=2;x++)for(int z=-2;z<=2;z++){var p=new BlockPos(x,1,z);var q=StructureTemplate.transform(p,m,r,BlockPos.ZERO);int a=m==Mirror.FRONT_BACK?-x:x,b=z;for(int k=0;k<r.ordinal();k++){int old=a;a=-b;b=old;}if(q.getX()!=a||q.getY()!=1||q.getZ()!=b)throw new AssertionError(m+" "+r+" "+p+" "+q);n++;}System.out.println("RESULT "+n);}
+}

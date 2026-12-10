@@ -1,0 +1,10 @@
+{
+  "profile": "negative",
+  "acceptedEula": false,
+  "freeKiB": 8810900,
+  "pinsVerified": true,
+  "executed": false,
+  "expectedTests": 1,
+  "expectedExit": 1,
+  "blocked": "operator has not independently accepted Minecraft EULA in this isolated directory"
+}

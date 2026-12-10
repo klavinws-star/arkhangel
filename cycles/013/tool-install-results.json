@@ -1,0 +1,54 @@
+[
+  {
+    "id": "develop",
+    "pkg": "minecraft-developing-mcp",
+    "v": "0.1.15",
+    "license": "PolyForm-Noncommercial-1.0.0",
+    "integrity": "sha512-doCVXuEuF/anDewowuDpLr4EDvVVQYnqVxKOlX40oZ/Q8okh7g3qVEiSVbidSai5zdM66xTDHvO4zcKx+yHV3A==",
+    "repository": {
+      "url": "git+https://github.com/PickAID/mc-developing-mcp.git",
+      "type": "git",
+      "directory": "apps/mcp-server"
+    },
+    "exit": 0,
+    "bin": {
+      "mc-developing-mcp": "dist/stdio.js"
+    },
+    "lockSHA256": "edfe2274edc7158ad015a63006b43e999b75c307aece2a7a39a19e6bc0f5abf8",
+    "dependencies": 97
+  },
+  {
+    "id": "mcdev-js",
+    "pkg": "mcdev-mcp",
+    "v": "2.2.1",
+    "license": "MIT",
+    "integrity": "sha512-fO1OUXH+5E9XpMljvqHJbh18UfrxICo3rdb1q+vf/eyTmUxlyvsI/0lth4te1dRxq/H1vAY4Z8DyIQ83YnumMA==",
+    "repository": {
+      "url": "git+https://github.com/use-ai-for-mc/mcdev-mcp.git",
+      "type": "git"
+    },
+    "exit": 0,
+    "bin": {
+      "mcdev-mcp": "dist/cli.js"
+    },
+    "lockSHA256": "63dd50199dc0b5c4bea8b204d54f383a20a9de30d7c5246cf90267e1660a0cd3",
+    "dependencies": 145
+  },
+  {
+    "id": "modlens",
+    "pkg": "@creeperhost/modlens-mcp",
+    "v": "1.6.30",
+    "license": "MIT",
+    "integrity": "sha512-vhbU0N4/PWHL33ncintCr3MNnarJ0xVFKCQwzHQbeOxWNunza9T1zksL41PFERdaRglgkLt687AmOQcC28x/rA==",
+    "repository": {
+      "url": "git+https://github.com/CreeperHost/modlens-mcp.git",
+      "type": "git"
+    },
+    "exit": 0,
+    "bin": {
+      "modlens-mcp": "dist/launcher.js"
+    },
+    "lockSHA256": "3db752d005a5ae088c2dd746e7dd839b91f28bc056485fb12c0c6df2025747b8",
+    "dependencies": 190
+  }
+]

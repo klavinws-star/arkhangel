@@ -1,0 +1,114 @@
+{
+  "scope": "read-only saved Overworld region chunks from four prior QA worlds; only full chunks, unopened block-entity LootTable ids and direct Items; no loot roll or player inventory, not new gameplay",
+  "worlds": [
+    {
+      "lootTables": {
+        "minecraft:archaeology/trail_ruins_common": 4,
+        "minecraft:chests/simple_dungeon": 26,
+        "minecraft:chests/trial_chambers/corridor": 2,
+        "minecraft:chests/village/village_butcher": 1,
+        "minecraft:chests/village/village_savanna_house": 2,
+        "minecraft:chests/village/village_tannery": 1,
+        "minecraft:dispensers/trial_chambers/chamber": 8,
+        "minecraft:pots/trial_chambers/corridor": 6,
+        "mvs:houses_common": 2,
+        "mvs:houses_uncommon": 1,
+        "terralith:underground/chest": 14
+      },
+      "unopenedLootContainers": 67,
+      "errors": [],
+      "materializedEyeItems": {},
+      "fullChunks": 591,
+      "chunkRecords": 2247,
+      "regionFiles": 6,
+      "world": "V11QA_baseline_A"
+    },
+    {
+      "lootTables": {
+        "minecraft:chests/simple_dungeon": 15,
+        "minecraft:chests/trial_chambers/corridor": 7,
+        "minecraft:chests/trial_chambers/reward": 1,
+        "minecraft:dispensers/trial_chambers/chamber": 7,
+        "minecraft:pots/trial_chambers/corridor": 14
+      },
+      "unopenedLootContainers": 44,
+      "errors": [],
+      "materializedEyeItems": {},
+      "fullChunks": 306,
+      "chunkRecords": 1560,
+      "regionFiles": 9,
+      "world": "V11QA_2x_A"
+    },
+    {
+      "lootTables": {
+        "minecraft:archaelogy/ruins": 12,
+        "minecraft:chests/ruined_portal": 1,
+        "minecraft:chests/simple_dungeon": 15,
+        "minecraft:chests/trial_chambers/corridor": 11,
+        "minecraft:chests/trial_chambers/entrance": 2,
+        "minecraft:chests/trial_chambers/intersection_barrel": 1,
+        "minecraft:chests/trial_chambers/reward": 2,
+        "minecraft:dispensers/trial_chambers/chamber": 18,
+        "minecraft:pots/trial_chambers/corridor": 36,
+        "mvs:general": 1,
+        "mvs:houses_common": 2,
+        "mvs:houses_uncommon": 3,
+        "nova_structures:chests/illager_camp": 1,
+        "nova_structures:chests/ruin_loot_master": 9,
+        "nova_structures:pots/pot_generic_ruin": 8,
+        "nova_structures:pots/pot_illager_camp": 2
+      },
+      "unopenedLootContainers": 124,
+      "errors": [],
+      "materializedEyeItems": {},
+      "fullChunks": 424,
+      "chunkRecords": 1854,
+      "regionFiles": 9,
+      "world": "V11QA_4x_A"
+    },
+    {
+      "lootTables": {
+        "minecraft:archaelogy/ruins": 45,
+        "minecraft:chests/ruined_portal": 1,
+        "minecraft:chests/simple_dungeon": 33,
+        "minecraft:chests/trial_chambers/corridor": 11,
+        "minecraft:chests/trial_chambers/entrance": 2,
+        "minecraft:chests/trial_chambers/intersection_barrel": 1,
+        "minecraft:chests/trial_chambers/reward": 2,
+        "minecraft:chests/village/village_cartographer": 2,
+        "minecraft:chests/village/village_savanna_house": 2,
+        "minecraft:dispensers/trial_chambers/chamber": 26,
+        "minecraft:pots/trial_chambers/corridor": 36,
+        "mvs:general": 1,
+        "mvs:houses_common": 4,
+        "mvs:houses_uncommon": 4,
+        "nova_structures:chests/ruin_loot_master": 11,
+        "nova_structures:pots/pot_generic_ruin": 12
+      },
+      "unopenedLootContainers": 193,
+      "errors": [
+        "r.-1.-2.mca:short region length=0",
+        "r.-1.2.mca:short region length=0",
+        "r.-2.-2.mca:short region length=0",
+        "r.-2.2.mca:short region length=0",
+        "r.-3.-1.mca:short region length=0",
+        "r.-3.-2.mca:short region length=0",
+        "r.-3.0.mca:short region length=0",
+        "r.-3.1.mca:short region length=0",
+        "r.0.-2.mca:short region length=0",
+        "r.0.2.mca:short region length=0",
+        "r.1.-1.mca:short region length=0",
+        "r.1.-2.mca:short region length=0",
+        "r.1.0.mca:short region length=0",
+        "r.1.1.mca:short region length=0",
+        "r.1.2.mca:short region length=0"
+      ],
+      "materializedEyeItems": {},
+      "fullChunks": 723,
+      "chunkRecords": 2478,
+      "regionFiles": 24,
+      "world": "V11QA_6x_A"
+    }
+  ],
+  "assertions": 2
+}

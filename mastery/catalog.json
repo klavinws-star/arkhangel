@@ -1,0 +1,779 @@
+[
+  {
+    "category": "ИИ",
+    "title": "mc-developing-mcp",
+    "status": "Исходники изучены",
+    "url": "https://github.com/PickAID/mc-developing-mcp",
+    "detail": "Evidence-first, ready Skill, ProbeJS, versioned sources. PolyForm Noncommercial; not executed."
+  },
+  {
+    "category": "ИИ",
+    "title": "ModLens",
+    "status": "Исходники изучены",
+    "url": "https://github.com/CreeperHost/modlens-mcp",
+    "detail": "Preflight mixin/AT/AW/assets/dependencies and source search. MIT; not executed."
+  },
+  {
+    "category": "ИИ",
+    "title": "mcdev-mcp",
+    "status": "Исходники изучены",
+    "url": "https://github.com/embeddedt/mcdev-mcp",
+    "detail": "Mappings and ModIndex tools, OSL-3.0; not executed."
+  },
+  {
+    "category": "ИИ",
+    "title": "mc-modpack-mcp",
+    "status": "Практически проверено",
+    "url": "cycles/012/competitor-mcp-benchmark.json",
+    "detail": "23 original unit tests, 11 MCP tools, 6 actual calls; filename conflicts alone insufficient."
+  },
+  {
+    "category": "ИИ",
+    "title": "MCPFabric",
+    "status": "Кандидат",
+    "url": "https://github.com/denfry/mcpfabric",
+    "detail": "Runtime observation and action; inspect local authority before testing."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Pakku 1.6.0",
+    "status": "Практически проверено",
+    "url": "cycles/012/pakku-results.json",
+    "detail": "Actual init/add/ls/export; TFG 286 projects, two exports."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Packwiz",
+    "status": "Метаданные проверены",
+    "url": "cycles/012/pack-audit.json",
+    "detail": "FO index and three metafile hashes; actual CLI not run this cycle."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Fabric predicate gate",
+    "status": "Практически проверено",
+    "url": "cycles/012/portable-gate-results.json",
+    "detail": "Three true version mismatches found, corrected; 484 native comparisons, six checks."
+  },
+  {
+    "category": "Инструменты",
+    "title": "PackTest",
+    "status": "Кандидат",
+    "url": "https://github.com/misode/packtest",
+    "detail": "Datapack GameTest framework; execute next on isolated fixture."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Blockbench",
+    "status": "Кандидат",
+    "url": "https://web.blockbench.net/docs/",
+    "detail": "Model/texture/animation creative workflow, not tested."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Misode mcmeta",
+    "status": "Кандидат",
+    "url": "https://github.com/misode/mcmeta",
+    "detail": "Versioned generated game data and schemas."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Modpack Studio QA",
+    "status": "Кандидат",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/modpack-studio-qa",
+    "detail": "Dedicated server CI claims; verify implementation and tests."
+  },
+  {
+    "category": "Сборки",
+    "title": "GT New Horizons",
+    "status": "Исходники изучены",
+    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack",
+    "detail": "Expert: staged cross-mod progression and quest-release CI."
+  },
+  {
+    "category": "Сборки",
+    "title": "TerraFirmaGreg",
+    "status": "Исходники изучены",
+    "url": "https://github.com/TerraFirmaGreg-Team/Modpack-Modern",
+    "detail": "Survival/engineering: recipe transformations and cohesive system."
+  },
+  {
+    "category": "Сборки",
+    "title": "Enigmatica 6",
+    "status": "Исходники изучены",
+    "url": "https://github.com/EnigmaticaModpacks/Enigmatica6",
+    "detail": "Normal/expert CI matrix and targeted recipe changes."
+  },
+  {
+    "category": "Сборки",
+    "title": "Fabulously Optimized",
+    "status": "Метаданные проверены",
+    "url": "https://github.com/Fabulously-Optimized/fabulously-optimized",
+    "detail": "Performance/visual defaults, Packwiz 6.5.0 index verified."
+  },
+  {
+    "category": "Сборки",
+    "title": "Crucial 2",
+    "status": "Исходники изучены",
+    "url": "https://github.com/VazkiiMods/crucial2",
+    "detail": "Vanilla+ consistency, sampled configs."
+  },
+  {
+    "category": "Сборки",
+    "title": "DawnCraft",
+    "status": "Публичное описание",
+    "url": "https://www.curseforge.com/minecraft/modpacks/dawn-craft",
+    "detail": "Adventure RPG: coordinated resource/data packs, quests and combat."
+  },
+  {
+    "category": "Сборки",
+    "title": "Prominence II",
+    "status": "Публичное описание",
+    "url": "https://modrinth.com/modpack/prominence-2-fabric",
+    "detail": "RPG campaigns and player onboarding; qualitative community criticism."
+  },
+  {
+    "category": "Сборки",
+    "title": "Cottage Witch",
+    "status": "Публичное описание",
+    "url": "https://www.curseforge.com/minecraft/modpacks/cottage-witch",
+    "detail": "Cozy magic, nature, everyday activities."
+  },
+  {
+    "category": "Сборки",
+    "title": "Create: Above and Beyond",
+    "status": "Публичное описание",
+    "url": "https://www.curseforge.com/minecraft/modpacks/create-above-and-beyond",
+    "detail": "Focused automation, bespoke integrations and trading."
+  },
+  {
+    "category": "Сборки",
+    "title": "All the Mods 10",
+    "status": "Публичное описание",
+    "url": "https://github.com/AllTheMods/ATM-10",
+    "detail": "Kitchen sink with central ATM Star objective; deep source study pending."
+  },
+  {
+    "category": "Сборки",
+    "title": "RLCraft",
+    "status": "Публичное описание",
+    "url": "https://www.curseforge.com/minecraft/modpacks/rlcraft",
+    "detail": "Hardcore survival; learn readable risk and recovery, not indiscriminate difficulty."
+  },
+  {
+    "category": "Сборки",
+    "title": "Better MC",
+    "status": "Публичное описание",
+    "url": "https://modrinth.com/modpack/better-mc-fabric-bmc2/",
+    "detail": "Vanilla+ exploration; detailed source study pending."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Genre-specific methodology",
+    "status": "Готово",
+    "url": "skill/MASTERY_RU.md",
+    "detail": "Game promise, loops, first session, release gates, independent benchmark."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Harbor 0.1.1",
+    "status": "Экспорт проверен",
+    "url": "cycles/012/experiments/harbor/build/modrinth/Harbor - Coastal Living-0.1.1.mrpack",
+    "detail": "1.21.1 Fabric, 8 JARs, optional six milestones: home, cooking, exploration. Not launched."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Workshop 0.1.1",
+    "status": "Экспорт проверен",
+    "url": "cycles/012/experiments/workshop/build/modrinth/Workshop - Mechanical Workshop-0.1.1.mrpack",
+    "detail": "1.20.1 Fabric, 6 JARs, optional six milestones: power, processing, automation. Not launched."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Source corpus",
+    "status": "Проверено",
+    "url": "cycles/012/upstream-index.json",
+    "detail": "10 exact repos / 72 files, source SHA; samples not redistributed."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 012",
+    "status": "Готово",
+    "url": "cycles/012/RESEARCH.md",
+    "detail": "Actual logs, findings, failures and limitations."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 013",
+    "status": "Готово",
+    "url": "CONTINUE.md",
+    "detail": "Next independent product and AI benchmarks."
+  },
+  {
+    "category": "ИИ",
+    "title": "mc_develop 0.1.15",
+    "status": "Практически проверено",
+    "url": "cycles/013/benchmark-results.json",
+    "detail": "Actual MCP reads local JAR and recipe, reports absent ProbeJS evidence."
+  },
+  {
+    "category": "ИИ",
+    "title": "ModLens 1.6.30",
+    "status": "Частично проверено",
+    "url": "cycles/013/modlens-compare.json",
+    "detail": "Actual pure parser corroborates exact JAR metadata; full server Prisma blocked."
+  },
+  {
+    "category": "ИИ",
+    "title": "mcdev-mcp 2.2.1 (use-ai-for-mc)",
+    "status": "Частично проверено",
+    "url": "cycles/013/mcp-discovery.json",
+    "detail": "Actual handshake, 31 tools; source index uninitialized; distinct from embeddedt."
+  },
+  {
+    "category": "ИИ",
+    "title": "AI metadata comparison",
+    "status": "Практически проверено",
+    "url": "cycles/013/ai-comparison.json",
+    "detail": "Two implementations agree on Farmer’s Delight loader >=0.19; broader benchmark pending."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Blockbench Headless MCP",
+    "status": "Практически проверено",
+    "url": "cycles/013/blockbench-results.json",
+    "detail": "Actual import/validate/export, 24 tools, five injected defects caught, model scope boundary."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Misode mcmeta 1.21.1",
+    "status": "Практически проверено",
+    "url": "cycles/013/mcmeta-pin.json",
+    "detail": "Pinned 136 registries, 1333 items; original design uses actual vanilla IDs."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Native creative validation",
+    "status": "Библиотечно проверено",
+    "url": "cycles/013/creative-native.json",
+    "detail": "4 actual native BlockModel / Java PNG checks, no render."
+  },
+  {
+    "category": "Сборки",
+    "title": "ATM10 source study",
+    "status": "Исходники изучены",
+    "url": "cycles/013/design-sources.json",
+    "detail": "Actual quest chapter and unification scripts; restricted license, no copying."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Harbor 0.2.0",
+    "status": "Экспорт проверен",
+    "url": "cycles/013/experiments/harbor/build/modrinth/Harbor - Coastal Living-0.2.0.mrpack",
+    "detail": "7 goals, actual sleep event, alternative fish stew; not launched."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Workshop 0.2.0",
+    "status": "Экспорт проверен",
+    "url": "cycles/013/experiments/workshop/build/modrinth/Workshop - Mechanical Workshop-0.2.0.mrpack",
+    "detail": "7 goals, actual Create trigger IDs and iron sheet; not launched."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Emberwatch 0.1.0",
+    "status": "Экспорт проверен",
+    "url": "cycles/013/experiments/emberwatch/build/modrinth/Emberwatch - Arcane Frontier-0.1.0.mrpack",
+    "detail": "14 mods, 8 goals, 1 recipe, original seal model and texture; not launched."
+  },
+  {
+    "category": "Творчество",
+    "title": "Field Seal editable model",
+    "status": "Практически проверено",
+    "url": "cycles/013/models/field_seal.bbmodel",
+    "detail": "Original editable model with embedded 32x32 texture."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 014",
+    "status": "Готово",
+    "url": "CONTINUE.md",
+    "detail": "Prioritize one real isolated playable vertical slice."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Native Fabric discovery and resolution",
+    "status": "Практически проверено",
+    "url": "cycles/014/resolver-results.json",
+    "detail": "6 positive client/server selections and negative missing Fabric API; no actual game."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Portable Fabric resolver",
+    "status": "Практически проверено",
+    "url": "skill/QUALIFICATION_RU.md",
+    "detail": "Explicit pinned inputs, isolated native selection; tampered pin rejected."
+  },
+  {
+    "category": "Инструменты",
+    "title": "PackTest 1.8.0",
+    "status": "Частично проверено",
+    "url": "cycles/014/packtest-resolve-results.json",
+    "detail": "Selected with Harbor SERVER (51 components), test packs drafted, not executed."
+  },
+  {
+    "category": "ИИ",
+    "title": "ModLens 1.6.30 MCP",
+    "status": "Практически проверено",
+    "url": "cycles/014/modlens-benchmark.json",
+    "detail": "Actual SQLite DB ingest, exact JAR retrieval and KubeJS index/search."
+  },
+  {
+    "category": "ИИ",
+    "title": "mcdev-mcp partial source index",
+    "status": "Частично проверено",
+    "url": "cycles/014/source-comparison.json",
+    "detail": "3 genuine mapped source files; exact ItemStack lookup with parser errors, no complete index."
+  },
+  {
+    "category": "Творчество",
+    "title": "Field Seal real render",
+    "status": "Практически проверено",
+    "url": "cycles/014/models/field_seal-preview.png",
+    "detail": "Actual Blockbench 256px render; stale revision rejected."
+  },
+  {
+    "category": "Творчество",
+    "title": "Field Seal texture animation",
+    "status": "Библиотечно проверено",
+    "url": "cycles/014/animation-native.json",
+    "detail": "4 frames, native parser and PNG checks; no game playback."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Harbor 0.3.0",
+    "status": "Экспорт проверен",
+    "url": "cycles/014/experiments/harbor/build/modrinth/Harbor - Coastal Living-0.3.0.mrpack",
+    "detail": "First-session route based on exact recipes; unchanged mod lock."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Workshop 0.3.0",
+    "status": "Экспорт проверен",
+    "url": "cycles/014/experiments/workshop/build/modrinth/Workshop - Mechanical Workshop-0.3.0.mrpack",
+    "detail": "First useful production path from exact recipes."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Emberwatch 0.2.0",
+    "status": "Экспорт проверен",
+    "url": "cycles/014/experiments/emberwatch/build/modrinth/Emberwatch - Arcane Frontier-0.2.0.mrpack",
+    "detail": "Original seal texture pulse, unchanged mod lock; no game playback."
+  },
+  {
+    "category": "Сборки",
+    "title": "Raspberry Flavoured and Tinkerer’s Quilt",
+    "status": "Исходники изучены",
+    "url": "cycles/014/external-sources.json",
+    "detail": "Actual advancement and tutorial quest patterns; no copying."
+  },
+  {
+    "category": "ИИ",
+    "title": "Blockbench ready AI Skills",
+    "status": "Исходники изучены",
+    "url": "cycles/014/external-sources.json",
+    "detail": "8 sampled skill files, check tool names against actual headless schemas."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Axiom / WorldPainter",
+    "status": "Кандидат",
+    "url": "https://www.worldpainter.net/trac/wiki/Scripting/API",
+    "detail": "Official documentation and blueprint workflow studied; not executed."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 015",
+    "status": "Готово",
+    "url": "CONTINUE.md",
+    "detail": "Next genuine isolated playtest and professional depth."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Native recipe execution 1.21.1",
+    "status": "Библиотечно проверено",
+    "url": "cycles/015/recipe-vanilla.json",
+    "detail": "Original Emberwatch recipe native codec, match, assemble and components; 5 checks, no world."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Native advancement codecs",
+    "status": "Частично проверено",
+    "url": "cycles/015/recipe-vanilla.json",
+    "detail": "3 vanilla entries pass; 5 require modded registry, unresolved."
+  },
+  {
+    "category": "ИИ",
+    "title": "Owner-scoped Mojmap lookup",
+    "status": "Практически проверено",
+    "url": "cycles/015/scoped-mapping.json",
+    "detail": "Actual ModLens parser; owner and descriptor enforced, 9 checks. Unscoped lookup returned wrong owners."
+  },
+  {
+    "category": "ИИ",
+    "title": "minecraft-skills MCP 0.1.13",
+    "status": "Практически проверено",
+    "url": "cycles/015/skills-benchmark.json",
+    "detail": "Actual format and texture checks, negative frame index denied; recipe schema missing."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Deepslate 0.27.3",
+    "status": "Практически проверено",
+    "url": "cycles/015/shelter-deepslate.json",
+    "detail": "Actual independent NBT writing and reading, 161-block original structure, 6 checks."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Native structure template",
+    "status": "Библиотечно проверено",
+    "url": "cycles/015/shelter-native.json",
+    "detail": "Actual load/save and rotation cross-check, 6 checks; no placement."
+  },
+  {
+    "category": "Творчество",
+    "title": "Lantern Wisp animated entity asset",
+    "status": "Практически проверено",
+    "url": "cycles/015/models/lantern_wisp_refined.bbmodel",
+    "detail": "4 bones, 12 cubes, 2 second loop, original texture, geometry and animation exports; no entity runtime."
+  },
+  {
+    "category": "Творчество",
+    "title": "Lantern Wisp refined render",
+    "status": "Практически проверено",
+    "url": "cycles/015/models/wisp-refined-preview.png",
+    "detail": "Actual renderer, corrected hinge attachment, real pose."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Harbor tide shelter candidate",
+    "status": "Библиотечно проверено",
+    "url": "cycles/015/world-design/tide_shelter.nbt",
+    "detail": "Original 9x7x7 shelter; independent NBT and native template verification, not installed."
+  },
+  {
+    "category": "Инструменты",
+    "title": "PackTest 1.8 exact-version tests",
+    "status": "Исходники изучены",
+    "url": "cycles/015/packtest-source-review.json",
+    "detail": "Exact upstream tag, 2 positive and 1 negative test prepared separately; no server execution."
+  },
+  {
+    "category": "ИИ",
+    "title": "Jahrome907 Minecraft Agent Skills",
+    "status": "Исходники изучены",
+    "url": "cycles/015/external-sources.json",
+    "detail": "Actual modding/testing/resourcepack/worldgen skills, MIT; reviewed, not installed as host instructions."
+  },
+  {
+    "category": "Сборки",
+    "title": "CASE professional progression study",
+    "status": "Исходники изучены",
+    "url": "cycles/015/external-sources.json",
+    "detail": "Actual six FTB chapters, MIT source; optional teaching goals, tier integration."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 016",
+    "status": "Готово",
+    "url": "cycles/016/RESEARCH.md",
+    "detail": "Native cross-system and asset loading results, interoperability, failures."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Native recipe-to-achievement flow",
+    "status": "Библиотечно проверено",
+    "url": "cycles/016/content-flow.json",
+    "detail": "12 native checks: recipe manager, exact predicate, explicit progress, command argument parsing; no game event."
+  },
+  {
+    "category": "Творчество",
+    "title": "Lantern Wisp native GeckoLib bake",
+    "status": "Библиотечно проверено",
+    "url": "cycles/016/geo-native.json",
+    "detail": "Actual GeckoLib 4.9.6 baked geometry and animation: 9 checks; no entity runtime."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Prismarine Schematic 1.3.0",
+    "status": "Практически проверено",
+    "url": "cycles/016/schematic-results.json",
+    "detail": "Sponge v2, 441 dense cells, zero mismatches; sparse omission becomes air. No WorldEdit paste."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Harbor shelter schematic exchange",
+    "status": "Библиотечно проверено",
+    "url": "cycles/016/world-design/tide_shelter.schem",
+    "detail": "Original 161-block shelter; exchange file, not installed."
+  },
+  {
+    "category": "ИИ",
+    "title": "minecraft-modding-mcp 8.2.0",
+    "status": "Частично проверено",
+    "url": "cycles/016/mcp-comparison.json",
+    "detail": "Real metadata matches same Farmer’s Delight fixture; method checks refused/timed out, memory caution."
+  },
+  {
+    "category": "Сборки",
+    "title": "Create Above and Beyond recipe architecture",
+    "status": "Исходники изучены",
+    "url": "cycles/016/external-sources.json",
+    "detail": "Pinned actual recipe modules and design lessons from player reviews; no code copying."
+  },
+  {
+    "category": "Сборки",
+    "title": "TerraFirmaGreg Modern recipe architecture",
+    "status": "Исходники изучены",
+    "url": "cycles/016/external-sources.json",
+    "detail": "Pinned actual cross-mod recipe integration, type-check configuration and release gates."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 017",
+    "status": "Готово",
+    "url": "cycles/017/RESEARCH.md",
+    "detail": "Actual results and resource limits."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Exact bytecode API crosscheck",
+    "status": "Практически проверено",
+    "url": "cycles/017/api-crosscheck.json",
+    "detail": "Three owner/descriptor pairs on original and mapped bytecode, wrong descriptor absent."
+  },
+  {
+    "category": "Творчество",
+    "title": "Lantern Wisp LabPBR data maps",
+    "status": "Библиотечно проверено",
+    "url": "cycles/017/pbr-results.json",
+    "detail": "1024 texels, seven authored materials, negative emission check; no shader render."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Tide Hamlet modular ensemble",
+    "status": "Библиотечно проверено",
+    "url": "cycles/017/world-design/tide_hamlet.nbt",
+    "detail": "Actual Deepslate transforms and NBT, 582 blocks, 219 connected floor positions; no placement."
+  },
+  {
+    "category": "ИИ",
+    "title": "embeddedt mcdev-mcp source review",
+    "status": "Исходники изучены",
+    "url": "cycles/017/external-sources.json",
+    "detail": "MappingIO, NeoFormRuntime and subprocess/cache architecture; not executed."
+  },
+  {
+    "category": "ИИ",
+    "title": "langyo Minecraft Mod MCP source review",
+    "status": "Исходники изучены",
+    "url": "cycles/017/external-sources.json",
+    "detail": "Bridge/stdio and detached game lifecycle; not executed."
+  },
+  {
+    "category": "Сборки",
+    "title": "Bliss and Cottage Witch cozy design",
+    "status": "Кандидат",
+    "url": "cycles/017/RESEARCH.md",
+    "detail": "Public design and anecdotal feedback; incomplete Bliss source sample."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 018",
+    "status": "Готово",
+    "url": "cycles/018/RESEARCH.md",
+    "detail": "Verified compile, MappingIO, quest tools, world design."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Mastery Wisp Java compile candidate",
+    "status": "Библиотечно проверено",
+    "url": "cycles/018/wisp-compile.json",
+    "detail": "Five compiled classes, registration, renderer, server owner/follow/NBT code. No runtime."
+  },
+  {
+    "category": "Творчество",
+    "title": "Mastery Wisp standalone content candidate",
+    "status": "Прототип проверен",
+    "url": "cycles/018/wisp-mod/README_RU.md",
+    "detail": "Own JAR with model/animation and previously native-tested recipe bytes. NeoForge only; no gameplay."
+  },
+  {
+    "category": "ИИ",
+    "title": "Native MappingIO exact API",
+    "status": "Практически проверено",
+    "url": "cycles/018/mappingio-results.json",
+    "detail": "Actual loader-relocated MappingIO 8269 classes, 3 exact methods, negative descriptor."
+  },
+  {
+    "category": "ИИ",
+    "title": "QuestGen obtainability heuristic",
+    "status": "Практически проверено",
+    "url": "cycles/018/quest-comparison.json",
+    "detail": "Actual name filter with controlled evidence; ordinary nonexistent ID passes. Need registry proof."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Universal Questbook selected validation",
+    "status": "Практически проверено",
+    "url": "cycles/018/quest-comparison.json",
+    "detail": "Actual upstream qid/SNBT/layout/task/dependency/text checks; four defects detected."
+  },
+  {
+    "category": "ИИ",
+    "title": "ParticleG FTB Quests Skill",
+    "status": "Исходники изучены",
+    "url": "cycles/018/external-sources.json",
+    "detail": "Pinned MIT ready skill, not installed or executed."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Tide Hamlet differentiated ensemble",
+    "status": "Библиотечно проверено",
+    "url": "cycles/018/world-design/tide_hamlet_refined.nbt",
+    "detail": "628 blocks, four connected activity zones, no live placement."
+  },
+  {
+    "category": "Сборки",
+    "title": "Bliss English guide and Blightfall design",
+    "status": "Исходники изучены",
+    "url": "cycles/018/RESEARCH.md",
+    "detail": "Actual guide samples, separate public narrative study; no playtest."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 019",
+    "status": "Готово",
+    "url": "cycles/019/RESEARCH.md",
+    "detail": "Verified native predicate, external inspector and purposeful quest chapter."
+  },
+  {
+    "category": "Творчество",
+    "title": "Wisp seal native visual boundary",
+    "status": "Библиотечно проверено",
+    "url": "cycles/019/native-overrides.json",
+    "detail": "Actual BakedOverride comparison, 6 boundary cases; isolated paper override pack, no render."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Exact KubeJS Java contract",
+    "status": "Практически проверено",
+    "url": "cycles/019/api-evidence.json",
+    "detail": "Actual javap signatures; Rhino/ProbeJS and recipe events not executed."
+  },
+  {
+    "category": "Геймдизайн",
+    "title": "Harbor life at the shore chapter",
+    "status": "Библиотечно проверено",
+    "url": "cycles/019/harbor-chapter/preview.html",
+    "detail": "7 actual vanilla advancement references, 6 roots, 4 optional, upstream SNBT and selected validation; no game."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Minecraft-Tools JAR inspector",
+    "status": "Практически проверено",
+    "url": "cycles/019/jar-inspector-results.json",
+    "detail": "Actual external tool: own Wisp JAR and 3 controlled fixtures; 6 checks, expected malformed exit2."
+  },
+  {
+    "category": "ИИ",
+    "title": "Minecraft-Tools diagnostic Skills",
+    "status": "Исходники изучены",
+    "url": "cycles/019/external-sources.json",
+    "detail": "Pinned jar/log tools; actual jar tool trial; unknown license, no redistribution."
+  },
+  {
+    "category": "ИИ",
+    "title": "MineMind quest graph and planner",
+    "status": "Исходники изучены",
+    "url": "cycles/019/source-api-index.json",
+    "detail": "Actual graph parser and LLM planner separation; no model/game execution."
+  },
+  {
+    "category": "Инструменты",
+    "title": "AutoQuestGen curated progression",
+    "status": "Исходники изучены",
+    "url": "cycles/019/external-sources.json",
+    "detail": "Actual curated opening steps and test sources; not executed."
+  },
+  {
+    "category": "Сборки",
+    "title": "Arcane Frontiers chapter comparison",
+    "status": "Практически проверено",
+    "url": "cycles/019/pack-study.json",
+    "detail": "75 quests in 3 actual chapters parsed; 40 checkmark, 34 item, 1 advancement, sample not playtest."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 020",
+    "status": "Готово",
+    "url": "cycles/020/RESEARCH.md",
+    "detail": "Actual MDG builds, exact runtime stage and professional graph comparisons."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Mastery Wisp official MDG build",
+    "status": "Практически проверено",
+    "url": "cycles/020/artifacts/masterywisp-0.1.0.jar",
+    "detail": "Actual Gradle 9.2.1 and ModDevGradle 2.0.147, five classes; no runtime."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Wisp native GameTest QA candidate",
+    "status": "Экспорт проверен",
+    "url": "cycles/020/artifacts/masterywisp-0.1.0-qa.jar",
+    "detail": "Three native tests compiled, separate QA JAR, not executed."
+  },
+  {
+    "category": "Инструменты",
+    "title": "Fabric PackTest isolated server stage",
+    "status": "Частично проверено",
+    "url": "cycles/020/fabric-stage.json",
+    "detail": "Actual server/libs/mods staged, positive and negative preflights blocked by EULA."
+  },
+  {
+    "category": "ИИ",
+    "title": "MineMind graph execution",
+    "status": "Практически проверено",
+    "url": "cycles/020/minemind-results.json",
+    "detail": "Actual graph builder on Harbor; cycle and absent dependency found, duplicate ID silently collapses."
+  },
+  {
+    "category": "Инструменты",
+    "title": "AutoQuestGen curated recipe comparison",
+    "status": "Практически проверено",
+    "url": "cycles/020/autoquestgen-results.json",
+    "detail": "Actual chain_for and 4/5 recipe output matches; no runtime reachability."
+  },
+  {
+    "category": "ИИ",
+    "title": "HeadlessMC Skill and MC-Runtime-Test",
+    "status": "Исходники изучены",
+    "url": "cycles/020/external-sources.json",
+    "detail": "Pinned MIT skill and real CI workflow, account rules and native test gates."
+  },
+  {
+    "category": "ИИ",
+    "title": "FTB Quests MCP live bridge",
+    "status": "Исходники изучены",
+    "url": "cycles/020/external-sources.json",
+    "detail": "Pinned backend contracts, live registry/schema and screenshot workflow; no bridge startup."
+  },
+  {
+    "category": "Доказательства",
+    "title": "Cycle 021",
+    "status": "Готово",
+    "url": "CONTINUE.md",
+    "detail": "Run prepared actual tests after EULA; stop repeating static work."
+  }
+]

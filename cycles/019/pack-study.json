@@ -1,0 +1,57 @@
+[
+  {
+    "file": "0_frontier.snbt",
+    "quests": 18,
+    "taskTypes": {
+      "checkmark": 10,
+      "item": 7,
+      "advancement": 1
+    },
+    "roots": 1,
+    "optional": 0,
+    "titleSamples": [
+      "Welcome to the Frontier",
+      "Know Your Recipes",
+      "What's That Block?",
+      "Read the Fine Print",
+      "Your First Map",
+      "The World in Your Hand"
+    ]
+  },
+  {
+    "file": "1_arcane_path.snbt",
+    "quests": 29,
+    "taskTypes": {
+      "item": 19,
+      "checkmark": 10
+    },
+    "roots": 1,
+    "optional": 0,
+    "titleSamples": [
+      "The Worn Notebook",
+      "First Source",
+      "Awakened Wood",
+      "Your First Glyph",
+      "A Touch of Magic",
+      "Three Glyphs Deep"
+    ]
+  },
+  {
+    "file": "3_wide_world.snbt",
+    "quests": 28,
+    "taskTypes": {
+      "item": 8,
+      "checkmark": 20
+    },
+    "roots": 1,
+    "optional": 0,
+    "titleSamples": [
+      "Compass of Biomes",
+      "Terralith Traveler",
+      "Strange New Lands",
+      "Wayfinder",
+      "Dynamic Village",
+      "Cartographer's Dream ★"
+    ]
+  }
+]

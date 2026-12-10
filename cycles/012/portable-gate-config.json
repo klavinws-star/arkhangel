@@ -1,0 +1,7 @@
+{
+  "java": "D:/MinecraftColony_1211/TLauncher/game/runtime/java-runtime-delta/windows/java-runtime-delta/bin/java.exe",
+  "javaSHA256": "0afb1170b83c156dfdb7f54bb34c9b058064175c329a5d80b782bcc9dbaa2164",
+  "loader": "D:\\MinecraftEngineeringLab\\toolchain\\fabric-0.19.3\\fabric-loader.jar",
+  "loaderSHA256": "73eed8c34bbad0320a2a3cba5346351e822f74f82b3f3c060574068474132958",
+  "tempRoot": "D:\\MinecraftEngineeringLab\\cycles\\012\\gate-tmp"
+}

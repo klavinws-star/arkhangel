@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "assertions": 2,
+  "pairs": 34,
+  "scope": "independent pair enumeration agrees with earlier canonical connector signatures for nonempty connectors; not block geometry"
+}

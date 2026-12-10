@@ -1,0 +1,28 @@
+{
+  "jar": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+  "sha256": "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56",
+  "configs": [
+    {
+      "entry": "yungsapi_neoforge.mixins.json",
+      "config": {
+        "required": true,
+        "minVersion": "0.8",
+        "package": "com.yungnickyoung.minecraft.yungsapi.mixin",
+        "compatibilityLevel": "JAVA_17",
+        "mixins": [
+          "IncreaseStructureWeightLimitMixinNeoForge"
+        ],
+        "injectors": {
+          "defaultRequire": 1
+        }
+      }
+    }
+  ],
+  "metadataMixinLines": [
+    "[[mixins]]",
+    "    config = \"yungsapi.mixins.json\"",
+    "[[mixins]]",
+    "    config = \"yungsapi_neoforge.mixins.json\""
+  ],
+  "scope": "declared mixin, actual bytecode changes intRange args to 1,5000; runtime application not verified"
+}

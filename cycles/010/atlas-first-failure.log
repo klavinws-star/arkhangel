@@ -1,0 +1,18 @@
+
+Exception in thread "main" java.lang.ExceptionInInitializerError
+	at AtlasProbe.main(AtlasProbe.java:17)
+Caused by: java.lang.NullPointerException
+	at java.base/java.io.Reader.<init>(Reader.java:168)
+	at java.base/java.io.InputStreamReader.<init>(InputStreamReader.java:123)
+	at net.minecraft.locale.Language.loadFromJson(Language.java:103)
+	at net.minecraft.locale.Language.parseTranslations(Language.java:92)
+	at net.minecraft.locale.Language.loadDefault(Language.java:43)
+	at net.minecraft.locale.Language.<clinit>(Language.java:37)
+	at AtlasProbe.main(AtlasProbe.java:17)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.execute(Main.java:484)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.run(Main.java:208)
+	at jdk.compiler/com.sun.tools.javac.launcher.Main.main(Main.java:135)
+ WARN StatusConsoleListener Advanced terminal features are not available in this environment
+

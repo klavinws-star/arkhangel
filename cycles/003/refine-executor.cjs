@@ -1,0 +1,16 @@
+const fs=require('node:fs'),path=require('node:path');
+const f=path.resolve(__dirname,'../../skill/scripts/task-executor.cjs'),t=path.join(__dirname,'test-executor.cjs');
+fs.copyFileSync(path.join(__dirname,'executor-results.json'),path.join(__dirname,'executor-before-abort-race.json'));
+let s=fs.readFileSync(f,'utf8');
+const anchor='const result=await prepare({units,signal:owner.controller.signal,generation:owner.generation});';
+if(!s.includes(anchor))throw Error('anchor missing');
+s=s.replace(anchor,`const signal=owner.controller.signal;let abortHandler;
+    const aborted=new Promise(resolve=>{abortHandler=()=>resolve(null);signal.addEventListener('abort',abortHandler,{once:true});});
+    let result;try{result=await Promise.race([Promise.resolve().then(()=>{if(!this.#live(owner))return null;return prepare({units,signal,generation:owner.generation});}),aborted]);}finally{signal.removeEventListener('abort',abortHandler);}`);
+fs.writeFileSync(f,s);
+let q=fs.readFileSync(t,'utf8');
+q=q.replace("const cancelled=t.stop();","await new Promise(r=>setImmediate(r));const cancelled=t.stop();");
+q=q.replace("d.resolve({actual:4,success:true});const oldReceipt=await old;","const oldReceipt=await old;check('cancel settles even before old promise',()=>assert.equal(oldReceipt.status,'cancelled'));d.resolve({actual:4,success:true});await new Promise(r=>setImmediate(r));");
+q=q.replace("hang.resolve({actual:1});await timed;","const tr=await timed;check('deadline settles uncooperative wait',()=>assert.equal(tr.status,'cancelled'));hang.resolve({actual:1});await new Promise(r=>setImmediate(r));");
+q=q.replace("deadline marks receipt but does not force settle noncooperative promise","deadline settles executor receipt; underlying prepare can continue, cannot mutate fixture directly");
+fs.writeFileSync(t,q);

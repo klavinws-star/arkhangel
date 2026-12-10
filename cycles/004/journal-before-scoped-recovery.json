@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "assertions": 17,
+  "tests": [
+    "same ID no second submit",
+    "different fingerprint rejected",
+    "actual child exit 74",
+    "durable running claim",
+    "replay denied",
+    "recover after confirmed child exit",
+    "unknown persisted",
+    "unknown cannot dispatch",
+    "wrong dispatch denied",
+    "unconfirmed stop denied",
+    "actual readback completes",
+    "duplicate reconciliation denied",
+    "terminal receipt survives reopen",
+    "terminal replay denied",
+    "partial measured",
+    "inconsistent observation rejected",
+    "zero delta blocked"
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "task": "crash",
+      "state": "queued",
+      "data": "{}"
+    },
+    {
+      "seq": 2,
+      "task": "crash",
+      "state": "dispatched",
+      "data": "{\"dispatch\":\"217ac38120d2fecb90850138f4063f9ef430ba41053cb40e2f5b80f0886c3cb4\"}"
+    },
+    {
+      "seq": 3,
+      "task": "crash",
+      "state": "unknown",
+      "data": "{\"reason\":\"owner proved old worker stopped\"}"
+    },
+    {
+      "seq": 4,
+      "task": "crash",
+      "state": "completed",
+      "data": "{\"delta\":3,\"proof\":{\"dispatch\":\"217ac38120d2fecb90850138f4063f9ef430ba41053cb40e2f5b80f0886c3cb4\",\"items\":3,\"workerStopped\":true,\"source\":\"separate fixture file read after child exit\"}}"
+    },
+    {
+      "seq": 5,
+      "task": "partial",
+      "state": "queued",
+      "data": "{}"
+    },
+    {
+      "seq": 6,
+      "task": "partial",
+      "state": "dispatched",
+      "data": "{\"dispatch\":\"bde8943feed2820b48b7f4f064fda79f7bd82dbac372751d45c294020b4a028e\"}"
+    },
+    {
+      "seq": 7,
+      "task": "partial",
+      "state": "partial",
+      "data": "{\"delta\":2,\"proof\":{\"dispatch\":\"bde8943feed2820b48b7f4f064fda79f7bd82dbac372751d45c294020b4a028e\",\"items\":5,\"workerStopped\":true,\"source\":\"fixture\"}}"
+    },
+    {
+      "seq": 8,
+      "task": "blocked",
+      "state": "queued",
+      "data": "{}"
+    },
+    {
+      "seq": 9,
+      "task": "blocked",
+      "state": "dispatched",
+      "data": "{\"dispatch\":\"25ba7537a8a55815001b25468352323ae9b6e24ed30a90dae045ad20a4dc6951\"}"
+    },
+    {
+      "seq": 10,
+      "task": "blocked",
+      "state": "blocked",
+      "data": "{\"delta\":0,\"proof\":{\"dispatch\":\"25ba7537a8a55815001b25468352323ae9b6e24ed30a90dae045ad20a4dc6951\",\"items\":5,\"workerStopped\":true,\"source\":\"fixture\"}}"
+    }
+  ],
+  "scope": "exclusive owner fixture; separate file observation, actual child abrupt exit, not game or OS power loss; caller must prove stopped, no production coordinator integration"
+}

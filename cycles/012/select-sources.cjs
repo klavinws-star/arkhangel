@@ -1,0 +1,9 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');const idx=require('./upstream-index.json');const wanted={
+'PickAID/mc-developing-mcp':['skills/mc-develop-first/SKILL.md','skills/mc-develop-first/references/kubejs-probejs.md','skills/mc-develop-first/references/result-interpretation.md','apps/mcp-server/src/core/tools/mcp-workspace-preparation-workflow.ts','apps/mcp-server/src/core/context-query/context-query-executor.ts','apps/mcp-server/src/core/tools/mcp-structured-content-kubejs-quality.test.ts'],
+'embeddedt/mcdev-mcp':['src/main/java/com/embeddedt/mcdevmcp/mappings/SearchMappingsTool.java','src/main/java/com/embeddedt/mcdevmcp/modindex/ModIndexTools.java'],
+'dcd887/mc-modpack-mcp':['skills/mc-modpack-helper/SKILL.md','__tests__/unit.test.ts','src/index.ts','src/cli.ts','src/rules.json'],
+'CreeperHost/modlens-mcp':['src/tools/compat-check.ts','src/tools/kubejs.ts','src/tools/mixin-scan.ts','src/tools/compat-check.test.ts','src/security.test.ts'],
+'Fabulously-Optimized/fabulously-optimized':['Packwiz/1.21.1/index.toml'],
+'TerraFirmaGreg-Team/Modpack-Modern':['pakku-lock.json'],
+};
+(async()=>{for(const r of idx){for(const f of wanted[r.repo]||[]){if(!r.paths.includes(f))continue;try{const u='https://raw.githubusercontent.com/'+r.repo+'/'+r.commit+'/'+f;const q=await fetch(u,{signal:AbortSignal.timeout(10000)});if(!q.ok)throw Error(q.status);const b=Buffer.from(await q.arrayBuffer());if(b.length>4000000)throw Error('limit');const d=path.join(__dirname,'upstream',r.repo.replace('/','--'),f);fs.mkdirSync(path.dirname(d),{recursive:true});fs.writeFileSync(d,b);r.files.push({path:f,sha256:crypto.createHash('sha256').update(b).digest('hex'),bytes:b.length});console.log(r.repo,f,b.length)}catch(e){console.log('FAILED',r.repo,f,String(e));}}}fs.writeFileSync(path.join(__dirname,'upstream-index.json'),JSON.stringify(idx,null,2));})().catch(console.error);

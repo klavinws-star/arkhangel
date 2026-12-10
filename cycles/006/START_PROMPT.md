@@ -1,0 +1,2 @@
+# Cycle 006 input
+Investigate mod_data, missing NBT, historical generation and YUNG mixin; external durable executor and verified owner/cancel/recovery; recheck GameTest; spark/JFR/GC/frames; quest/recipe/progression graph. Update Skill/site/archive without changing working projects.

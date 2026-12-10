@@ -1,0 +1,2 @@
+RESULT {"startTime":1000,"endTime":3000,"interval":4000,"numberOfTicks":40,"threads":0,"windows":1,"windowStatistics":0,"scope":"native spark protobuf summary; not full call-tree decoding","assertions":3,"fixture":true}
+

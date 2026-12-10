@@ -1,0 +1,265 @@
+{
+	"meta": {
+		"format_version": "5.0",
+		"model_format": "java_block",
+		"box_uv": false
+	},
+	"name": "Emberwatch Field Seal",
+	"model_identifier": "",
+	"visible_box": [
+		1,
+		1,
+		0
+	],
+	"resolution": {
+		"width": 16,
+		"height": 16
+	},
+	"elements": [
+		{
+			"uuid": "48077bac-0db3-42a2-a9ae-d2d5ff9da01e",
+			"name": "engraved brass plate",
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"color": 0,
+			"type": "cube",
+			"from": [
+				3,
+				3,
+				7
+			],
+			"to": [
+				13,
+				13,
+				9
+			],
+			"box_uv": false,
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						0,
+						8,
+						8
+					],
+					"texture": 0
+				},
+				"east": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": 0
+				},
+				"south": {
+					"uv": [
+						0,
+						0,
+						8,
+						8
+					],
+					"texture": 0
+				},
+				"west": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": 0
+				},
+				"up": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": 0
+				},
+				"down": {
+					"uv": [
+						8,
+						0,
+						16,
+						4
+					],
+					"texture": 0
+				}
+			},
+			"rescale": false,
+			"locked": false,
+			"render_order": "default",
+			"allow_mirror_modeling": true,
+			"autouv": 0
+		},
+		{
+			"uuid": "e54633ab-ef50-4248-bbbc-3c6866823735",
+			"name": "cube",
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"color": 1,
+			"type": "cube",
+			"from": [
+				6.5,
+				13,
+				7.25
+			],
+			"to": [
+				9.5,
+				15,
+				8.75
+			],
+			"box_uv": false,
+			"faces": {
+				"north": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": 0
+				},
+				"east": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": 0
+				},
+				"south": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": 0
+				},
+				"west": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": 0
+				},
+				"up": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": 0
+				},
+				"down": {
+					"uv": [
+						0,
+						8,
+						4,
+						12
+					],
+					"texture": 0
+				}
+			},
+			"rescale": false,
+			"locked": false,
+			"render_order": "default",
+			"allow_mirror_modeling": true,
+			"autouv": 0
+		}
+	],
+	"groups": [],
+	"outliner": [
+		"48077bac-0db3-42a2-a9ae-d2d5ff9da01e",
+		"e54633ab-ef50-4248-bbbc-3c6866823735"
+	],
+	"textures": [
+		{
+			"uuid": "05736644-d35c-401b-934a-13d41761c820",
+			"name": "field_seal.png",
+			"source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA1UlEQVR42mPQUlH/P5CYAUREWGiShSnRC8NwB9xbHkIShjmAVH3oGMUBv+70/1+UYowXw9TAHEBIPSGM4gCQgK2ENByDLNtqJociBtNIcweALIY5ANkRdHEAzFKQA96ma6E4At0BVE2EIINhloEs/r/bD4yRHYHuAKplw0HjAOQoAFlM9yhAToTIGFcipGo5gJ4N0S2neS4YFAURsZjqDhjQymhAq2NKfUBxCIAIUMLCVt3CMC3lGXC1BZANoKX8qAMGhwMGPBeMOmC0HBh1wGg5MJAYADZoROTgAyV1AAAAAElFTkSuQmCC",
+			"path": "D:/MinecraftEngineeringLab/cycles/013/models/original-pack/assets/emberwatch/textures/item/field_seal.png",
+			"width": 32,
+			"height": 32,
+			"uv_width": 16,
+			"uv_height": 16,
+			"folder": "item",
+			"namespace": "emberwatch",
+			"id": "seal",
+			"particle": true,
+			"use_as_default": false,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"visible": true,
+			"internal": true,
+			"saved": true
+		}
+	],
+	"java_block_version": "1.9.0",
+	"credit": "ARKHANGEL Mastery Lab original field seal",
+	"variable_placeholders": "",
+	"variable_placeholder_buttons": [],
+	"timeline_setups": [],
+	"unhandled_root_fields": {},
+	"display": {
+		"firstperson_righthand": {
+			"rotation": [
+				0,
+				-20,
+				0
+			],
+			"scale": [
+				0.65,
+				0.65,
+				0.65
+			]
+		},
+		"ground": {
+			"translation": [
+				0,
+				2,
+				0
+			],
+			"scale": [
+				0.5,
+				0.5,
+				0.5
+			]
+		},
+		"gui": {
+			"rotation": [
+				15,
+				25,
+				0
+			],
+			"scale": [
+				0.9,
+				0.9,
+				0.9
+			]
+		}
+	},
+	"ai_used": true,
+	"ai_agents": "MasteryLab"
+}
