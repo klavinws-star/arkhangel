@@ -28,7 +28,7 @@ var qaLink *qaDesktopLink
 var qaTools = []Tool{
 	tool("qa_status", "Read the shared QA Task Manager status.", map[string]any{}),
 	tool("qa_tasks", "Read evidence for tasks submitted by this scoped connection.", map[string]any{}),
-	tool("qa_inventory", "Queue read-only inventory of the owner-pinned workspace.", map[string]any{}),
+	tool("qa_inventory", "Queue read-only inventory. Reuse the same optional 32 lowercase hex requestId to reconcile a lost response within this grant.", map[string]any{"requestId": S("Stable request ID: 32 lowercase hexadecimal characters")}),
 	tool("qa_cancel", "Request cancellation of a task owned by this connection.", map[string]any{"id": S("Task ID")}, "id"),
 	tool("qa_stop", "Revoke this connection and request cancellation of its tasks only.", map[string]any{}),
 }
@@ -43,9 +43,10 @@ func isQATool(name string) bool {
 }
 func initQALink() error {
 	origin, token, root := os.Getenv("ARK_QA_LINK_ORIGIN"), os.Getenv("ARK_QA_LINK_TOKEN"), os.Getenv("ARK_QA_LINK_ROOT")
- rootPin := os.Getenv("ARK_QA_LINK_ROOT_PIN")
+	rootPin := os.Getenv("ARK_QA_LINK_ROOT_PIN")
+	expectedGrantHash := os.Getenv("ARK_QA_LINK_GRANT_HASH")
 	// Never propagate the capability to descendants of Desktop.
-	for _, k := range []string{"ARK_QA_LINK_ORIGIN", "ARK_QA_LINK_TOKEN", "ARK_QA_LINK_ROOT", "ARK_QA_LINK_ROOT_PIN"} {
+	for _, k := range []string{"ARK_QA_LINK_ORIGIN", "ARK_QA_LINK_TOKEN", "ARK_QA_LINK_ROOT", "ARK_QA_LINK_ROOT_PIN", "ARK_QA_LINK_GRANT_HASH"} {
 		_ = os.Unsetenv(k)
 	}
 	u, e := url.Parse(origin)
@@ -68,18 +69,18 @@ func initQALink() error {
 	}
 	tr := &http.Transport{Proxy: nil, DialContext: (&net.Dialer{Timeout: 2 * time.Second}).DialContext, DisableKeepAlives: true, MaxResponseHeaderBytes: 8192}
 	qaLink = &qaDesktopLink{origin: origin, endpoint: origin + "/api/client", token: token, root: root, http: &http.Client{Transport: tr, Timeout: 5 * time.Second, CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse }}}
-	 binding, e := qaLink.call("binding", nil)
- if e != nil || binding["root"] != root || binding["rootPin"] != rootPin {
-  qaLink = nil
-  return fmt.Errorf("manager workspace binding mismatch")
- }
- grantHash, ok := binding["grantHash"].(string)
- if !ok || !regexp.MustCompile(`^[a-f0-9]{64}$`).MatchString(grantHash) {
-  qaLink = nil
-  return fmt.Errorf("manager grant binding missing")
- }
- // The scoped connection must not inherit normal Desktop shell/input tools.
- tools = append([]Tool(nil), qaTools...)
+	binding, e := qaLink.call("binding", nil)
+	if e != nil || binding["root"] != root || binding["rootPin"] != rootPin {
+		qaLink = nil
+		return fmt.Errorf("manager workspace binding mismatch")
+	}
+	grantHash, ok := binding["grantHash"].(string)
+	if !ok || !regexp.MustCompile(`^[a-f0-9]{64}$`).MatchString(grantHash) || expectedGrantHash != grantHash {
+		qaLink = nil
+		return fmt.Errorf("manager grant binding missing")
+	}
+	// The scoped connection must not inherit normal Desktop shell/input tools.
+	tools = append([]Tool(nil), qaTools...)
 	return nil
 }
 func (l *qaDesktopLink) call(action string, a map[string]any) (map[string]any, error) {
@@ -90,6 +91,12 @@ func (l *qaDesktopLink) call(action string, a map[string]any) (map[string]any, e
 			return nil, fmt.Errorf("strict task ID required")
 		}
 		body["id"] = id
+	} else if action == "inventory" && len(a) != 0 {
+		id, ok := a["requestId"].(string)
+		if !ok || len(a) != 1 || !regexp.MustCompile(`^[a-f0-9]{32}$`).MatchString(id) {
+			return nil, fmt.Errorf("strict request ID required")
+		}
+		body["requestId"] = id
 	} else if len(a) != 0 {
 		return nil, fmt.Errorf("unexpected arguments")
 	}

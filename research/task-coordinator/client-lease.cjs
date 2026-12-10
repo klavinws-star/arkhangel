@@ -1,9 +1,9 @@
 'use strict';
 // A single optional manager-lifetime capability. No durable second task ledger.
-const {randomBytes,timingSafeEqual}=require('node:crypto');
+const {randomBytes,timingSafeEqual,createHash,randomUUID}=require('node:crypto');
 function createClientLease({enabled,provisioning=false,binding,submit,cancel,view}){
  let token=enabled?randomBytes(32).toString('hex'):null;
- const owned=new Set();let revoked=false;
+ const owned=new Set(),requests=new Map();let revoked=false;const scopeId=randomBytes(32).toString("hex");
  function authentic(header){
   if(!token||typeof header!=='string')return false;
   const a=Buffer.from(header),b=Buffer.from('Bearer '+token);
@@ -24,14 +24,25 @@ function createClientLease({enabled,provisioning=false,binding,submit,cancel,vie
   if(revoked)return {code:403,data:{error:'client revoked'}};
   if(!body||typeof body!=='object'||Array.isArray(body))return {code:400,data:{error:'invalid request'}};
   const action=body.action,keys=Object.keys(body).sort().join();
-  if(action==='cancel'?keys!=='action,id'||typeof body.id!=='string':keys!=='action')return {code:400,data:{error:'invalid arguments'}};
+  if(action==='cancel'?keys!=='action,id'||typeof body.id!=='string':action==='inventory'?!(keys==='action'||keys==='action,requestId'&&typeof body.requestId==='string'&&/^[a-f0-9]{32}$/.test(body.requestId)):keys!=='action')return {code:400,data:{error:'invalid arguments'}};
   switch(action){
    case 'binding':return binding?{code:200,data:binding}:{code:403,data:{error:'binding unavailable'}};
    case 'status':return {code:200,data:{...view(false),client:status()}};
    case 'tasks':return {code:200,data:{tasks:view(true).filter(t=>owned.has(t.id)).map(t=>({id:t.id,kind:t.kind,state:t.state,waitReason:t.waitReason,needsReview:t.needsReview,receipt:t.receipt}))}};
    case 'inventory':{
-    if(owned.size>=20)return {code:409,data:{error:'client task limit'}};
-    const r=submit('file-inventory');if(r.code===201)owned.add(r.data.id);return r;
+    // The local grant owns one bounded request namespace. A caller may
+    // reconcile the same read-only request, never retry across a new grant.
+    const requestId=body.requestId;
+    let id=requestId?requests.get(requestId):undefined;
+    if(!id){
+     if(owned.size>=20)return {code:409,data:{error:'client task limit'}};
+     id=requestId?createHash('sha256').update(JSON.stringify(['inventory-v1',scopeId,binding.grantHash,requestId])).digest('hex'):randomUUID();
+     if(requestId)requests.set(requestId,id);
+     // Reserve ownership before enqueue: even a commit followed by a lost
+     // response must remain visible and revocable. Failed slots stay bounded.
+     owned.add(id);
+    }
+    return submit('file-inventory',id);
    }
    case 'cancel':return owned.has(body.id)&&cancel(body.id)?{code:200,data:{cancellationRequested:true}}:{code:409,data:{error:'not an owned cancellable task'}};
    case 'stop':return {code:202,data:revoke()};

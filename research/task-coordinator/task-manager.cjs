@@ -14,7 +14,7 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,reviewExecutor}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
@@ -29,6 +29,8 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  let c,learning,professional;
  try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig)}catch(e){learning?.close();c?.close();release();throw e}
  const appReview=require('./app-review-runner.cjs');
+ const reviewAccess=require('./review-access.cjs').createReviewAccess(c);
+ const executeReview=reviewExecutor??appReview.runAppReview;
  const review=allowAppReview?appReview.reviewSpec(professional,html,js):null;
  if(allowAppReview&&!review){learning.close();c.close();release();throw Error('pinned App Builder reference unavailable')}
  if(review)CATALOG=Object.freeze({...CATALOG,'app-review':Object.freeze({title:'Application review / App Builder',skill:'app-builder 0.4.0 (candidate evaluation)',workspace:'local read-only browser',resources:Object.freeze(['app-review:'+review.binding,'browser:offline'])})});
@@ -37,6 +39,12 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  const session=randomBytes(32).toString('hex'),active=new Map(),faults=new Set();
  let enabled=false,closing=false,stopping=false,pausedByOwner=c.db.prepare("SELECT count(*) n FROM tasks").get().n>0;
  const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(!matches(t)?"configuration-unavailable-or-changed":pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id),timing:taskTiming(c.history(t.id))}));
+ async function runReview(job,signal){
+  if(signal.aborted)throw Error('review cancelled before launch');
+  const reviewCode=reviewAccess.open(job);
+  try{return await executeReview({coordinator:c,job,signal,origin:'http://127.0.0.1:'+server.address().port,reviewCode,spec:review})}
+  finally{reviewAccess.close(job)}
+ }
  function pump(){
   if(!enabled||closing||stopping)return;
   for(;;){
@@ -44,15 +52,22 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    const descriptor=Object.hasOwn(CATALOG,job.kind)?CATALOG[job.kind]:null;
    if(!descriptor||!matches(job)){faults.add(job.id);continue}
    const abort=new AbortController();active.set(job.id,abort);
-   Promise.resolve().then(()=>job.kind==='file-inventory'?runInventory({coordinator:c,job,config:inventory,signal:abort.signal}):job.kind==='app-review'?appReview.runAppReview({coordinator:c,job,signal:abort.signal,origin:'http://127.0.0.1:'+server.address().port,session,spec:review,profiles:professional}):job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
+   Promise.resolve().then(()=>job.kind==='file-inventory'?runInventory({coordinator:c,job,config:inventory,signal:abort.signal}):job.kind==='app-review'?runReview(job,abort.signal):job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
     .catch(()=>faults.add(job.id)).finally(()=>{active.delete(job.id);if(stopping&&active.size===0)stopping=false;try{pump()}catch{enabled=false}});
   }
  }
- function enqueue(kind){
+ function enqueue(kind,id){
   if(stopping||closing)return {code:409,data:{error:'stop pending'}};
   if(!Object.hasOwn(CATALOG,kind))return {code:400,data:{error:'invalid kind'}};
+  if(id!==undefined){
+   const existing=c.get(id);
+   if(existing){
+    if(existing.kind!==kind||!matches(existing))return {code:409,data:{error:'request identity conflict'}};
+    return {code:200,data:{id:existing.id,reused:true,state:existing.state}};
+   }
+  }
   if(list().length>=200)return {code:409,data:{error:'QA task limit reached'}};
-  const t=c.enqueue({kind,resources:resourcesFor(kind)});if(!pausedByOwner)enabled=true;pump();return {code:201,data:{id:t.id}};
+  const t=c.enqueue({id,kind,resources:resourcesFor(kind)});if(!pausedByOwner)enabled=true;pump();return {code:201,data:{id:t.id}};
  }
  function cancelOwned(id){
   const t=c.get(id);if(!t)return false;
@@ -72,6 +87,11 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    if(req.headers.host!==host)return reply(res,403,{error:'host denied'});
    if(req.method==='GET'&&req.url==='/')return reply(res,200,html,'text/html; charset=utf-8');
    if(req.method==='GET'&&req.url==='/ui.js')return reply(res,200,js,'text/javascript; charset=utf-8');
+   const scope=reviewAccess.authenticate(req.headers.authorization);
+   if(scope){
+    const r=reviewAccess.read(scope,req.method,req.url,{admission:()=>admission.refresh(),professional:()=>professional.view(),learning:()=>learning.view()});
+    return reply(res,r.code,r.data);
+   }
    if(req.url==='/api/client'){
     if(!client.authentic(req.headers.authorization))return reply(res,401,{error:'client grant required'});
     if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});

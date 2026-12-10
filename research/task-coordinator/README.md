@@ -41,3 +41,6 @@ See OWNER_LINK_QA.md, PROFESSIONAL_CATALOG_QA.md and NEXT_STAGE_012.md. Existing
 
 ## Checkpoint 012 — existing product panel
 See PRODUCT_PANEL_QA.md, APP_REVIEW_QA.md and NEXT_STAGE_013.md. Existing PanelWindow now builds an opt-in local task candidate with actual external UIA acceptance. Professional read-only browser review candidate gated by 3072 MiB; browser execution not qualified. No production replacement.
+
+## Checkpoint 013 — request reconciliation and review scope
+See SCOPED_RETRY_QA.md, REVIEW_ACCESS_QA.md, RELEASE_BLOCKERS_013.md and NEXT_STAGE_014.md. Actual Go QA client supports scoped read-only inventory request reconciliation; audit browser candidate no longer receives the owner credential. No actual browser qualification or production deployment.

@@ -13,6 +13,7 @@ namespace Arkhangel.QA {
  internal sealed partial class QaManagerSession {
   Process ai; FileStream aiFile; int aiSeq; bool aiStarted,grantIssued,grantRevoked,clientFault;
   Dictionary<string,string> ownerConfig;
+  string inventoryRequestId; bool inventoryDedupe;
   internal bool ClientRunning {get{return ai!=null&&aiStarted&&!ai.HasExited;}}
   internal bool ClientGrantIssued {get{return grantIssued;}}
   internal bool ClientGrantRevoked {get{return grantRevoked;}}
@@ -45,8 +46,8 @@ namespace Arkhangel.QA {
    if(Convert.ToInt32(d["id"])!=id||d.ContainsKey("error"))throw new IOException("Local client rejected request");
    return Dict(d["result"]);
   }
-  internal Dictionary<string,object> ClientCall(string name){
-   var d=Rpc("tools/call",new Dictionary<string,object>{{"name",name},{"arguments",Empty()}});
+  internal Dictionary<string,object> ClientCall(string name,Dictionary<string,object> args=null){
+   var d=Rpc("tools/call",new Dictionary<string,object>{{"name",name},{"arguments",args??Empty()}});
    if(Convert.ToBoolean(d["isError"]))throw new IOException("Local client operation denied");
    var a=d["content"] as System.Collections.IList;
    if(a==null||a.Count!=1)throw new IOException("Invalid client response");
@@ -67,7 +68,7 @@ namespace Arkhangel.QA {
     foreach(string k in new[]{"SystemRoot","WINDIR","SystemDrive","TEMP","TMP"}){var v=Environment.GetEnvironmentVariable(k);if(v!=null)p.EnvironmentVariables[k]=v;}
     p.EnvironmentVariables["USERPROFILE"]=home;
     p.EnvironmentVariables["ARK_QA_LINK_ORIGIN"]=Url;p.EnvironmentVariables["ARK_QA_LINK_TOKEN"]=token;
-    p.EnvironmentVariables["ARK_QA_LINK_ROOT"]=root;p.EnvironmentVariables["ARK_QA_LINK_ROOT_PIN"]=rootPin;
+    p.EnvironmentVariables["ARK_QA_LINK_ROOT"]=root;p.EnvironmentVariables["ARK_QA_LINK_ROOT_PIN"]=rootPin;p.EnvironmentVariables["ARK_QA_LINK_GRANT_HASH"]=Field(binding,"grantHash");
     ai=new Process{StartInfo=p};ai.ErrorDataReceived+=delegate{};
     if(!ai.Start())throw new IOException("Client launch unconfirmed");aiStarted=true;ai.BeginErrorReadLine();
     // Drop the copy held by ProcessStartInfo after launch. No token in logs.
@@ -76,12 +77,23 @@ namespace Arkhangel.QA {
     var list=Rpc("tools/list",Empty())["tools"] as System.Collections.IList;
     if(list==null||list.Count!=5)throw new IOException("Unexpected tool scope");
     var expected=new HashSet<string>{"qa_status","qa_tasks","qa_inventory","qa_cancel","qa_stop"};
-    foreach(var item in list)if(!expected.Remove(Field(Dict(item),"name")))throw new IOException("Unexpected tool");
+        inventoryDedupe=false;
+    foreach(var item in list){
+     var tool=Dict(item);string name=Field(tool,"name");
+     if(!expected.Remove(name))throw new IOException("Unexpected tool");
+     if(name=="qa_inventory"){
+      var schema=Dict(tool["inputSchema"]);var properties=Dict(schema["properties"]);
+      inventoryDedupe=properties.ContainsKey("requestId");
+     }
+    }
     ClientCall("qa_status");return "Local QA client connected: five scoped commands (not ChatGPT)";
    }catch{try{RevokeClient();}catch{}throw;}
   }
   internal string QueueInventory(){
-   return Field(ClientCall("qa_inventory"),"id");
+      if(!inventoryDedupe)return Field(ClientCall("qa_inventory"),"id");
+   if(inventoryRequestId==null)inventoryRequestId=Guid.NewGuid().ToString("N");
+   string id=Field(ClientCall("qa_inventory",new Dictionary<string,object>{{"requestId",inventoryRequestId}}),"id");
+   inventoryRequestId=null;return id;
   }
   internal void RevokeClient(){
    // Revoke on the manager first, before waiting for the local process.
@@ -92,7 +104,7 @@ namespace Arkhangel.QA {
   internal void ResetClient(){
    if(ClientRunning)throw new IOException("Stop client before restart");
    if(ai!=null){ai.Dispose();ai=null;}aiStarted=false;
-   if(aiFile!=null){aiFile.Dispose();aiFile=null;}grantIssued=false;grantRevoked=false;clientFault=false;ownerConfig=null;
+   if(aiFile!=null){aiFile.Dispose();aiFile=null;}grantIssued=false;grantRevoked=false;clientFault=false;ownerConfig=null;inventoryRequestId=null;inventoryDedupe=false;
   }
   internal void TestClientLifecycle(){
    AttachClient();

@@ -23,3 +23,5 @@ Checkpoint 010: start with DESKTOP_LINK_QA.md and NEXT_STAGE_011.md; shared Desk
 Checkpoint 011: read OWNER_LINK_QA.md, PROFESSIONAL_CATALOG_QA.md, NEXT_STAGE_012.md. Actual C# owner grant lifecycle and professional candidate catalog qualified; actual PanelWindow/Agent/Relay/plugin integration and professional execution remain next priorities.
 
 Checkpoint 012: read PRODUCT_PANEL_QA.md, APP_REVIEW_QA.md, NEXT_STAGE_013.md. Native product panel integration passed external UIA; next prioritize supported deployment/actual plugin integration and browser professional review when safe physical RAM permits. Existing production unchanged.
+
+Checkpoint 013: read SCOPED_RETRY_QA.md, REVIEW_ACCESS_QA.md, RELEASE_BLOCKERS_013.md and NEXT_STAGE_014.md. Qualify matching owner C# build, real browser review at safe RAM, actual authenticated product transport and supported plugin source/rollback. No live replacement yet.

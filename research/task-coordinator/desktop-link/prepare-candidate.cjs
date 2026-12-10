@@ -15,7 +15,7 @@ for(const [name,pin] of Object.entries(known)){
 if(fs.existsSync(path.join(app,'qa_link.go')))throw Error('unexpected source extension');
 function once(s,from,to){if(s.split(from).length!==2)throw Error('ambiguous integration anchor');return s.replace(from,()=>to)}
 let core=inputs['core.go'],mcp=inputs['mcp.go'];
-core=once(core,'const version = "0.4.4-rc.1"','const version = "0.4.4-tasklink-qa.2"');
+core=once(core,'const version = "0.4.4-rc.1"','const version = "0.4.4-tasklink-qa.3"');
 const anchor='if (cfg.Pointer == "background" || cfg.Monitor != "")';
 core=once(core,anchor,'if isQATool(name) { return runQATool(cfg,name,a) }\n\t'+anchor);
 const args='args, _ := params["arguments"].(map[string]any)';

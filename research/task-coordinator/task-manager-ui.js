@@ -10,23 +10,23 @@ async function api(url,body){
  const r=await fetch(url,opts),data=await r.json();if(!r.ok)throw Error(data.error||'Ошибка');return data;
 }
 function node(tag,text){const e=document.createElement(tag);e.textContent=text;return e}
-function renderLearning(data,tasks){
+function renderLearning(data,tasks,readOnly=false){
  const root=$('skills');root.replaceChildren();
  const x=data.candidate;root.append(node('strong',x.id+' '+x.version),node('p','QA review: '+(x.review||'pending')+' · '+(data.current?'Active generation '+data.current.generation:'not active')),node('small','SHA-256: '+x.hash));
  const proof=tasks.find(t=>t.kind==='paint-fixture'&&t.state==='succeeded'&&t.receipt?.skillHash===x.hash);
- if(!x.review&&proof){
+ if(!readOnly&&!x.review&&proof){
   for(const [decision,label] of [['approved','Одобрить QA-пакет'],['rejected','Отклонить QA-пакет']]){
    const b=node('button',label);b.id='review-'+decision;b.onclick=()=>act('/api/learning/review',{taskId:proof.id,decision});root.append(b);
   }
   root.append(node('p','Evidence task: '+proof.id));
  }
- if(x.review==='approved'&&!data.current){const b=node('button','Активировать QA-версию');b.id='activate-skill';b.onclick=()=>act('/api/learning/activate',{expectedGeneration:0});root.append(b)}
+ if(!readOnly&&x.review==='approved'&&!data.current){const b=node('button','Активировать QA-версию');b.id='activate-skill';b.onclick=()=>act('/api/learning/activate',{expectedGeneration:0});root.append(b)}
  if(x.evidence)root.append(node('p','Evidence SHA-256: '+x.evidence));
  for(const v of data.history)root.append(node('p','Generation '+v.generation+' · '+v.reason));
 }
 let profileStamp='';
-async function renderProfessional(){
- const data=await api('/api/professional'),stamp=JSON.stringify(data);
+async function renderProfessional(readOnly=false){
+ const data=await api('/api/professional'),stamp=JSON.stringify([data,readOnly]);
  if(stamp===profileStamp)return;profileStamp=stamp;
  const root=$('professional');root.replaceChildren();
  if(!data.candidates.length)return;
@@ -34,7 +34,7 @@ async function renderProfessional(){
  for(const p of data.candidates){
   const item=node('article','');item.className='task';
   item.append(node('strong',p.id+' '+p.version),node('p',p.scope),node('small','Source '+p.sourceCommit+' | SHA-256 '+p.hash),node('p','Execution permissions: none | Review: '+(p.review||'pending')));
-  for(const name of p.members.filter(n=>n==='SKILL.md'||n.startsWith('references/'))){
+  for(const name of (readOnly?[]:p.members).filter(n=>n==='SKILL.md'||n.startsWith('references/'))){
    const b=node('button',name);b.dataset.profile=p.version;b.dataset.member=name;
    b.onclick=async()=>{try{const x=await api('/api/professional/read',{hash:p.hash,member:name});$('professional-text').textContent=x.id+' '+x.version+' / '+x.member+'\n\n'+x.text;$('professional-text').hidden=false}catch(e){msg(e.message)}};
    item.append(b);
@@ -44,9 +44,10 @@ async function renderProfessional(){
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks);await renderProfessional();document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog,readOnly=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
+  if(readOnly)health.textContent+=' | Read-only audit';
   const client=health.client;
   $('client-revoke').hidden=!client?.configured;
   $('client-revoke').disabled=!client?.configured||client.revoked;
@@ -61,7 +62,7 @@ async function refresh(){
    if(t.waitReason)item.append(node('p','Wait: '+t.waitReason));
    if(t.receipt)item.append(node('small',JSON.stringify(t.receipt)));
    if(t.result)item.append(node('p','Доказательство: '+t.result));
-   if(!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}
+   if(!readOnly&&!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
  }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true)}finally{busy=false}

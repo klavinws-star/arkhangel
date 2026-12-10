@@ -48,15 +48,15 @@ test('actual Desktop MCP and owner panel share a single manager and scoped lease
  const env={USERPROFILE:home};for(const k of ['SystemRoot','WINDIR','SystemDrive','TEMP','TMP'])if(process.env[k])env[k]=process.env[k];
  const deny=spawnSync(exe,['mcp-qa-link'],{env,input:'',encoding:'utf8',windowsHide:true,timeout:5000});A.equal(deny.status,2);
  const nested=path.join(root,'nested');fs.mkdirSync(nested);
- for(const wrong of [{ARK_QA_LINK_ROOT:nested},{ARK_QA_LINK_ROOT_PIN:'0'.repeat(64)}]){
-  const rejected=spawn(exe,['mcp-qa-link'],{env:{...env,ARK_QA_LINK_ORIGIN:m.url,ARK_QA_LINK_TOKEN:grant.token,ARK_QA_LINK_ROOT:root,ARK_QA_LINK_ROOT_PIN:rootPin,...wrong},stdio:['pipe','ignore','ignore'],windowsHide:true});
+ for(const wrong of [{ARK_QA_LINK_ROOT:nested},{ARK_QA_LINK_ROOT_PIN:'0'.repeat(64)},{ARK_QA_LINK_GRANT_HASH:'0'.repeat(64)}]){
+  const rejected=spawn(exe,['mcp-qa-link'],{env:{...env,ARK_QA_LINK_ORIGIN:m.url,ARK_QA_LINK_TOKEN:grant.token,ARK_QA_LINK_ROOT:root,ARK_QA_LINK_ROOT_PIN:rootPin,ARK_QA_LINK_GRANT_HASH:grant.binding.grantHash,...wrong},stdio:['pipe','ignore','ignore'],windowsHide:true});
   const ended=once(rejected,'exit');rejected.stdin.end();
   let timer;const result=await Promise.race([ended,new Promise((_,fail)=>{timer=setTimeout(()=>{rejected.kill();fail(Error('denial timeout'))},8000)})]).finally(()=>clearTimeout(timer));
   A.equal(result[0],2);
  }
  const std=spawnSync(exe,['mcp'],{env,input:JSON.stringify({jsonrpc:'2.0',id:1,method:'tools/list'})+'\n',encoding:'utf8',windowsHide:true,timeout:5000});
  A.equal(std.status,0);A.equal(JSON.parse(std.stdout).result.tools.length,16);
- child=spawn(exe,['mcp-qa-link'],{env:{...env,ARK_QA_LINK_ORIGIN:m.url,ARK_QA_LINK_TOKEN:grant.token,ARK_QA_LINK_ROOT:root,ARK_QA_LINK_ROOT_PIN:rootPin},stdio:['pipe','pipe','pipe'],windowsHide:true});
+ child=spawn(exe,['mcp-qa-link'],{env:{...env,ARK_QA_LINK_ORIGIN:m.url,ARK_QA_LINK_TOKEN:grant.token,ARK_QA_LINK_ROOT:root,ARK_QA_LINK_ROOT_PIN:rootPin,ARK_QA_LINK_GRANT_HASH:grant.binding.grantHash},stdio:['pipe','pipe','pipe'],windowsHide:true});
  exit=once(child,'exit');child.stderr.resume();child.stdin.on('error',()=>{});
  const lines=createInterface({input:child.stdout})[Symbol.asyncIterator]();let seq=0;
  async function rpc(method,params){
@@ -74,7 +74,15 @@ test('actual Desktop MCP and owner panel share a single manager and scoped lease
  const health=await call('qa_status');A.equal(health.client.configured,true);
  await denied('qa_inventory',{path:'any'});await denied('qa_inventory',[]);
  permissions({confirm_process:true});await denied('qa_inventory');permissions({files_read:false});await denied('qa_tasks');permissions();
- const {id}=await call('qa_inventory');
+ await denied('qa_inventory',{requestId:'invalid'});
+ const requestId='0123456789abcdef0123456789abcdef';
+ // Discard the first actual HTTP response. The same request through the Go
+ // MCP path must resolve the already-created task, not execute a second one.
+ const lost=await requestClient('/api/client',{action:'inventory',requestId});A.equal(lost.status,201);await lost.arrayBuffer();
+ const first=await call('qa_inventory',{requestId});A.equal(first.reused,true);
+ const {id}=first;A.equal(id.length,64);
+ const duplicate=await call('qa_inventory',{requestId});A.equal(duplicate.id,id);A.equal(duplicate.reused,true);
+ A.equal((await call('qa_tasks')).tasks.length,1);
  const good=await until(async()=> (await call('qa_tasks')).tasks.find(x=>x.id===id&&x.state==='succeeded'));
  A.deepEqual(good.receipt.files,expected);A.equal(good.receipt.rootPin,rootPin);
  A.equal((await status()).tasks.find(x=>x.id===id).receipt.dispatchId,good.receipt.dispatchId);

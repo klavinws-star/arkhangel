@@ -11,11 +11,11 @@ function reviewSpec(profiles,html,js){
  const p=profiles.items.find(x=>x.id==='app-builder'&&x.version==='0.4.0'&&x.hash===PROFILE);
  if(!p||MEMBERS.some(n=>!p.members.includes(n)))return null;
  const guidance=MEMBERS.map(name=>({name,sha256:sha(p.read(name))}));
- const assetsHash=sha(JSON.stringify([sha(html),sha(js)]));
+ const assetsHash=sha(JSON.stringify([sha(html),sha(js),sha(require("node:fs").readFileSync(__filename)),sha(require("node:fs").readFileSync(require.resolve("./review-access.cjs")))]));
  const binding=sha(JSON.stringify([PROFILE,p.sourceCommit,guidance,assetsHash]));
  return Object.freeze({profileHash:PROFILE,sourceCommit:p.sourceCommit,guidance,assetsHash,binding});
 }
-async function runAppReview({coordinator:c,job,signal,origin,session,spec,profiles}){
+async function runAppReview({coordinator:c,job,signal,origin,reviewCode,spec}){
  if(!spec||job.kind!=='app-review'||JSON.stringify(job.resources)!==JSON.stringify(['app-review:'+spec.binding,'browser:offline'])||c.get(job.id)?.token!==job.token||c.get(job.id)?.state!=='running')throw Error('stale review claim');
  const d=dispatchFor(job,'app-review');
  if(signal?.aborted)throw Error('review cancelled before launch');
@@ -40,10 +40,10 @@ async function runAppReview({coordinator:c,job,signal,origin,session,spec,profil
   const denied=await page.evaluate(async()=>{const r=await fetch('/api/tasks');return r.status});
   check(CHECKS[0],denied===401,'HTTP '+denied);
   check(CHECKS[1],await page.locator('[data-kind]:enabled,#stop:enabled,#resume:enabled').count()===0,'Before owner connection');
-  const expected=(await (await fetch(origin+'/api/professional',{headers:{Authorization:'Bearer '+session},signal:AbortSignal.timeout(3000)})).json()).candidates;
-  await page.locator('#code').fill(session);await page.locator('#connect').click();
+  const expected=(await (await fetch(origin+'/api/professional',{headers:{Authorization:'Bearer '+reviewCode},signal:AbortSignal.timeout(3000)})).json()).candidates;
+  await page.locator('#code').fill(reviewCode);await page.locator('#connect').click();
   await page.waitForFunction(()=>document.querySelector('#health').textContent.includes('Lease: held'),{},{timeout:3000});
-  check(CHECKS[2],await page.locator('#code').inputValue()===''&&await page.locator('#health').textContent().then(s=>s.includes('Lease: held')),'Code cleared; live manager state rendered');
+  check(CHECKS[2],await page.locator('#code').inputValue()===''&&await page.locator('#health').textContent().then(s=>s.includes('Lease: held')&&s.includes('Read-only audit'))&&await page.locator('[data-kind]:enabled,#stop:enabled,#resume:enabled').count()===0,'Scoped code cleared; real read-only view and disabled actions');
   const display=await page.locator('#professional').textContent();
   check(CHECKS[3],expected.length>0&&expected.every(p=>display.includes(p.id+' '+p.version)&&display.includes(p.hash)),'Compared to authenticated catalog');
   const overflow=()=>page.evaluate(()=>({viewport:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
