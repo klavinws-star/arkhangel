@@ -41,9 +41,34 @@ async function renderProfessional(readOnly=false){
   }root.append(item)
  }
 }
-let planStamp='';
+let planStamp='',proposalStamp='';
 function hidePlans(){
- $('plans').hidden=true;$('plan-submit').disabled=true;$('plan-json').disabled=true;$('plan-list').replaceChildren();planStamp='';
+ $('plans').hidden=true;$('plan-submit').disabled=true;$('plan-json').disabled=true;$('plan-list').replaceChildren();planStamp='';hideProposals();
+}
+function hideProposals(){
+ $('plan-proposals').hidden=true;$('proposal-list').replaceChildren();proposalStamp='';
+}
+async function renderProposals(allowed){
+ if(!allowed){hideProposals();return}
+ const credential=token,data=await api('/api/plan-proposals');
+ if(credential!==token||!data.enabled){hideProposals();return}
+ $('plan-proposals').hidden=false;
+ const stamp=JSON.stringify(data);if(stamp===proposalStamp)return;proposalStamp=stamp;
+ const root=$('proposal-list');root.replaceChildren();
+ const states={pending:'Ожидает решения владельца',approved:'Одобрено владельцем',rejected:'Отклонено',revoked:'Отозвано',expired:'Срок подтверждения истёк'};
+ for(const p of data.proposals){
+  const item=node('article','');item.className='task';
+  item.append(node('strong',p.plan.goal),node('p',states[p.status]||p.status),node('small','Лимит выполнения: '+Math.round(p.plan.budgetMs/1000)+' сек. · '+p.id),node('small','Отпечаток: '+p.digest));
+  for(let i=0;i<p.plan.steps.length;i++){
+   const s=p.plan.steps[i],line=node('p','');line.className='plan-step';line.append(node('span',s.step+' · '+s.kind),node('small',(s.after.length?'После: '+s.after.join(', ')+' · ':'')+p.resources[i].resources.join(', ')));item.append(line);
+  }
+  if(p.result)item.append(node('p','Состояние: '+(labels[p.result.state]||p.result.state)));
+  if(p.status==='pending')for(const [decision,label] of [['approve','Одобрить точный план'],['reject','Отклонить']]){
+   const b=node('button',label);b.dataset.proposalDecision=decision;b.dataset.proposalId=p.id;
+   b.onclick=()=>act('/api/plan-proposals/decide',{id:p.id,digest:p.digest,decision});item.append(b);
+  }
+  root.append(item);
+ }
 }
 async function renderPlans(allowed){
  if(!allowed){hidePlans();return}
@@ -66,8 +91,9 @@ async function renderPlans(allowed){
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
   await renderPlans(!readOnly&&workPlansEnabled);
+  await renderProposals(!readOnly&&workPlansEnabled&&clientPlanProposalsEnabled);
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
   $('health').textContent='Lease: '+health.ownerLease+' · Active owned: '+health.activeOwned+' · Review: '+health.reviewRequired+(stopping?' · Stopping':'');
   if(readOnly)$('health').textContent+=' | Read-only audit';

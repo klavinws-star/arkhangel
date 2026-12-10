@@ -37,8 +37,12 @@ function runGuardedInventory(cfg,id,signal,onProgress){
       const i=progress.length,p=e.progress;
       if(i>=cfg.names.length||e.filesRead!==i+1||p?.event!=='file-read'||p.index!==i||!validFile(p.file,cfg.names[i]))throw Error('invalid checkpoint');
       progress.push(p.file);
-      if(onProgress)onProgress(Object.freeze({...p.file}),i);
-      if(signal?.aborted)sendCancel();else if(!cancelSent)child.stdin.write('next\n');
+      // Optional trusted host observer (never supplied over HTTP/MCP).
+      // The guard's existing hard deadline also bounds an async observer.
+      const advance=()=>{if(done||bad||final)return;if(signal?.aborted)sendCancel();else if(!cancelSent)child.stdin.write('next\n')};
+      const observed=onProgress?.(Object.freeze({...p.file}),i);
+      if(observed&&typeof observed.then==='function')Promise.resolve(observed).then(advance,e=>{if(!done&&!final)fail(e?.message)});
+      else advance();
       continue;
      }
      if(e.event==='cancelled'&&cancelSent&&e.treeEmpty===true&&e.rootExited===true&&Number.isSafeInteger(e.activeBefore)&&e.activeBefore>0&&e.activeBefore<=0xffffffff&&e.filesRead===progress.length&&!Object.hasOwn(e,'response')){

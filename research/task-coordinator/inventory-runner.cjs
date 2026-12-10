@@ -17,8 +17,8 @@ function validateConfig(config){
  return Object.freeze({...config,root,names:Object.freeze([...config.names])});
 }
 function configHash(c){if(Object.hasOwn(c,'rootPin'))return workspace.grantHash(c);return sha(JSON.stringify([c.root,c.names,c.sha256]))}
-function runInventory({coordinator:c,job,config,signal}){
- if(config&&Object.hasOwn(config,'rootPin'))return workspace.runPinnedInventory({coordinator:c,job,config,signal});
+function runInventory({coordinator:c,job,config,signal,onProgress}){
+ if(config&&Object.hasOwn(config,'rootPin'))return workspace.runPinnedInventory({coordinator:c,job,config,signal,onProgress});
  const cfg=validateConfig(config),fingerprint=configHash(cfg);
  if(c.get(job.id)?.token!==job.token||c.get(job.id)?.state!=='running'||job.kind!=='file-inventory'||JSON.stringify(job.resources)!==JSON.stringify(['fs:qa-inventory','inventory:'+fingerprint]))throw Error('stale inventory claim or config mismatch');
  const d=dispatchFor(job,'file-inventory'),challenge=randomBytes(32).toString('hex');

@@ -78,3 +78,6 @@ Live task read confirmed, SQLite online backup integrity ok, 4 tasks/3 receipts,
 
 ## Checkpoint 019 — active guarded inventory cancellation
 Actual active scoped read-only inventory cancelled after first real SHA-256 checkpoint; Windows private job empty and root handle signaled, activeBefore=2, filesRead=1, lock released only after proof, next three-file inventory independently verified, durable receipt. Initial root-signal race and incorrect exactly-one-process assumption corrected. Final4/4 actual guard/lease/HTTP and unknown failure tests, 13/13 targeted legacy compatibility. v2 opt-in inventory-only, legacy report path preserved. Live cloud unchanged; no authenticated Railway access or new transport qualification. See ACTIVE_INVENTORY_CANCEL_019.md and NEXT_STAGE_020.md.
+
+## Checkpoint 020
+Actual two-Agent owner-ledger transport of guard v2 stop receipt PASS 8510.3257ms, source hashes and subsequent inventory verified. Scoped proposal intake and owner confirmation tested: initial2/2, real browser1/1 with actual audit10/10; final durable approval metadata and core18/18, old work plans4/4. Final browser repeat skipped at2959 MiB. No live Railway rollout or plan MCP registration. See CLOUD_ACTIVE_STOP_020.md, PLAN_INTAKE_020.md and NEXT_STAGE_021.md.

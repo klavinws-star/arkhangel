@@ -56,3 +56,6 @@ See CANCEL_LIFECYCLE_QA.md, PROFESSIONAL_BROWSER_017.md and NEXT_STAGE_018.md. C
 
 ## Checkpoint 018
 Owner-authenticated work plans in the existing task database and UI, verified receipt dependencies and bounded budget; real ordered inventory/app-review qualified. See WORK_PLANS_018.md, ROLLOUT_PRESERVATION_018.md, PROFILE_IMPORT_018.md and NEXT_STAGE_019.md. Current cloud connection unchanged pending authorized coordinated release.
+
+## Checkpoint 020
+Existing owner-ledger cloud candidate transports native stop receipts. New scoped local plan proposal intake with exact owner approval, durable consent and existing work-plan execution. Opt-in only; no new public MCP tools yet. See CLOUD_ACTIVE_STOP_020.md, PLAN_INTAKE_020.md and NEXT_STAGE_021.md.

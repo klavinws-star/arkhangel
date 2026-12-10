@@ -10,9 +10,10 @@ class WorkPlans{
  constructor(c,resourcesFor,{enabled=false,needsReview=()=>false,now=Date.now}={}){
   this.c=c;this.resourcesFor=resourcesFor;this.enabled=enabled;this.needsReview=needsReview;this.now=now;
   c.db.exec(`CREATE TABLE IF NOT EXISTS work_plans(id TEXT PRIMARY KEY, digest TEXT NOT NULL, goal TEXT NOT NULL, created INTEGER NOT NULL, deadline INTEGER NOT NULL, stopped INTEGER NOT NULL DEFAULT 0);
-  CREATE TABLE IF NOT EXISTS work_plan_steps(plan_id TEXT NOT NULL, step TEXT NOT NULL, task_id TEXT NOT NULL UNIQUE, depends TEXT NOT NULL, PRIMARY KEY(plan_id,step));`);
+  CREATE TABLE IF NOT EXISTS work_plan_steps(plan_id TEXT NOT NULL, step TEXT NOT NULL, task_id TEXT NOT NULL UNIQUE, depends TEXT NOT NULL, PRIMARY KEY(plan_id,step));
+  CREATE TABLE IF NOT EXISTS work_plan_approvals(plan_id TEXT PRIMARY KEY,digest TEXT NOT NULL,approved_at INTEGER NOT NULL);`);
  }
- create(p){
+ prepare(p){
   if(!this.enabled)throw Error('owner plans disabled');
   if(!p||Object.keys(p).sort().join()!=='budgetMs,goal,id,steps'||!hex32(p.id)||typeof p.goal!=='string'||!p.goal.trim()||p.goal.length>240||!Number.isSafeInteger(p.budgetMs)||p.budgetMs<10000||p.budgetMs>120000||!Array.isArray(p.steps)||p.steps.length<1||p.steps.length>6)throw Error('invalid plan');
   const seen=new Set(),items=[],steps=[];
@@ -23,14 +24,21 @@ class WorkPlans{
    items.push({id:taskId,kind:s.kind,resources});steps.push({step:s.step,kind:s.kind,taskId,after:[...s.after]});seen.add(s.step);
   }
   const digest=sha(JSON.stringify([p.goal,p.budgetMs,steps]));
+  return {items,steps,digest,plan:{id:p.id,goal:p.goal,budgetMs:p.budgetMs,steps:steps.map(s=>({step:s.step,kind:s.kind,after:s.after}))}};
+ }
+ has(id){return !!this.c.db.prepare('SELECT id FROM work_plans WHERE id=?').get(id)}
+ create(p,approvalDigest){
+  const prepared=this.prepare(p),{items,steps,digest}=prepared;
+  if(approvalDigest!==undefined&&(typeof approvalDigest!=='string'||approvalDigest!==sha(JSON.stringify(['plan-proposal-v1',prepared.plan,items]))))throw Error('owner approval binding mismatch');
   const old=this.c.db.prepare('SELECT digest FROM work_plans WHERE id=?').get(p.id);
-  if(old){if(old.digest!==digest)throw Error('plan identity conflict');return this.view(p.id)}
+  if(old){if(approvalDigest!==undefined||old.digest!==digest)throw Error('plan identity conflict');return this.view(p.id)}
   const created=this.now();
   this.c.enqueueBatch(items,()=>{
    if(this.c.db.prepare('SELECT count(*) n FROM work_plans').get().n>=20||this.c.db.prepare('SELECT count(*) n FROM tasks').get().n>200)throw Error('plan capacity');
    this.c.db.prepare('INSERT INTO work_plans VALUES(?,?,?,?,?,0)').run(p.id,digest,p.goal,created,created+p.budgetMs);
    const insert=this.c.db.prepare('INSERT INTO work_plan_steps VALUES(?,?,?,?)');
    for(const s of steps)insert.run(p.id,s.step,s.taskId,JSON.stringify(s.after));
+   if(approvalDigest!==undefined)this.c.db.prepare('INSERT INTO work_plan_approvals VALUES(?,?,?)').run(p.id,approvalDigest,created);
   });
   return this.view(p.id);
  }
@@ -56,7 +64,8 @@ class WorkPlans{
   const p=this.c.db.prepare('SELECT * FROM work_plans WHERE id=?').get(id);if(!p)throw Error('plan missing');
   const rows=this.rows(id),review=this.blocked(rows),states=rows.map(s=>s.task?.state);
   const state=review?'requires_review':states.every(s=>s==='succeeded')?'succeeded':states.every(s=>terminal.has(s))?(p.stopped?'cancelled':states.includes('failed')?'failed':'incomplete'):p.stopped?'stopping':this.now()>=p.deadline?'budget_exhausted':states.some(s=>s==='running'||s==='cancel_requested')?'running':'queued';
-  return {id:p.id,goal:p.goal,state,created:p.created,deadline:p.deadline,stopRequested:!!p.stopped,steps:rows.map(s=>({step:s.step,taskId:s.taskId,kind:s.task?.kind,state:s.task?.state??'missing',after:s.after,receipt:this.c.receipt(s.taskId)}))};
+  const approval=this.c.db.prepare('SELECT digest,approved_at FROM work_plan_approvals WHERE plan_id=?').get(id);
+  return {id:p.id,goal:p.goal,state,created:p.created,deadline:p.deadline,stopRequested:!!p.stopped,...(approval?{approval:{source:'scoped-owner-confirmed-v1',digest:approval.digest,approvedAt:approval.approved_at}}:{}),steps:rows.map(s=>({step:s.step,taskId:s.taskId,kind:s.task?.kind,state:s.task?.state??'missing',after:s.after,receipt:this.c.receipt(s.taskId)}))};
  }
  list(){return this.c.db.prepare('SELECT id FROM work_plans ORDER BY created,rowid').all().map(p=>this.view(p.id))}
  stop(id){

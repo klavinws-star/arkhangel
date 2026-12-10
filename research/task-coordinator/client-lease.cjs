@@ -1,7 +1,7 @@
 'use strict';
 // A single optional manager-lifetime capability. No durable second task ledger.
 const {randomBytes,timingSafeEqual,createHash,randomUUID}=require('node:crypto');
-function createClientLease({enabled,provisioning=false,binding,submit,cancel,view}){
+function createClientLease({enabled,provisioning=false,binding,submit,cancel,view,planIntake,onPlanRevoke}){
  let token=enabled?randomBytes(32).toString('hex'):null;
  const owned=new Set(),requests=new Map();let revoked=false;const scopeId=randomBytes(32).toString("hex");
  function authentic(header){
@@ -17,6 +17,7 @@ function createClientLease({enabled,provisioning=false,binding,submit,cancel,vie
  }
  function revoke(){
   revoked=true;
+  if(planIntake){planIntake.revoke();onPlanRevoke?.()}
   const requested=[];for(const id of owned)if(cancel(id))requested.push(id);
   return {revoked:true,cancellationRequested:requested};
  }
@@ -24,6 +25,12 @@ function createClientLease({enabled,provisioning=false,binding,submit,cancel,vie
   if(revoked)return {code:403,data:{error:'client revoked'}};
   if(!body||typeof body!=='object'||Array.isArray(body))return {code:400,data:{error:'invalid request'}};
   const action=body.action,keys=Object.keys(body).sort().join();
+  // Explicit local opt-in, independent from permission to approve a plan.
+  if(action==='plan_propose'||action==='plan_list'){
+   if(!planIntake?.enabled)return {code:403,data:{error:'plan proposals disabled'}};
+   if(action==='plan_list')return keys==='action'?{code:200,data:{proposals:planIntake.list()}}:{code:400,data:{error:'invalid arguments'}};
+   try{return {code:200,data:planIntake.propose(body)}}catch{return {code:400,data:{error:'invalid or conflicting plan proposal'}}}
+  }
   if(action==='cancel'?keys!=='action,id'||typeof body.id!=='string':action==='inventory'?!(keys==='action'||keys==='action,requestId'&&typeof body.requestId==='string'&&/^[a-f0-9]{32}$/.test(body.requestId)):keys!=='action')return {code:400,data:{error:'invalid arguments'}};
   switch(action){
    case 'binding':return binding?{code:200,data:binding}:{code:403,data:{error:'binding unavailable'}};
