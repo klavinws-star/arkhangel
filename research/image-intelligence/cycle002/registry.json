@@ -1,0 +1,80 @@
+{
+  "cycle": "002",
+  "enginePrompt": null,
+  "seed": null,
+  "modelVersion": null,
+  "batchIndependence": null,
+  "strictGate": null,
+  "sourceArchive001SHA256": "62a62fc8e73de2d01daa8ec32ae0430b70c553e3acbfcc0da1e0e3ebe2e7a18d",
+  "outputs": [
+    {
+      "id": "A1",
+      "generation_id": "f2908aaf-6db4-4b93-981c-4a5ee4e656fe",
+      "sha256": "2f00e73cf2fc7f626a5295d02a4de6627bb208a80b64a2ecb30aaa01ba2f6970",
+      "size": [
+        1672,
+        941
+      ],
+      "subjectMatch": true,
+      "ratioPass": true
+    },
+    {
+      "id": "A2",
+      "generation_id": "d99c5a54-722c-4ca8-a285-e7e745a8540f",
+      "sha256": "b8190fb3f7f0ea5d480fbca2aaa7d1affcb0f54129564b0016b8efd49ff9e2e0",
+      "size": [
+        1672,
+        941
+      ],
+      "subjectMatch": true,
+      "ratioPass": true
+    },
+    {
+      "id": "A3",
+      "generation_id": "f71f2d81-8556-4256-bfa2-5cba82d4bd3d",
+      "sha256": "de7fe3a36185c6a7d1d00c0e51e7b2d2a0d55a0a35d02f9d56079e62e64795ae",
+      "size": [
+        1672,
+        941
+      ],
+      "subjectMatch": true,
+      "ratioPass": true
+    },
+    {
+      "id": "B1",
+      "generation_id": "95749488-46fd-4fc2-b042-8689e1928550",
+      "sha256": "d810ebb3c4527cc5409b073f963ff05cc7ef7d524606e8babfae81a5aa7d6ce7",
+      "size": [
+        1672,
+        941
+      ],
+      "subjectMatch": true,
+      "ratioPass": true
+    },
+    {
+      "id": "B2",
+      "generation_id": "2c52bbc8-35d5-4156-8bb8-e1cbca8d583a",
+      "sha256": "67b79d4268a6fbb570be209f6bf0fd2089dd8d7517fcb3b2261703a196dd4643",
+      "size": [
+        1536,
+        1024
+      ],
+      "subjectMatch": true,
+      "ratioPass": false
+    },
+    {
+      "id": "B3",
+      "generation_id": "372c33d0-c24e-446d-8ac5-1fb872e44973",
+      "sha256": "c9454a3f178da21942007c499ddcb78b6cd2cdf597637fc9e00b57809c940cca",
+      "size": [
+        1672,
+        941
+      ],
+      "subjectMatch": true,
+      "ratioPass": true
+    }
+  ],
+  "nativeCropCount": 18,
+  "comparability": "exploratory; scene changes, exact engine prompt unavailable, batch independence unknown",
+  "binaryLocation": "ChatGPT session archive only"
+}

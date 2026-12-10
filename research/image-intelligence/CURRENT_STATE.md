@@ -1,8 +1,5 @@
-# Cycle 001 checkpoint
-Status: PARTIAL — candidate, NOT approved.
-Base: main 40cc20c1fb40e2b450c240e48de744cd538b9862; research/image-intelligence.
-Read AGENTS.md, Vision handover overview, Paint Skill Specification and Publication Policy, Design and App Builder SKILL.md, inspected EngineeringLab docs tree.
-Built-in image generation: 3 outputs, 1 intended-scene match, 2 scene mismatches. Underlying submitted text, seed, model version not established. No validated A/B pair. No independent review, no open-model execution, no API invocation or weight training.
-Inspected full generated images and nine 320×320 pixel crops, six external reference previews (2 river photos, 2 fox photos, 2 Constable paintings). External preview provenance/licensing not established for republishing; store links and observations only.
-Evidence: registry.json and RESEARCH_LOG.md. Full-resolution PNGs and crop atlas remain in session archive (not transferred to Windows/GitHub). Reconcile hashes before importing.
-Next: first recover a controllable same-scene comparison through allowed ChatGPT image controls. Then test material/detail hierarchy and prompt specificity, one factor at a time. Do not equate this candidate with actual learning of the model weights.
+# Cycle 002 checkpoint
+Version 0.1.0-pre.2 research candidate; not approved or activated. Prior commit d219651ab2f19235e875363fd5174273df8b5c03.
+Cycle 001 original archive verified CRC + all three SHA-256 in session. Windows import not achieved.
+Cycle 002 preregistered A/B, six actual images, 6/6 river subject matches, 5/6 requested aspect ratio, 18 native crops. Strict gate incomplete; scene composition differs, engine prompt and seed unknown, no blind review, no causal quality claim. Read cycle002/PROTOCOL.md, RESULTS.md, registry.json, UPSTREAM_AUDIT.md, REFERENCE_INDEX.md.
+Six upstream code samples reviewed (not full audit); no third-party execution or model install. GPU 4 GiB, RAM 15.93 GiB. Continue with controlled preservation test and explicit fixed invariants before cross-domain transfer. Binary evidence in session archive, not on Windows.

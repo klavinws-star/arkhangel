@@ -3,7 +3,7 @@ name: image-intelligence
 description: Translate visual intent into suitable image generation or editing, inspect actual output, diagnose artifacts, preserve required properties, refine deliberately, and deliver visuals with evidence. Use for photographs, artwork, game assets, image editing, or visual quality review.
 compatibility: ARKHANGEL research candidate; existing authorized image and file tools only.
 metadata:
-  version: "0.1.0-pre.1"
+  version: "0.1.0-pre.2"
   status: "research-candidate"
 ---
 # Image Intelligence
@@ -14,3 +14,5 @@ This is guidance, not a generator, permission grant, or production runtime.
 4. Inspect the actual output at intended size and selected native-resolution crops. First verify the required subject, medium, layout, exact text and invariants. Reject mismatches; do not count them as aesthetic improvements. Read references/quality-review.md.
 5. For correction, choose the smallest appropriate change, repeat invariants, preserve original, inspect corrected and adjacent areas. If repeated scene drift occurs, stop uncontrolled retries and reconcile available inputs. Do not claim a visual review without rendered pixels.
 6. Deliver the chosen asset with provenance and limits as appropriate. Record evidence, rejected outputs and owner feedback separately. Use references/experiments.md for controlled comparisons. No automatic promotion.
+
+Cycle 002: read references/experiment-integrity.md before comparative claims; check actual dimensions, complete invariants and scene confounds.

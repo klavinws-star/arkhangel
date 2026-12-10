@@ -17,3 +17,7 @@ Two mismatches: likely somewhere in intent delivery/generation, exact cause unkn
 Real river previews show irregular gaps, quieter water and less evenly distributed vegetation detail than R01. Different scenes, season, lighting and preview resolution prevent quantitative comparison. Fox photo previews suggest subject size and quiet negative space can improve clarity; no claim that real fur is always less sharp. Constable works demonstrate value grouping and selective accents, a distinct painterly goal, not universal photo advice.
 ## Next design
 Pre-register A (plain brief), B (same brief + spatially limited detail instruction), then repeat A/B at least 3 each; fixed scene/ratio and reference policy; blind labels where feasible. Hard scene gate before visual criteria; record all outputs and exclusions, exact user-facing prompt, tool/model if exposed, hashes and resolution. No forced ranking of unrelated outputs. Compare only after identical scene and comparable conditions are established. Use 0/1/2 for rubric dimensions with concrete observations; retain original pixels. Owner preference separate.
+
+
+## Cycle 002
+See cycle002/RESULTS.md: 6 subject matches, 5 ratio matches, 18 native crops; no causal claim. Selected upstream code and license audit; candidate 0.1.0-pre.2.

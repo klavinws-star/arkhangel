@@ -1,27 +1,32 @@
 {
-  "name": "image-intelligence",
-  "version": "0.1.0-pre.1",
-  "status": "research-candidate",
-  "entry": "SKILL.md",
-  "scope": "advisory image-generation and visual-quality competence",
-  "permissions": "none granted by manifest",
-  "references": [
-    "references/visual-direction.md",
-    "references/quality-review.md",
-    "references/experiments.md"
-  ],
-  "evidence": [
-    "../RESEARCH_LOG.md",
-    "../registry.json"
-  ],
-  "hostIntegration": "candidate; not approved or activated; no runtime validation",
-  "id": "ark.image-intelligence",
-  "capabilities": [
-    "image.advice"
-  ],
-  "assets": [
-    "references/visual-direction.md",
-    "references/quality-review.md",
-    "references/experiments.md"
-  ]
+    "name":  "image-intelligence",
+    "version":  "0.1.0-pre.2",
+    "status":  "research-candidate",
+    "entry":  "SKILL.md",
+    "scope":  "advisory image-generation and visual-quality competence",
+    "permissions":  "none granted by manifest",
+    "references":  [
+                       "references/visual-direction.md",
+                       "references/quality-review.md",
+                       "references/experiments.md",
+                       "references/experiment-integrity.md"
+                   ],
+    "evidence":  [
+                     "../RESEARCH_LOG.md",
+                     "../registry.json",
+                     "../cycle002/RESULTS.md",
+                     "../cycle002/registry.json",
+                     "../cycle002/UPSTREAM_AUDIT.md"
+                 ],
+    "hostIntegration":  "candidate; not approved or activated; no runtime validation",
+    "id":  "ark.image-intelligence",
+    "capabilities":  [
+                         "image.advice"
+                     ],
+    "assets":  [
+                   "references/visual-direction.md",
+                   "references/quality-review.md",
+                   "references/experiments.md",
+                   "references/experiment-integrity.md"
+               ]
 }
