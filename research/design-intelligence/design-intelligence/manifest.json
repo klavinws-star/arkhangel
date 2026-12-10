@@ -1,6 +1,6 @@
 {
     "name":  "design-intelligence",
-    "version":  "0.4.0",
+    "version":  "0.5.0",
     "status":  "research-candidate",
     "entry":  "SKILL.md",
     "scope":  "advisory design competence",
@@ -12,7 +12,9 @@
                        "references/retrieval.md",
                        "references/component-contracts.md",
                        "references/workspace-contracts.md",
-                       "references/art-direction.md"
+                       "references/art-direction.md",
+                       "references/document-contracts.md",
+                       "references/transfer-contract.md"
                    ],
     "evidence":  [
                      "../RESEARCH_LOG.md",
@@ -20,7 +22,31 @@
                      "../cycle02/evidence",
                      "../cycle02/SOURCE_AUDIT.md",
                      "../cycle03/evidence",
-                     "../cycle04/evidence"
+                     "../cycle04/evidence",
+                     "../cycle05/evidence"
                  ],
-    "hostIntegration":  "proposed; live loader and review unverified"
+    "hostIntegration":  "candidate; fixture verification only; not approved or activated",
+    "id":  "ark.design-intelligence",
+    "capabilities":  [
+                         "design.advice"
+                     ],
+    "assets":  [
+                   "references/art-direction.md",
+                   "references/component-contracts.md",
+                   "references/decision-guide.md",
+                   "references/document-contracts.md",
+                   "references/knowledge-index.md",
+                   "references/quality-gates.md",
+                   "references/retrieval.md",
+                   "references/transfer-contract.md",
+                   "references/workspace-contracts.md",
+                   "upstream/uupm/data/colors.csv",
+                   "upstream/uupm/data/products.csv",
+                   "upstream/uupm/data/styles.csv",
+                   "upstream/uupm/data/typography.csv",
+                   "upstream/uupm/data/ux-guidelines.csv",
+                   "upstream/uupm/LICENSE",
+                   "upstream/uupm/PROVENANCE.json",
+                   "upstream/uupm/scripts/core.py"
+               ]
 }

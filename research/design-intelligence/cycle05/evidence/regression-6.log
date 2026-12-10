@@ -1,0 +1,38 @@
+﻿PASS hall 1280 no horizontal overflow
+PASS hall 1280 art visible
+PASS hall 768 no horizontal overflow
+PASS hall 768 art visible
+PASS hall 390 no horizontal overflow
+PASS hall 390 art visible
+PASS hall 320 no horizontal overflow
+PASS hall 320 art visible
+PASS atlas 1280 no horizontal overflow
+PASS atlas 1280 art visible
+PASS atlas 768 no horizontal overflow
+PASS atlas 768 art visible
+PASS atlas 390 no horizontal overflow
+PASS atlas 390 art visible
+PASS atlas 320 no horizontal overflow
+PASS atlas 320 art visible
+PASS first work and prev disabled
+PASS add first
+PASS next work
+PASS last work and next disabled
+PASS three works saved
+PASS route order
+PASS route move focus
+PASS three plates visible
+PASS shared selection
+PASS remove via atlas
+PASS atlas nav focus
+PASS disclosure collapse
+PASS keyboard disclosure open
+PASS keyboard resize
+PASS route persisted
+PASS actual download
+PASS download contents
+PASS stale write blocked
+PASS malformed storage preserved
+PASS no JS errors
+PASS unknown route denied
+RESULT 37/37

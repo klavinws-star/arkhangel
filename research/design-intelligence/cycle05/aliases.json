@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "fields": {
+    "mode": {
+      "mode.light": [
+        "light",
+        "светлая"
+      ],
+      "mode.dark": [
+        "dark",
+        "тёмная",
+        "темная"
+      ]
+    },
+    "style": {
+      "style.glass": [
+        "Glassmorphism",
+        "glass",
+        "стекло"
+      ],
+      "style.minimal": [
+        "Minimalism & Swiss Style",
+        "minimalism"
+      ],
+      "style.swiss2": [
+        "Swiss Modernism 2.0"
+      ],
+      "style.oled": [
+        "Dark Mode (OLED)"
+      ],
+      "style.vibrant": [
+        "Vibrant & Block-based"
+      ]
+    },
+    "category": {
+      "category.medical": [
+        "Medical Clinic",
+        "клиника"
+      ],
+      "category.rpa": [
+        "RPA / Automation Dashboard"
+      ],
+      "category.files": [
+        "File Manager & Transfer",
+        "file manager"
+      ],
+      "category.downloads": [
+        "Digital Products/Downloads"
+      ],
+      "category.museum": [
+        "Museum/Gallery",
+        "museum",
+        "музей"
+      ],
+      "category.general": [
+        "General"
+      ],
+      "category.finance": [
+        "Financial Dashboard"
+      ],
+      "category.book": [
+        "Book & Reading Tracker"
+      ],
+      "category.shop": [
+        "E-commerce"
+      ]
+    },
+    "pattern": {
+      "pattern.hero": [
+        "Hero + Features + CTA"
+      ],
+      "pattern.scroll": [
+        "Scroll-Triggered Storytelling"
+      ],
+      "pattern.enterprise": [
+        "Enterprise Gateway"
+      ],
+      "pattern.realtime": [
+        "Real-Time / Operations Landing"
+      ],
+      "pattern.funnel": [
+        "Funnel (3-Step Conversion)"
+      ],
+      "pattern.feature": [
+        "Feature-Rich Showcase"
+      ],
+      "pattern.testimonials": [
+        "Hero + Testimonials + CTA"
+      ]
+    }
+  }
+}

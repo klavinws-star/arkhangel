@@ -1,0 +1,98 @@
+{
+  "checks": [
+    {
+      "name": "role contrast #202a3a / #fffdf8",
+      "pass": true,
+      "details": 14.21
+    },
+    {
+      "name": "role contrast #526071 / #e7ebf0",
+      "pass": true,
+      "details": 5.36
+    },
+    {
+      "name": "role contrast #ffffff / #374b90",
+      "pass": true,
+      "details": 8.17
+    },
+    {
+      "name": "role contrast #202a3a / #dde4f7",
+      "pass": true,
+      "details": 11.36
+    },
+    {
+      "name": "role contrast #9b281d / #e7ebf0",
+      "pass": true,
+      "details": 6.46
+    },
+    {
+      "name": "role contrast #2446a0 / #fffdf8",
+      "pass": true,
+      "details": 8.4
+    },
+    {
+      "name": "duplicate id rejected",
+      "pass": true
+    },
+    {
+      "name": "unknown block type rejected",
+      "pass": true
+    },
+    {
+      "name": "oversize block rejected",
+      "pass": true
+    },
+    {
+      "name": "unknown property rejected",
+      "pass": true
+    },
+    {
+      "name": "oversize import rejected",
+      "pass": true
+    },
+    {
+      "name": "actual pointer drag reorder",
+      "pass": true
+    },
+    {
+      "name": "undo drag",
+      "pass": true
+    },
+    {
+      "name": "preview invalidated after input",
+      "pass": true
+    },
+    {
+      "name": "mobile section selector",
+      "pass": true
+    },
+    {
+      "name": "mobile edit focus",
+      "pass": true
+    },
+    {
+      "name": "CSS zoom 200% page fit",
+      "pass": true
+    },
+    {
+      "name": "old primary cannot overwrite after recovery",
+      "pass": true
+    },
+    {
+      "name": "gallery mobile screenshot switching",
+      "pass": true
+    },
+    {
+      "name": "gallery saved unchanged",
+      "pass": true
+    },
+    {
+      "name": "gallery save",
+      "pass": true
+    },
+    {
+      "name": "gallery discard",
+      "pass": true
+    }
+  ]
+}

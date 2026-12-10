@@ -1,0 +1,44 @@
+[
+    {
+        "suite":  "tests/browser.cjs after",
+        "exit":  0,
+        "passed":  13,
+        "total":  13
+    },
+    {
+        "suite":  "tests/atlas.cjs",
+        "exit":  0,
+        "passed":  17,
+        "total":  17
+    },
+    {
+        "suite":  "cycle02/test.cjs regression005",
+        "exit":  0,
+        "passed":  57,
+        "total":  57
+    },
+    {
+        "suite":  "cycle03/test.cjs regression005",
+        "exit":  0,
+        "passed":  37,
+        "total":  37
+    },
+    {
+        "suite":  "cycle03/extra.cjs",
+        "exit":  0,
+        "passed":  17,
+        "total":  17
+    },
+    {
+        "suite":  "cycle04/test.cjs regression005",
+        "exit":  0,
+        "passed":  37,
+        "total":  37
+    },
+    {
+        "suite":  "cycle04/extra.cjs",
+        "exit":  0,
+        "passed":  15,
+        "total":  15
+    }
+]

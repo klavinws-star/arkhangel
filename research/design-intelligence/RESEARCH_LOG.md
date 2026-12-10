@@ -19,3 +19,8 @@ See cycle03/LESSONS.md. 54 final checks and 87 regressions recorded; 12 retrieva
 
 ## Cycle 004
 Sloy: 37+15 final browser checks, 3 original SVG artworks, two structures. Explicit gate 10 tests, 8 generator probes (5 blocked). See cycle04/LESSONS.md and HANDOFF.md. No independent review.
+
+## Cycle 005
+Verstack: 37+22 final checks. 12 canonical gate tests, 8 real probes; 193 prior product checks in isolated archive. Candidate host verification, not approval. See cycle05 docs/evidence.
+
+Integration overlay regressions 193/193; host fixture 9/9 with 19 members; prior manifest incompatible, schema corrected. No independent execution or promotion.

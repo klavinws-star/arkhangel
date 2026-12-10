@@ -1,0 +1,58 @@
+﻿PASS index: 1280 fit
+PASS index: 1280 six events
+PASS index: 768 fit
+PASS index: 768 six events
+PASS index: 390 fit
+PASS index: 390 six events
+PASS index:  keyboard search stays focused
+PASS index:  empty
+PASS index:  reset
+PASS index:  category
+PASS index:  save
+PASS index:  toggle retains focus
+PASS index:  saved filter
+PASS index:  saved persists
+PASS index:  native modal open
+PASS index:  initial focus
+PASS index:  validation summary
+PASS index:  error links field
+PASS index:  valid note
+PASS index:  Escape restores focus
+PASS index:  shared plan across views
+PASS index:  shared note
+PASS index:  remove
+PASS agenda: 1280 fit
+PASS agenda: 1280 six events
+PASS agenda: 768 fit
+PASS agenda: 768 six events
+PASS agenda: 390 fit
+PASS agenda: 390 six events
+PASS agenda:  keyboard search stays focused
+PASS agenda:  empty
+PASS agenda:  reset
+PASS agenda:  category
+PASS agenda:  save
+PASS agenda:  toggle retains focus
+PASS agenda:  saved filter
+PASS agenda:  saved persists
+PASS agenda:  native modal open
+PASS agenda:  initial focus
+PASS agenda:  validation summary
+PASS agenda:  error links field
+PASS agenda:  valid note
+PASS agenda:  Escape restores focus
+PASS agenda:  shared plan across views
+PASS agenda:  shared note
+PASS agenda:  remove
+PASS atlas gallery link
+PASS gallery two concepts
+PASS gallery real mobile screenshots
+PASS gallery tablet screenshots
+PASS gallery desktop screenshots
+PASS specimen toggle
+PASS gallery invalid state
+PASS gallery valid state
+PASS no JS errors
+PASS unknown route denied
+PASS damaged storage preserved
+RESULT 57/57

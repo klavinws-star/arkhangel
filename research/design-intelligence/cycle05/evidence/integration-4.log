@@ -1,0 +1,38 @@
+﻿PASS 1280 no page overflow
+PASS 1280 nine rows
+PASS 768 no page overflow
+PASS 768 nine rows
+PASS 390 no page overflow
+PASS 390 nine rows
+PASS 320 no page overflow
+PASS 320 nine rows
+PASS real typing focus
+PASS empty result
+PASS collection and focus
+PASS arrow independent of selection
+PASS inspector opens
+PASS end navigation
+PASS home navigation
+PASS range three
+PASS partial checkbox
+PASS batch updates all selected
+PASS undo restores original
+PASS redo
+PASS select all visible only
+PASS retains only selected visible ids
+PASS remove two only
+PASS undo remove
+PASS sort by name
+PASS modal and focus
+PASS invalid focus
+PASS add and focus restored
+PASS edit saved
+PASS reload persisted
+PASS Escape restores focus
+PASS tab inside modal
+PASS export actual download
+PASS stale write blocked draft retained
+PASS damaged storage unchanged
+PASS no JS errors
+PASS unlisted route denied
+RESULT 37/37

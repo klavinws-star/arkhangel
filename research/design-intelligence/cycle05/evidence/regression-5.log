@@ -1,0 +1,18 @@
+﻿PASS last row visible at desktop
+PASS role contrast #252d32 / #faf8f3
+PASS role contrast #596269 / #eeeae2
+PASS role contrast #ffffff / #923d24
+PASS role contrast #365543 / #e8d9c9
+PASS role contrast #8b4b17 / #e8d9c9
+PASS role contrast #155e9b / #faf8f3
+PASS exact ascending order
+PASS exact descending order
+PASS mobile inspector receives focus
+PASS mobile modal fits
+PASS CSS 200% zoom no page overflow
+PASS reduced motion preference
+PASS gallery 320 images
+PASS gallery partial selection
+PASS gallery select all
+PASS gallery clear and focus
+RESULT 17/17

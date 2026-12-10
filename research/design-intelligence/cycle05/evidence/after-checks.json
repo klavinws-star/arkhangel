@@ -1,0 +1,154 @@
+{
+  "tag": "after",
+  "checks": [
+    {
+      "name": "1280 no overflow",
+      "pass": true
+    },
+    {
+      "name": "1280 section shown",
+      "pass": true
+    },
+    {
+      "name": "768 no overflow",
+      "pass": true
+    },
+    {
+      "name": "768 section shown",
+      "pass": true
+    },
+    {
+      "name": "390 no overflow",
+      "pass": true
+    },
+    {
+      "name": "390 section shown",
+      "pass": true
+    },
+    {
+      "name": "320 no overflow",
+      "pass": true
+    },
+    {
+      "name": "320 section shown",
+      "pass": true
+    },
+    {
+      "name": "keyboard block focus",
+      "pass": true
+    },
+    {
+      "name": "keyboard selection",
+      "pass": true
+    },
+    {
+      "name": "dirty draft guarded",
+      "pass": true
+    },
+    {
+      "name": "saved text not HTML",
+      "pass": true
+    },
+    {
+      "name": "move up",
+      "pass": true
+    },
+    {
+      "name": "undo order",
+      "pass": true
+    },
+    {
+      "name": "redo order",
+      "pass": true
+    },
+    {
+      "name": "width saved",
+      "pass": true
+    },
+    {
+      "name": "reload width and order",
+      "pass": true
+    },
+    {
+      "name": "delete confirmation",
+      "pass": true
+    },
+    {
+      "name": "cancel delete restores focus",
+      "pass": true
+    },
+    {
+      "name": "delete confirmed",
+      "pass": true
+    },
+    {
+      "name": "undo deletion",
+      "pass": true
+    },
+    {
+      "name": "add block",
+      "pass": true
+    },
+    {
+      "name": "actual export",
+      "pass": true
+    },
+    {
+      "name": "invalid import blocked",
+      "pass": true
+    },
+    {
+      "name": "version rejected",
+      "pass": true
+    },
+    {
+      "name": "valid preview",
+      "pass": true
+    },
+    {
+      "name": "import replaces",
+      "pass": true
+    },
+    {
+      "name": "undo import",
+      "pass": true
+    },
+    {
+      "name": "roundtrip",
+      "pass": true
+    },
+    {
+      "name": "section navigation",
+      "pass": true
+    },
+    {
+      "name": "stale write preserves draft",
+      "pass": true
+    },
+    {
+      "name": "malformed storage untouched",
+      "pass": true
+    },
+    {
+      "name": "recover separate copy",
+      "pass": true
+    },
+    {
+      "name": "recovery reload",
+      "pass": true
+    },
+    {
+      "name": "recovery editable",
+      "pass": true
+    },
+    {
+      "name": "no JS errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "unknown route denied",
+      "pass": true
+    }
+  ]
+}

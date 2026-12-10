@@ -1,0 +1,58 @@
+﻿{
+  "tag": "after",
+  "checks": [
+    {
+      "name": "initial ratio",
+      "pass": true
+    },
+    {
+      "name": "black white 21",
+      "pass": true
+    },
+    {
+      "name": "AAA pass",
+      "pass": true
+    },
+    {
+      "name": "swap correct",
+      "pass": true
+    },
+    {
+      "name": "invalid error",
+      "pass": true
+    },
+    {
+      "name": "invalid export blocked",
+      "pass": true
+    },
+    {
+      "name": "preset contrast fails",
+      "pass": true
+    },
+    {
+      "name": "large passes",
+      "pass": true
+    },
+    {
+      "name": "clipboard export",
+      "pass": true
+    },
+    {
+      "name": "keyboard focus",
+      "pass": true
+    },
+    {
+      "name": "mobile horizontal fit",
+      "pass": true
+    },
+    {
+      "name": "mobile controls visible",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

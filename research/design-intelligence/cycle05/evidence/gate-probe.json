@@ -1,0 +1,297 @@
+[
+  {
+    "query": "medical appointment calendar no dark mode",
+    "requirements": {
+      "mode": {
+        "allow": [
+          "светлая"
+        ]
+      },
+      "category": {
+        "allow": [
+          "клиника"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Soft UI Evolution",
+      "category": "Booking & Appointment App",
+      "pattern": "Funnel (3-Step Conversion)"
+    },
+    "old": {
+      "status": "blocked",
+      "violations": [
+        "mode",
+        "category"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "blocked",
+      "violations": [],
+      "missing": [],
+      "unknown": [
+        "category"
+      ],
+      "resolved": {
+        "mode": "mode.light"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "no glassmorphism minimal dashboard",
+    "requirements": {
+      "style": {
+        "deny": [
+          "стекло"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Glassmorphism",
+      "category": "Smart Home/IoT Dashboard",
+      "pattern": "Real-Time / Operations Landing"
+    },
+    "old": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "blocked",
+      "violations": [
+        "style"
+      ],
+      "missing": [],
+      "unknown": [],
+      "resolved": {
+        "style": "style.glass"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "museum exhibition catalog light mode",
+    "requirements": {
+      "category": {
+        "allow": [
+          "музей"
+        ]
+      },
+      "mode": {
+        "allow": [
+          "светлая"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "category": "Museum/Gallery",
+      "pattern": "Scroll-Triggered Storytelling"
+    },
+    "old": {
+      "status": "blocked",
+      "violations": [
+        "category",
+        "mode"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "unknown": [],
+      "resolved": {
+        "category": "category.museum",
+        "mode": "mode.light"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "digital file manager dashboard",
+    "requirements": {
+      "category": {
+        "allow": [
+          "file manager"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Flat Design",
+      "category": "File Manager & Transfer",
+      "pattern": "Product Demo + Features"
+    },
+    "old": {
+      "status": "blocked",
+      "violations": [
+        "category"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "unknown": [],
+      "resolved": {
+        "category": "category.files"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "book reading tracker",
+    "requirements": {
+      "category": {
+        "allow": [
+          "category.book"
+        ]
+      },
+      "pattern": {
+        "deny": [
+          "pattern.testimonials"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Swiss Modernism 2.0",
+      "category": "Book & Reading Tracker",
+      "pattern": "Hero + Testimonials + CTA"
+    },
+    "old": {
+      "status": "blocked",
+      "violations": [
+        "category"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "blocked",
+      "violations": [
+        "pattern"
+      ],
+      "missing": [],
+      "unknown": [],
+      "resolved": {
+        "category": "category.book",
+        "pattern": "pattern.testimonials"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "financial analytics dashboard no dark mode",
+    "requirements": {
+      "mode": {
+        "deny": [
+          "тёмная"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "dark",
+      "style": "Dark Mode (OLED)",
+      "category": "Financial Dashboard",
+      "pattern": "Enterprise Gateway"
+    },
+    "old": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "blocked",
+      "violations": [
+        "mode"
+      ],
+      "missing": [],
+      "unknown": [],
+      "resolved": {
+        "mode": "mode.dark"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "furniture ecommerce light mode",
+    "requirements": {
+      "mode": {
+        "allow": [
+          "mode.light"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Vibrant & Block-based",
+      "category": "E-commerce",
+      "pattern": "Feature-Rich Showcase"
+    },
+    "old": {
+      "status": "blocked",
+      "violations": [
+        "mode"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "manual_review_required",
+      "violations": [],
+      "missing": [],
+      "unknown": [],
+      "resolved": {
+        "mode": "mode.light"
+      },
+      "automatic_approval": false
+    }
+  },
+  {
+    "query": "unknown crystalline whisper logistics",
+    "requirements": {
+      "category": {
+        "allow": [
+          "category.files"
+        ]
+      }
+    },
+    "candidate": {
+      "mode": "light",
+      "style": "Minimalism & Swiss Style",
+      "category": "Logistics/Delivery",
+      "pattern": "Real-Time / Operations Landing"
+    },
+    "old": {
+      "status": "blocked",
+      "violations": [
+        "category"
+      ],
+      "missing": [],
+      "automatic_approval": false
+    },
+    "new": {
+      "status": "blocked",
+      "violations": [],
+      "missing": [],
+      "unknown": [
+        "category"
+      ],
+      "resolved": {},
+      "automatic_approval": false
+    }
+  }
+]

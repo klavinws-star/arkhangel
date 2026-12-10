@@ -1,0 +1,16 @@
+﻿PASS work title now in viewport
+PASS save now in viewport
+PASS role contrast #f3eadb / #181e20
+PASS role contrast #b9c4c0 / #181e20
+PASS role contrast #182323 / #e8c89c
+PASS role contrast #253735 / #f4efe4
+PASS role contrast #53675f / #f4efe4
+PASS role contrast #ffffff / #285a51
+PASS last next restores enabled focus
+PASS remove last focuses active nav
+PASS atlas word gap present
+PASS mobile atlas fit
+PASS gallery mobile atlas screenshots
+PASS gallery reorder
+PASS gallery desktop screenshot
+RESULT 15/15

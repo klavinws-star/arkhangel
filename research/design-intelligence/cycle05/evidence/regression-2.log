@@ -1,0 +1,72 @@
+﻿{
+  "checks": [
+    {
+      "name": "692 source records",
+      "pass": true
+    },
+    {
+      "name": "styles available",
+      "pass": true
+    },
+    {
+      "name": "pagination",
+      "pass": true
+    },
+    {
+      "name": "search match",
+      "pass": true
+    },
+    {
+      "name": "empty result",
+      "pass": true
+    },
+    {
+      "name": "next disabled when empty",
+      "pass": true
+    },
+    {
+      "name": "clear resets",
+      "pass": true
+    },
+    {
+      "name": "product domain",
+      "pass": true
+    },
+    {
+      "name": "UX domain",
+      "pass": true
+    },
+    {
+      "name": "mobile fit",
+      "pass": true
+    },
+    {
+      "name": "demo link",
+      "pass": true
+    },
+    {
+      "name": "presets collapsed",
+      "pass": true
+    },
+    {
+      "name": "mobile ratio near first viewport",
+      "pass": true
+    },
+    {
+      "name": "mobile presets open",
+      "pass": true
+    },
+    {
+      "name": "mobile preset works",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true
+    },
+    {
+      "name": "unlisted route denied",
+      "pass": true
+    }
+  ]
+}
