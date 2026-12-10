@@ -1,0 +1,416 @@
+{
+  "checks": [
+    {
+      "name": "Inter source hashes",
+      "pass": true
+    },
+    {
+      "name": "Manrope source hashes",
+      "pass": true
+    },
+    {
+      "name": "Golos Text source hashes",
+      "pass": true
+    },
+    {
+      "name": "Onest source hashes",
+      "pass": true
+    },
+    {
+      "name": "Literata source hashes",
+      "pass": true
+    },
+    {
+      "name": "Unbounded source hashes",
+      "pass": true
+    },
+    {
+      "name": "Cormorant Garamond source hashes",
+      "pass": true
+    },
+    {
+      "name": "IBM Plex Mono source hashes",
+      "pass": true
+    },
+    {
+      "name": "Outfit source hashes",
+      "pass": true
+    },
+    {
+      "name": "Inter expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "Manrope expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "Golos Text expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "Onest expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "Literata expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "Unbounded expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "Cormorant Garamond expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "IBM Plex Mono expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "Outfit expected Russian coverage",
+      "pass": true
+    },
+    {
+      "name": "360 no overflow",
+      "pass": true
+    },
+    {
+      "name": "360 Utopia size anchor",
+      "pass": true
+    },
+    {
+      "name": "390 no overflow",
+      "pass": true
+    },
+    {
+      "name": "768 no overflow",
+      "pass": true
+    },
+    {
+      "name": "1280 no overflow",
+      "pass": true
+    },
+    {
+      "name": "1280 Utopia size anchor",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true
+    }
+  ],
+  "glyphs": [
+    {
+      "family": "Inter",
+      "ru": [
+        {
+          "familyName": "Inter",
+          "postScriptName": "Inter",
+          "isCustomFont": true,
+          "glyphCount": 77
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "Inter",
+          "postScriptName": "Inter",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "Inter",
+          "postScriptName": "Inter",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "Manrope",
+      "ru": [
+        {
+          "familyName": "Manrope ExtraLight",
+          "postScriptName": "Manrope",
+          "isCustomFont": true,
+          "glyphCount": 78
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "Manrope ExtraLight",
+          "postScriptName": "Manrope",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "Manrope ExtraLight",
+          "postScriptName": "Manrope",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "Golos Text",
+      "ru": [
+        {
+          "familyName": "Golos Text",
+          "postScriptName": "GolosText",
+          "isCustomFont": true,
+          "glyphCount": 78
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "Golos Text",
+          "postScriptName": "GolosText",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "Golos Text",
+          "postScriptName": "GolosText",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "Onest",
+      "ru": [
+        {
+          "familyName": "Onest",
+          "postScriptName": "Onest",
+          "isCustomFont": true,
+          "glyphCount": 78
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "Onest",
+          "postScriptName": "Onest",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "Onest",
+          "postScriptName": "Onest",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "Literata",
+      "ru": [
+        {
+          "familyName": "Literata",
+          "postScriptName": "Literata-12pt",
+          "isCustomFont": true,
+          "glyphCount": 77
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "Literata",
+          "postScriptName": "Literata-12pt",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "Literata",
+          "postScriptName": "Literata-12pt",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "Unbounded",
+      "ru": [
+        {
+          "familyName": "Unbounded",
+          "postScriptName": "Unbounded",
+          "isCustomFont": true,
+          "glyphCount": 77
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "Unbounded",
+          "postScriptName": "Unbounded",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "Unbounded",
+          "postScriptName": "Unbounded",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "Cormorant Garamond",
+      "ru": [
+        {
+          "familyName": "Cormorant Garamond Light",
+          "postScriptName": "CormorantGaramond",
+          "isCustomFont": true,
+          "glyphCount": 78
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "Cormorant Garamond Light",
+          "postScriptName": "CormorantGaramond",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "Cormorant Garamond Light",
+          "postScriptName": "CormorantGaramond",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "IBM Plex Mono",
+      "ru": [
+        {
+          "familyName": "IBM Plex Mono",
+          "postScriptName": "IBMPlexMono-Regular",
+          "isCustomFont": true,
+          "glyphCount": 77
+        }
+      ],
+      "ruCustomOnly": true,
+      "ext": [
+        {
+          "familyName": "IBM Plex Mono",
+          "postScriptName": "IBMPlexMono-Regular",
+          "isCustomFont": true,
+          "glyphCount": 11
+        }
+      ],
+      "extCustomOnly": true,
+      "num": [
+        {
+          "familyName": "IBM Plex Mono",
+          "postScriptName": "IBMPlexMono-Regular",
+          "isCustomFont": true,
+          "glyphCount": 26
+        }
+      ],
+      "numCustomOnly": true
+    },
+    {
+      "family": "Outfit",
+      "ru": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 60
+        },
+        {
+          "familyName": "Outfit Thin",
+          "postScriptName": "Outfit",
+          "isCustomFont": true,
+          "glyphCount": 18
+        }
+      ],
+      "ruCustomOnly": false,
+      "ext": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Outfit Thin",
+          "postScriptName": "Outfit",
+          "isCustomFont": true,
+          "glyphCount": 3
+        }
+      ],
+      "extCustomOnly": false,
+      "num": [
+        {
+          "familyName": "Arial",
+          "postScriptName": "ArialMT",
+          "isCustomFont": false,
+          "glyphCount": 8
+        },
+        {
+          "familyName": "Outfit Thin",
+          "postScriptName": "Outfit",
+          "isCustomFont": true,
+          "glyphCount": 18
+        }
+      ],
+      "numCustomOnly": false
+    }
+  ],
+  "metrics": [
+    {
+      "w": 360,
+      "overflow": false,
+      "size": 17.0002
+    },
+    {
+      "w": 390,
+      "overflow": false,
+      "size": 17.0655
+    },
+    {
+      "w": 768,
+      "overflow": false,
+      "size": 17.8872
+    },
+    {
+      "w": 1280,
+      "overflow": false,
+      "size": 19
+    }
+  ]
+}

@@ -3,7 +3,7 @@ name: design-intelligence
 description: Design and improve original digital interfaces, choose visual styles, plan UX and layout, specify design tokens, audit and refine rendered websites, apps and professional workspaces. Use as a supporting competence for design creation, redesign, visual review and accessibility.
 compatibility: ARKHANGEL research candidate; use existing host grants and owned workspace only.
 metadata:
-  version: "0.19.0"
+  version: "0.20.0"
   status: "research-candidate"
 ---
 # Design Intelligence
@@ -21,3 +21,5 @@ For evidence-led acceptance, read references/professional-audit.md: CIEDE2000 re
 For mobile-first planning and manual progress surfaces, consult the mobile section in references/art-direction.md. Separate planning, active task and saved states; keep contextually important actions near the bottom, verify short viewport and current-step emphasis.
 
 For cultural and editorial work, consult the licensed-artwork editorial section in references/art-direction.md: let the actual work determine the reading pace, preserve its aspect and attribution, separate reading and comparison, verify local asset provenance and inspect the rendered page.
+
+When choosing typography, use the tested role-based recipes in references/decision-guide.md, verify actual glyph coverage for the target language, use existing professional type-scale engines and compare real text at fixed content/width. Do not equate popularity or retrieval rank with suitability.

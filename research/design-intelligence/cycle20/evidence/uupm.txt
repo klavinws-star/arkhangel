@@ -1,0 +1,159 @@
+## UI Pro Max Search Results
+**Domain:** typography | **Query:** editorial magazine literary long-form
+**Source:** typography.csv | **Found:** 3 results
+
+### Result 1
+- **Font Pairing Name:** Magazine Style
+- **Category:** Serif + Sans
+- **Heading Font:** Libre Bodoni
+- **Body Font:** Public Sans
+- **Mood/Style Keywords:** magazine, editorial, publishing, refined, journalism, print
+- **Best For:** Magazines, online publications, editorial content, journalism
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { serif: ['Libre Bodoni', 'serif'], sans: ['Public Sans', 'sans-serif'] }
+- **Notes:** Bodoni's editorial elegance. Public Sans for clean UI.
+
+### Result 2
+- **Font Pairing Name:** Editorial Classic
+- **Category:** Serif + Serif
+- **Heading Font:** Cormorant Garamond
+- **Body Font:** Libre Baskerville
+- **Mood/Style Keywords:** editorial, classic, literary, traditional, refined, bookish
+- **Best For:** Publishing, blogs, news sites, literary magazines, book covers
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap');
+- **Tailwind Config:** fontFamily: { heading: ['Cormorant Garamond', 'serif'], body: ['Libre Baskerville', 'serif'] }
+- **Notes:** All-serif pairing for traditional editorial feel.
+
+### Result 3
+- **Font Pairing Name:** News Editorial
+- **Category:** Serif + Sans
+- **Heading Font:** Newsreader
+- **Body Font:** Roboto
+- **Mood/Style Keywords:** news, editorial, journalism, trustworthy, readable, informative
+- **Best For:** News sites, blogs, magazines, journalism, content-heavy sites
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+- **Tailwind Config:** fontFamily: { serif: ['Newsreader', 'serif'], sans: ['Roboto', 'sans-serif'] }
+- **Notes:** Newsreader designed for long-form reading. Roboto for UI.
+
+## UI Pro Max Search Results
+**Domain:** typography | **Query:** dashboard enterprise data technical
+**Source:** typography.csv | **Found:** 3 results
+
+### Result 1
+- **Font Pairing Name:** Dashboard Data
+- **Category:** Mono + Sans
+- **Heading Font:** Fira Code
+- **Body Font:** Fira Sans
+- **Mood/Style Keywords:** dashboard, data, analytics, code, technical, precise
+- **Best For:** Dashboards, analytics, data visualization, admin panels
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { mono: ['Fira Code', 'monospace'], sans: ['Fira Sans', 'sans-serif'] }
+- **Notes:** Fira family cohesion. Code for data, Sans for labels.
+
+### Result 2
+- **Font Pairing Name:** Material You MD3 (Roboto System)
+- **Category:** Sans (System Default)
+- **Heading Font:** Roboto
+- **Body Font:** Roboto
+- **Mood/Style Keywords:** material design 3, md3, android, google, tonal, friendly, rounded, accessible, adaptive
+- **Best For:** Android apps, cross-platform tools, productivity software, data-heavy B2B dashboards, enterprise mobile
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
+- **Tailwind Config:** fontFamily: { sans: ['Roboto', 'sans-serif'] }
+- **Notes:** MD3 type scale: Display Large 56px/400/64px. Headline Large 32px/500/40px. Title Large 22px/500/28px. Body Large 16px/400/24px. Label Medium 12px/500/16px. Buttons and Labels: letterSpacing 0.1px. Use system Roboto on Android; load from Google Fonts for iOS parity. Never use custom weights beyond 30...
+
+### Result 3
+- **Font Pairing Name:** Science/Tech
+- **Category:** Sans + Sans
+- **Heading Font:** Exo
+- **Body Font:** Roboto Mono
+- **Mood/Style Keywords:** science, technology, research, data, futuristic, precise
+- **Best For:** Science, research, tech documentation, data-heavy sites
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Exo:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400;500;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Exo:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400;500;700&display=swap');
+- **Tailwind Config:** fontFamily: { sans: ['Exo', 'sans-serif'], mono: ['Roboto Mono', 'monospace'] }
+- **Notes:** Exo for modern tech feel. Roboto Mono for code/data.
+
+## UI Pro Max Search Results
+**Domain:** typography | **Query:** luxury fashion editorial premium
+**Source:** typography.csv | **Found:** 3 results
+
+### Result 1
+- **Font Pairing Name:** Classic Elegant
+- **Category:** Serif + Sans
+- **Heading Font:** Playfair Display
+- **Body Font:** Inter
+- **Mood/Style Keywords:** elegant, luxury, sophisticated, timeless, premium, editorial
+- **Best For:** Luxury brands, fashion, spa, beauty, editorial, magazines, high-end e-commerce
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Inter', 'sans-serif'] }
+- **Notes:** High contrast between elegant heading and clean body. Perfect for luxury/premium.
+
+### Result 2
+- **Font Pairing Name:** Luxury Serif
+- **Category:** Serif + Sans
+- **Heading Font:** Cormorant
+- **Body Font:** Montserrat
+- **Mood/Style Keywords:** luxury, high-end, fashion, elegant, refined, premium
+- **Best For:** Fashion brands, luxury e-commerce, jewelry, high-end services
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { serif: ['Cormorant', 'serif'], sans: ['Montserrat', 'sans-serif'] }
+- **Notes:** Cormorant's elegance with Montserrat's geometric precision.
+
+### Result 3
+- **Font Pairing Name:** Luxury Minimalist
+- **Category:** Serif + Sans
+- **Heading Font:** Bodoni Moda
+- **Body Font:** Jost
+- **Mood/Style Keywords:** luxury, minimalist, high-end, sophisticated, refined, premium
+- **Best For:** Luxury minimalist brands, high-end fashion, premium products
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { serif: ['Bodoni Moda', 'serif'], sans: ['Jost', 'sans-serif'] }
+- **Notes:** Bodoni's high contrast elegance. Jost for geometric body.
+
+## UI Pro Max Search Results
+**Domain:** typography | **Query:** creative bold poster event
+**Source:** typography.csv | **Found:** 3 results
+
+### Result 1
+- **Font Pairing Name:** Bold Typography Mobile (Inter Poster)
+- **Category:** Sans + Serif (Display) + Mono
+- **Heading Font:** Inter
+- **Body Font:** Playfair Display
+- **Mood/Style Keywords:** bold typography, editorial, poster, near-black, vermillion, luxury, type-as-hero, manifesto, high-contrast
+- **Best For:** Creative brand flagships, reading platforms, event apps, flash pages, luxury mobile experiences
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400&family=Playfair+Display:ital@1
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400&family=Playfair+Display:ital@1&display=swap');
+- **Tailwind Config:** fontFamily: { display: ['Inter', 'sans-serif'], quote: ['Playfair Display', 'serif'], mono: ['JetBrains Mono', 'monospace'] }
+- **Notes:** Tri-stack: Inter 600–800 for UI and display type (letterSpacing -1.5px heroes, -0.5px subheads). Playfair Display Italic only for pull quotes. JetBrains Mono for labels and stats. Suggested scale: 12px labels, 16px body, 22px subhead, 32px section, 40px H2, 56px H1, 72px hero statement. Use lineHeig...
+
+### Result 2
+- **Font Pairing Name:** Bold Statement
+- **Category:** Display + Sans
+- **Heading Font:** Bebas Neue
+- **Body Font:** Source Sans 3
+- **Mood/Style Keywords:** bold, impactful, strong, dramatic, modern, headlines
+- **Best For:** Marketing sites, portfolios, agencies, event pages, sports
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;500;600;700&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+- **Tailwind Config:** fontFamily: { display: ['Bebas Neue', 'sans-serif'], body: ['Source Sans 3', 'sans-serif'] }
+- **Notes:** Bebas Neue for large headlines only. All-caps display font.
+
+### Result 3
+- **Font Pairing Name:** Bauhaus Geometric
+- **Category:** Geometric Sans + Single Weight
+- **Heading Font:** Outfit
+- **Body Font:** Outfit
+- **Mood/Style Keywords:** bauhaus, geometric, constructivist, bold, uppercase, architectural, mechanical, poster, tactile
+- **Best For:** Bauhaus mobile apps, bold editorial mobile, design-forward branding apps, art/culture platforms
+- **Google Fonts URL:** https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap
+- **CSS Import:** @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap');
+- **Tailwind Config:** fontFamily: { display: ['Outfit', 'sans-serif'], body: ['Outfit', 'sans-serif'] }
+- **Notes:** Single-family system: Outfit 900 uppercase tracking-tighter for heroes; Outfit 700 uppercase for buttons/nav; Outfit 500 for body. Scale aggressively: text-4xl–text-5xl headlines on mobile.

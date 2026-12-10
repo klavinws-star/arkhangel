@@ -1,0 +1,195 @@
+{
+  "engine": "utopia-core 1.6.0",
+  "configs": {
+    "ui": {
+      "minWidth": 360,
+      "maxWidth": 1280,
+      "minFontSize": 16,
+      "maxFontSize": 16,
+      "minTypeScale": 1.125,
+      "maxTypeScale": 1.2,
+      "positiveSteps": 4,
+      "negativeSteps": 1
+    },
+    "reading": {
+      "minWidth": 360,
+      "maxWidth": 1280,
+      "minFontSize": 17,
+      "maxFontSize": 19,
+      "minTypeScale": 1.2,
+      "maxTypeScale": 1.25,
+      "positiveSteps": 5,
+      "negativeSteps": 1
+    },
+    "display": {
+      "minWidth": 360,
+      "maxWidth": 1280,
+      "minFontSize": 16,
+      "maxFontSize": 18,
+      "minTypeScale": 1.25,
+      "maxTypeScale": 1.33,
+      "positiveSteps": 4,
+      "negativeSteps": 1
+    }
+  },
+  "scales": {
+    "ui": [
+      {
+        "step": 4,
+        "label": "4",
+        "minFontSize": 25.6289,
+        "maxFontSize": 33.1776,
+        "wcagViolation": null,
+        "clamp": "clamp(1.6018rem, 1.4172rem + 0.8205vw, 2.0736rem)"
+      },
+      {
+        "step": 3,
+        "label": "3",
+        "minFontSize": 22.7813,
+        "maxFontSize": 27.648,
+        "wcagViolation": null,
+        "clamp": "clamp(1.4238rem, 1.3048rem + 0.529vw, 1.728rem)"
+      },
+      {
+        "step": 2,
+        "label": "2",
+        "minFontSize": 20.25,
+        "maxFontSize": 23.04,
+        "wcagViolation": null,
+        "clamp": "clamp(1.2656rem, 1.1974rem + 0.3033vw, 1.44rem)"
+      },
+      {
+        "step": 1,
+        "label": "1",
+        "minFontSize": 18,
+        "maxFontSize": 19.2,
+        "wcagViolation": null,
+        "clamp": "clamp(1.125rem, 1.0957rem + 0.1304vw, 1.2rem)"
+      },
+      {
+        "step": 0,
+        "label": "0",
+        "minFontSize": 16,
+        "maxFontSize": 16,
+        "wcagViolation": null,
+        "clamp": "clamp(1rem, 1rem + 0vw, 1rem)"
+      },
+      {
+        "step": -1,
+        "label": "-1",
+        "minFontSize": 14.2222,
+        "maxFontSize": 13.3333,
+        "wcagViolation": null,
+        "clamp": "clamp(0.8333rem, 0.9106rem + -0.0966vw, 0.8889rem)"
+      }
+    ],
+    "reading": [
+      {
+        "step": 5,
+        "label": "5",
+        "minFontSize": 42.3014,
+        "maxFontSize": 57.9834,
+        "wcagViolation": null,
+        "clamp": "clamp(2.6438rem, 2.2603rem + 1.7046vw, 3.624rem)"
+      },
+      {
+        "step": 4,
+        "label": "4",
+        "minFontSize": 35.2512,
+        "maxFontSize": 46.3867,
+        "wcagViolation": null,
+        "clamp": "clamp(2.2032rem, 1.9309rem + 1.2104vw, 2.8992rem)"
+      },
+      {
+        "step": 3,
+        "label": "3",
+        "minFontSize": 29.376,
+        "maxFontSize": 37.1094,
+        "wcagViolation": null,
+        "clamp": "clamp(1.836rem, 1.6469rem + 0.8406vw, 2.3193rem)"
+      },
+      {
+        "step": 2,
+        "label": "2",
+        "minFontSize": 24.48,
+        "maxFontSize": 29.6875,
+        "wcagViolation": null,
+        "clamp": "clamp(1.53rem, 1.4026rem + 0.566vw, 1.8555rem)"
+      },
+      {
+        "step": 1,
+        "label": "1",
+        "minFontSize": 20.4,
+        "maxFontSize": 23.75,
+        "wcagViolation": null,
+        "clamp": "clamp(1.275rem, 1.1931rem + 0.3641vw, 1.4844rem)"
+      },
+      {
+        "step": 0,
+        "label": "0",
+        "minFontSize": 17,
+        "maxFontSize": 19,
+        "wcagViolation": null,
+        "clamp": "clamp(1.0625rem, 1.0136rem + 0.2174vw, 1.1875rem)"
+      },
+      {
+        "step": -1,
+        "label": "-1",
+        "minFontSize": 14.1667,
+        "maxFontSize": 15.2,
+        "wcagViolation": null,
+        "clamp": "clamp(0.8854rem, 0.8601rem + 0.1123vw, 0.95rem)"
+      }
+    ],
+    "display": [
+      {
+        "step": 4,
+        "label": "4",
+        "minFontSize": 39.0625,
+        "maxFontSize": 56.3221,
+        "wcagViolation": null,
+        "clamp": "clamp(2.4414rem, 2.0193rem + 1.876vw, 3.5201rem)"
+      },
+      {
+        "step": 3,
+        "label": "3",
+        "minFontSize": 31.25,
+        "maxFontSize": 42.3475,
+        "wcagViolation": null,
+        "clamp": "clamp(1.9531rem, 1.6817rem + 1.2062vw, 2.6467rem)"
+      },
+      {
+        "step": 2,
+        "label": "2",
+        "minFontSize": 25,
+        "maxFontSize": 31.8402,
+        "wcagViolation": null,
+        "clamp": "clamp(1.5625rem, 1.3952rem + 0.7435vw, 1.99rem)"
+      },
+      {
+        "step": 1,
+        "label": "1",
+        "minFontSize": 20,
+        "maxFontSize": 23.94,
+        "wcagViolation": null,
+        "clamp": "clamp(1.25rem, 1.1536rem + 0.4283vw, 1.4963rem)"
+      },
+      {
+        "step": 0,
+        "label": "0",
+        "minFontSize": 16,
+        "maxFontSize": 18,
+        "wcagViolation": null,
+        "clamp": "clamp(1rem, 0.9511rem + 0.2174vw, 1.125rem)"
+      },
+      {
+        "step": -1,
+        "label": "-1",
+        "minFontSize": 12.8,
+        "maxFontSize": 13.5338,
+        "wcagViolation": null,
+        "clamp": "clamp(0.8rem, 0.7821rem + 0.0798vw, 0.8459rem)"
+      }
+    ]
+  }
+}

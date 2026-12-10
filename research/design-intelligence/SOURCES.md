@@ -64,3 +64,6 @@ See cycle18/SOURCE_AUDIT.md; cycle17/LESSONS.md retains prior source notes. Publ
 
 ## Cycle 019
 See cycle19/SOURCE_AUDIT.md: actual Met CC0 assets and three visual reference interfaces; no third-party interface screenshots redistributed.
+
+## Cycle 020
+See cycle20/SOURCE_AUDIT.md: exact original fonts, UUPM typography search, Utopia published package, actual glyph coverage.

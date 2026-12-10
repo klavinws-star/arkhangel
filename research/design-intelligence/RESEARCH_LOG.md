@@ -60,3 +60,6 @@ Recovered festival, shift planner, workshop and built mobile transit concept. Ch
 
 ## Cycle 019
 Original Hiroshige visual essay: 3 verified Met assets, actual first 18/18 and final 23/23, desktop caption and narrow compare improvements; existing 64-member candidate 0.19.0 isolated verified. No independent approval/activation.
+
+## Cycle 020 — stage 1
+Owner-directed staged curriculum. Nine fonts and actual CDP coverage, three matched-role comparisons, Utopia scales, 25/25. Existing 64-member candidate 0.20.0. No new unrelated application.
