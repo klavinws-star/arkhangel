@@ -1,0 +1,9 @@
+# Preserve the exact bytes used in the frozen protocol and browser evidence.
+*.js -text
+*.cjs -text
+*.html -text
+*.css -text
+*.json -text
+*.cmd -text
+*.png -text
+*.md text eol=lf

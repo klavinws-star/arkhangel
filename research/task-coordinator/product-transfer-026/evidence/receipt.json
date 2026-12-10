@@ -1,0 +1,550 @@
+{
+  "frozen": {
+    "seed.json": "a3c46226448cfa6a6e10fead413de991c5417e5acea176ae9e3bf51abce8db80",
+    "brief.json": "98c9707cec5866f74da3098d0459929338e77ab4fa32e4db64e9b777a14058b7",
+    "protocol.json": "8203a18631895daa355cb505688b9758eb2f681785e45068f08e722a4116b0ab"
+  },
+  "sourceSha256": "5c74283e49487da338b6b691c1ddd98e42b77931f3d2ab87716132b115a7c0fa",
+  "passed": [
+    "folio T1 exact seed and selection",
+    "folio T2 real typing, category, empty/reset, focus",
+    "folio T3 literal text, real persisted create and reload",
+    "folio T4 edit and cancel",
+    "folio T5 reversible archive",
+    "folio T6 actual export, validation, explicit additive import",
+    "folio T7 real cross-tab transaction, stale draft retained",
+    "folio T8 mobile reflow, native keyboard modal, zero JS errors/external requests",
+    "chronicle T1 exact seed and selection",
+    "chronicle T2 real typing, category, empty/reset, focus",
+    "chronicle T3 literal text, real persisted create and reload",
+    "chronicle T4 edit and cancel",
+    "chronicle T5 reversible archive",
+    "chronicle T6 actual export, validation, explicit additive import",
+    "chronicle T7 real cross-tab transaction, stale draft retained",
+    "chronicle T8 mobile reflow, native keyboard modal, zero JS errors/external requests"
+  ],
+  "screens": [
+    {
+      "file": "folio-desktop.png",
+      "sha256": "5581eeed291ea048e1af9344ed957954862d82e6a5f3a4976af34da5d8b2e6de",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "folio-empty.png",
+      "sha256": "d37627950a46943769b9042cad704d7178d20f642426dece45356298be602aa8",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "folio-editor.png",
+      "sha256": "5ec94f1072ffd4136d30977eace8c3b4370c905df1191579a736e20317346999",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "folio-conflict.png",
+      "sha256": "07b4ed1809070bbe6531ba2673e7db33eff1ed929198463295332c47f4815e83",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "folio-mobile.png",
+      "sha256": "d2b3a0d114460768720404277bc8ec92d7c90e8eaea8b8238dc511084c12be3e",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "chronicle-desktop.png",
+      "sha256": "c8d70e9ca3f602c8497878c735283ecb65db95c3964cc2ebf2e42f6ce6ef8331",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "chronicle-empty.png",
+      "sha256": "ef7f06d789f41eeea755e966f6c3dbd0707f28980ff27f745dd0e73068ab4e0a",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "chronicle-editor.png",
+      "sha256": "a4f7f8ed4f3f9f0a10e259e5df73a90bba510ca6b459be347faa5398c1b85a14",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "chronicle-conflict.png",
+      "sha256": "285c78ec91b9597327da1b05de86139007ad4d8c8ee4037c4fb2781ac0575019",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "file": "chronicle-mobile.png",
+      "sha256": "73163835bba39ecbd56df1553496a5ad09bce3fbb1725f0216f3c9a4ba7e31fc",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "geometry": [
+    {
+      "name": "folio-desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "elements": {
+        "navigation": {
+          "count": 1,
+          "rects": [
+            [
+              0,
+              0,
+              1440,
+              83.796875
+            ]
+          ]
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              80,
+              300.265625,
+              743.03125,
+              520.09375
+            ]
+          ]
+        },
+        "hero": {
+          "count": 0,
+          "rects": []
+        },
+        "metrics": {
+          "count": 0,
+          "rects": []
+        },
+        "globalRail": {
+          "count": 0,
+          "rects": []
+        },
+        "taskRows": {
+          "count": 6,
+          "rects": [
+            [
+              880.625,
+              522.4375,
+              479.375,
+              64
+            ],
+            [
+              880.625,
+              586.4375,
+              479.375,
+              64
+            ],
+            [
+              880.625,
+              650.4375,
+              479.375,
+              64
+            ],
+            [
+              880.625,
+              714.4375,
+              479.375,
+              64
+            ],
+            [
+              880.625,
+              778.4375,
+              479.375,
+              64
+            ],
+            [
+              880.625,
+              842.4375,
+              479.375,
+              64
+            ]
+          ]
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              1205.34375,
+              18,
+              162.65625,
+              46.796875
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "folio-mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "elements": {
+        "navigation": {
+          "count": 1,
+          "rects": [
+            [
+              0,
+              0,
+              390,
+              122
+            ]
+          ]
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              19.5,
+              363.203125,
+              351,
+              640.4375
+            ]
+          ]
+        },
+        "hero": {
+          "count": 0,
+          "rects": []
+        },
+        "metrics": {
+          "count": 0,
+          "rects": []
+        },
+        "globalRail": {
+          "count": 0,
+          "rects": []
+        },
+        "taskRows": {
+          "count": 8,
+          "rects": [
+            [
+              19.5,
+              1253.8125,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1317.8125,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1381.8125,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1445.8125,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1509.8125,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1573.8125,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1637.8125,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1701.8125,
+              351,
+              64
+            ]
+          ]
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              250.828125,
+              63,
+              119.671875,
+              44
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "chronicle-desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "elements": {
+        "navigation": {
+          "count": 1,
+          "rects": [
+            [
+              0,
+              0,
+              1440,
+              83.796875
+            ]
+          ]
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              270,
+              661.84375,
+              900,
+              520.09375
+            ]
+          ]
+        },
+        "hero": {
+          "count": 0,
+          "rects": []
+        },
+        "metrics": {
+          "count": 0,
+          "rects": []
+        },
+        "globalRail": {
+          "count": 0,
+          "rects": []
+        },
+        "taskRows": {
+          "count": 6,
+          "rects": [
+            [
+              80,
+              441.84375,
+              631,
+              64
+            ],
+            [
+              729,
+              441.84375,
+              631,
+              64
+            ],
+            [
+              80,
+              505.84375,
+              631,
+              64
+            ],
+            [
+              729,
+              505.84375,
+              631,
+              64
+            ],
+            [
+              80,
+              569.84375,
+              631,
+              64
+            ],
+            [
+              729,
+              569.84375,
+              631,
+              64
+            ]
+          ]
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              1205.34375,
+              18,
+              162.65625,
+              46.796875
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "chronicle-mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "viewportWidth": 390,
+      "elements": {
+        "navigation": {
+          "count": 1,
+          "rects": [
+            [
+              0,
+              0,
+              390,
+              122
+            ]
+          ]
+        },
+        "primary": {
+          "count": 1,
+          "rects": [
+            [
+              19.5,
+              1125.375,
+              351,
+              640.4375
+            ]
+          ]
+        },
+        "hero": {
+          "count": 0,
+          "rects": []
+        },
+        "metrics": {
+          "count": 0,
+          "rects": []
+        },
+        "globalRail": {
+          "count": 0,
+          "rects": []
+        },
+        "taskRows": {
+          "count": 8,
+          "rects": [
+            [
+              19.5,
+              585.375,
+              351,
+              64
+            ],
+            [
+              19.5,
+              649.375,
+              351,
+              64
+            ],
+            [
+              19.5,
+              713.375,
+              351,
+              64
+            ],
+            [
+              19.5,
+              777.375,
+              351,
+              64
+            ],
+            [
+              19.5,
+              841.375,
+              351,
+              64
+            ],
+            [
+              19.5,
+              905.375,
+              351,
+              64
+            ],
+            [
+              19.5,
+              969.375,
+              351,
+              64
+            ],
+            [
+              19.5,
+              1033.375,
+              351,
+              64
+            ]
+          ]
+        },
+        "primaryAction": {
+          "count": 1,
+          "rects": [
+            [
+              250.828125,
+              63,
+              119.671875,
+              44
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "states": [
+    {
+      "mode": "folio",
+      "task": "T1",
+      "stateSha256": "3a46b8081bf9c876612725dfd696ccb4cb666beb25f32366a5c6e3b41e212b5f",
+      "revision": 0,
+      "count": 6
+    },
+    {
+      "mode": "chronicle",
+      "task": "T1",
+      "stateSha256": "3a46b8081bf9c876612725dfd696ccb4cb666beb25f32366a5c6e3b41e212b5f",
+      "revision": 0,
+      "count": 6
+    }
+  ],
+  "timing": [
+    {
+      "mode": "folio",
+      "elapsedMs": 3545
+    },
+    {
+      "mode": "chronicle",
+      "elapsedMs": 2820
+    }
+  ],
+  "version": "157.0.8103.81",
+  "independentReview": false
+}

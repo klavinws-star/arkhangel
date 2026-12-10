@@ -1,0 +1,69 @@
+{
+  "results": [
+    {
+      "name": "desktop",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": 24,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "name": "editor",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "passes": 16,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "name": "empty",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": 24,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "name": "import",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": 18,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "name": "mobile",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [],
+      "passes": 24,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    }
+  ],
+  "sourceSha256": "fad91b8820cd333ed77b430ddeac77991c31ac2790b3c33b19f010c25f1d0572",
+  "helperSha256": "1296b882abb88088f6a77f877e058378b20891eb67e8dca5c2fc167aec90ada3",
+  "engineSha256": "880970c081707360e64f34cea25ff91892f5bc95675b0776925b9709dd8a68bb",
+  "qaOnly": true,
+  "conformance": false
+}

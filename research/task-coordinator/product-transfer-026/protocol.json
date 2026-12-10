@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "frozenBeforeCode": true,
+  "seed": "seed.json",
+  "tasks": [
+    {
+      "id": "t1",
+      "action": "Open fresh journal and select second note",
+      "expected": "Six demo entries; selected n2, exact title/body."
+    },
+    {
+      "id": "t2",
+      "action": "Search and category filter, empty result, reset",
+      "expected": "Correct stable IDs, keyboard focus stays in search."
+    },
+    {
+      "id": "t3",
+      "action": "Create note with title, date, place, category and literal HTML-like text",
+      "expected": "Actual new record; persisted through reload, literal text."
+    },
+    {
+      "id": "t4",
+      "action": "Edit saved record and cancel a second edit",
+      "expected": "First save persists; cancelled edit not applied."
+    },
+    {
+      "id": "t5",
+      "action": "Archive then restore record",
+      "expected": "Entry absent from active archive, visible in archive, restored exactly."
+    },
+    {
+      "id": "t6",
+      "action": "Export JSON and preview additive import; reject malformed and duplicate ID",
+      "expected": "Export equals records; explicit commit adds exactly one new entry; malformed no effect."
+    },
+    {
+      "id": "t7",
+      "action": "Two tabs edit same record; save first then stale second",
+      "expected": "Revision conflict, no lost saved data, stale draft retained."
+    },
+    {
+      "id": "t8",
+      "action": "Resize and keyboard navigate, inspect empty, editor and saved state",
+      "expected": "No horizontal overflow, labelled focusable controls, no errors."
+    }
+  ]
+}

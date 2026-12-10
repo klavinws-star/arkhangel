@@ -1,0 +1,168 @@
+{
+  "brief": {
+    "id": "sled-field-journal",
+    "selected": "folio",
+    "contrasts": [
+      {
+        "alternative": "chronicle",
+        "axes": [
+          "navigation",
+          "workSurface",
+          "ordering",
+          "interaction",
+          "actionPlacement",
+          "density"
+        ]
+      }
+    ],
+    "decision": "Для регулярного чтения и уточнения заметок полезнее одновременная видимость записи и соседних дат; chronicle сохраняется как честная альтернатива в сравнительном QA.",
+    "manualReview": true
+  },
+  "layout": {
+    "before": {
+      "name": "folio-desktop",
+      "navigation": "horizontal",
+      "globalRail": false,
+      "hero": false,
+      "metricTiles": 0,
+      "primary": [
+        0.05555555555555555,
+        0.33362847222222225,
+        0.5159939236111111,
+        0.5778819444444444
+      ],
+      "primaryAction": [
+        0.8370442708333333,
+        0.02,
+        0.11295572916666667,
+        0.05199652777777778
+      ],
+      "outerOverflow": false,
+      "commonSaasCluster": false,
+      "manualReview": true
+    },
+    "after": {
+      "name": "chronicle-desktop",
+      "navigation": "horizontal",
+      "globalRail": false,
+      "hero": false,
+      "metricTiles": 0,
+      "primary": [
+        0.1875,
+        0.7353819444444445,
+        0.625,
+        0.5778819444444444
+      ],
+      "primaryAction": [
+        0.8370442708333333,
+        0.02,
+        0.11295572916666667,
+        0.05199652777777778
+      ],
+      "outerOverflow": false,
+      "commonSaasCluster": false,
+      "manualReview": true
+    },
+    "changed": [],
+    "geometryDelta": 0.40175347222222224,
+    "structuralDifferenceObserved": true,
+    "manualReview": true,
+    "note": "Selector geometry and a common SaaS cluster are diagnostics only. A legitimate sidebar/dashboard can be the correct design."
+  },
+  "matchedInitialState": {
+    "taskId": "T1",
+    "layouts": [
+      "folio",
+      "chronicle"
+    ],
+    "digests": {
+      "stateSha256": "3a46b8081bf9c876612725dfd696ccb4cb666beb25f32366a5c6e3b41e212b5f"
+    },
+    "expectedFields": [],
+    "manualReview": true,
+    "independentReview": false,
+    "note": "Digest equality only for explicitly recorded fields; actual browser sampling, canonicalization, provenance and semantic state must be separately reviewed. No attestation or aesthetic result."
+  },
+  "verifiedScreens": 10,
+  "beforeAfter": [
+    {
+      "name": "folio-desktop",
+      "before": [
+        80,
+        328.25,
+        743.03125,
+        526.09375
+      ],
+      "after": [
+        80,
+        300.265625,
+        743.03125,
+        520.09375
+      ]
+    },
+    {
+      "name": "chronicle-desktop",
+      "before": [
+        270,
+        707.828125,
+        900,
+        526.09375
+      ],
+      "after": [
+        270,
+        661.84375,
+        900,
+        520.09375
+      ]
+    },
+    {
+      "name": "folio-mobile",
+      "before": [
+        19.5,
+        399.765625,
+        351,
+        640.4375
+      ],
+      "after": [
+        19.5,
+        363.203125,
+        351,
+        640.4375
+      ]
+    }
+  ],
+  "accessibility": [
+    {
+      "state": "desktop",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "state": "editor",
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    {
+      "state": "empty",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "state": "import",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "state": "mobile",
+      "violations": 0,
+      "incomplete": []
+    }
+  ],
+  "version": "157.0.8103.81",
+  "source": "5c74283e49487da338b6b691c1ddd98e42b77931f3d2ab87716132b115a7c0fa"
+}
