@@ -1,0 +1,11 @@
+{
+  "passed": [
+    "new note persisted",
+    "exclusive file owner",
+    "backup preserves prior content",
+    "invalid title rejected",
+    "exclusive text export",
+    "reopen exact content",
+    "corrupt data retained"
+  ]
+}

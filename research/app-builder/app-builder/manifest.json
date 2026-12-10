@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -15,11 +15,15 @@
     "db-read",
     "db-preview",
     "db-commit",
-    "db-reconcile"
+    "db-reconcile",
+    "native-build",
+    "native-ui-test",
+    "native-export"
   ],
   "assets": [
     "references/database-apps.md",
     "references/evaluation.md",
+    "references/native-windows.md",
     "references/stateful-operations.md",
     "references/workflow.md",
     "upstream/frontend-design/LICENSE.txt",

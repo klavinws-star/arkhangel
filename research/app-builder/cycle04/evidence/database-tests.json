@@ -1,0 +1,17 @@
+{
+  "passed": [
+    "online backup reads committed WAL data",
+    "backup receipt matches restored data",
+    "restore independent database integrity",
+    "source not overwritten by restore",
+    "second writer blocked by SQLite lock",
+    "write succeeds after lock released",
+    "failed migration rolls back schema version",
+    "failed migration rolls back added column",
+    "failed migration preserves original record",
+    "keyset pagination visits 5000 unique rows",
+    "actual order resource limit enforced"
+  ],
+  "paginationMs": 4.802700000000016,
+  "method": "isolated fixtures; SQLite online backup into new file; no production DB or disk-full/power-loss test"
+}

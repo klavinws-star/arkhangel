@@ -18,3 +18,6 @@ Bolt.diy MIT 5b1f276f26c0f116c88833ecf9d36c54a7f1135d; OpenHands MIT e4fa18414cf
 
 ## Cycle 003 pinned source audit
 Drizzle ORM Apache-2.0 3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d; Aider Apache-2.0 5dc9490bb35f9729ef2c95d00a19ccd30c26339c; d3-dsv ISC 485751b00344f95f0fd9aee75e262ee09eef7f88. Actual source, limitations and decisions in cycle03/SOURCE_AUDIT.md. Official SQLite and Node references, Shopify order filtering and Polaris IndexFilters studied. No external runtime code installed or vendored; built-in SQLite used. Actual host modules read/pinned at 4642c98692e9381b71f9e44cd7af20f3e13546bb, SHA256 verified by cycle03/integration-test.cjs; no live approval or integration.
+
+## Cycle 004 source audit
+Pinned WPF MIT 8afe72d4e192ae67a1c8f2a060b2a6ba9643ae2c, Wails MIT 1e51823e308e6ab87d1bb3297294ac91745c8d53, Tauri MIT/Apache-2.0 4d6afebc6b90d1390b136d32b4a527ef019593e4, WinUI MIT d7b408df042e3e6396865618eebe48b760fffa6d, Cline Apache-2.0 271201e0432e841a32e04ed4b00ee95d75cf7624. Source paths and decisions in cycle04/SOURCE_AUDIT.md. No third-party code vendored or executable installed; installed .NET 8 and Node SQLite used. Actual host modules pin aa6bb249e80b8640d31000b3f6e093fa99443420. Design Lab pin 0da2e1e22a186ce86df58761b207c1b88451b363. No independent approval.

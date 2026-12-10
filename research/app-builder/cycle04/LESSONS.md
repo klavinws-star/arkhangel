@@ -1,0 +1,8 @@
+# Cycle 004 lessons
+- Existing .NET SDK and WindowsDesktop runtime made WPF a practical native path; Go existed in dedicated toolchain but not PATH. Avoid equating native WebView windows with native controls. Build evidence: zero warnings/errors.
+- PowerShell script launch refused by local execution policy. Do not disable policy; used separately compiled .NET UI Automation QA. The harness invokes real controls by AutomationId, checks disk effects, resizes the window, captures only the app HWND, closes and reopens owned process.
+- Initial 760x520 screenshot exposed cramped body field and wrapped toolbar. Reduced header/padding/rail widths, shortened buttons, added explicit discard. Final compact image reviewed and body >=100 pixels measured. Actual DPI 96 only. Keyboard shortcut, clipboard and folder-opener physical interaction not tested. No global user input injected.
+- Seven storage checks: atomic write, previous revision, lock, input validation, export, reopen and corrupt data retained. Fail closed; backup restore UI not provided. No OS adversarial sandbox or hard-link defense proof.
+- SQLite online backup into new file, verified receipts and integrity; no copying live database alone. Migration failure rollback verified both schema and rows; competing writer lock then recovery. Keyset pagination for 5000 rows measured in isolated DB, not full UI performance.
+- Design Lab principle of prioritizing useful space applied. Engineering existing bundle/lease/resource helpers used without a new coordinator. Current dispatch is not a trusted backend for real desktop writes; do not activate or self-approve.
+- Final counts: 13 UI (includes store process exit), 7 store, 11 database, 16 integration, 92 regression. No independent model A/B.

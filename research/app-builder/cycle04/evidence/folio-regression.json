@@ -1,0 +1,24 @@
+{
+  "passed": [
+    "empty state",
+    "add and priority sort",
+    "completion and progress",
+    "filter done",
+    "search",
+    "edit",
+    "persistence after reload",
+    "delete",
+    "undo",
+    "HTML treated as text",
+    "export data",
+    "mobile no horizontal overflow",
+    "corrupt storage preserved",
+    "storage failure visibly reported",
+    "no uncaught page errors"
+  ],
+  "errors": [],
+  "environment": {
+    "node": "v24.20.0",
+    "browser": "157.0.8103.81"
+  }
+}
