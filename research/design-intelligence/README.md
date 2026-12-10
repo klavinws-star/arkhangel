@@ -28,3 +28,5 @@ Cycle 010: [professional audit](cycle10/gallery.html), [corrected Light Table](c
 Cycle 011: [Line of Horizon exhibition](cycle11/exhibition/index.html), [gallery](cycle11/gallery.html). Original design with Met Open Access images; provenance and before/after evidence retained. node serve.cjs.
 
 Cycle 012: [Quiet Form configurator](cycle12/studio/index.html), [gallery](cycle12/gallery.html). Original authored 3D scene, raster PNGs, original Three.js runtime external to portable Skill, real browser proof. node serve.cjs.
+
+Cycle 013: [Kadr lighting proof](cycle13/studio/index.html), [gallery](cycle13/gallery.html), [Fond container-query repair](cycle13/repairs/fond/index.html). Original scene and actual renders. node serve.cjs.

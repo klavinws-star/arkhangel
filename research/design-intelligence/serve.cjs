@@ -34,6 +34,10 @@ for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/cs
 for(const f of ["ash-front","ash-detail","ember-front","ember-detail"])routes["/cycle12/studio/images/"+f+".png"]=["cycle12/studio/images/"+f+".png","image/png"];
 routes["/cycle12/gallery.html"]=["cycle12/gallery.html","text/html"];
 for(const n of ["workbench","meridian"])for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.js":"text/javascript","model.js":"text/javascript"}))routes["/cycle12/repairs/"+n+"/"+f]=["cycle12/repairs/"+n+"/"+f,t];
+for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.mjs":"text/javascript","shots.mjs":"text/javascript"}))routes["/cycle13/studio/"+f]=["cycle13/studio/"+f,t];
+for(const f of ["day-1","day-24","dusk-1","dusk-24"])routes["/cycle13/studio/images/"+f+".png"]=["cycle13/studio/images/"+f+".png","image/png"];
+routes["/cycle13/gallery.html"]=["cycle13/gallery.html","text/html"];
+for(const [f,t] of Object.entries({"index.html":"text/html","style.css":"text/css","app.js":"text/javascript"}))routes["/cycle13/repairs/fond/"+f]=["cycle13/repairs/fond/"+f,t];
 const server=http.createServer((req,res)=>{const entry=req.method==='GET'&&Object.hasOwn(routes,req.url)&&routes[req.url];if(!entry){res.writeHead(404);res.end('Not found');return}try{const bytes=fs.readFileSync(path.join(__dirname,entry[0]));res.writeHead(200,{'Content-Type':entry[1]+'; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(bytes)}catch{res.writeHead(503);res.end('Missing local asset')}});
 server.on('error',e=>{console.error(e.message);process.exitCode=1});
 server.listen(Number(process.env.DESIGN_PORT||0),'127.0.0.1',()=>console.log('http://127.0.0.1:'+server.address().port+'/'));

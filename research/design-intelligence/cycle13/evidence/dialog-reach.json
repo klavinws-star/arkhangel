@@ -1,0 +1,38 @@
+{
+  "mem": 4060.203125,
+  "checks": [
+    {
+      "name": "fond",
+      "w": 640,
+      "h": 450,
+      "zoom": 1,
+      "trace": [
+        "note",
+        "cancel"
+      ],
+      "hit": 0.9991840065279478,
+      "focus": true,
+      "closed": true,
+      "pass": true
+    },
+    {
+      "name": "workbench",
+      "w": 640,
+      "h": 450,
+      "zoom": 1,
+      "trace": [
+        "json",
+        "preview",
+        "cancel"
+      ],
+      "hit": 1,
+      "focus": true,
+      "closed": true,
+      "pass": true
+    },
+    {
+      "pass": false,
+      "error": "TimeoutError: locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#add')\u001b[22m\n\u001b[2m    - locator resolved to <button id=\"add\" class=\"primary\">+ Материал</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <rect width=\"240\" height=\"170\" fill=\"#e9ddc9\"></rect> from <aside class=\"inspector\" aria-label=\"Инспектор\">…</aside> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <rect width=\"240\" height=\"170\" fill=\"#e9ddc9\"></rect> from <aside class=\"inspector\" aria-label=\"Инспектор\">…</aside> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    9 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <rect width=\"240\" height=\"170\" fill=\"#e9ddc9\"></rect> from <aside class=\"inspector\" aria-label=\"Инспектор\">…</aside> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n"
+    }
+  ]
+}

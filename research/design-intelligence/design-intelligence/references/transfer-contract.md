@@ -10,3 +10,6 @@ Cycle010: independent audit dimensions and local axe adapter, report actual stat
 Cycle011: deliver evidence-backed subject-first visual thesis, actual asset provenance and dimensions, observable composition and task outcomes, separate functional/brief/motion evidence; independent artistic approval remains pending. See artistic-review.md.
 
 Cycle012: transfer exact scene source, pinned renderer, named material/camera/lighting settings and derived image hashes; use static captures for stable product options, no manufacturing or photo claims. See artistic-review.md.
+
+
+Cycle013: deliver matched scene conditions, sample positions, camera, tone mapping and image hashes; explicitly label approximation. Export chosen exact frame with review note and method. Include responsive container width and modal reachability evidence; CSS zoom versus browser zoom distinct.

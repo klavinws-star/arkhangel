@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "project": "КАДР / 013",
+  "mood": "dusk",
+  "samples": 1,
+  "view": "single",
+  "notes": "Keep the soft shadow, check material.",
+  "frame": {
+    "mood": "dusk",
+    "samples": 1,
+    "width": 1100,
+    "height": 760,
+    "camera": [
+      3.2,
+      3.05,
+      7.15
+    ],
+    "target": [
+      0,
+      1.12,
+      0
+    ],
+    "fov": 39,
+    "keyCenter": [
+      -4.3,
+      4.6,
+      4
+    ],
+    "keyIntensity": 3.5,
+    "fillIntensity": 0.16,
+    "exposure": 0.87,
+    "shadowMap": 1024,
+    "sha256": "325de68f486f5c0729452e7fb44fc43573c5b2b7639f3f626d1f26e2adff99e4",
+    "method": "linearized display RGB average after per-sample ACES tone mapping; approximate penumbra, not path tracing",
+    "file": "dusk-1.png"
+  },
+  "status": "research proof; not a photograph"
+}

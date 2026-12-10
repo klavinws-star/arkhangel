@@ -1,0 +1,63 @@
+{
+  "mem": 4417.10546875,
+  "checks": [
+    {
+      "name": "fond",
+      "w": 640,
+      "h": 450,
+      "zoom": 1,
+      "trace": [
+        "note",
+        "cancel"
+      ],
+      "hit": 0.9991840065279478,
+      "focus": true,
+      "closed": true,
+      "pass": true
+    },
+    {
+      "name": "workbench",
+      "w": 640,
+      "h": 450,
+      "zoom": 1,
+      "trace": [
+        "json",
+        "preview",
+        "cancel"
+      ],
+      "hit": 1,
+      "focus": true,
+      "closed": true,
+      "pass": true
+    },
+    {
+      "name": "fond",
+      "w": 1280,
+      "h": 900,
+      "zoom": 2,
+      "trace": [
+        "note",
+        "cancel"
+      ],
+      "hit": 1,
+      "focus": true,
+      "closed": true,
+      "pass": true
+    },
+    {
+      "name": "workbench",
+      "w": 1280,
+      "h": 900,
+      "zoom": 2,
+      "trace": [
+        "json",
+        "preview",
+        "cancel"
+      ],
+      "hit": 1,
+      "focus": true,
+      "closed": true,
+      "pass": true
+    }
+  ]
+}

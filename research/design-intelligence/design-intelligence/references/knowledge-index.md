@@ -25,3 +25,6 @@ Cycle 010: professional-audit.md; original Color.js, bounded region comparison, 
 Cycle 011: artistic-review.md, actual Met Open Access print exhibition, 40/40 corrected Light Table regression, original Design Pro checker 11 upstream tests and applied pending record; historic axe states and actual art-first before/after screens. No independent art approval.
 
 Cycle 012: original Three.js product render pipeline, four actual 1000px assets, responsive configurator 28/28 after revision, historic semantic group fixes with contrast/hit diagnostics. Source, exact hashes and evidence external to 64-member bundle. No model art or blind approval.
+
+
+Cycle 013: original multi-object still life and four 1100x760 renders with 1/24 deterministic light samples; original RoundedBoxGeometry verified source, approximate display-space shadow accumulation, actual review/iteration. Kadr final 35/35, five axe states no violations but note incomplete. Historic 21/21 after corrected scale-aware visibility; 3 controls and 4 dialog reachability checks. No full WCAG/AT or independent model art/AB. Evidence outside 64-member bundle.

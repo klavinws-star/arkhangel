@@ -1,0 +1,2385 @@
+{
+  "mem": 4312.2890625,
+  "checks": [
+    {
+      "name": "1280 route",
+      "pass": true
+    },
+    {
+      "name": "1280 fit",
+      "pass": true
+    },
+    {
+      "name": "1280 both decoded aspect ratios",
+      "pass": true
+    },
+    {
+      "name": "1280 equal compare width",
+      "pass": true
+    },
+    {
+      "name": "1280 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "768 route",
+      "pass": true
+    },
+    {
+      "name": "768 fit",
+      "pass": true
+    },
+    {
+      "name": "768 both decoded aspect ratios",
+      "pass": true
+    },
+    {
+      "name": "768 equal compare width",
+      "pass": true
+    },
+    {
+      "name": "768 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "390 route",
+      "pass": true
+    },
+    {
+      "name": "390 fit",
+      "pass": true
+    },
+    {
+      "name": "390 both decoded aspect ratios",
+      "pass": true
+    },
+    {
+      "name": "390 equal compare width",
+      "pass": true
+    },
+    {
+      "name": "390 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "320 route",
+      "pass": true
+    },
+    {
+      "name": "320 fit",
+      "pass": true
+    },
+    {
+      "name": "320 both decoded aspect ratios",
+      "pass": true
+    },
+    {
+      "name": "320 equal compare width",
+      "pass": true
+    },
+    {
+      "name": "320 no axe violations",
+      "pass": true
+    },
+    {
+      "name": "native keyboard mood",
+      "pass": true
+    },
+    {
+      "name": "actual note typing",
+      "pass": true
+    },
+    {
+      "name": "single selected soft",
+      "pass": true
+    },
+    {
+      "name": "native keyboard hard selection",
+      "pass": true
+    },
+    {
+      "name": "focus preserved",
+      "pass": true
+    },
+    {
+      "name": "changed no axe violations",
+      "pass": true
+    },
+    {
+      "name": "actual download correct",
+      "pass": true
+    },
+    {
+      "name": "compare returns both, notes retained",
+      "pass": true
+    },
+    {
+      "name": "selected marker correct",
+      "pass": true
+    },
+    {
+      "name": "no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "render hash day-1",
+      "pass": true
+    },
+    {
+      "name": "render hash day-24",
+      "pass": true
+    },
+    {
+      "name": "render hash dusk-1",
+      "pass": true
+    },
+    {
+      "name": "render hash dusk-24",
+      "pass": true
+    }
+  ],
+  "geometry": [
+    {
+      "width": 1280,
+      "hard": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 420.046875,
+        "renderH": 290.203125,
+        "top": 393.78125,
+        "src": "images/day-1.png",
+        "alt": "Натюрморт, дневной свет, одна проба направления"
+      },
+      "soft": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 420.046875,
+        "renderH": 290.203125,
+        "top": 393.78125,
+        "src": "images/day-24.png",
+        "alt": "Натюрморт, дневной свет, 24 пробы направления"
+      },
+      "actionTop": 453.859375,
+      "layout": {
+        "viewport": {
+          "width": 1280,
+          "height": 900,
+          "dpr": 1
+        },
+        "results": {
+          "hard": {
+            "status": "measured",
+            "rect": {
+              "x": 41.953125,
+              "y": 393.78125,
+              "width": 420.046875,
+              "height": 290.203125
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 251.9765625,
+                "y": 538.8828125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 104.96015625,
+                "y": 437.31171875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 398.99296875,
+                "y": 437.31171875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 104.96015625,
+                "y": 640.45390625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 398.99296875,
+                "y": 640.45390625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "soft": {
+            "status": "measured",
+            "rect": {
+              "x": 474,
+              "y": 393.78125,
+              "width": 420.046875,
+              "height": 290.203125
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 684.0234375,
+                "y": 538.8828125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 537.00703125,
+                "y": 437.31171875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 831.03984375,
+                "y": 437.31171875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 537.00703125,
+                "y": 640.45390625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 831.03984375,
+                "y": 640.45390625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "view": {
+            "status": "measured",
+            "rect": {
+              "x": 692.234375,
+              "y": 225.28125,
+              "width": 202.8125,
+              "height": 56.5
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 793.640625,
+                "y": 253.53125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 722.65625,
+                "y": 233.75625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LEGEND",
+                  "id": ""
+                }
+              },
+              {
+                "x": 864.625,
+                "y": 233.75625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 722.65625,
+                "y": 273.30625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              },
+              {
+                "x": 864.625,
+                "y": 273.30625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "controls": {
+            "status": "measured",
+            "rect": {
+              "x": 921.046875,
+              "y": 225.28125,
+              "width": 318,
+              "height": 530.578125
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 1080.046875,
+                "y": 490.5703125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 968.746875,
+                "y": 304.86796875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FORM",
+                  "id": "proofForm"
+                }
+              },
+              {
+                "x": 1191.346875,
+                "y": 304.86796875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FORM",
+                  "id": "proofForm"
+                }
+              },
+              {
+                "x": 968.746875,
+                "y": 676.27265625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "ASIDE",
+                  "id": "controls"
+                }
+              },
+              {
+                "x": 1191.346875,
+                "y": 676.27265625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "ASIDE",
+                  "id": "controls"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "primary": {
+            "status": "measured",
+            "rect": {
+              "x": 940.046875,
+              "y": 453.859375,
+              "width": 280,
+              "height": 46
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 1080.046875,
+                "y": 476.859375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 982.046875,
+                "y": 460.759375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 1178.046875,
+                "y": 460.759375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 982.046875,
+                "y": 492.959375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 1178.046875,
+                "y": 492.959375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          }
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "width": 768,
+      "hard": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 430.875,
+        "renderH": 297.6875,
+        "top": 468,
+        "src": "images/day-1.png",
+        "alt": "Натюрморт, дневной свет, одна проба направления"
+      },
+      "soft": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 430.875,
+        "renderH": 297.6875,
+        "top": 814.6875,
+        "src": "images/day-24.png",
+        "alt": "Натюрморт, дневной свет, 24 пробы направления"
+      },
+      "actionTop": 484.765625,
+      "layout": {
+        "viewport": {
+          "width": 768,
+          "height": 900,
+          "dpr": 1
+        },
+        "results": {
+          "hard": {
+            "status": "measured",
+            "rect": {
+              "x": 25.5625,
+              "y": 468,
+              "width": 430.875,
+              "height": 297.6875
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 241,
+                "y": 616.84375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 90.19375,
+                "y": 512.653125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 391.80625,
+                "y": 512.653125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 90.19375,
+                "y": 721.034375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 391.80625,
+                "y": 721.034375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "soft": {
+            "status": "measured",
+            "rect": {
+              "x": 25.5625,
+              "y": 814.6875,
+              "width": 430.875,
+              "height": 297.6875
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 0.28658408566029814,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 241,
+                "y": 857.34375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 90.19375,
+                "y": 827.484375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 391.80625,
+                "y": 827.484375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 90.19375,
+                "y": 887.203125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 391.80625,
+                "y": 887.203125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "view": {
+            "status": "measured",
+            "rect": {
+              "x": 254.625,
+              "y": 226.5,
+              "width": 202.8125,
+              "height": 56.5
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 356.03125,
+                "y": 254.75,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 285.046875,
+                "y": 234.975,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LEGEND",
+                  "id": ""
+                }
+              },
+              {
+                "x": 427.015625,
+                "y": 234.975,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 285.046875,
+                "y": 274.525,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              },
+              {
+                "x": 427.015625,
+                "y": 274.525,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "controls": {
+            "status": "measured",
+            "rect": {
+              "x": 473.4375,
+              "y": 226.5,
+              "width": 270,
+              "height": 578.265625
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 608.4375,
+                "y": 515.6328125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 513.9375,
+                "y": 313.23984375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "H2",
+                  "id": ""
+                }
+              },
+              {
+                "x": 702.9375,
+                "y": 313.23984375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "H2",
+                  "id": ""
+                }
+              },
+              {
+                "x": 513.9375,
+                "y": 718.0257812499999,
+                "targetHit": true,
+                "hit": {
+                  "tag": "P",
+                  "id": ""
+                }
+              },
+              {
+                "x": 702.9375,
+                "y": 718.0257812499999,
+                "targetHit": true,
+                "hit": {
+                  "tag": "P",
+                  "id": ""
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "primary": {
+            "status": "measured",
+            "rect": {
+              "x": 492.4375,
+              "y": 484.765625,
+              "width": 232,
+              "height": 46
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 608.4375,
+                "y": 507.765625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 527.2375,
+                "y": 491.665625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 689.6375,
+                "y": 491.665625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 527.2375,
+                "y": 523.865625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              },
+              {
+                "x": 689.6375,
+                "y": 523.865625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "BUTTON",
+                  "id": ""
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          }
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "width": 390,
+      "hard": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 360,
+        "renderH": 248.71875,
+        "top": 446.25,
+        "src": "images/day-1.png",
+        "alt": "Натюрморт, дневной свет, одна проба направления"
+      },
+      "soft": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 360,
+        "renderH": 248.71875,
+        "top": 735.46875,
+        "src": "images/day-24.png",
+        "alt": "Натюрморт, дневной свет, 24 пробы направления"
+      },
+      "actionTop": 1399.96875,
+      "layout": {
+        "viewport": {
+          "width": 390,
+          "height": 900,
+          "dpr": 1
+        },
+        "results": {
+          "hard": {
+            "status": "measured",
+            "rect": {
+              "x": 15,
+              "y": 446.25,
+              "width": 360,
+              "height": 248.71875
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 195,
+                "y": 570.609375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 69,
+                "y": 483.5578125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 321,
+                "y": 483.5578125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 69,
+                "y": 657.6609375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 321,
+                "y": 657.6609375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "soft": {
+            "status": "measured",
+            "rect": {
+              "x": 15,
+              "y": 735.46875,
+              "width": 360,
+              "height": 248.71875
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 0.6615152657369017,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 195,
+                "y": 817.734375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 69,
+                "y": 760.1484375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 321,
+                "y": 760.1484375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 69,
+                "y": 875.3203125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 321,
+                "y": 875.3203125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "view": {
+            "status": "measured",
+            "rect": {
+              "x": 177.1875,
+              "y": 213.75,
+              "width": 198.8125,
+              "height": 60.5
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 276.59375,
+                "y": 244,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 207.009375,
+                "y": 222.825,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LEGEND",
+                  "id": ""
+                }
+              },
+              {
+                "x": 346.178125,
+                "y": 222.825,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 207.009375,
+                "y": 265.175,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              },
+              {
+                "x": 346.178125,
+                "y": 265.175,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "controls": {
+            "status": "measured",
+            "rect": {
+              "x": 14,
+              "y": 1178.6875,
+              "width": 362,
+              "height": 519.28125
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 0,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [],
+            "nonTargetHits": 0
+          },
+          "primary": {
+            "status": "measured",
+            "rect": {
+              "x": 29,
+              "y": 1399.96875,
+              "width": 332,
+              "height": 46
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 0,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [],
+            "nonTargetHits": 0
+          }
+        },
+        "automaticApproval": false
+      }
+    },
+    {
+      "width": 320,
+      "hard": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 290,
+        "renderH": 200.359375,
+        "top": 480.4375,
+        "src": "images/day-1.png",
+        "alt": "Натюрморт, дневной свет, одна проба направления"
+      },
+      "soft": {
+        "w": 1100,
+        "h": 760,
+        "renderW": 290,
+        "renderH": 200.359375,
+        "top": 721.296875,
+        "src": "images/day-24.png",
+        "alt": "Натюрморт, дневной свет, 24 пробы направления"
+      },
+      "actionTop": 1356.9375,
+      "layout": {
+        "viewport": {
+          "width": 320,
+          "height": 900,
+          "dpr": 1
+        },
+        "results": {
+          "hard": {
+            "status": "measured",
+            "rect": {
+              "x": 15,
+              "y": 480.4375,
+              "width": 290,
+              "height": 200.359375
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 160,
+                "y": 580.6171875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 58.5,
+                "y": 510.49140625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 261.5,
+                "y": 510.49140625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 58.5,
+                "y": 650.74296875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              },
+              {
+                "x": 261.5,
+                "y": 650.74296875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "hard"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "soft": {
+            "status": "measured",
+            "rect": {
+              "x": 15,
+              "y": 721.296875,
+              "width": 290,
+              "height": 200.359375
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 0.8919129688840365,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 160,
+                "y": 810.6484375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 58.5,
+                "y": 748.10234375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 261.5,
+                "y": 748.10234375,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 58.5,
+                "y": 873.19453125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              },
+              {
+                "x": 261.5,
+                "y": 873.19453125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "IMG",
+                  "id": "soft"
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "view": {
+            "status": "measured",
+            "rect": {
+              "x": 14,
+              "y": 247.9375,
+              "width": 198.8125,
+              "height": 60.5
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 1,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [
+              {
+                "x": 113.40625,
+                "y": 278.1875,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 43.821875,
+                "y": 257.0125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LEGEND",
+                  "id": ""
+                }
+              },
+              {
+                "x": 182.990625,
+                "y": 257.0125,
+                "targetHit": true,
+                "hit": {
+                  "tag": "FIELDSET",
+                  "id": ""
+                }
+              },
+              {
+                "x": 43.821875,
+                "y": 299.3625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              },
+              {
+                "x": 182.990625,
+                "y": 299.3625,
+                "targetHit": true,
+                "hit": {
+                  "tag": "LABEL",
+                  "id": ""
+                }
+              }
+            ],
+            "nonTargetHits": 0
+          },
+          "controls": {
+            "status": "measured",
+            "rect": {
+              "x": 14,
+              "y": 1135.65625,
+              "width": 292,
+              "height": 537.28125
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 0,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [],
+            "nonTargetHits": 0
+          },
+          "primary": {
+            "status": "measured",
+            "rect": {
+              "x": 29,
+              "y": 1356.9375,
+              "width": 262,
+              "height": 46
+            },
+            "ancestorVisibleFraction": 1,
+            "viewportVisibleFraction": 0,
+            "ancestorClips": [],
+            "opacityZero": false,
+            "complexGeometry": false,
+            "pointerEvents": "auto",
+            "hitSamples": [],
+            "nonTargetHits": 0
+          }
+        },
+        "automaticApproval": false
+      }
+    }
+  ],
+  "audits": [
+    {
+      "label": "after default 1280",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+                      "target": [
+                        "#notes"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+              "target": [
+                "#notes"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 2
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 1
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 40
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 8
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 7
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 2
+        },
+        {
+          "id": "label",
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 9
+        },
+        {
+          "id": "target-size",
+          "nodes": 12
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after default 768",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+                      "target": [
+                        "#notes"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+              "target": [
+                "#notes"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 2
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 1
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 40
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 8
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 7
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 2
+        },
+        {
+          "id": "label",
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 9
+        },
+        {
+          "id": "target-size",
+          "nodes": 12
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after default 390",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+                      "target": [
+                        "#notes"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+              "target": [
+                "#notes"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 2
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 1
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 38
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 8
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 7
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 2
+        },
+        {
+          "id": "label",
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 9
+        },
+        {
+          "id": "target-size",
+          "nodes": 12
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after default 320",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+                      "target": [
+                        "#notes"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+              "target": [
+                "#notes"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 2
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 1
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 38
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 8
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 7
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 2
+        },
+        {
+          "id": "label",
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 9
+        },
+        {
+          "id": "target-size",
+          "nodes": 12
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    },
+    {
+      "label": "after changed",
+      "engine": {
+        "name": "axe-core",
+        "version": "4.10.3"
+      },
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "tags": [
+            "cat.color",
+            "wcag2aa",
+            "wcag143",
+            "TTv5",
+            "TT13.c",
+            "EN-301-549",
+            "EN-9.1.4.3",
+            "ACT"
+          ],
+          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.10/color-contrast?application=axeAPI",
+          "nodes": [
+            {
+              "any": [
+                {
+                  "id": "color-contrast",
+                  "data": {
+                    "contrastRatio": 0,
+                    "fontSize": "9.8pt (13px)",
+                    "fontWeight": "normal",
+                    "messageKey": "elmPartiallyObscured",
+                    "expectedContrastRatio": "4.5:1"
+                  },
+                  "relatedNodes": [
+                    {
+                      "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+                      "target": [
+                        "#notes"
+                      ]
+                    }
+                  ],
+                  "impact": "serious",
+                  "message": "Element's background color could not be determined because it's partially obscured by another element"
+                }
+              ],
+              "all": [],
+              "none": [],
+              "impact": "serious",
+              "html": "<textarea id=\"notes\" rows=\"3\" maxlength=\"400\" aria-describedby=\"count\" style=\"\"></textarea>",
+              "target": [
+                "#notes"
+              ],
+              "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ],
+      "passes": [
+        {
+          "id": "aria-allowed-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-conditional-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-deprecated-role",
+          "nodes": 1
+        },
+        {
+          "id": "aria-hidden-body",
+          "nodes": 1
+        },
+        {
+          "id": "aria-prohibited-attr",
+          "nodes": 2
+        },
+        {
+          "id": "aria-required-attr",
+          "nodes": 1
+        },
+        {
+          "id": "aria-roles",
+          "nodes": 1
+        },
+        {
+          "id": "aria-valid-attr-value",
+          "nodes": 2
+        },
+        {
+          "id": "aria-valid-attr",
+          "nodes": 2
+        },
+        {
+          "id": "avoid-inline-spacing",
+          "nodes": 7
+        },
+        {
+          "id": "button-name",
+          "nodes": 1
+        },
+        {
+          "id": "bypass",
+          "nodes": 1
+        },
+        {
+          "id": "color-contrast",
+          "nodes": 39
+        },
+        {
+          "id": "definition-list",
+          "nodes": 1
+        },
+        {
+          "id": "dlitem",
+          "nodes": 8
+        },
+        {
+          "id": "document-title",
+          "nodes": 1
+        },
+        {
+          "id": "duplicate-id-aria",
+          "nodes": 2
+        },
+        {
+          "id": "form-field-multiple-labels",
+          "nodes": 7
+        },
+        {
+          "id": "html-has-lang",
+          "nodes": 1
+        },
+        {
+          "id": "html-lang-valid",
+          "nodes": 1
+        },
+        {
+          "id": "image-alt",
+          "nodes": 1
+        },
+        {
+          "id": "label",
+          "nodes": 7
+        },
+        {
+          "id": "link-name",
+          "nodes": 4
+        },
+        {
+          "id": "meta-viewport",
+          "nodes": 1
+        },
+        {
+          "id": "nested-interactive",
+          "nodes": 8
+        },
+        {
+          "id": "target-size",
+          "nodes": 12
+        }
+      ],
+      "inapplicable": [
+        "area-alt",
+        "aria-braille-equivalent",
+        "aria-command-name",
+        "aria-hidden-focus",
+        "aria-input-field-name",
+        "aria-meter-name",
+        "aria-progressbar-name",
+        "aria-required-children",
+        "aria-required-parent",
+        "aria-toggle-field-name",
+        "aria-tooltip-name",
+        "autocomplete-valid",
+        "blink",
+        "frame-focusable-content",
+        "frame-title-unique",
+        "frame-title",
+        "html-xml-lang-mismatch",
+        "input-button-name",
+        "input-image-alt",
+        "link-in-text-block",
+        "list",
+        "listitem",
+        "marquee",
+        "meta-refresh",
+        "object-alt",
+        "role-img-alt",
+        "scrollable-region-focusable",
+        "select-name",
+        "server-side-image-map",
+        "summary-name",
+        "svg-img-alt",
+        "td-headers-attr",
+        "th-has-data-cells",
+        "valid-lang",
+        "video-caption",
+        "no-autoplay-audio"
+      ],
+      "automaticApproval": false,
+      "scope": "selected rule tags; incomplete requires review; no WCAG conformance claim"
+    }
+  ]
+}

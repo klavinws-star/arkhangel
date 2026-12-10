@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "scope": "Kadr lighting proof tool, original authored still life, independent artistic acceptance pending",
+  "motion_required": false,
+  "checks": [
+    {
+      "id": "tasks",
+      "gate": "functional",
+      "request": "Compare matched shots, select mood and sample count, comment, export actual selected shot hash",
+      "expected": "Actual keyboard selection, display and download",
+      "observed": "35/35 final actual browser checks, all four exact PNG hashes",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "test_run",
+          "ref": "evidence/ui-final.json",
+          "note": "Actual browser test"
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "gate": "brief",
+      "request": "Original multi-object still life with controlled lighting comparison",
+      "expected": "Actual raster with matched camera, shadow variation, no visible intersection",
+      "observed": "Four final render captures with two matched sampling comparisons; initial collision corrected, actual review; synthetic material and background remain",
+      "status": "pass",
+      "evidence": [
+        {
+          "kind": "screenshot",
+          "ref": "studio/images/day-24.png",
+          "note": "Final authored image"
+        },
+        {
+          "kind": "screenshot",
+          "ref": "studio/images/dusk-24.png",
+          "note": "Alternative scene treatment"
+        }
+      ]
+    },
+    {
+      "id": "independent-craft",
+      "gate": "brief",
+      "request": "Independent review of artistic and user quality",
+      "expected": "Blind independent judge",
+      "observed": "No authorized independent reviewer verified",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "motion",
+      "gate": "motion",
+      "request": "Still image comparison",
+      "expected": "No required motion",
+      "observed": "Static rendering",
+      "status": "not_applicable",
+      "evidence": []
+    }
+  ],
+  "hygiene": {
+    "selectedAxeStates": 5,
+    "violations": 0,
+    "incomplete": "color-contrast notes"
+  }
+}
