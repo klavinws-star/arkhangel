@@ -90,3 +90,6 @@ E69a failed post-save Ctrl+Z and menu locator retry, probe ordinary Edit Undo PA
 
 # Cycle 24 — full robot transfer and geometric mask revision
 E70a first color dialog timeout after 26 groups, no native export. E70b full robot, 44 base +26 structure +16 final manual groups, 14 computed attempts (13 accepted, zero outside, 3 accepted 1px), 4 native exports/270000 equal decoded pixels. Geometry masks revised, 18-color palette/path preference. Masked whole-canvas MAE 10.141->9.171->9.126->9.321. Art remains stylized, no independent comparison. Candidate profile 1.4; DC 96% usage. See v24/LESSONS_RU.md.
+
+# Cycle 25 — structure tensor and negative coherence result
+E71a numeric field tests PASS. E71b portrait, 60 manual groups +12 accepted computed attempts/zero outside, four native exports/192000 equal pixels. RGB 56.698->47.679, excess contrast 1.797->2.888 (+60.7%); technical PASS, negative coherence proxy and blotchy art, no A/B. Candidate profile 1.5 records failure, not activated improvement. See v25/LESSONS_RU.md.

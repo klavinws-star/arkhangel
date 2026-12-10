@@ -1,0 +1,36 @@
+{
+  "xGradient": {
+    "vector": [
+      0,
+      1
+    ],
+    "coherence": 0.9987519979476929
+  },
+  "yGradient": {
+    "vector": [
+      -1,
+      6.123234262925839e-17
+    ],
+    "coherence": 0.9987519979476929
+  },
+  "constant": {
+    "vector": [
+      0,
+      1
+    ],
+    "coherence": 0
+  },
+  "edgeTest": {
+    "base": {
+      "rgb": 0,
+      "excess": 0,
+      "objective": 0
+    },
+    "island": {
+      "rgb": 0.10416666666666667,
+      "excess": 0.19202898550724637,
+      "objective": 0.2385869565217391
+    }
+  },
+  "status": "PASS"
+}

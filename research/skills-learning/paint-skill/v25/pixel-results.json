@@ -1,0 +1,22 @@
+[
+    {
+        "Stage":  "tonal",
+        "Pixels":  48000,
+        "Different":  0
+    },
+    {
+        "Stage":  "structured",
+        "Pixels":  48000,
+        "Different":  0
+    },
+    {
+        "Stage":  "developed",
+        "Pixels":  48000,
+        "Different":  0
+    },
+    {
+        "Stage":  "portrait-final",
+        "Pixels":  48000,
+        "Different":  0
+    }
+]

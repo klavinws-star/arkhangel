@@ -1,5 +1,5 @@
 {
-    "cycle":  24,
+    "cycle":  25,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -654,6 +654,33 @@
                             "maeInitial":  10.140874074074073,
                             "maeFinal":  9.321249382716049,
                             "artifact":  "paint-skill/v24/retry/robot-final.png"
+                        },
+                        {
+                            "id":  "E71a",
+                            "status":  "pass-numeric-field-tests",
+                            "artifact":  "paint-skill/v25/field-tests.json"
+                        },
+                        {
+                            "id":  "E71b",
+                            "status":  "pass-ui-negative-coherence",
+                            "manual":  60,
+                            "planned":  12,
+                            "accepted":  12,
+                            "outside":  0,
+                            "exports":  4,
+                            "pixels":  192000,
+                            "different":  0,
+                            "initialMetrics":  {
+                                                   "rgb":  56.69817719372615,
+                                                   "excess":  1.797065073552608,
+                                                   "objective":  57.95612274521298
+                                               },
+                            "finalMetrics":  {
+                                                 "rgb":  47.67890113513259,
+                                                 "excess":  2.887721580569406,
+                                                 "objective":  49.70030624153117
+                                             },
+                            "artifact":  "paint-skill/v25/portrait-final.png"
                         }
                     ],
     "release":  "experimental",
