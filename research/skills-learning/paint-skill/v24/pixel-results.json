@@ -1,0 +1,22 @@
+[
+    {
+        "Stage":  "tonal",
+        "Pixels":  67500,
+        "Different":  0
+    },
+    {
+        "Stage":  "structured",
+        "Pixels":  67500,
+        "Different":  0
+    },
+    {
+        "Stage":  "developed",
+        "Pixels":  67500,
+        "Different":  0
+    },
+    {
+        "Stage":  "robot-final",
+        "Pixels":  67500,
+        "Different":  0
+    }
+]

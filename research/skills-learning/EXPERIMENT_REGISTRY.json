@@ -1,5 +1,5 @@
 {
-    "cycle":  23,
+    "cycle":  24,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -633,6 +633,27 @@
                             "maeManual":  36.03441358024691,
                             "maeFinal":  33.16632716049383,
                             "artifact":  "paint-skill/v23/verified/final.png"
+                        },
+                        {
+                            "id":  "E70a",
+                            "status":  "failed-color-dialog-timeout",
+                            "groups":  26,
+                            "artifact":  "paint-skill/v24/results.json"
+                        },
+                        {
+                            "id":  "E70b",
+                            "status":  "pass-guarded-character-transfer-art-limited",
+                            "manual":  86,
+                            "planned":  14,
+                            "accepted":  13,
+                            "outside":  0,
+                            "fineAccepted":  3,
+                            "exports":  4,
+                            "pixels":  270000,
+                            "different":  0,
+                            "maeInitial":  10.140874074074073,
+                            "maeFinal":  9.321249382716049,
+                            "artifact":  "paint-skill/v24/retry/robot-final.png"
                         }
                     ],
     "release":  "experimental",

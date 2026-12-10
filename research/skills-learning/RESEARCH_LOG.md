@@ -87,3 +87,6 @@ E68 CC0 coffee photo, two panels, 40 base groups +28 manual +80 computed strokes
 
 # Cycle 23 — guarded modular planner and exact undo
 E69a failed post-save Ctrl+Z and menu locator retry, probe ordinary Edit Undo PASS / after-save FAIL. E69b exact baseline replay, 12 manual vs 12 planned attempts, all 12 accepted/zero mask violations; deliberate crossing 819 outside pixels rejected and exactly undone. MAE 36.497->36.034 manual vs 33.166 planned; five native exports/133000 decoded pixels equal. Masks baseline-color derived, art still crude, no independent transfer. Candidate profile 1.3. See v23/LESSONS_RU.md.
+
+# Cycle 24 — full robot transfer and geometric mask revision
+E70a first color dialog timeout after 26 groups, no native export. E70b full robot, 44 base +26 structure +16 final manual groups, 14 computed attempts (13 accepted, zero outside, 3 accepted 1px), 4 native exports/270000 equal decoded pixels. Geometry masks revised, 18-color palette/path preference. Masked whole-canvas MAE 10.141->9.171->9.126->9.321. Art remains stylized, no independent comparison. Candidate profile 1.4; DC 96% usage. See v24/LESSONS_RU.md.
