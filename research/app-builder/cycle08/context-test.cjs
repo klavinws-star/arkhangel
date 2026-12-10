@@ -1,0 +1,31 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{execFileSync}=require('node:child_process'),{createHash}=require('node:crypto'),{buildPacket}=require('../app-builder/scripts/context-packet.cjs'),{sortPaths,mapWithConcurrency}=require('../app-builder/scripts/repomix-adapter.cjs');
+const repo=path.resolve(__dirname,'../../..'),commit='35accc076a56e627add45c80415b8a1705a22aba',prefix='research/app-builder/apps/',paths=['delta/core.go','delta/main.go','delta/core_test.go','delta/worker_test.go','delta/ui/app.js','sortdesk/engine.cjs','sortdesk/server.cjs','sortdesk/test.cjs'].map(x=>prefix+x);
+const passed=[],check=(n,b)=>{assert.ok(b,n);passed.push(n);console.log('PASS '+n)};
+const go=paths[0],args={repo,commit,paths,query:'compare export report SHA256',maxBytes:14000,required:[{path:go,first:1,last:12}]};
+(async()=>{
+ check('Repomix directory-aware stable ordinal ordering',JSON.stringify(sortPaths(['z.txt','a/z.js','b.js','a/x/y.js','a/a.js']))===JSON.stringify(['a/x/y.js','a/a.js','a/z.js','b.js','z.txt']));
+ let active=0,peak=0;const actual=await mapWithConcurrency([30,5,15,2],2,async(n,i)=>{active++;peak=Math.max(peak,active);await new Promise(r=>setTimeout(r,n));active--;return i});
+ check('adapted pool preserves input order and bound',peak===2&&JSON.stringify(actual)==='[0,1,2,3]');
+ let started=[];await assert.rejects(mapWithConcurrency([0,1,2,3],2,async n=>{started.push(n);if(n===0)throw Error('fixture error');await new Promise(r=>setTimeout(r,15))}),/fixture error/);
+ check('error stops new work and drains started workers',started.length<=2);
+ const packet=buildPacket(args),raw=JSON.stringify(packet);
+ check('actual repository packet stays inside exact serialized UTF8 budget',Buffer.byteLength(raw)<=args.maxBytes&&packet.excerpts.length>1);
+ check('required source context survives ranking',packet.excerpts[0].reason==='required'&&packet.excerpts[0].first===1&&packet.excerpts[0].last===12);
+ check('deterministic output for identical pinned source/query',raw===JSON.stringify(buildPacket(args)));
+ for(const f of packet.files){const b=execFileSync('git',['-C',repo,'show',commit+':'+f.path],{maxBuffer:300000});assert.equal(createHash('sha256').update(b).digest('hex'),f.sha256);for(const e of packet.excerpts.filter(x=>x.path===f.path)){assert.equal(e.text,b.toString('utf8').split(/\r\n|\n|\r/).slice(e.first-1,e.last).join('\n'));assert.equal(e.sha256,f.sha256)}}
+ check('every selected range independently matches committed Git bytes',true);
+ check('explicit file scope maintained',packet.files.length===paths.length&&packet.excerpts.every(e=>paths.includes(e.path)));
+ check('search produces real relevant Delta excerpts',packet.excerpts.some(e=>e.path.includes('/delta/')&&/sha256|export|report/i.test(e.text)));
+ check('context reduction measured as bytes, not tokens',packet.sourceBytes>Buffer.byteLength(raw));
+ const smaller=buildPacket({...args,maxBytes:5000});check('lower budget explicit omission',Buffer.byteLength(JSON.stringify(smaller))<=5000&&smaller.omissions.budget>0);
+ const nohit=buildPacket({...args,required:[],query:'zzzzNonexistent987654'});check('no hit is not invented source',nohit.excerpts.length===0&&nohit.omissions.unmatchedFiles===paths.length);
+ assert.throws(()=>buildPacket({...args,commit:'HEAD'}),/exact commit/);check('symbolic ref denied',true);
+ assert.throws(()=>buildPacket({...args,paths:[prefix+'../secret.py']}),/Explicit/);check('traversal denied',true);
+ assert.throws(()=>buildPacket({...args,paths:[prefix+'delta/.env.js']}),/Explicit/);check('secret-like path denied',true);
+ assert.throws(()=>buildPacket({...args,paths:[prefix+'delta/not-existent.go']}),/Missing/);check('missing source fails closed',true);
+ assert.throws(()=>buildPacket({...args,required:[{path:go,first:1,last:999999}]}),/Invalid source range/);check('invalid line range denied',true);
+ assert.throws(()=>buildPacket({...args,maxBytes:2048,required:[{path:go,first:1,last:75}]}),/budget/);check('mandatory context cannot silently disappear',true);
+ fs.writeFileSync(path.join(__dirname,'evidence','context-tests.json'),JSON.stringify({passed,commit,query:args.query,sourceBytes:packet.sourceBytes,packetBytes:Buffer.byteLength(raw),smallerPacketBytes:Buffer.byteLength(JSON.stringify(smaller)),files:packet.files,excerpts:packet.excerpts.map(({text,...e})=>e),omissions:packet.omissions,note:'Source bytes and serialized packet bytes only; not token savings or benchmark of model quality.'},null,2)+'\n');
+ fs.writeFileSync(path.join(__dirname,'evidence','context-packet.json'),JSON.stringify(packet)+'\n');console.log('CONTEXT '+passed.length+' '+packet.sourceBytes+' -> '+Buffer.byteLength(raw)+' bytes');
+})().catch(e=>{console.error(e);process.exitCode=1});

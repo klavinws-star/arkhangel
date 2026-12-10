@@ -1,0 +1,131 @@
+{
+  "commit": "35accc076a56e627add45c80415b8a1705a22aba",
+  "cases": [
+    {
+      "id": "delta-cancellation",
+      "query": "worker cancellation Cancel shutdown",
+      "anchors": [
+        {
+          "file": "delta/main.go",
+          "line": 157,
+          "found": true
+        },
+        {
+          "file": "delta/worker_test.go",
+          "line": 12,
+          "found": false
+        }
+      ],
+      "found": 1,
+      "total": 2,
+      "packetBytes": 9260,
+      "omissions": {
+        "budget": 5,
+        "overlap": 5,
+        "unmatchedFiles": 3
+      }
+    },
+    {
+      "id": "delta-archive",
+      "query": "Export parseReport archive report hash",
+      "anchors": [
+        {
+          "file": "delta/main.go",
+          "line": 199,
+          "found": true
+        },
+        {
+          "file": "delta/core.go",
+          "line": 217,
+          "found": false
+        },
+        {
+          "file": "delta/core_test.go",
+          "line": 79,
+          "found": false
+        }
+      ],
+      "found": 1,
+      "total": 3,
+      "packetBytes": 11666,
+      "omissions": {
+        "budget": 17,
+        "overlap": 4,
+        "unmatchedFiles": 2
+      }
+    },
+    {
+      "id": "sortdesk-recovery",
+      "query": "pending retry partial restart recovery",
+      "anchors": [
+        {
+          "file": "sortdesk/engine.cjs",
+          "line": 32,
+          "found": true
+        },
+        {
+          "file": "sortdesk/crash-test.cjs",
+          "line": 10,
+          "found": true
+        }
+      ],
+      "found": 2,
+      "total": 2,
+      "packetBytes": 11812,
+      "omissions": {
+        "budget": 5,
+        "overlap": 0,
+        "unmatchedFiles": 3
+      }
+    },
+    {
+      "id": "ru-only",
+      "query": "восстановление после прерывания копирования",
+      "anchors": [
+        {
+          "file": "sortdesk/engine.cjs",
+          "line": 32,
+          "found": false
+        },
+        {
+          "file": "sortdesk/crash-test.cjs",
+          "line": 10,
+          "found": false
+        }
+      ],
+      "found": 0,
+      "total": 2,
+      "packetBytes": 9031,
+      "omissions": {
+        "budget": 0,
+        "overlap": 0,
+        "unmatchedFiles": 8
+      }
+    },
+    {
+      "id": "ru-explicit-code-terms",
+      "query": "восстановление pending retry partial restart recovery",
+      "anchors": [
+        {
+          "file": "sortdesk/engine.cjs",
+          "line": 32,
+          "found": true
+        },
+        {
+          "file": "sortdesk/crash-test.cjs",
+          "line": 10,
+          "found": true
+        }
+      ],
+      "found": 2,
+      "total": 2,
+      "packetBytes": 11841,
+      "omissions": {
+        "budget": 6,
+        "overlap": 0,
+        "unmatchedFiles": 2
+      }
+    }
+  ],
+  "limitations": "Author-selected anchors; only line coverage, not semantic relevance; no model benefit claim. Russian-only lexical search may abstain on English code. Add explicit code identifiers or require known source ranges, do not invent translation or claim absence."
+}

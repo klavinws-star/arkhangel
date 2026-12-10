@@ -1,0 +1,191 @@
+[
+  {
+    "repo": "yamadashy/repomix",
+    "ref": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+    "path": "LICENSE",
+    "dst": "app-builder/upstream/repomix/LICENSE",
+    "blob": "cc6cde3b20418ea0c9f503be0ab2e301bb02d6db",
+    "size": 1053,
+    "sha256": "7a2200260d2e6a8d1137dfc85877d44029055863013123743ef56d625b4fb095"
+  },
+  {
+    "repo": "yamadashy/repomix",
+    "ref": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+    "path": "src/core/file/filePathSort.ts",
+    "dst": "app-builder/upstream/repomix/src/core/file/filePathSort.ts",
+    "blob": "b94a66ad8cf42c3acb8f22e5771f82e9f8603c4d",
+    "size": 1414,
+    "sha256": "90cf0a7a0f60e6f3e820d29aff2cac60a81edcf50cc5908ba2030be67b2db1a7"
+  },
+  {
+    "repo": "yamadashy/repomix",
+    "ref": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+    "path": "src/shared/pathUtils.ts",
+    "dst": "app-builder/upstream/repomix/src/shared/pathUtils.ts",
+    "blob": "431e1768fb07d4067536c03bea349af50fd239f4",
+    "size": 1179,
+    "sha256": "b652edd5cfefc2497f3b6ce16c253d40d2d17ce4c726b5f7b91208dfca3a9221"
+  },
+  {
+    "repo": "yamadashy/repomix",
+    "ref": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+    "path": "src/shared/asyncMap.ts",
+    "dst": "app-builder/upstream/repomix/src/shared/asyncMap.ts",
+    "blob": "8822586478ed1519fdd88f0991a6e6073acadcd3",
+    "size": 1559,
+    "sha256": "07280c066854dfe3ea49d2d90184bb1d7addf329de9defbd72d7268d6c7f8ba8"
+  },
+  {
+    "repo": "yamadashy/repomix",
+    "ref": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+    "path": "src/core/file/fileSearch.ts",
+    "dst": "cycle08/upstream/repomix/src/core/file/fileSearch.ts",
+    "blob": "1d68c21a0bb1e71d2e4dbeb18b156a77bc17f232",
+    "size": 27557,
+    "sha256": "cfae189544db8e7288a3d8b10753dd9ed79d9dc78f7d45f0121189492226f6a3"
+  },
+  {
+    "repo": "yamadashy/repomix",
+    "ref": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+    "path": "src/core/security/securityCheck.ts",
+    "dst": "cycle08/upstream/repomix/src/core/security/securityCheck.ts",
+    "blob": "d2505c24697e2228cc5501d850e5116acc4f1593",
+    "size": 6549,
+    "sha256": "5a4aae17d1ab707146783665b33d33a795528a4a62f1c707d4e2e1f9523953d5"
+  },
+  {
+    "repo": "SWE-bench/SWE-bench",
+    "ref": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+    "path": "LICENSE",
+    "dst": "cycle08/upstream/SWE-bench/LICENSE",
+    "blob": "969657c73e7be4c9a796dfac715fb0d57b2acf8a",
+    "size": 1159,
+    "sha256": "2bd2e08df7147f67a69b42c10efae09bd4bf119df397371036187d5dd1b02f57"
+  },
+  {
+    "repo": "SWE-bench/SWE-bench",
+    "ref": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+    "path": "swebench/harness/grading.py",
+    "dst": "cycle08/upstream/SWE-bench/swebench/harness/grading.py",
+    "blob": "39174d64aef5c3cc211b27124af5966349d1aa8c",
+    "size": 14144,
+    "sha256": "a095273010175001a6779e365b3b77abb8657c7ac2e4f80b4bc360faa6f09483"
+  },
+  {
+    "repo": "SWE-agent/SWE-agent",
+    "ref": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+    "path": "LICENSE",
+    "dst": "cycle08/upstream/SWE-agent/LICENSE",
+    "blob": "e702436e21844c5c519de31ab68277a6d3b427d9",
+    "size": 1147,
+    "sha256": "7610ed3916f6674e34b78417894abd57ff538b3cfdda3085e3643d82acbaf31f"
+  },
+  {
+    "repo": "SWE-agent/SWE-agent",
+    "ref": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+    "path": "sweagent/agent/history_processors.py",
+    "dst": "cycle08/upstream/SWE-agent/sweagent/agent/history_processors.py",
+    "blob": "2ca8c03dfa7a2f8f8f4bd9b7f47108f37d972b2b",
+    "size": 14869,
+    "sha256": "8e3621a9b7d94761d184c57dc2ab1028f7eb04b01fdfcbe8ba122977d19e477a"
+  },
+  {
+    "repo": "SWE-agent/SWE-agent",
+    "ref": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+    "path": "sweagent/agent/reviewer.py",
+    "dst": "cycle08/upstream/SWE-agent/sweagent/agent/reviewer.py",
+    "blob": "546441ef2f85fd8f1f09d45c9dea541cbd854b94",
+    "size": 25829,
+    "sha256": "881580a98eef5942d9e3be759fa6a7901c162b9fe1279d9beb334e969688ad10"
+  },
+  {
+    "repo": "SWE-agent/SWE-agent",
+    "ref": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+    "path": "tests/test_history_processors.py",
+    "dst": "cycle08/upstream/SWE-agent/tests/test_history_processors.py",
+    "blob": "2596e5af677e7f9f050364774b90e4e5395b6820",
+    "size": 1437,
+    "sha256": "a038bb4f62a5a5f154ff89a10f3e1b96fe9dcf593474dcb9d7581229f4d41f4e"
+  },
+  {
+    "repo": "OpenHands/software-agent-sdk",
+    "ref": "f2cdcb011a73e99bf61494351587eed4c844048e",
+    "path": "LICENSE",
+    "dst": "cycle08/upstream/software-agent-sdk/LICENSE",
+    "blob": "b0bd86a6335a564bd3766666bebbf014fd6a8013",
+    "size": 1079,
+    "sha256": "14a9b631c658eee682c6c2973525fbdf808c3457176bc47513052c559cc5ce86"
+  },
+  {
+    "repo": "OpenHands/software-agent-sdk",
+    "ref": "f2cdcb011a73e99bf61494351587eed4c844048e",
+    "path": "openhands-sdk/openhands/sdk/context/view/properties/tool_call_matching.py",
+    "dst": "cycle08/upstream/software-agent-sdk/openhands-sdk/openhands/sdk/context/view/properties/tool_call_matching.py",
+    "blob": "086b655559c05d8ac3a5051ec0311d95b68d68e8",
+    "size": 3395,
+    "sha256": "2768f3892743c973ae55519dbdcb7503acc542f4f274ce50dc5b0a41eba25cc6"
+  },
+  {
+    "repo": "OpenHands/software-agent-sdk",
+    "ref": "f2cdcb011a73e99bf61494351587eed4c844048e",
+    "path": "openhands-sdk/openhands/sdk/context/view/properties/batch_atomicity.py",
+    "dst": "cycle08/upstream/software-agent-sdk/openhands-sdk/openhands/sdk/context/view/properties/batch_atomicity.py",
+    "blob": "e725501aa3c524688204ef2f81176bc8eca4fb79",
+    "size": 3809,
+    "sha256": "96a64f2445971303d7f2c8cb418ac998a408d73ff06842f381343b58e66da52e"
+  },
+  {
+    "repo": "OpenHands/software-agent-sdk",
+    "ref": "f2cdcb011a73e99bf61494351587eed4c844048e",
+    "path": "openhands-sdk/openhands/sdk/context/condenser/llm_summarizing_condenser.py",
+    "dst": "cycle08/upstream/software-agent-sdk/openhands-sdk/openhands/sdk/context/condenser/llm_summarizing_condenser.py",
+    "blob": "7c658ab3d3e1561532162e3da78edece0c507aa3",
+    "size": 24133,
+    "sha256": "c8662792cc89a4b5e6d5cbbade38be7a2a97c9b9e16fb2e623255031a0f111aa"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "LICENSE",
+    "dst": "cycle08/upstream/superpowers/LICENSE",
+    "blob": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+    "size": 1070,
+    "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/subagent-driven-development/SKILL.md",
+    "dst": "cycle08/upstream/superpowers/skills/subagent-driven-development/SKILL.md",
+    "blob": "45195787cb3f5d141af203e2fdc12f158be14522",
+    "size": 19740,
+    "sha256": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/subagent-driven-development/task-reviewer-prompt.md",
+    "dst": "cycle08/upstream/superpowers/skills/subagent-driven-development/task-reviewer-prompt.md",
+    "blob": "4cf7860a45d386800fc3eaa6f346210146f3c397",
+    "size": 9175,
+    "sha256": "61a04c2fb29907887d8babee1594f5e35ae26d461e7e584f5b7c283215165e08"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/subagent-driven-development/references/preflight.md",
+    "dst": "cycle08/upstream/superpowers/skills/subagent-driven-development/references/preflight.md",
+    "blob": "170164883949e00aace6297b600b2c5a72bc6d5a",
+    "size": 1353,
+    "sha256": "3ea21c5fc1af1a190ac8a9d19ceb0849b47bf2ffe27b87dffcc21b6a0539776c"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "path": "skills/subagent-driven-development/references/resuming.md",
+    "dst": "cycle08/upstream/superpowers/skills/subagent-driven-development/references/resuming.md",
+    "blob": "409b826eb8c875c51dd3799add37fcaab43b69b3",
+    "size": 614,
+    "sha256": "ff6e38bde2276faa2a7e93513086caded0ea10edbf2ec7f349a7e3b0d7c668c4"
+  }
+]

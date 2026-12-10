@@ -1,0 +1,127 @@
+{
+  "passed": [
+    "Repomix directory-aware stable ordinal ordering",
+    "adapted pool preserves input order and bound",
+    "error stops new work and drains started workers",
+    "actual repository packet stays inside exact serialized UTF8 budget",
+    "required source context survives ranking",
+    "deterministic output for identical pinned source/query",
+    "every selected range independently matches committed Git bytes",
+    "explicit file scope maintained",
+    "search produces real relevant Delta excerpts",
+    "context reduction measured as bytes, not tokens",
+    "lower budget explicit omission",
+    "no hit is not invented source",
+    "symbolic ref denied",
+    "traversal denied",
+    "secret-like path denied",
+    "missing source fails closed",
+    "invalid line range denied",
+    "mandatory context cannot silently disappear"
+  ],
+  "commit": "35accc076a56e627add45c80415b8a1705a22aba",
+  "query": "compare export report SHA256",
+  "sourceBytes": 44803,
+  "packetBytes": 13679,
+  "smallerPacketBytes": 4729,
+  "files": [
+    {
+      "path": "research/app-builder/apps/delta/ui/app.js",
+      "oid": "55c120af2a5f991d05953d3a7b0e0e0446492e4f",
+      "sha256": "b59625c277e8367b76d7b8cfa5763e29fb87ac45dc58d68f003d9a7a0ca68fdb",
+      "bytes": 6598
+    },
+    {
+      "path": "research/app-builder/apps/delta/core.go",
+      "oid": "a79ba30ede55e6f418658a7041d3e319cfaacb5f",
+      "sha256": "86f442f99aabab09c03e26fe318188f6f04c0cb25de3353f727f9bbb8bf840e9",
+      "bytes": 5876
+    },
+    {
+      "path": "research/app-builder/apps/delta/core_test.go",
+      "oid": "ac306c941f79a67d1cf46ce1496888e15cbe6b6d",
+      "sha256": "9d612a142a99a950d2450e3d901fba204f822074b31c3a1c915af89215a5a5dc",
+      "bytes": 4353
+    },
+    {
+      "path": "research/app-builder/apps/delta/main.go",
+      "oid": "63e4e87939f44032e39566de1fc8e5d3421b5e3e",
+      "sha256": "b8aa890a5c106891fe3ec6035e6d786456bce3c7031caa953e45643e0b9a942a",
+      "bytes": 8667
+    },
+    {
+      "path": "research/app-builder/apps/delta/worker_test.go",
+      "oid": "a24d1818dc5da4b00bbbd22ed5798a2f36804bda",
+      "sha256": "81d547659fe934623f47086ed31a6c15a05a4f0fada19b8cc52ffa1cf75bb2c0",
+      "bytes": 1175
+    },
+    {
+      "path": "research/app-builder/apps/sortdesk/engine.cjs",
+      "oid": "9f77702002859450226e5387c98ebebd21766522",
+      "sha256": "7c9757a59beede2bdb9e17edfb8f9a7743f4dd492ded2cd630a94c1c012f8090",
+      "bytes": 6783
+    },
+    {
+      "path": "research/app-builder/apps/sortdesk/server.cjs",
+      "oid": "7137fcb6487a95598821212bb2a76afc39b1b1b0",
+      "sha256": "778327fe1488461fd961fed95d12cd55947b5f90966e58eeddd9518b032b3792",
+      "bytes": 4161
+    },
+    {
+      "path": "research/app-builder/apps/sortdesk/test.cjs",
+      "oid": "0168abfbd25bac4119c8ca390b526beeccf8cf60",
+      "sha256": "dddb2a27b227f6437115b4ae06bc74760452fec6d540c7195c2fcd61c7e47021",
+      "bytes": 7190
+    }
+  ],
+  "excerpts": [
+    {
+      "path": "research/app-builder/apps/delta/core.go",
+      "first": 1,
+      "last": 12,
+      "sha256": "86f442f99aabab09c03e26fe318188f6f04c0cb25de3353f727f9bbb8bf840e9",
+      "reason": "required"
+    },
+    {
+      "path": "research/app-builder/apps/delta/core_test.go",
+      "first": 85,
+      "last": 120,
+      "sha256": "9d612a142a99a950d2450e3d901fba204f822074b31c3a1c915af89215a5a5dc",
+      "reason": "fts5-bm25"
+    },
+    {
+      "path": "research/app-builder/apps/delta/ui/app.js",
+      "first": 1,
+      "last": 19,
+      "sha256": "b59625c277e8367b76d7b8cfa5763e29fb87ac45dc58d68f003d9a7a0ca68fdb",
+      "reason": "fts5-bm25"
+    },
+    {
+      "path": "research/app-builder/apps/delta/main.go",
+      "first": 169,
+      "last": 204,
+      "sha256": "b8aa890a5c106891fe3ec6035e6d786456bce3c7031caa953e45643e0b9a942a",
+      "reason": "fts5-bm25"
+    },
+    {
+      "path": "research/app-builder/apps/delta/worker_test.go",
+      "first": 29,
+      "last": 53,
+      "sha256": "81d547659fe934623f47086ed31a6c15a05a4f0fada19b8cc52ffa1cf75bb2c0",
+      "reason": "fts5-bm25"
+    },
+    {
+      "path": "research/app-builder/apps/delta/core_test.go",
+      "first": 141,
+      "last": 176,
+      "sha256": "9d612a142a99a950d2450e3d901fba204f822074b31c3a1c915af89215a5a5dc",
+      "reason": "fts5-bm25"
+    }
+  ],
+  "omissions": {
+    "budget": 16,
+    "overlap": 6,
+    "unmatchedFiles": 2
+  },
+  "note": "Source bytes and serialized packet bytes only; not token savings or benchmark of model quality."
+}

@@ -1,0 +1,12 @@
+{
+  "ref": "201f05a620cbfb2276b350168c4cba24e386f98a",
+  "hashes": {
+    "skill-bundle.cjs": "7d4e659dbbf6264e1f9cb494e30de700ac40edf9b7c8aa3f058edd2c6fff50e6",
+    "skill-review.cjs": "11051ff1679db6e8500da2bfcf1a22d799f8ca0b766cebbb480a20773f94afa4",
+    "learning-registry.cjs": "af27028d685870e6c57e2cdf7d4c71efc05eb68c53690f704595272aa7acf464",
+    "owner-lease.cjs": "af1e65194966445a1f4b4b9f8cf3df72c30d9c7e6f0e7f28e8002e2aa9ac5ed0",
+    "dispatch-contract.cjs": "136e9c1d558ccae304c71e642f59040842b507b83644644e03ed91f15307ddbc",
+    "resource-keys.cjs": "e006c236d0b9158ed5e12c4110ca437e0f9902d2fd26a1de2c195d19c5eb6632",
+    "app-review-runner.cjs": "d2b3b19da82e2e62e236f186df5cd9e2a6f2d9e71196cf4d1e507aed86a14570"
+  }
+}

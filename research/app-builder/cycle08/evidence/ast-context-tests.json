@@ -1,0 +1,69 @@
+{
+  "passed": [
+    "actual prior Go AST map exact full function ranges Cancel,TestActualWorkerCancellation",
+    "actual prior Go AST map exact full function ranges Export,parseReport,TestArchive",
+    "stale AST map rejected"
+  ],
+  "results": [
+    {
+      "query": "worker cancellation Cancel shutdown",
+      "names": [
+        "Cancel",
+        "TestActualWorkerCancellation"
+      ],
+      "maxBytes": 12000,
+      "found": 2,
+      "total": 2,
+      "sourceBytes": 20071,
+      "packetBytes": 9214,
+      "required": [
+        {
+          "path": "research/app-builder/apps/delta/main.go",
+          "sha256": "b8aa890a5c106891fe3ec6035e6d786456bce3c7031caa953e45643e0b9a942a",
+          "first": 157,
+          "last": 166
+        },
+        {
+          "path": "research/app-builder/apps/delta/worker_test.go",
+          "sha256": "81d547659fe934623f47086ed31a6c15a05a4f0fada19b8cc52ffa1cf75bb2c0",
+          "first": 12,
+          "last": 52
+        }
+      ]
+    },
+    {
+      "query": "Export parseReport archive report hash",
+      "names": [
+        "Export",
+        "parseReport",
+        "TestArchive"
+      ],
+      "maxBytes": 20000,
+      "found": 3,
+      "total": 3,
+      "sourceBytes": 20071,
+      "packetBytes": 15477,
+      "required": [
+        {
+          "path": "research/app-builder/apps/delta/main.go",
+          "sha256": "b8aa890a5c106891fe3ec6035e6d786456bce3c7031caa953e45643e0b9a942a",
+          "first": 199,
+          "last": 240
+        },
+        {
+          "path": "research/app-builder/apps/delta/core.go",
+          "sha256": "86f442f99aabab09c03e26fe318188f6f04c0cb25de3353f727f9bbb8bf840e9",
+          "first": 217,
+          "last": 235
+        },
+        {
+          "path": "research/app-builder/apps/delta/core_test.go",
+          "sha256": "9d612a142a99a950d2450e3d901fba204f822074b31c3a1c915af89215a5a5dc",
+          "first": 79,
+          "last": 133
+        }
+      ]
+    }
+  ],
+  "note": "Explicit named anchors chosen by author from previous actual Go AST map; not autonomous retrieval recall. Full named functions retained or packet fails."
+}

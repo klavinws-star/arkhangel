@@ -1,0 +1,193 @@
+{
+  "totals": {
+    "baseline": {
+      "runs": 4,
+      "passed": 28,
+      "total": 28,
+      "reported_input_plus_output_tokens": 69932,
+      "mean_wall_seconds": 7.045
+    },
+    "v070": {
+      "runs": 4,
+      "passed": 28,
+      "total": 28,
+      "reported_input_plus_output_tokens": 75644,
+      "mean_wall_seconds": 6.6905
+    },
+    "v080": {
+      "runs": 4,
+      "passed": 28,
+      "total": 28,
+      "reported_input_plus_output_tokens": 78880,
+      "mean_wall_seconds": 6.337
+    }
+  },
+  "paired": {
+    "v070-vs-baseline": {
+      "kind": "observed-model-runs",
+      "delta_direction": "v070 minus baseline",
+      "run_count": 8,
+      "statistics": {
+        "v070": {
+          "pass_rate": {
+            "mean": 1.0,
+            "stddev": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "time_seconds": {
+            "mean": 6.6905,
+            "stddev": 0.8205,
+            "min": 5.925,
+            "max": 7.699
+          },
+          "tokens": {
+            "mean": 18911.0,
+            "stddev": 19.6299,
+            "min": 18894,
+            "max": 18928
+          }
+        },
+        "baseline": {
+          "pass_rate": {
+            "mean": 1.0,
+            "stddev": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "time_seconds": {
+            "mean": 7.045,
+            "stddev": 1.337,
+            "min": 5.949,
+            "max": 8.957
+          },
+          "tokens": {
+            "mean": 17483.0,
+            "stddev": 19.6299,
+            "min": 17466,
+            "max": 17500
+          }
+        },
+        "delta": {
+          "pass_rate": "+0.00",
+          "time_seconds": "-0.4",
+          "tokens": "+1428"
+        }
+      },
+      "warning": "Separate-session identifiers are recorded, not independently authenticated; no automatic approval"
+    },
+    "v080-vs-baseline": {
+      "kind": "observed-model-runs",
+      "delta_direction": "v080 minus baseline",
+      "run_count": 8,
+      "statistics": {
+        "v080": {
+          "pass_rate": {
+            "mean": 1.0,
+            "stddev": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "time_seconds": {
+            "mean": 6.337,
+            "stddev": 0.7179,
+            "min": 5.722,
+            "max": 7.309
+          },
+          "tokens": {
+            "mean": 19720.0,
+            "stddev": 19.6299,
+            "min": 19703,
+            "max": 19737
+          }
+        },
+        "baseline": {
+          "pass_rate": {
+            "mean": 1.0,
+            "stddev": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "time_seconds": {
+            "mean": 7.045,
+            "stddev": 1.337,
+            "min": 5.949,
+            "max": 8.957
+          },
+          "tokens": {
+            "mean": 17483.0,
+            "stddev": 19.6299,
+            "min": 17466,
+            "max": 17500
+          }
+        },
+        "delta": {
+          "pass_rate": "+0.00",
+          "time_seconds": "-0.7",
+          "tokens": "+2237"
+        }
+      },
+      "warning": "Separate-session identifiers are recorded, not independently authenticated; no automatic approval"
+    },
+    "v080-vs-v070": {
+      "kind": "observed-model-runs",
+      "delta_direction": "v080 minus v070",
+      "run_count": 8,
+      "statistics": {
+        "v080": {
+          "pass_rate": {
+            "mean": 1.0,
+            "stddev": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "time_seconds": {
+            "mean": 6.337,
+            "stddev": 0.7179,
+            "min": 5.722,
+            "max": 7.309
+          },
+          "tokens": {
+            "mean": 19720.0,
+            "stddev": 19.6299,
+            "min": 19703,
+            "max": 19737
+          }
+        },
+        "v070": {
+          "pass_rate": {
+            "mean": 1.0,
+            "stddev": 0.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "time_seconds": {
+            "mean": 6.6905,
+            "stddev": 0.8205,
+            "min": 5.925,
+            "max": 7.699
+          },
+          "tokens": {
+            "mean": 18911.0,
+            "stddev": 19.6299,
+            "min": 18894,
+            "max": 18928
+          }
+        },
+        "delta": {
+          "pass_rate": "+0.00",
+          "time_seconds": "-0.4",
+          "tokens": "+809"
+        }
+      },
+      "warning": "Separate-session identifiers are recorded, not independently authenticated; no automatic approval"
+    }
+  },
+  "limitations": [
+    "Explicit objective answer key, no subjective grader; tasks aligned to new capability and too small to establish general ability.",
+    "Baseline gets no added guidance; native default context not proven absent. v070 and v080 use exact selected relevant guidance as text, not native installed-skill trigger.",
+    "Two narrow synthetic decision tasks with explicit conditions; ceiling effect; no general competence, speed or cost inference.",
+    "Objective key scoring, not blind independent human review. Requested model recorded, provider identity not independently attested.",
+    "Input + output token count includes cached input as a subset; no monetary cost estimate. Repeated tasks are repeat measurements, not twelve unique tasks."
+  ]
+}

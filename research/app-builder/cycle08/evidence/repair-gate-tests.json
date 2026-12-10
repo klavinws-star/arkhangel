@@ -1,0 +1,201 @@
+{
+  "passed": [
+    "actual baseline fails target and preserves prior behavior",
+    "actual candidate resolves F2P and P2P",
+    "real regression blocks resolution",
+    "actual skipped target not a repair",
+    "passing baseline is not red-green evidence",
+    "empty output is not success",
+    "nonzero exit contradicting pass rejected",
+    "signal blocks result",
+    "timeout blocks result",
+    "duplicate test identity rejected",
+    "missing final summary rejected",
+    "empty repair category cannot mean full repair"
+  ],
+  "fixtureSha256": "4e5c0b0f09fcbb2161b5afac1e305a5ea05d3c536d15583dd35ed80dee8f9dc6",
+  "reporterSha256": "1c44716cc26dfe24339a81ebc15b2b7ea24542530939acc02923dea87aae8bd7",
+  "runs": {
+    "baseline": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"failed\",\"failureType\":\"testCodeFailure\"}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":\"D:\\\\Проекты ChatGPT\\\\Проекты\\\\Архангел\\\\AppBuilderLab\\\\public-worktree\\\\research\\\\app-builder\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":null}\n",
+      "exitCode": 1,
+      "signal": null,
+      "error": null
+    },
+    "candidate": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":2,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":\"D:\\\\Проекты ChatGPT\\\\Проекты\\\\Архангел\\\\AppBuilderLab\\\\public-worktree\\\\research\\\\app-builder\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":2,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":null}\n",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    },
+    "regression": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"failed\",\"failureType\":\"testCodeFailure\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":\"D:\\\\Проекты ChatGPT\\\\Проекты\\\\Архангел\\\\AppBuilderLab\\\\public-worktree\\\\research\\\\app-builder\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":1,\"passed\":1,\"cancelled\":0,\"skipped\":0,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":false,\"file\":null}\n",
+      "exitCode": 1,
+      "signal": null,
+      "error": null
+    },
+    "skipped": {
+      "stdout": "{\"kind\":\"test\",\"name\":\"duplicate items removed\",\"nesting\":0,\"status\":\"skipped\",\"failureType\":null}\n{\"kind\":\"test\",\"name\":\"preserve first occurrence order\",\"nesting\":0,\"status\":\"passed\",\"failureType\":null}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":1,\"cancelled\":0,\"skipped\":1,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":\"D:\\\\Проекты ChatGPT\\\\Проекты\\\\Архангел\\\\AppBuilderLab\\\\public-worktree\\\\research\\\\app-builder\\\\cycle08\\\\test-transition-fixture.cjs\"}\n{\"kind\":\"summary\",\"counts\":{\"tests\":2,\"failed\":0,\"passed\":1,\"cancelled\":0,\"skipped\":1,\"todo\":0,\"topLevel\":2,\"suites\":0},\"success\":true,\"file\":null}\n",
+      "exitCode": 0,
+      "signal": null,
+      "error": null
+    }
+  },
+  "good": {
+    "resolved": true,
+    "failToPass": {
+      "success": [
+        "duplicate items removed"
+      ],
+      "failure": []
+    },
+    "passToPass": {
+      "success": [
+        "preserve first occurrence order"
+      ],
+      "failure": []
+    },
+    "before": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "failed",
+        "preserve first occurrence order": "passed"
+      },
+      "stdoutSha256": "692efe3636363d32246b2fc2b3ffc85b2da9b3564124535a4fc7cc90caf3eb0b",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "after": {
+      "exitCode": 0,
+      "statuses": {
+        "duplicate items removed": "passed",
+        "preserve first occurrence order": "passed"
+      },
+      "stdoutSha256": "668c517c8377f540eb17e6d65935c0fae0a5a26b9608cfecf0172dfcaede6f06",
+      "counts": {
+        "tests": 2,
+        "failed": 0,
+        "passed": 2,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "notice": "Trusted reviewed test fixture only; not a sandbox or approval. No proof against malicious runner/test tampering."
+  },
+  "bad": {
+    "resolved": false,
+    "failToPass": {
+      "success": [
+        "duplicate items removed"
+      ],
+      "failure": []
+    },
+    "passToPass": {
+      "success": [],
+      "failure": [
+        "preserve first occurrence order"
+      ]
+    },
+    "before": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "failed",
+        "preserve first occurrence order": "passed"
+      },
+      "stdoutSha256": "692efe3636363d32246b2fc2b3ffc85b2da9b3564124535a4fc7cc90caf3eb0b",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "after": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "passed",
+        "preserve first occurrence order": "failed"
+      },
+      "stdoutSha256": "f8d640c15b6205525d7291468a35686d4276ebae73c340b395119624b0a589c9",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "notice": "Trusted reviewed test fixture only; not a sandbox or approval. No proof against malicious runner/test tampering."
+  },
+  "skip": {
+    "resolved": false,
+    "failToPass": {
+      "success": [],
+      "failure": [
+        "duplicate items removed"
+      ]
+    },
+    "passToPass": {
+      "success": [
+        "preserve first occurrence order"
+      ],
+      "failure": []
+    },
+    "before": {
+      "exitCode": 1,
+      "statuses": {
+        "duplicate items removed": "failed",
+        "preserve first occurrence order": "passed"
+      },
+      "stdoutSha256": "692efe3636363d32246b2fc2b3ffc85b2da9b3564124535a4fc7cc90caf3eb0b",
+      "counts": {
+        "tests": 2,
+        "failed": 1,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "after": {
+      "exitCode": 0,
+      "statuses": {
+        "duplicate items removed": "skipped",
+        "preserve first occurrence order": "passed"
+      },
+      "stdoutSha256": "c0a5935ee04a1d2a9571837439b68b70a5b1ef893e4b92a1cca8dfbe4c9aa20a",
+      "counts": {
+        "tests": 2,
+        "failed": 0,
+        "passed": 1,
+        "cancelled": 0,
+        "skipped": 1,
+        "todo": 0,
+        "topLevel": 2,
+        "suites": 0
+      }
+    },
+    "notice": "Trusted reviewed test fixture only; not a sandbox or approval. No proof against malicious runner/test tampering."
+  },
+  "note": "Actual Node runner stdout/exit, same reviewed fixture assertions except explicit skip negative control; not model benchmark."
+}

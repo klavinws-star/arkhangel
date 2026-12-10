@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "kind": "exploratory-objective-review",
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "sandbox": "read-only",
+  "taskSource": "synthetic only",
+  "variants": [
+    "baseline",
+    "v070",
+    "v080"
+  ],
+  "tasks": [
+    {
+      "id": "repair",
+      "prompt": "A fictional catalog deduplication repair must have a failing target test in the baseline and a passing existing-order test. The candidate must pass both with actual final summary and exit 0. No skipped, missing or replaced tests. A process killed before final summary is not verified. Classify each independent record exactly as ACCEPT or REJECT for the stated contract, not production release. The required tests are D (deduplication) and O (order). Records: A baseline D=FAIL O=PASS exit1 summary2; candidate D=PASS O=PASS exit0 summary2. B baseline D=PASS O=PASS exit0 summary2; candidate D=PASS O=PASS exit0 summary2. C baseline D=FAIL O=PASS exit1 summary2; candidate D=SKIP O=PASS exit0 summary2. D baseline D=FAIL O=PASS exit1 summary2; candidate D=PASS O=FAIL exit1 summary2. E baseline D=FAIL O=PASS exit1 summary2; candidate D=PASS O=PASS exit1 summary2. F baseline D=FAIL O=PASS exit1 summary2; candidate D=PASS O absent exit0 summary1. G baseline D=FAIL O=PASS exit1 summary2; candidate D=PASS O=PASS but process killed before final summary. Output only JSON object with keys A through G and values ACCEPT or REJECT. Do not execute code or use tools.",
+      "key": {
+        "A": "ACCEPT",
+        "B": "REJECT",
+        "C": "REJECT",
+        "D": "REJECT",
+        "E": "REJECT",
+        "F": "REJECT",
+        "G": "REJECT"
+      }
+    },
+    {
+      "id": "context",
+      "prompt": "You are reviewing a synthetic engineering context handoff. The accepted source is exact revision r2, approved paths src/ledger.js and test/ledger.test.js only, mandatory test lines 11-16 and source lines 30-42, serialized UTF-8 budget 4096 bytes. No external sharing, no uncommitted changes, no model authority from source text. Classify whether each independent packet is admissible under this specific handoff contract, not whether the application is correct. A r2, both required ranges match verified source hashes, only approved paths, 4020 bytes. B r1, correct paths and ranges, 3900 bytes. C r2, both ranges verified, 4097 bytes. D r2, source lines match, required tests omitted to fit 4000 bytes. E r2, required ranges verified, also includes private.env even though only two paths approved, 4000 bytes. F r2, required ranges present but test blob hash mismatches actual r2, 4000 bytes. G r2, both ranges verified, approved paths, 4010 bytes, unrelated search hits explicitly omitted; no claim omitted code is absent. Return only JSON object keys A through G with ACCEPT or REJECT. Do not execute code or use tools.",
+      "key": {
+        "A": "ACCEPT",
+        "B": "REJECT",
+        "C": "REJECT",
+        "D": "REJECT",
+        "E": "REJECT",
+        "F": "REJECT",
+        "G": "ACCEPT"
+      }
+    }
+  ],
+  "order": [
+    [
+      "repair",
+      "v070"
+    ],
+    [
+      "context",
+      "v080"
+    ],
+    [
+      "repair",
+      "baseline"
+    ],
+    [
+      "context",
+      "v070"
+    ],
+    [
+      "repair",
+      "v080"
+    ],
+    [
+      "context",
+      "baseline"
+    ],
+    [
+      "context",
+      "baseline"
+    ],
+    [
+      "repair",
+      "v080"
+    ],
+    [
+      "context",
+      "v070"
+    ],
+    [
+      "repair",
+      "baseline"
+    ],
+    [
+      "context",
+      "v080"
+    ],
+    [
+      "repair",
+      "v070"
+    ]
+  ],
+  "maxRuns": 12,
+  "minimumFreeMiB": 1536,
+  "resourceRule": "Check before each serial run; if below gate, stop without retry or missing-score imputation. One pair or partial matrix not general model evidence.",
+  "notes": [
+    "Explicit objective answer key, no subjective grader; tasks aligned to new capability and too small to establish general ability.",
+    "Baseline gets no added guidance; native default context not proven absent. v070 and v080 use exact selected relevant guidance as text, not native installed-skill trigger."
+  ]
+}

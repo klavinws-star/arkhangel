@@ -1,7 +1,7 @@
 {
   "id": "app-builder",
   "name": "app-builder",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "status": "research-candidate",
   "approved": false,
   "capabilities": [
@@ -27,7 +27,9 @@
     "hybrid-compare",
     "hybrid-export",
     "agent-skill-export",
-    "agent-eval"
+    "agent-eval",
+    "source-context",
+    "repair-verification"
   ],
   "assets": [
     "agents/openai.yaml",
@@ -37,9 +39,14 @@
     "references/evaluation.md",
     "references/hybrid-desktop.md",
     "references/native-windows.md",
+    "references/repository-evidence.md",
     "references/stateful-operations.md",
     "references/workflow.md",
     "scripts/condition-wait.cjs",
+    "scripts/context-packet.cjs",
+    "scripts/repair-gate.cjs",
+    "scripts/repomix-adapter.cjs",
+    "scripts/test-events-reporter.cjs",
     "upstream/frontend-design/LICENSE.txt",
     "upstream/frontend-design/SKILL.md",
     "upstream/playwright-cli/LICENSE",
@@ -52,6 +59,10 @@
     "upstream/playwright/LICENSE.txt",
     "upstream/playwright/NOTICE.txt",
     "upstream/playwright/SKILL.md",
+    "upstream/repomix/LICENSE",
+    "upstream/repomix/src/core/file/filePathSort.ts",
+    "upstream/repomix/src/shared/asyncMap.ts",
+    "upstream/repomix/src/shared/pathUtils.ts",
     "upstream/skill-creator/LICENSE.txt",
     "upstream/skill-creator/SKILL.md",
     "upstream/superpowers/LICENSE",
@@ -67,6 +78,7 @@
     "upstream/superpowers/test-driven-development/writing-good-tests.md",
     "upstream/superpowers/verification-before-completion/SKILL.md",
     "upstream/superpowers/writing-plans/SKILL.md",
+    "upstream/swe-bench/LICENSE",
     "upstream/web-artifacts-builder/LICENSE.txt",
     "upstream/web-artifacts-builder/SKILL.md",
     "upstream/webapp-testing/LICENSE.txt",

@@ -1,4 +1,2 @@
-# ARKHANGEL App Builder Research Lab
-Cycle 007, research candidate 0.7.0. Read CURRENT_STATE.md, SOURCES.md, app-builder/SKILL.md and CONTINUE.md. Current focus: professional AI-development methods and actual reuse of mature agent tools/skills. See cycle07/README.md, SOURCE_AUDIT.md, evidence and pinned originals. Candidate not installed or approved.
-Six existing real applications: Folio (browser planner), Sortdesk (safe file organizer), Orderline (SQLite orders), Desknotes (WPF), Workbench (multi-account workspace), Delta (Wails/Go/WebView2 text comparison). Sources in apps/, evidence in previous cycles. No prior app changes in cycle007.
-Portable candidate packaged using actual Anthropic packager with verified member bytes; local staging only. No production changes, global skill installation or fabricated model comparisons.
+# ARKHANGEL App Builder Intelligence
+Cycle 008, candidate 0.8.0, inactive research. Read CURRENT_STATE.md, SOURCES.md, app-builder/SKILL.md, CONTINUE.md and cycle08/README.md. Main focus: mature AI developer tooling, exact repository context and trustworthy repair verification, direct source reuse and actual model comparisons. Prior six real applications Folio, Sortdesk, Orderline, Desknotes, Workbench, Delta retained unchanged. No demo app required each cycle. No production approval.
