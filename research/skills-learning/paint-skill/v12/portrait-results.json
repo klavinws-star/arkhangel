@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 64,
+  "memory": [
+    4005,
+    3084,
+    2563
+  ],
+  "review": "Actual baseline viewed: round isolated cheek patches dominate the face; nose reads as a vertical pale strip, chin highlight detached, eyes lack catchlights, ears featureless. Reduce cheek/chin contrast with intermediate tones, model nose side, add restrained lower lid and ear indications, eye reflections and two hair strokes. Do not blanket spray. The stylized proportions are not a realistic anatomical reconstruction.",
+  "corrections": 18,
+  "saved": {
+    "filename": "portrait-export.png",
+    "bytes": 7764,
+    "sha256": "eb8d5f5a3610211341725a07f2bc44e3aa0f3dec7ec43e3932e43ea66157102c",
+    "width": 520,
+    "height": 600,
+    "exactCanvasEncoding": false
+  },
+  "ms": 179712
+}

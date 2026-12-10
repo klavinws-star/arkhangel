@@ -1,5 +1,5 @@
 {
-    "cycle":  11,
+    "cycle":  12,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -333,6 +333,26 @@
                             "id":  "E37",
                             "status":  "candidate-not-independently-tested",
                             "artifact":  "paint-skill/v11/ART_PRACTICE_PROFILE.md"
+                        },
+                        {
+                            "id":  "E38a",
+                            "status":  "invalid-point",
+                            "groups":  7,
+                            "artifact":  "paint-skill/v12/portrait-first-fail.json"
+                        },
+                        {
+                            "id":  "E38b",
+                            "status":  "pass",
+                            "groups":  64,
+                            "corrections":  18,
+                            "pixels":  312000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v12/portrait-export.png"
+                        },
+                        {
+                            "id":  "E39",
+                            "status":  "protocol-prepared-not-run",
+                            "artifact":  "paint-skill/v12/TRANSFER_TEST.md"
                         }
                     ],
     "release":  "experimental",

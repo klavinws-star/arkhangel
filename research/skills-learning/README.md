@@ -18,3 +18,5 @@ Cycle 08: two original completed JSPaint drawings, bird correction and new house
 Cycle 09: native brush and airbrush study, original flower and control house with visual correction. See paint-skill/v09/LESSONS_RU.md and cycle09-gallery.png. Export/intrinsic checks pass; screenshot comparison not run.
 
 Cycles 10–11: recovered completed native ceramic still life, controlled airbrush study, new fox portrait and candidate ART_PRACTICE_PROFILE.md. See paint-skill/v10 and v11. Fox screenshot mismatch 71 pixels; intrinsic export checks pass. No independent transfer result.
+
+Cycle 12: first original human portrait, native export and all decoded comparisons pass. See paint-skill/v12/LESSONS_RU.md, candidate ART_PRACTICE_PROFILE.md and unrun TRANSFER_TEST.md.

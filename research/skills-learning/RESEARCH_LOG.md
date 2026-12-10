@@ -45,3 +45,6 @@ Local and remote HEAD 88de74a matched and clean. E31 real native brush/airbrush 
 
 # Cycle 10 — recovered in cycle 11
 E34 airbrush 12 trials, diameters 9/15/23 px. E35a invalid path at 6 groups, E35b ceramic still life native export PASS, 34 groups/11 post-review actions, 281600 pixels match intrinsic before/after and screenshot. E36 cycle 11 original fox, 43 groups/22 post-review actions, 192000 pixels match intrinsic before/after, screenshot FAIL 71 pixels, overall verifier exit 1. E37 candidate ART_PRACTICE_PROFILE.md; independent transfer untested. See v10/v11 lessons. No new house or production changes.
+
+# Cycle 12 — first human portrait
+E38a invalid point after 7 construction groups. E38b native portrait 520x600, 64 groups including construction, 18 visually motivated corrections, 312000 pixels match intrinsic before/after and screenshot, 179.712s incl review, exit 0. Mask-like face and closed cheek patches remain. E39 candidate profile 0.2 and A/B protocol prepared, not run. See v12/LESSONS_RU.md. No new house or production changes.

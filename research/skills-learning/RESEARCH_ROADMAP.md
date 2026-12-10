@@ -28,3 +28,6 @@ Native brush and airbrush studied, two original works finished after visual revi
 
 ## Cycles 10–11
 Controlled spray measurement, finished ceramic still life, fox portrait and candidate compact art practice profile. Next: first human head construction, stronger tonal unity and controlled texture, independent evaluation if possible.
+
+## Cycle 12
+First human portrait complete; candidate art profile 0.2 and independent test protocol prepared. Next: connected tonal masses and three-quarter head.
