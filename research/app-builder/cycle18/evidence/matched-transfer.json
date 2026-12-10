@@ -1,0 +1,151 @@
+{
+  "passed": [
+    "PATCHBAY final exact receipt, frozen inputs, source, captures and all tasks",
+    "WINDOW final exact receipt, frozen inputs, source, captures and all tasks",
+    "PATCHBAY original exact receipt, frozen inputs, source, captures and all tasks",
+    "WINDOW original exact receipt, frozen inputs, source, captures and all tasks",
+    "reject changed frozen content",
+    "reject changed actual build",
+    "reject one missing task",
+    "reject duplicate task under different label",
+    "reject mismatched comparison viewport",
+    "reject missing image bytes",
+    "reject changed image bytes",
+    "reject duplicate capture",
+    "actual consumer six original illustrations match embed and pins",
+    "consumer contrast defect retained and corrected",
+    "portfolio declared structure distinction not aesthetic score"
+  ],
+  "results": [
+    {
+      "brief": "patchbay",
+      "sourceSha256": "cdaeff6667c6a26a224c211abc8576a9b98e19b3484f39507fe7e6b15e3e6c9c",
+      "pins": {
+        "brief.json": "e3936f65875512de90fc84f97c728ea0999b095d008d5de1ead0cbcb39581172",
+        "seed.json": "7be0e544776d1d1217d651d1ff981d598b02bb53e2b615b1e7e8deb69d057442",
+        "protocol.json": "a9697d4e36f15b624749d4122c0be1540d23f976dc03363b7879e26376782b12"
+      },
+      "perLayout": [
+        {
+          "mode": "table",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "mode": "timeline",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ],
+      "screens": 6,
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Checks byte identity and recorded task coverage only. Declared pre-code freeze requires external chronology; receipts and filenames do not prove execution, matched state, usability or aesthetic quality."
+    },
+    {
+      "brief": "window-story",
+      "sourceSha256": "e601f43e0db462689f225919225c1fb6acffbbf8acf5fd43c13d14849a0cb9d7",
+      "pins": {
+        "brief.json": "3b83cab7257dc2bf0c115160c594ed68517bfc9b944143113500e55b7fc91c45",
+        "chapters.json": "1854ff3f2187558a11368dd6d6bfd52e46052ab9478551f3232cc8707b9a008c",
+        "protocol.json": "6e1c25a0b109a5276f172a1997e3e2213564ebc954d729d59510bef8f06e542c"
+      },
+      "perLayout": [
+        {
+          "mode": "scene",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "mode": "index",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ],
+      "screens": 6,
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Checks byte identity and recorded task coverage only. Declared pre-code freeze requires external chronology; receipts and filenames do not prove execution, matched state, usability or aesthetic quality."
+    },
+    {
+      "brief": "patchbay",
+      "sourceSha256": "be65cfb09aafc2abd49342b67c8de29ca65a8017c0411a8a05cd122d57fd97b9",
+      "pins": {
+        "brief.json": "e3936f65875512de90fc84f97c728ea0999b095d008d5de1ead0cbcb39581172",
+        "seed.json": "7be0e544776d1d1217d651d1ff981d598b02bb53e2b615b1e7e8deb69d057442",
+        "protocol.json": "a9697d4e36f15b624749d4122c0be1540d23f976dc03363b7879e26376782b12"
+      },
+      "perLayout": [
+        {
+          "mode": "table",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "mode": "timeline",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ],
+      "screens": 6,
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Checks byte identity and recorded task coverage only. Declared pre-code freeze requires external chronology; receipts and filenames do not prove execution, matched state, usability or aesthetic quality."
+    },
+    {
+      "brief": "window-story",
+      "sourceSha256": "7b39fff11c445d010b88594516670e734895dbea9501972f1ea16799e03be167",
+      "pins": {
+        "brief.json": "3b83cab7257dc2bf0c115160c594ed68517bfc9b944143113500e55b7fc91c45",
+        "chapters.json": "1854ff3f2187558a11368dd6d6bfd52e46052ab9478551f3232cc8707b9a008c",
+        "protocol.json": "6e1c25a0b109a5276f172a1997e3e2213564ebc954d729d59510bef8f06e542c"
+      },
+      "perLayout": [
+        {
+          "mode": "scene",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        },
+        {
+          "mode": "index",
+          "tasks": 8,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ],
+      "screens": 6,
+      "manualReview": true,
+      "independentReview": false,
+      "note": "Checks byte identity and recorded task coverage only. Declared pre-code freeze requires external chronology; receipts and filenames do not prove execution, matched state, usability or aesthetic quality."
+    }
+  ],
+  "consumerStateChecks": 15,
+  "consumerBrowserChecks": 28,
+  "workflowStateChecks": 20,
+  "workflowBrowserChecks": 29,
+  "independentReview": false,
+  "contractSha256": "d9818019430cab845f9a8caf8359c8221dc6ec3928bdb076190bec9e7c90ad35"
+}

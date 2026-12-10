@@ -1,0 +1,25 @@
+{
+  "passed": [
+    "frozen inputs exact",
+    "T1 initial state",
+    "T2 navigation does not imply completion",
+    "first and last boundary",
+    "T3 stable jump",
+    "invalid chapter ignored",
+    "T4 explicit read and bookmark distinct",
+    "T5 reflow state invariant",
+    "T6 serialization",
+    "T8 unmark both",
+    "invalid duplicate read resets",
+    "invalid font or unknown ID resets",
+    "bad JSON resets",
+    "no mutation of source state",
+    "actual six unique source illustrations and embedded bytes"
+  ],
+  "frozen": {
+    "brief.json": "3b83cab7257dc2bf0c115160c594ed68517bfc9b944143113500e55b7fc91c45",
+    "chapters.json": "1854ff3f2187558a11368dd6d6bfd52e46052ab9478551f3232cc8707b9a008c",
+    "protocol.json": "6e1c25a0b109a5276f172a1997e3e2213564ebc954d729d59510bef8f06e542c"
+  },
+  "sourceSha256": "7b39fff11c445d010b88594516670e734895dbea9501972f1ea16799e03be167"
+}

@@ -1,0 +1,118 @@
+{
+  "passed": [
+    "scene T1 initial chapter and zero completion",
+    "scene actual six original SVGs decode",
+    "scene T2 next twice and prev not read",
+    "scene T3 direct jump",
+    "scene T4 explicit read and saved",
+    "scene T5 font and layout preserve exact state",
+    "scene T6 actual reload persistence",
+    "scene T7 actual export matches state and exact asset pins",
+    "scene large text reflow 320",
+    "scene large text reflow 390",
+    "scene mobile chapter navigation returns to beginning",
+    "scene large text reflow 768",
+    "scene T8 toggle marks off",
+    "scene no page errors or external requests",
+    "index T1 initial chapter and zero completion",
+    "index actual six original SVGs decode",
+    "index T2 next twice and prev not read",
+    "index T3 direct jump",
+    "index T4 explicit read and saved",
+    "index T5 font and layout preserve exact state",
+    "index T6 actual reload persistence",
+    "index T7 actual export matches state and exact asset pins",
+    "index large text reflow 320",
+    "index large text reflow 390",
+    "index mobile chapter navigation returns to beginning",
+    "index large text reflow 768",
+    "index T8 toggle marks off",
+    "index no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "scene-desktop.png",
+      "sha256": "d506913ea9e21c4a513783116d011e001b584c8c3cbea590cb3571e8eea4352a",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "scene-large-text.png",
+      "sha256": "2d98a723148c689e699490afd158d27afc5abc10a7bab5f94b2f60c21872f9c2",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "scene-mobile.png",
+      "sha256": "4aaa6b9049d096020151fcddc39d9ef06371777aea0e831f6ed645a5858bc1c1",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "index-desktop.png",
+      "sha256": "96694b63051a7237de3fde24a4eed143b91da85ff5ba95173089991729b5d3ee",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "index-large-text.png",
+      "sha256": "23ec1d2b2199c585bd20ec2f686bd3fd40cc4771983d9bb49418fb0993a65342",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "index-mobile.png",
+      "sha256": "b64dab97030b7dde0e45e7e4e37ec90a4556e9404878a49eccdcbdc6e4df7a91",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [
+    {
+      "mode": "scene",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "scene",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "index",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "index",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    }
+  ],
+  "sourceSha256": "e601f43e0db462689f225919225c1fb6acffbbf8acf5fd43c13d14849a0cb9d7",
+  "scope": "matched authored layouts; no independent reader speed or aesthetic result"
+}

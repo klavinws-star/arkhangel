@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "scope": "Author-designed matched comparison, not independent user or model trial",
+  "frozenBeforeCode": true,
+  "seed": "chapters.json",
+  "tasks": [
+    {
+      "id": "t1",
+      "action": "Initial chapter 01 and no read/bookmark",
+      "expected": "0/6"
+    },
+    {
+      "id": "t2",
+      "action": "Navigate next twice, then previous",
+      "expected": "chapter 02; still zero read"
+    },
+    {
+      "id": "t3",
+      "action": "Jump to chapter 05 using index",
+      "expected": "chapter 05"
+    },
+    {
+      "id": "t4",
+      "action": "Mark chapter 05 read and toggle bookmark",
+      "expected": "only 05 read and saved"
+    },
+    {
+      "id": "t5",
+      "action": "Change font size and switch layout",
+      "expected": "same chapter/read/bookmark"
+    },
+    {
+      "id": "t6",
+      "action": "Reload on loopback origin",
+      "expected": "exact current state"
+    },
+    {
+      "id": "t7",
+      "action": "Export reading record",
+      "expected": "source identity and actual chapter/read/saved IDs"
+    },
+    {
+      "id": "t8",
+      "action": "Unmark chapter 05; remove bookmark",
+      "expected": "0/6, no bookmarks"
+    }
+  ],
+  "comparison": "Same data, image bytes, text, controls and state. Scene vs index, no claim of human reading speed."
+}

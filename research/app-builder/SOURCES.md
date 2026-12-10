@@ -64,3 +64,6 @@ Cleveland Museum of Art https://www.clevelandart.org/open-access and https://ope
 
 ## Cycle018 phase 1 source evidence
 DayPilot timeline and open-source edition, KOrganizer views, NN/g complex applications documented in cycle18/README.md. FullCalendar 4c1aa07702f76cea681aa4d3849f0c45c20ea124 MIT exact date-range.ts, validation.ts, event-mutation.ts, LICENSE.md; no source code copied into study, no runtime dependency added. See evidence/upstream-pins.json. Frozen synthetic workflow brief, authored table/timeline, actual matched scenario results and known limitations.
+
+## Cycle018 final source evidence
+WINDOW original six SVG artworks and six fictional text chapters; no third-party art/code. W3C EPUB Accessibility 1.1 https://www.w3.org/TR/epub-a11y/ and explainer https://www.w3.org/TR/epub-a11y-explain/ ; Android adaptive list-detail https://developer.android.com/develop/adaptive-apps/guides/list-detail . Documentary review only. Actual same-content reader and chapter index; 15 state and 28 browser checks, contrast correction and mobile focus verified. Matched transfer evidence helper tests both studies and before/after, exact input/source/capture bytes. Candidate 7decfa79e53add7c4399ca5d925ee8f038ceccd4a356ece913bbdd4cd5a8bddc. No independent aesthetics or model comparison.

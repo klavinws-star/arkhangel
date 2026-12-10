@@ -1,0 +1,158 @@
+{
+  "passed": [
+    "scene T1 initial chapter and zero completion",
+    "scene actual six original SVGs decode",
+    "scene T2 next twice and prev not read",
+    "scene T3 direct jump",
+    "scene T4 explicit read and saved",
+    "scene T5 font and layout preserve exact state",
+    "scene T6 actual reload persistence",
+    "scene T7 actual export matches state and exact asset pins",
+    "scene large text reflow 320",
+    "scene large text reflow 390",
+    "scene large text reflow 768",
+    "scene T8 toggle marks off",
+    "scene no page errors or external requests",
+    "index T1 initial chapter and zero completion",
+    "index actual six original SVGs decode",
+    "index T2 next twice and prev not read",
+    "index T3 direct jump",
+    "index T4 explicit read and saved",
+    "index T5 font and layout preserve exact state",
+    "index T6 actual reload persistence",
+    "index T7 actual export matches state and exact asset pins",
+    "index large text reflow 320",
+    "index large text reflow 390",
+    "index large text reflow 768",
+    "index T8 toggle marks off",
+    "index no page errors or external requests"
+  ],
+  "screens": [
+    {
+      "file": "scene-desktop.png",
+      "sha256": "6d947645ffb957ef7b324d66a343257bd5f6143ba569ecd8376b923e97de243c",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "scene-large-text.png",
+      "sha256": "8ca542cee37ef90bea0d559742553fb167d662fddfb7e447d8fc66c3ff04f577",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "scene-mobile.png",
+      "sha256": "e7380150a950a63bbf6344396226d1d25a5d90b338e6d4fdfc39e61a4ed20560",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "file": "index-desktop.png",
+      "sha256": "035fcb5641dfc6d96f3839a88b827c74dd9af8d8173d91971450df9bd97243d0",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "index-large-text.png",
+      "sha256": "3239f116f333a7c41ac1ad5725a0e7b7983ed198dc598901f8c94c68c6d2962b",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "file": "index-mobile.png",
+      "sha256": "7c801ab3f3286e521b753cf94fac8a9cfe12850969b0c574603ad314b82a4cac",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    }
+  ],
+  "audits": [
+    {
+      "mode": "scene",
+      "width": 1440,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".done"
+            ]
+          ]
+        }
+      ],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "scene",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".done"
+            ]
+          ]
+        }
+      ],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "index",
+      "width": 1440,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "button[aria-current=\"true\"] > span > small"
+            ],
+            [
+              ".done"
+            ]
+          ]
+        }
+      ],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    },
+    {
+      "mode": "index",
+      "width": 390,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "button[aria-current=\"true\"] > span > small"
+            ],
+            [
+              ".done"
+            ]
+          ]
+        }
+      ],
+      "incomplete": [
+        "aria-prohibited-attr"
+      ]
+    }
+  ],
+  "sourceSha256": "7b39fff11c445d010b88594516670e734895dbea9501972f1ea16799e03be167",
+  "scope": "matched authored layouts; no independent reader speed or aesthetic result"
+}

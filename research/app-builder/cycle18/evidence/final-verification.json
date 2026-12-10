@@ -1,0 +1,28 @@
+{
+  "passed": [
+    "actual helper hash and all matched contract tests",
+    "PATCHBAY final exact assets and matched coverage",
+    "PATCHBAY initial exact assets and matched coverage",
+    "WINDOW final exact assets and matched coverage",
+    "WINDOW initial exact assets and matched coverage",
+    "original four FullCalendar source and license bytes",
+    "original six artwork bytes and exact standalone",
+    "final actual checks and known accessibility incompleteness",
+    "exact current isolated host and official packaged candidate"
+  ],
+  "workflowChecks": 49,
+  "consumerChecks": 43,
+  "productChecks": 92,
+  "matchedContractChecks": 15,
+  "priorContractChecks": 17,
+  "hostChecks": 32,
+  "packageChecks": 3,
+  "screens": 24,
+  "originalAssets": 6,
+  "sourceBlobs": 4,
+  "candidateHash": "7decfa79e53add7c4399ca5d925ee8f038ceccd4a356ece913bbdd4cd5a8bddc",
+  "packageSha256": "24f043719e14bfed2e794e1b60f5cd24c6a3230f482d72169dfe356a58abb20b",
+  "members": 64,
+  "independentReview": false,
+  "approved": false
+}
