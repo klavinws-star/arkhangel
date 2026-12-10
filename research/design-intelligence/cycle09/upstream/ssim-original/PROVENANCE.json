@@ -1,0 +1,101 @@
+{
+    "files":  [
+                  {
+                      "path":  "LICENSE",
+                      "blob":  "c380ccd5af0673d75176c79bfe04d8d27fbdfdb7",
+                      "sha256":  "3f39f7495c4ee13283933dfacefe57a7bf81607c577a047f358838ca8c40fa5c"
+                  },
+                  {
+                      "path":  "LICENSES/obartra-ssim",
+                      "blob":  "56ceb49e28f5586fd3b80cd4f712d718cc1d9a6c",
+                      "sha256":  "3bf555563af517982d5c4cf68943301b40d3d10bbc1c4edb7f0127075b951d71"
+                  },
+                  {
+                      "path":  "LICENSES/bezkrovny",
+                      "blob":  "4006588155df788d1a92cf7b3707851fc06af61c",
+                      "sha256":  "74773cfa34cf18a6652f84f4f1912ceb88f35e90f15d27a2f8d0cde278c46ce9"
+                  },
+                  {
+                      "path":  "LICENSES/rhys-e",
+                      "blob":  "abdc986b4d061666bbb7d76e6f88a2373c9144c8",
+                      "sha256":  "4e305ef680fea85849e5e3e3de45401b33de5ac8ea9c2e65f6a07275884e86bc"
+                  },
+                  {
+                      "path":  "LICENSES/Wang et al SSIM",
+                      "blob":  "2be86a46c22e54f2deac8a55d0a7158acbe94ec6",
+                      "sha256":  "7502635b590877d1e702fda096b7d3eed5a76950ebd08d1c47aa421d1b1bee54"
+                  },
+                  {
+                      "path":  "package.json",
+                      "blob":  "5121934212c7dc5ee29cdf5b914866fac24500e4",
+                      "sha256":  "d22f738d6dfead625a407e7137cdb868dd3cba4858f6846ec805c7251d967dbe"
+                  },
+                  {
+                      "path":  "src/defaults.ts",
+                      "blob":  "2449a934ba268ab2852cac277e8662b935b7303c",
+                      "sha256":  "feecc3b6e1c830d3df375d5c7714e9eaba09dd99ff4667d4c5fab1af300e1e71"
+                  },
+                  {
+                      "path":  "src/gaussian.ts",
+                      "blob":  "278c354ffd4efcffd61d21eab7e6dd7787587643",
+                      "sha256":  "bb4cd9a23a0c1e83663961b7a18525bd6695e4b3ff0c0b34db016fad95bf3187"
+                  },
+                  {
+                      "path":  "src/gaussianSymmetric.ts",
+                      "blob":  "a749b279a9f20eefdec6d7cbb61df150d921fbcf",
+                      "sha256":  "9a17497931c5c8b676f7a3d64efdf5d787a92ad53d6b413614b5c2075c9a01c4"
+                  },
+                  {
+                      "path":  "src/index.ts",
+                      "blob":  "c8f29b3de9446397a156c3d97d933bb4483e0f82",
+                      "sha256":  "4cd26ce4c3c35874a1d43463e6df5da629849d5ee553a4cf0606b4ac5c844d29"
+                  },
+                  {
+                      "path":  "src/options.ts",
+                      "blob":  "ff1a86c0bc5e4f382689c401687e6fcb0bd91d6e",
+                      "sha256":  "c9150c64cc5d98377ff52dc9d7da5df80d5a2ff3e1007da0f8336107a5799860"
+                  },
+                  {
+                      "path":  "src/pixels.ts",
+                      "blob":  "9acf255133ee732705f6d1f7479f4cb4431e694a",
+                      "sha256":  "e04be11ad3e3fb30ca5b33572457a4151fca74c0534a07e2b79e5c68452c545f"
+                  },
+                  {
+                      "path":  "src/prepare.ts",
+                      "blob":  "0ae90aa19e7ab259765f6b80a3e8849f0b3eb95e",
+                      "sha256":  "261a6d42693892accfabf8648cd0b4cf178b91447dd2ac46014d8a134cdce6d3"
+                  },
+                  {
+                      "path":  "src/referenceSsim.ts",
+                      "blob":  "e7613c224240734868aa44ad3d2f1faad9076687",
+                      "sha256":  "1fcc2688ac3514462e3074e3540615da659a86d335e19c41619fc9006cf28284"
+                  },
+                  {
+                      "path":  "src/result.ts",
+                      "blob":  "3b028a7fab4f2ee4551b505a674653372d3c3e47",
+                      "sha256":  "eee0bab381364cbc21fcdc046dc188ad2a66312cc205b55537a836fb48a918cd"
+                  },
+                  {
+                      "path":  "src/types.ts",
+                      "blob":  "e8ac38986983b9d654e552d904bfcdce23ff03ab",
+                      "sha256":  "df20fb7e269c364ba7cc1fb5ba5be39aecf70692a279c160180affa5e7a07e3f"
+                  },
+                  {
+                      "path":  "src/weberSsim.ts",
+                      "blob":  "eb9e5f7978cc020d39dc337d3dfcd7f945110e03",
+                      "sha256":  "c48418c36805f2320a80fbfe884cff8b4b5918f4ea646a0c016cc41579909d18"
+                  },
+                  {
+                      "path":  "spec/unit/scoreOnly.spec.ts",
+                      "blob":  "8239eb30b48b1359a99b37b0303bf1e5d97027b4",
+                      "sha256":  "1963ec5daac99e38576e080d3ee2140107cc4b69407cebd67b83d361bf6abd41"
+                  },
+                  {
+                      "path":  "spec/unit/version5.spec.ts",
+                      "blob":  "7197832aacaca14f0a7fb673aceef263c3f72345",
+                      "sha256":  "d9aa6ccae2fb63f88d6d4c8edd6bbcb9741a3cf260cd66ab87ea452808fd4bb5"
+                  }
+              ],
+    "commit":  "8d26de488bb88335d7ef610303745d994d253a8b",
+    "repository":  "obartra/ssim"
+}

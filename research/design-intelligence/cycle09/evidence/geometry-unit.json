@@ -1,0 +1,249 @@
+{
+  "scope": "synthetic data comparison only, not DOM capture",
+  "checks": [
+    {
+      "name": "stable",
+      "pass": true
+    },
+    {
+      "name": "move delta",
+      "pass": true
+    },
+    {
+      "name": "resize delta",
+      "pass": true
+    },
+    {
+      "name": "text changed",
+      "pass": true
+    },
+    {
+      "name": "unresolved block",
+      "pass": true
+    },
+    {
+      "name": "mismatched context",
+      "pass": true
+    },
+    {
+      "name": "mismatched viewport",
+      "pass": true
+    },
+    {
+      "name": "missing context",
+      "pass": true
+    },
+    {
+      "name": "manual only",
+      "pass": true
+    },
+    {
+      "name": "invalid tolerance",
+      "pass": true
+    },
+    {
+      "name": "no auto approval",
+      "pass": true
+    }
+  ],
+  "comparison": {
+    "status": "blocked",
+    "mismatches": [],
+    "items": [
+      {
+        "id": "copy",
+        "status": "changed",
+        "delta": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "changes": [
+          "text"
+        ],
+        "before": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20
+          },
+          "text": "a",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        },
+        "after": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20
+          },
+          "text": "b",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        }
+      },
+      {
+        "id": "dup",
+        "status": "unresolved",
+        "before": "visible",
+        "after": "duplicate"
+      },
+      {
+        "id": "hide",
+        "status": "unresolved",
+        "before": "visible",
+        "after": "hidden"
+      },
+      {
+        "id": "missing",
+        "status": "unresolved",
+        "before": "visible",
+        "after": "missing"
+      },
+      {
+        "id": "move",
+        "status": "changed",
+        "delta": {
+          "x": 0,
+          "y": 16,
+          "width": 0,
+          "height": 0
+        },
+        "changes": [
+          "y"
+        ],
+        "before": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20
+          },
+          "text": "a",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        },
+        "after": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 16,
+            "width": 100,
+            "height": 20
+          },
+          "text": "a",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        }
+      },
+      {
+        "id": "resize",
+        "status": "changed",
+        "delta": {
+          "x": 0,
+          "y": 0,
+          "width": 32,
+          "height": 0
+        },
+        "changes": [
+          "width"
+        ],
+        "before": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20
+          },
+          "text": "a",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        },
+        "after": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 132,
+            "height": 20
+          },
+          "text": "a",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        }
+      },
+      {
+        "id": "stable",
+        "status": "unchanged",
+        "delta": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "changes": [],
+        "before": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20
+          },
+          "text": "a",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        },
+        "after": {
+          "status": "visible",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 100,
+            "height": 20
+          },
+          "text": "a",
+          "color": "rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "lineHeight": "20px",
+          "overflowX": false,
+          "overflowY": false
+        }
+      }
+    ],
+    "pageOverflow": {
+      "before": false,
+      "after": false
+    },
+    "tolerance": 0.5,
+    "automaticApproval": false
+  }
+}

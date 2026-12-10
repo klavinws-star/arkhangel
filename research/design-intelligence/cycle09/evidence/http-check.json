@@ -1,0 +1,176 @@
+{
+  "scope": "HTTP bytes only; not interactive browser or visual regression",
+  "checks": [
+    {
+      "path": "demo/",
+      "pass": true,
+      "sha256": "62637ea4fdf3e45943230e60b9fb9d854c8da92db941a9e3d1aece918ab03dd7"
+    },
+    {
+      "path": "cycle02/atelier/index.html",
+      "pass": true,
+      "sha256": "9285dcfad673c3b26d281983f2935bd243257ac4d8421f7454a9c95db811ac4c"
+    },
+    {
+      "path": "cycle02/atelier/agenda.html",
+      "pass": true,
+      "sha256": "e37d2f0260799b37f1a7a8d730d49c6e4b6f4fe7537fea866db5ea64f9111950"
+    },
+    {
+      "path": "cycle03/workspace/index.html",
+      "pass": true,
+      "sha256": "68df1e5c1afa3bd2a352c0b303e30adbdf2b4b1452b3d6203d87e2dd14e5114d"
+    },
+    {
+      "path": "cycle04/exhibit/index.html",
+      "pass": true,
+      "sha256": "b57a908ff2bfdf22c7c3636cda231a09b131de7075c9e37af5d8b38cd29e7b13"
+    },
+    {
+      "path": "cycle05/editor/index.html",
+      "pass": true,
+      "sha256": "de17af7d60ac376a7f2c9fc661665659f01ecbeecc3a76f9ef62fad1b652d941"
+    },
+    {
+      "path": "cycle06/map/index.html",
+      "pass": true,
+      "sha256": "d063261366f0a6e3c50a30e6c5c0b9490d786f63c7c4a98df802bdd168fb027b"
+    },
+    {
+      "path": "cycle07/edition/index.html",
+      "pass": true,
+      "sha256": "b6de40ca3f1a96064a12abc3468f058b9e99db0bddf9863e20fdaad8fc3c0ac5"
+    },
+    {
+      "path": "cycle08/review/index.html",
+      "pass": true,
+      "sha256": "813962e59779d9de918389b1d81013a95b13e639155698a3da13523ad03cfbbb"
+    },
+    {
+      "path": "cycle08/review/app.mjs",
+      "pass": true,
+      "sha256": "401efb2af4c982561883ea4a56d6aa3fde24bde764cd76a6b2f6393a3a95bb41"
+    },
+    {
+      "path": "cycle08/review/style.css",
+      "pass": true,
+      "sha256": "355ee1e58072f10f3868e35ecf3171df93ae9d04f89332a675a19c203cdc97a6"
+    },
+    {
+      "path": "cycle08/review/header.mjs",
+      "pass": true,
+      "sha256": "0ecf07a0be0aa09b5302ebba417091770f02c398a122f02fb85ab975478da5f3"
+    },
+    {
+      "path": "cycle08/gallery.html",
+      "pass": true,
+      "sha256": "d73e071462645a62e949be72bee3953a82ffff934169c3375961f32f9fc0f7cf"
+    },
+    {
+      "path": "cycle09/review/index.html",
+      "pass": true,
+      "sha256": "578571a42d3775f5e682e96a1c298a5e1967a14c3664ca88c0ce60ecfbd06db9"
+    },
+    {
+      "path": "cycle09/review/app.mjs",
+      "pass": true,
+      "sha256": "b0178f9aa9b5662130153c6d4746e87d76bc24e6474006199ca7f05d84a45f41"
+    },
+    {
+      "path": "cycle09/review/style.css",
+      "pass": true,
+      "sha256": "76858094ee56e254d416a4204b12493170def7385be9600ceaedea47b8308a49"
+    },
+    {
+      "path": "cycle09/review/header.mjs",
+      "pass": true,
+      "sha256": "0ecf07a0be0aa09b5302ebba417091770f02c398a122f02fb85ab975478da5f3"
+    },
+    {
+      "path": "cycle09/gallery.html",
+      "pass": true,
+      "sha256": "679f73cacc437a3aa888c3a2a522ed7b614f767f86f4c6718ae4b89fb374b589"
+    },
+    {
+      "path": "design-intelligence/references/structural-similarity.mjs",
+      "pass": true,
+      "sha256": "6d6b88cd29fcd84d936e48d65a8c45875af74aab032834626fe8dcd33ae35147"
+    },
+    {
+      "path": "design-intelligence/references/geometry-audit.mjs",
+      "pass": true,
+      "sha256": "678589a922d555c082b22df42180feaf14728552b43b351fb73192cd8bd57df4"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/defaults.mjs",
+      "pass": true,
+      "sha256": "9d268ccd1a88ed24ad3ec52b9eb8789f110fd9c151e1b5ee674effd99a2b3d1d"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/gaussian.mjs",
+      "pass": true,
+      "sha256": "5ed863f7c6f88dd3e2accd602a75205d4a24a0586ce722c6dfc31b84d8363a2a"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/gaussianSymmetric.mjs",
+      "pass": true,
+      "sha256": "dad5320b21476bf21938cea16c33df2645ee18b43555a8542a9dec48ece71451"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/index.mjs",
+      "pass": true,
+      "sha256": "635669e27b6d45f6714479944de7ca09ab1f85f897a57d51942ff78fb03f35e1"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/options.mjs",
+      "pass": true,
+      "sha256": "7a0fdad40d831273ed115e168c3111a378bba9bb67f375d312dd21b964a0f448"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/pixels.mjs",
+      "pass": true,
+      "sha256": "c8b3478c56179c1a314b61656e3a36a4fed711358d09b86d156db8c2de840b04"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/prepare.mjs",
+      "pass": true,
+      "sha256": "77a2581357708e76ab7a9a1713575f8fdf8ccafcfa34bab1cb35bc04ee70a1bf"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/referenceSsim.mjs",
+      "pass": true,
+      "sha256": "24c2a4493f0758dcc4f9cf49de6cea0baed16e1c9927ef5761561318547582d9"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/result.mjs",
+      "pass": true,
+      "sha256": "fac3ac39d1a5c5ab83e25395e7137d26abe19f001253d8e4465db5cb5e1d9e9c"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/types.mjs",
+      "pass": true,
+      "sha256": "e754c4f857d6f0194445fa0caf3a9d864353fbcbc3d594d15053430a2febee64"
+    },
+    {
+      "path": "design-intelligence/upstream/ssim/runtime/weberSsim.mjs",
+      "pass": true,
+      "sha256": "43b849a6b6046d301b629b155f8bc02bac61470f0a388e47d34373ddfbe7c7c0"
+    },
+    {
+      "name": "atlas old and new links",
+      "pass": true
+    },
+    {
+      "name": "unlisted blocked design-intelligence/upstream/ssim/PROVENANCE.json",
+      "pass": true
+    },
+    {
+      "name": "unlisted blocked cycle09/evidence/ssim.json",
+      "pass": true
+    },
+    {
+      "name": "unlisted blocked constructor",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "name": "identity",
+      "pass": true
+    },
+    {
+      "name": "symmetry",
+      "pass": true
+    },
+    {
+      "name": "local edit below one",
+      "pass": true
+    },
+    {
+      "name": "severe inverted checker below local",
+      "pass": true
+    },
+    {
+      "name": "flat brightness change below one",
+      "pass": true
+    },
+    {
+      "name": "invisible alpha RGB identical",
+      "pass": true
+    },
+    {
+      "name": "dimensions differ rejected",
+      "pass": true
+    },
+    {
+      "name": "tiny rejected",
+      "pass": true
+    },
+    {
+      "name": "RGBA invalid rejected",
+      "pass": true
+    },
+    {
+      "name": "context incomplete exploratory",
+      "pass": true
+    },
+    {
+      "name": "no automatic approval",
+      "pass": true
+    },
+    {
+      "name": "historical control identity",
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "id": "atelier",
+      "a": {
+        "path": "cycle02/evidence/before-index-390.png",
+        "sha256": "214a43110e3c2052dfcface7c8ea0e0e36dd5507ec8b0382ee90e0cce53a5969"
+      },
+      "b": {
+        "path": "cycle02/evidence/after-index-390.png",
+        "sha256": "7a4ad28285c8d3d2731c798471f0be65b9a84461d179ed862fc4f76454caa5a5"
+      },
+      "metric": "ssim",
+      "score": 0.5510334523523653,
+      "profile": {
+        "ssim": "gaussian",
+        "windowSize": 11,
+        "k1": 0.01,
+        "k2": 0.03,
+        "bitDepth": 8,
+        "downsample": false,
+        "rgb2grayVersion": "matlab",
+        "map": false
+      },
+      "background": "#ffffff",
+      "width": 390,
+      "height": 844,
+      "context": {
+        "status": "exploratory_only",
+        "mismatches": [],
+        "automaticApproval": false
+      },
+      "automaticApproval": false
+    },
+    {
+      "id": "control",
+      "a": {
+        "path": "cycle02/evidence/after-index-390.png",
+        "sha256": "7a4ad28285c8d3d2731c798471f0be65b9a84461d179ed862fc4f76454caa5a5"
+      },
+      "b": {
+        "path": "cycle02/evidence/final-index-390.png",
+        "sha256": "7a4ad28285c8d3d2731c798471f0be65b9a84461d179ed862fc4f76454caa5a5"
+      },
+      "metric": "ssim",
+      "score": 1,
+      "profile": {
+        "ssim": "gaussian",
+        "windowSize": 11,
+        "k1": 0.01,
+        "k2": 0.03,
+        "bitDepth": 8,
+        "downsample": false,
+        "rgb2grayVersion": "matlab",
+        "map": false
+      },
+      "background": "#ffffff",
+      "width": 390,
+      "height": 844,
+      "context": {
+        "status": "exploratory_only",
+        "mismatches": [],
+        "automaticApproval": false
+      },
+      "automaticApproval": false
+    },
+    {
+      "id": "fond",
+      "a": {
+        "path": "cycle03/evidence/before-390.png",
+        "sha256": "c2b31eef79e65939eb19f3130649ed3c76ab5f405673c7a8884cb24e9439a5e5"
+      },
+      "b": {
+        "path": "cycle03/evidence/after-390.png",
+        "sha256": "70c56a1107b1435e5a0fc74a5519d52f74fc9b82be4859724b4d7aacce71381b"
+      },
+      "metric": "ssim",
+      "score": 0.4857762900703912,
+      "profile": {
+        "ssim": "gaussian",
+        "windowSize": 11,
+        "k1": 0.01,
+        "k2": 0.03,
+        "bitDepth": 8,
+        "downsample": false,
+        "rgb2grayVersion": "matlab",
+        "map": false
+      },
+      "background": "#ffffff",
+      "width": 390,
+      "height": 844,
+      "context": {
+        "status": "exploratory_only",
+        "mismatches": [],
+        "automaticApproval": false
+      },
+      "automaticApproval": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "node": "v24.20.0",
+  "transformation": "stripTypeScriptTypes mode strip; extension rewrite for relative imports only",
+  "outputs": [
+    {
+      "source": "src/defaults.ts",
+      "path": "runtime/defaults.mjs",
+      "sha256": "9d268ccd1a88ed24ad3ec52b9eb8789f110fd9c151e1b5ee674effd99a2b3d1d"
+    },
+    {
+      "source": "src/gaussian.ts",
+      "path": "runtime/gaussian.mjs",
+      "sha256": "5ed863f7c6f88dd3e2accd602a75205d4a24a0586ce722c6dfc31b84d8363a2a"
+    },
+    {
+      "source": "src/gaussianSymmetric.ts",
+      "path": "runtime/gaussianSymmetric.mjs",
+      "sha256": "dad5320b21476bf21938cea16c33df2645ee18b43555a8542a9dec48ece71451"
+    },
+    {
+      "source": "src/index.ts",
+      "path": "runtime/index.mjs",
+      "sha256": "635669e27b6d45f6714479944de7ca09ab1f85f897a57d51942ff78fb03f35e1"
+    },
+    {
+      "source": "src/options.ts",
+      "path": "runtime/options.mjs",
+      "sha256": "7a0fdad40d831273ed115e168c3111a378bba9bb67f375d312dd21b964a0f448"
+    },
+    {
+      "source": "src/pixels.ts",
+      "path": "runtime/pixels.mjs",
+      "sha256": "c8b3478c56179c1a314b61656e3a36a4fed711358d09b86d156db8c2de840b04"
+    },
+    {
+      "source": "src/prepare.ts",
+      "path": "runtime/prepare.mjs",
+      "sha256": "77a2581357708e76ab7a9a1713575f8fdf8ccafcfa34bab1cb35bc04ee70a1bf"
+    },
+    {
+      "source": "src/referenceSsim.ts",
+      "path": "runtime/referenceSsim.mjs",
+      "sha256": "24c2a4493f0758dcc4f9cf49de6cea0baed16e1c9927ef5761561318547582d9"
+    },
+    {
+      "source": "src/result.ts",
+      "path": "runtime/result.mjs",
+      "sha256": "fac3ac39d1a5c5ab83e25395e7137d26abe19f001253d8e4465db5cb5e1d9e9c"
+    },
+    {
+      "source": "src/types.ts",
+      "path": "runtime/types.mjs",
+      "sha256": "e754c4f857d6f0194445fa0caf3a9d864353fbcbc3d594d15053430a2febee64"
+    },
+    {
+      "source": "src/weberSsim.ts",
+      "path": "runtime/weberSsim.mjs",
+      "sha256": "43b849a6b6046d301b629b155f8bc02bac61470f0a388e47d34373ddfbe7c7c0"
+    }
+  ]
+}

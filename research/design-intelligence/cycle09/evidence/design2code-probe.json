@@ -1,0 +1,92 @@
+{
+  "scope": "Four exact pure functions extracted via AST from reviewed source; not full pipeline, no CLIP/OCR/assignment/CIEDE2000, no upstream dataset or source redistributed",
+  "source": {
+    "source_sha256": "be04fc266b8a992f224afd11771d1f9b7ff9a30eefb3a9f65e8c6762115d1f54",
+    "repository": "NoviScl/Design2Code",
+    "commit": "7a575e4c33f417c4be5c64072b8f5798de0d0f99",
+    "source_blob": "9d46260973557761d3240b4e1f042ec23590b4f7",
+    "license_blob": "a031bf15a59d3232fa1dfe21099cac8f2c01db9b"
+  },
+  "full_parse_error": {
+    "type": "IndentationError",
+    "line": 463,
+    "message": "unindent does not match any outer indentation level"
+  },
+  "functions": [
+    {
+      "name": "calculate_similarity",
+      "line": 36,
+      "end": 38,
+      "source_sha256": "d8233984857b7a379467171a1a537541cdd70002cfc50adce6650bccdf46866c"
+    },
+    {
+      "name": "calculate_distance_max_1d",
+      "line": 104,
+      "end": 106,
+      "source_sha256": "9c92c264578b1014c6b945c9d44d5d7da41190acbb1a9d1ed8e6155d4b18ef32"
+    },
+    {
+      "name": "calculate_ratio",
+      "line": 109,
+      "end": 110,
+      "source_sha256": "e5d24cd0395aa89336e0fa413f00513cf1704c10cddf22daf7da112a444663f5"
+    },
+    {
+      "name": "merge_blocks_wo_check",
+      "line": 151,
+      "end": 167,
+      "source_sha256": "8e58999abacaa36dcbb76a3886a464435f2a278394042054cc058063126eb736"
+    }
+  ],
+  "checks": [
+    {
+      "name": "exact text identity despite moved bbox",
+      "pass": true,
+      "value": 1.0
+    },
+    {
+      "name": "changed text less than identity",
+      "pass": true,
+      "value": 0.3076923076923077
+    },
+    {
+      "name": "max axis displacement exact",
+      "pass": true,
+      "value": 0.2
+    },
+    {
+      "name": "ratio magnitude symmetric",
+      "pass": true,
+      "value": 2.0
+    },
+    {
+      "name": "merged text order",
+      "pass": true,
+      "value": "Open document Close project"
+    },
+    {
+      "name": "merged union bounds",
+      "pass": true,
+      "value": [
+        0.1,
+        0.2,
+        0.30000000000000004,
+        0.3
+      ]
+    },
+    {
+      "name": "merged average RGB",
+      "pass": true,
+      "value": [
+        100,
+        50,
+        25
+      ]
+    },
+    {
+      "name": "position similarity ignores size at identical centers",
+      "pass": true,
+      "value": 1.0
+    }
+  ]
+}

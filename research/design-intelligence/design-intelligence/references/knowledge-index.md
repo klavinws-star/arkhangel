@@ -17,3 +17,5 @@ Cycle 004: see ../../cycle04/SOURCE_AUDIT.md, LESSONS.md, HANDOFF.md and art-dir
 Cycle 005: see ../../cycle05/SOURCE_AUDIT.md, LESSONS.md, HANDOFF.md; document-contracts.md and transfer-contract.md. Host package candidate verified separately, no activation.
 
 Cycle 006: spatial-contracts.md and canonical-registry.json; see ../../cycle06/SOURCE_AUDIT.md and LESSONS.md. Original SVG reviewed statically, browser blocked; no independent transfer.
+
+Cycle 008: visual-verification.md and original Anthropic/Pixelmatch, actual browser qualification recovered in 009. Cycle 009: structural-review.md, original SSIM runtime, exact selected Design2Code functions, explicit geometry; see external cycle09 evidence. New browser qualification pending RAM gate.

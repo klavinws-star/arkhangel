@@ -1,0 +1,145 @@
+                                                           
+import { symmetricKernel } from './gaussianSymmetric.mjs'
+
+/** Both Gaussian variants use the same five weighted local moments. Keep the
+ * historical tap order and normalization, without MATLAB matrix intermediates. */
+function weights(size        , separable         )           {
+  const length = separable ? 2 * Math.floor(size / 2) + 1 : size
+  const result = new Array        (separable ? length : length * length)
+  const center = (length - 1) / 2
+  let sum = 0
+  for (let i = 0; i < result.length; i++) {
+    const x = (separable ? i : i % length) - center
+    const y = separable ? 0 : Math.floor(i / length) - center
+    const z = Math.abs(x) / 1.5
+    const value = separable
+      ? Math.exp(-(z ** 2) / 2) / (1.5 * 2.5066282746310007)
+      : Math.exp(-(x ** 2 + y ** 2) / (2 * 1.5 ** 2))
+    result[i] = value
+    sum += value
+  }
+  for (let i = 0; i < result.length; i++) result[i] /= sum
+  // fspecial normalizes once; originalSsim historically normalizes again.
+  if (!separable) {
+    sum = 0
+    for (let i = 0; i < result.length; i++) sum += result[i]
+    for (let i = 0; i < result.length; i++) result[i] /= sum
+  }
+  return result
+}
+
+function score(
+  sx        ,
+  sy        ,
+  xx        ,
+  yy        ,
+  xy        ,
+  c1        ,
+  c2        
+) {
+  const mx2 = sx * sx,
+    my2 = sy * sy,
+    mxy = sx * sy
+  const vx = xx - mx2,
+    vy = yy - my2,
+    cov = xy - mxy
+  return ((2 * mxy + c1) * (2 * cov + c2)) / ((mx2 + my2 + c1) * (vx + vy + c2))
+}
+
+function directKernel(
+  pixels1             ,
+  pixels2             ,
+  kernel          ,
+  size        ,
+  c1        ,
+  c2        ,
+  map         
+)         {
+  const width = pixels1.width - size + 1,
+    height = pixels1.height - size + 1
+  const data = map ? new Array        (width * height) : []
+  const a =
+    pixels1.data instanceof Float64Array
+      ? pixels1.data
+      : Float64Array.from(pixels1.data)
+  const b =
+    pixels2.data instanceof Float64Array
+      ? pixels2.data
+      : Float64Array.from(pixels2.data)
+  let sum = 0
+  for (let y = 0; y < height; y++)
+    for (let x = 0; x < width; x++) {
+      let sx = 0,
+        sy = 0,
+        xx = 0,
+        yy = 0,
+        xy = 0
+      if (size === 2) {
+        for (let column = 0; column < size; column++) {
+          let ax = 0,
+            by = 0,
+            axx = 0,
+            byy = 0,
+            axy = 0
+          for (let row = 0; row < size; row++) {
+            const index =
+              (y + size - 1 - row) * pixels1.width + x + size - 1 - column
+            const av = a[index],
+              bv = b[index]
+            ax += av
+            by += bv
+            axx += av * av
+            byy += bv * bv
+            axy += av * bv
+          }
+          sx += ax
+          sy += by
+          xx += axx
+          yy += byy
+          xy += axy
+        }
+        sx *= kernel[0]
+        sy *= kernel[0]
+        xx *= kernel[0]
+        yy *= kernel[0]
+        xy *= kernel[0]
+      } else {
+        for (let row = 0; row < size; row++)
+          for (let column = 0; column < size; column++) {
+            const index =
+              (y + size - 1 - row) * pixels1.width + x + size - 1 - column
+            const av = a[index],
+              bv = b[index],
+              weight = kernel[kernel.length - 1 - row * size - column]
+            sx += av * weight
+            sy += bv * weight
+            xx += av * av * weight
+            yy += bv * bv * weight
+            xy += av * bv * weight
+          }
+      }
+      const value = score(sx, sy, xx, yy, xy, c1, c2)
+      if (map) data[y * width + x] = value
+      else sum += value
+    }
+  return {
+    data,
+    width,
+    height,
+    ...(map ? {} : { mssim: sum / (width * height) }),
+  }
+}
+export function gaussianSsim(
+  pixels1             ,
+  pixels2             ,
+  options         ,
+  separable         ,
+  map = true
+)         {
+  const kernel = weights(options.windowSize, separable)
+  const L = 2 ** options.bitDepth - 1
+  const c1 = (options.k1 * L) ** 2,
+    c2 = (options.k2 * L) ** 2
+  if (separable) return symmetricKernel(pixels1, pixels2, kernel, c1, c2, map)
+  return directKernel(pixels1, pixels2, kernel, options.windowSize, c1, c2, map)
+}

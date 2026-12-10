@@ -33,3 +33,6 @@ Night Air: two original hand-authored scenes, exact static SVG review before/aft
 
 ## Cycle 008 (recovered in 009)
 See cycle08/LESSONS.md and evidence/recovery.md. Exact original Pixelmatch and Anthropic skill, portable comparison/token/source checks, Light Table and actual Chromium qualification. 34 members, SHA256 3ce5585a67be4ed3bec974a0594e05337b1da4b9498a608077a282ff2ae95f69. No activation.
+
+## Cycle 009
+Recovered and published 0.8.0 separately. SSIM.js 5.0.1 exact core, 3 original tests and 12 wrapper checks; Design2Code four pure functions 8/8, full file syntax failure; geometry 11 synthetic checks; 35 HTTP/byte, 15 host fixture, 55 members SHA256 cb507a6eceae4e8f299e632a82c6b165f5433c2aa6a2e69a01ccfe161c86c1c6. New browser blocked by RAM. No A/B or activation. See cycle09 evidence.
