@@ -1,0 +1,222 @@
+{
+  "tag": "after",
+  "checks": [
+    {
+      "name": "index: 1280 fit",
+      "pass": true
+    },
+    {
+      "name": "index: 1280 six events",
+      "pass": true
+    },
+    {
+      "name": "index: 768 fit",
+      "pass": true
+    },
+    {
+      "name": "index: 768 six events",
+      "pass": true
+    },
+    {
+      "name": "index: 390 fit",
+      "pass": true
+    },
+    {
+      "name": "index: 390 six events",
+      "pass": true
+    },
+    {
+      "name": "index:  keyboard search stays focused",
+      "pass": true
+    },
+    {
+      "name": "index:  empty",
+      "pass": true
+    },
+    {
+      "name": "index:  reset",
+      "pass": true
+    },
+    {
+      "name": "index:  category",
+      "pass": true
+    },
+    {
+      "name": "index:  save",
+      "pass": true
+    },
+    {
+      "name": "index:  toggle retains focus",
+      "pass": true
+    },
+    {
+      "name": "index:  saved filter",
+      "pass": true
+    },
+    {
+      "name": "index:  saved persists",
+      "pass": true
+    },
+    {
+      "name": "index:  native modal open",
+      "pass": true
+    },
+    {
+      "name": "index:  initial focus",
+      "pass": true
+    },
+    {
+      "name": "index:  validation summary",
+      "pass": true
+    },
+    {
+      "name": "index:  error links field",
+      "pass": true
+    },
+    {
+      "name": "index:  valid note",
+      "pass": true
+    },
+    {
+      "name": "index:  Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "index:  shared plan across views",
+      "pass": true
+    },
+    {
+      "name": "index:  shared note",
+      "pass": true
+    },
+    {
+      "name": "index:  remove",
+      "pass": true
+    },
+    {
+      "name": "agenda: 1280 fit",
+      "pass": true
+    },
+    {
+      "name": "agenda: 1280 six events",
+      "pass": true
+    },
+    {
+      "name": "agenda: 768 fit",
+      "pass": true
+    },
+    {
+      "name": "agenda: 768 six events",
+      "pass": true
+    },
+    {
+      "name": "agenda: 390 fit",
+      "pass": true
+    },
+    {
+      "name": "agenda: 390 six events",
+      "pass": true
+    },
+    {
+      "name": "agenda:  keyboard search stays focused",
+      "pass": true
+    },
+    {
+      "name": "agenda:  empty",
+      "pass": true
+    },
+    {
+      "name": "agenda:  reset",
+      "pass": true
+    },
+    {
+      "name": "agenda:  category",
+      "pass": true
+    },
+    {
+      "name": "agenda:  save",
+      "pass": true
+    },
+    {
+      "name": "agenda:  toggle retains focus",
+      "pass": true
+    },
+    {
+      "name": "agenda:  saved filter",
+      "pass": true
+    },
+    {
+      "name": "agenda:  saved persists",
+      "pass": true
+    },
+    {
+      "name": "agenda:  native modal open",
+      "pass": true
+    },
+    {
+      "name": "agenda:  initial focus",
+      "pass": true
+    },
+    {
+      "name": "agenda:  validation summary",
+      "pass": true
+    },
+    {
+      "name": "agenda:  error links field",
+      "pass": true
+    },
+    {
+      "name": "agenda:  valid note",
+      "pass": true
+    },
+    {
+      "name": "agenda:  Escape restores focus",
+      "pass": true
+    },
+    {
+      "name": "agenda:  shared plan across views",
+      "pass": true
+    },
+    {
+      "name": "agenda:  shared note",
+      "pass": true
+    },
+    {
+      "name": "agenda:  remove",
+      "pass": true
+    },
+    {
+      "name": "atlas gallery link",
+      "pass": true
+    },
+    {
+      "name": "gallery two concepts",
+      "pass": true
+    },
+    {
+      "name": "specimen toggle",
+      "pass": true
+    },
+    {
+      "name": "gallery invalid state",
+      "pass": true
+    },
+    {
+      "name": "gallery valid state",
+      "pass": true
+    },
+    {
+      "name": "no JS errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "unknown route denied",
+      "pass": true
+    },
+    {
+      "name": "damaged storage preserved",
+      "pass": true
+    }
+  ]
+}

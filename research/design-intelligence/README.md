@@ -1,9 +1,10 @@
 # ARKHANGEL Design Intelligence / Research Lab
-Cycle 001 — research candidate 0.1.0, not production. Read CURRENT_STATE.md, SOURCES.md and CONTINUE.md.
+Cycle 002 — research candidate 0.2.0, not production. Read CURRENT_STATE.md, SOURCES.md, RESEARCH_LOG.md, CONTINUE.md.
 - [Portable skill](design-intelligence/SKILL.md) with targeted references, no runtime privileges.
-- [Contour practice](demo/index.html), original contrast tool, source and screenshots in demo/evidence.
-- [Atlas](atlas/index.html), five pinned upstream datasets, text search, categories and pagination. The generated JSON is a derived browser representation, not an independent knowledge source.
-- Run locally: from this directory, `node serve.cjs`; open printed loopback address in browser. Ctrl+C stops it. No external deployment or package installation. The direct HTML file works for most Contour functions, but clipboard depends on browser permissions; the atlas requires the server.
-- Tests: `node tests/browser.cjs before`, `node tests/browser.cjs after`, `node tests/atlas.cjs`. They use existing installed Playwright Core and Chrome on the research PC; adjust paths only in an authorized environment. The two refine scripts are historical one-shot transformations, not needed to run the final version.
-- [Before and after](demo/evidence/): same app, viewport 1280x900 and 390x844, full-page captures. Atlas captures at the same viewport sizes; before-source retained.
-- Source records are advice to evaluate, not automatic design rules or accessibility certification. No independent user study or live skill registration.
+- [Contour practice, cycle001](demo/index.html), contrast tool; source and evidence preserved.
+- [Atlas](atlas/index.html), five pinned upstream datasets, text search, categories/pagination. Derived JSON is not another independent knowledge source.
+- [Atelier journal](cycle02/atelier/index.html) and [agenda](cycle02/atelier/agenda.html), two information architectures for the same fictional events, shared local plan and notes. [Visual gallery](cycle02/gallery.html) with real screenshots and live component specimens. [Cycle02 source audit](cycle02/SOURCE_AUDIT.md), [lessons](cycle02/LESSONS.md), [competency map](cycle02/COMPETENCY_MAP.md).
+- Run from this directory: `node serve.cjs`; open printed loopback address. Ctrl+C stops it. To keep same browser origin for persistence, set DESIGN_PORT to an available fixed port before starting; no external deployment. App uses browser-local storage, no sync.
+- Tests: `node tests/browser.cjs after`, `node tests/atlas.cjs`, `node cycle02/test.cjs final`. Existing installed Playwright Core and Chrome paths are lab-specific. Tests create isolated contexts and ephemeral loopback servers; no current browser profile used. Historical screenshots can be restored via Git if regression run overwrites them.
+- Python: run approved installed Python with -B cycle02/probe.py or -B cycle02/lookup_test.py, pinned upstream clone in DesignLab/upstream-uupm. No dependency installation. lookup.py uses explicit brief/keywords/domain; original BM25 preserved. See source audit for details.
+- Research only; no full accessibility conformance, independent user study, live skill registration or production integration.

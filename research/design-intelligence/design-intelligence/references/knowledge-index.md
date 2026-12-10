@@ -6,3 +6,6 @@
 - Agent Skills specification: metadata, relative references, progressive disclosure; format consulted, live loader unverified.
 - WCAG 2.2: criteria reference, not a blanket certification. Contour is a tested contrast calculator, not an accessibility audit.
 - Next: component system comparisons (Radix, React Aria, Carbon), evidence-backed UX patterns, retrieval evaluation, contrasting designs on unknown briefs.
+
+## Cycle 002 update
+Original UUPM engine now tested using existing Python 3.13.17; prior runtime blocker resolved. 33 selected upstream tests, 11 search and 5 design-system probes, 8 local gate tests. See retrieval.md and ../../cycle02/SOURCE_AUDIT.md. Russian-only and ambiguous-category retrieval limitations observed. Radix, React Aria, Carbon and GOV.UK selected component behaviors studied and applied conceptually in Atelier: native dialog, focus, validation, semantic states; see component-contracts.md. Two actual design directions implemented and tested; see ../../cycle02/LESSONS.md. Catalog row count remains 692; competence is not measured by row count.

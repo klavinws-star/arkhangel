@@ -16,3 +16,6 @@ https://www.w3.org/TR/WCAG22/#contrast-minimum — ratio calculation criterion c
 App Builder Lab at 65ec63216d06c903938370a0ce38852b6567bf68, existing SKILL.md, CURRENT_STATE and upstream frontend-design. ResearchLab SKILL_SPECIFICATION.md and INTEGRATION_PLAN.md; current Paint state; EngineeringLab README and MASTER-ROADMAP. No AGENTS.md found among tracked files of chosen base, not proof of absence across all workspaces. Other active worktrees observed, not changed.
 ## Next sources (not studied)
 Radix UI, React Aria, Carbon, GOV.UK, Apple HIG, Material Design, Nielsen Norman Group and Baymard; compare real component state machines, keyboard behavior and evidence, not just screenshots.
+
+## Cycle 002 update
+See [cycle02/SOURCE_AUDIT.md](cycle02/SOURCE_AUDIT.md) for exact pinned source paths, licenses, original engine tests and limitations. Python blocker resolved; UI/UX Pro Max is now actually tested, not merely archived. Radix, React Aria, Carbon and GOV.UK studied at selected component level. No upstream library code copied in cycle002.

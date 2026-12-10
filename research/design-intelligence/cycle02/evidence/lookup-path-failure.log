@@ -1,0 +1,1 @@
+Initial real run: setUpClass ERROR; git -C <incorrect public-worktree-relative path> rev-parse HEAD returned 128 (directory not found). Ran 0 tests. Root corrected parents[3] -> parents[4]. Raw trace retained privately; machine-specific paths redacted. Final run: 8/8 PASS.
