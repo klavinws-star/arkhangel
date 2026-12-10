@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "edge": {
+    "before": {
+      "rgb": 20,
+      "excess": 0,
+      "objective": 20,
+      "islands": {
+        "count": 0,
+        "pixels": 0
+      }
+    },
+    "attempt": {
+      "rgb": 19.443478260869565,
+      "excess": 0.18874773139745918,
+      "objective": 19.575601672847785,
+      "islands": {
+        "count": 0,
+        "pixels": 0
+      }
+    },
+    "delta": {
+      "changed": 16,
+      "outside": 0
+    },
+    "direction": null,
+    "regionBefore": {
+      "mean": -20,
+      "abs": 20
+    },
+    "regionAfter": {
+      "mean": -19.443478260869565,
+      "abs": 19.443478260869565
+    },
+    "checks": {
+      "changed": true,
+      "mask": true,
+      "rgb": true,
+      "edgeStep": false,
+      "edgeTotal": false,
+      "islandStep": true,
+      "islandTotal": true,
+      "direction": true,
+      "lighting": true
+    },
+    "accepted": false
+  },
+  "islands": {
+    "before": {
+      "rgb": 0,
+      "excess": 0,
+      "objective": 0,
+      "islands": {
+        "count": 0,
+        "pixels": 0
+      }
+    },
+    "attempt": {
+      "rgb": 1.7391304347826086,
+      "excess": 2.9945553539019962,
+      "objective": 3.835319182514006,
+      "islands": {
+        "count": 25,
+        "pixels": 25
+      }
+    },
+    "delta": {
+      "changed": 25,
+      "outside": 0
+    },
+    "direction": null,
+    "regionBefore": {
+      "mean": 0,
+      "abs": 0
+    },
+    "regionAfter": {
+      "mean": 1.7391304347826086,
+      "abs": 1.7391304347826086
+    },
+    "checks": {
+      "changed": true,
+      "mask": true,
+      "rgb": false,
+      "edgeStep": false,
+      "edgeTotal": false,
+      "islandStep": false,
+      "islandTotal": false,
+      "direction": true,
+      "lighting": false
+    },
+    "accepted": false
+  },
+  "mask": {
+    "before": {
+      "rgb": 0,
+      "excess": 0,
+      "objective": 0,
+      "islands": {
+        "count": 0,
+        "pixels": 0
+      }
+    },
+    "attempt": {
+      "rgb": 0,
+      "excess": 0,
+      "objective": 0,
+      "islands": {
+        "count": 0,
+        "pixels": 0
+      }
+    },
+    "delta": {
+      "changed": 1,
+      "outside": 1
+    },
+    "direction": null,
+    "regionBefore": {
+      "mean": 0,
+      "abs": 0
+    },
+    "regionAfter": {
+      "mean": 0,
+      "abs": 0
+    },
+    "checks": {
+      "changed": true,
+      "mask": false,
+      "rgb": false,
+      "edgeStep": true,
+      "edgeTotal": true,
+      "islandStep": true,
+      "islandTotal": true,
+      "direction": true,
+      "lighting": true
+    },
+    "accepted": false
+  }
+}

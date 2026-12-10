@@ -1,5 +1,5 @@
 {
-    "cycle":  25,
+    "cycle":  26,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -681,6 +681,54 @@
                                                  "objective":  49.70030624153117
                                              },
                             "artifact":  "paint-skill/v25/portrait-final.png"
+                        },
+                        {
+                            "id":  "E72a",
+                            "status":  "failed-undersized-canvas",
+                            "artifact":  "paint-skill/v26/results.json"
+                        },
+                        {
+                            "id":  "E72b",
+                            "status":  "pass-equal-attempts-limited-art",
+                            "attemptsEach":  8,
+                            "oldAccepted":  8,
+                            "newAccepted":  6,
+                            "undos":  2,
+                            "exports":  7,
+                            "pixels":  143360,
+                            "oldMetrics":  {
+                                               "rgb":  3.490768570201803,
+                                               "excess":  0.02537197423939614,
+                                               "objective":  3.5085289521693803,
+                                               "islands":  {
+                                                               "count":  11,
+                                                               "pixels":  49
+                                                           }
+                                           },
+                            "newMetrics":  {
+                                               "rgb":  3.734220695577501,
+                                               "excess":  0.009049522540528748,
+                                               "objective":  3.740555361355871,
+                                               "islands":  {
+                                                               "count":  11,
+                                                               "pixels":  49
+                                                           }
+                                           },
+                            "artMetrics":  {
+                                               "rgb":  3.594461142121082,
+                                               "excess":  0.026482345103264606,
+                                               "objective":  3.6129987836933672,
+                                               "islands":  {
+                                                               "count":  11,
+                                                               "pixels":  49
+                                                           }
+                                           },
+                            "artifact":  "paint-skill/v26/retry/new-final.png"
+                        },
+                        {
+                            "id":  "E72c",
+                            "status":  "pass-numeric-independent-veto",
+                            "artifact":  "paint-skill/v26/gate-tests.json"
                         }
                     ],
     "release":  "experimental",

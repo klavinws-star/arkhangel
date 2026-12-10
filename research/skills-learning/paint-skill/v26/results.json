@@ -1,0 +1,18 @@
+{
+  "status": "FAIL",
+  "arms": [],
+  "memory": [
+    9322
+  ],
+  "budget": 8,
+  "thresholds": {
+    "excessStep": 0.035,
+    "excessTotal": 0.12,
+    "islandStep": 12,
+    "islandTotal": 24,
+    "direction": 0.65,
+    "lighting": 0.75
+  },
+  "labels": 9316,
+  "error": "The expression evaluated to a falsy value:\n\n  A(Number.isInteger(w)&&Number.isInteger(h)&&w>=160&&h>=120&&w<=1600&&h<=1200)\n"
+}

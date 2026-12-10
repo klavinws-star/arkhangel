@@ -93,3 +93,6 @@ E70a first color dialog timeout after 26 groups, no native export. E70b full rob
 
 # Cycle 25 — structure tensor and negative coherence result
 E71a numeric field tests PASS. E71b portrait, 60 manual groups +12 accepted computed attempts/zero outside, four native exports/192000 equal pixels. RGB 56.698->47.679, excess contrast 1.797->2.888 (+60.7%); technical PASS, negative coherence proxy and blotchy art, no A/B. Candidate profile 1.5 records failure, not activated improvement. See v25/LESSONS_RU.md.
+
+# Cycle 26 — independent gates and equal-attempt masonry trial
+E72a undersized canvas rejected before drawing. E72b exact base, old 8/8 vs new 6/8, two direction vetoes exactly undone, RGB old/new 3.491/3.734, excess .025372/.009050, both higher than base .000833. Seven manual post-trial marks increased excess and left stripes. Seven native exports/143360 equal pixels. E72c numeric veto tests PASS. Candidate 1.6, no artistic breakthrough. See v26/LESSONS_RU.md.
