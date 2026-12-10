@@ -30,7 +30,7 @@ test('real manager confines audit credential to a running review; no owner data 
  const catalog=await api('/api/professional',undefined,audit);A.equal(catalog.code,200);A.equal(catalog.data.candidates.length,2);
  A(catalog.data.candidates.every(x=>x.grants.length===0&&x.active===false&&x.review===null&&x.evidence===undefined));
  const learning=await api('/api/learning',undefined,audit);A.equal(learning.code,200);A.deepEqual(learning.data.history,[]);A.equal(learning.data.candidate.evidence,undefined);
- for(const [url,body] of [['/api/tasks',{kind:'native-check'}],['/api/resume',{}],['/api/stop',{}],['/api/cancel',{id:'unrelated-owner-probe'}],['/api/client/issue',{}],['/api/client/revoke',{}],['/api/client',{action:'inventory'}],['/api/learning/activate',{expectedGeneration:0}],['/api/professional/read',{hash:catalog.data.candidates[0].hash,member:'SKILL.md'}]]){
+ for(const [url,body] of [['/api/tasks',{kind:'native-check'}],['/api/resume',{}],['/api/stop',{}],['/api/cancel',{id:'unrelated-owner-probe'}],['/api/client/issue',{}],['/api/client/revoke',{}],['/api/client',{action:'inventory'}],['/api/learning/activate',{expectedGeneration:0}],['/api/professional/read',{hash:catalog.data.candidates[0].hash,member:'SKILL.md'}],['/api/professional/route',{kind:'app-build'}]]){
   A.equal((await api(url,body,audit)).code,403,url);
  }
  A.equal((await api('/api/tasks?extra=1',undefined,audit)).code,403);

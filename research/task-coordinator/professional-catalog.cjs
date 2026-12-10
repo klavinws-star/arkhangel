@@ -31,9 +31,25 @@ function loadCandidate(c){
  const verified=verifyBundle({files,approvedHash:c.sha256,grants:[]});
  return Object.freeze({id:verified.id,version:verified.version,hash:verified.sha,sourceCommit:c.sourceCommit,members:Object.freeze(names),declared:Object.freeze([...p.capabilities]),read:n=>verified.read(n)});
 }
+// Route an explicit task kind to configured candidates, never to an executor.
+// Versions rank numerically within a profile ID, not by claimed artistic merit.
+const MAX_PROFILES=8;
+const ROUTES=Object.freeze({
+ 'app-build':['app-builder','ark.design-intelligence'],
+ 'design-review':['ark.design-intelligence'],
+ 'image-generate':['ark.image-intelligence.advice'],
+ 'image-edit':['ark.image-intelligence.advice'],
+ 'artwork':['ark.paint.advice'],
+ 'minecraft-modpack':['ark.minecraft-engineering.advice']
+});
+function compareVersion(a,b){
+ const aa=a.split('.'),bb=b.split('.');
+ for(let i=0;i<3;i++){const x=aa[i].replace(/^0+(?=\d)/,''),y=bb[i].replace(/^0+(?=\d)/,'');if(x.length!==y.length)return x.length-y.length;if(x!==y)return x<y?-1:1}
+ return a<b?-1:a>b?1:0;
+}
 class ProfessionalCatalog{
  constructor(registry,configs=[]){
-  if(!Array.isArray(configs)||configs.length>4)throw Error('bounded profile configuration required');
+  if(!Array.isArray(configs)||configs.length>MAX_PROFILES)throw Error('bounded profile configuration required');
   this.items=configs.map(loadCandidate);
   if(new Set(this.items.map(x=>x.id+':'+x.version)).size!==this.items.length)throw Error('duplicate profile version');
   this.r=registry;
@@ -45,6 +61,13 @@ class ProfessionalCatalog{
    return {id:p.id,version:p.version,hash:p.hash,sourceCommit:p.sourceCommit,members:p.members,declared:p.declared,grants:[],review:row.review,evidence:row.evidence,active:false,scope:'candidate instructions only; independent quality unverified'};
   })
  }
+ route(kind){
+  if(typeof kind!=='string'||!Object.hasOwn(ROUTES,kind))throw Error('explicit known task kind required');
+  const view=this.view(),ids=ROUTES[kind];
+  const choose=id=>view.filter(x=>x.id===id&&x.review!=='rejected').sort((a,b)=>compareVersion(b.version,a.version))[0]||null;
+  const primary=choose(ids[0]),support=ids.slice(1).map(choose).filter(Boolean);
+  return {kind,status:primary?'candidate-guidance':'unavailable',primary,support,missing:ids.filter(id=>!choose(id)),executionGrants:[],active:false,scope:'configured candidate knowledge only; no approval or execution'};
+ }
  read(hash,name){
   const p=this.items.find(x=>x.hash===hash);
   if(!p||!p.members.includes(name)||!(name==='SKILL.md'||name.startsWith('references/')))throw Error('candidate instruction not configured');
@@ -53,4 +76,4 @@ class ProfessionalCatalog{
  }
 
 }
-module.exports={loadCandidate,ProfessionalCatalog,candidateManifest};
+module.exports={loadCandidate,ProfessionalCatalog,candidateManifest,MAX_PROFILES};

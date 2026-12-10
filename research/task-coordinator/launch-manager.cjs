@@ -13,7 +13,7 @@ function configuration(file){
  if(!fs.statSync(c.chrome).isFile())throw Error('browser missing');
  require(c.playwright);
  if(c.allowClientGrant!==undefined&&typeof c.allowClientGrant!=='boolean')throw Error('invalid client opt-in');
- if(c.professional!==undefined){if(!Array.isArray(c.professional)||c.professional.length>4)throw Error('invalid professional candidates');for(const p of c.professional)require('./professional-catalog.cjs').loadCandidate(p)}
+ if(c.professional!==undefined){if(!Array.isArray(c.professional)||c.professional.length>require('./professional-catalog.cjs').MAX_PROFILES)throw Error('invalid professional candidates');for(const p of c.professional)require('./professional-catalog.cjs').loadCandidate(p)}
  if(c.allowAppReview!==undefined&&typeof c.allowAppReview!=='boolean')throw Error('invalid app review opt-in');
  if(c.allowWorkPlans!==undefined&&typeof c.allowWorkPlans!=='boolean')throw Error('invalid plans opt-in');
  if(c.allowClientPlanProposals!==undefined&&(typeof c.allowClientPlanProposals!=='boolean'||c.allowClientPlanProposals&&!(c.allowWorkPlans===true&&c.allowClientGrant===true)))throw Error('invalid proposal opt-in');

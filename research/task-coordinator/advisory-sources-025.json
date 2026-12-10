@@ -1,0 +1,168 @@
+{
+  "repository": "klavinws-star/arkhangel",
+  "profiles": [
+    {
+      "key": "image",
+      "id": "ark.image-intelligence.advice",
+      "sourceVersion": "0.1.0-pre.13",
+      "capability": "image.advice",
+      "commit": "b6495420779cb80583ca73a84ce183880953f646",
+      "title": "Image Intelligence — advisory snapshot",
+      "entry": "Use for image generation/editing and visual quality review. Start with references/source-skill.md; all its references/*.md links are included. Preserve required composition and identity, inspect actual output, use authorized image tools. Read references/current-state.md and composition-bottleneck.md: cycle 013 tested maps, not a reconstruction; no efficacy or approval inferred.",
+      "members": [
+        {
+          "path": "research/image-intelligence/CURRENT_STATE.md",
+          "blob": "776a6daff2c7a02c7097fa93cae0c479427f73a6",
+          "member": "references/current-state.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/SKILL.md",
+          "blob": "ec97a8e3da0db54cdd9f06d2c5a9ab102996a17f",
+          "member": "references/source-skill.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/anti-default-aesthetic.md",
+          "blob": "695f8356cab9cc268b66983f658671bdc99319a3",
+          "member": "references/anti-default-aesthetic.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/art-direction-practice.md",
+          "blob": "1dcca678170a2ec2a0170afa7354e257e86fdc54",
+          "member": "references/art-direction-practice.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/complex-scene-naturalness.md",
+          "blob": "4ab5c3400ac894253e05c96c24591f0753333b81",
+          "member": "references/complex-scene-naturalness.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/composition-bottleneck.md",
+          "blob": "9f4e145872794afead9916fc961c299c958669b1",
+          "member": "references/composition-bottleneck.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/experiment-integrity.md",
+          "blob": "0fd85113479e11d2ef005b26e1f1d8d80ca96f38",
+          "member": "references/experiment-integrity.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/experiments.md",
+          "blob": "b769d594575ba2bdf1d9145ceb67d618f0ac7be4",
+          "member": "references/experiments.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/local-preservation.md",
+          "blob": "f5293f8e389228affb7ded8e182dbba07480df63",
+          "member": "references/local-preservation.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/mask-preservation.md",
+          "blob": "bbb2d757f828da2198ad132f150de517c83c3a4e",
+          "member": "references/mask-preservation.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/material-and-medium-gate.md",
+          "blob": "298fe2458635c1b508d0fff3b5839eb284ba36fc",
+          "member": "references/material-and-medium-gate.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/paint-medium-fidelity.md",
+          "blob": "1a3243cd4173a8a12635250b37d90febdbc352f2",
+          "member": "references/paint-medium-fidelity.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/quality-review.md",
+          "blob": "de339319ce8749b6830b2516024b74938ef5731f",
+          "member": "references/quality-review.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/repeated-art-direction.md",
+          "blob": "0390296f4f6da99599ac8d9feab7ec4019285cc6",
+          "member": "references/repeated-art-direction.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/standalone-art-direction.md",
+          "blob": "aefb32fcce5100cc4f8052251e48a59d96a1f0ce",
+          "member": "references/standalone-art-direction.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/structure-aware-recovery.md",
+          "blob": "24b8aa666c0d3f6446e3a4494e3bd7478caecb30",
+          "member": "references/structure-aware-recovery.md"
+        },
+        {
+          "path": "research/image-intelligence/image-intelligence/references/visual-direction.md",
+          "blob": "588b9ee18e42b09e139ea0f0b28694fcf6b4c143",
+          "member": "references/visual-direction.md"
+        }
+      ]
+    },
+    {
+      "key": "paint",
+      "id": "ark.paint.advice",
+      "sourceVersion": "Artistic Engine 0.2 candidate",
+      "capability": "artwork.advice",
+      "commit": "221ffdbd9fbb4c57625c771e7b70bedff8f11fe1",
+      "title": "Artistic Engine — advisory snapshot",
+      "entry": "Use references/engine-lessons.md and references/atlas.md for deliberate composition, medium selection, reviewed stages, revision and identical stroke-log replay. The actual engine is a separate procedural studio, two oil profiles technically tested, not native MS Paint and not artistically qualified. references/jspaint-legacy.md documents only the old isolated browser prototype, not the current studio. No backend execution or new permissions.",
+      "members": [
+        {
+          "path": "research/skills-learning/CURRENT_STATE.md",
+          "blob": "726a832cbb70387f38272ae835cfe80b51a1c2fa",
+          "member": "references/current-state.md"
+        },
+        {
+          "path": "research/skills-learning/artistic-engine-v02/LESSONS_RU.md",
+          "blob": "80bac01f10e01dee95af71396d420bcc0130c185",
+          "member": "references/engine-lessons.md"
+        },
+        {
+          "path": "research/skills-learning/artistic-vision/ATLAS.md",
+          "blob": "364a15b153abc13b60a02ad316ae138a29cdd3fb",
+          "member": "references/atlas.md"
+        },
+        {
+          "path": "research/skills-learning/paint-skill/SKILL.md",
+          "blob": "47e6f0ce5b0197d858f56c35b09805b675472a3b",
+          "member": "references/jspaint-legacy.md"
+        }
+      ]
+    },
+    {
+      "key": "minecraft",
+      "id": "ark.minecraft-engineering.advice",
+      "sourceVersion": "0.20.0 experimental",
+      "capability": "minecraft.advice",
+      "commit": "3652f41aac74e049e1e3d18d2974f20686b1fef0",
+      "title": "Minecraft Engineering — advisory snapshot",
+      "entry": "Use references/source-skill.md and references/MASTERY_RU.md for genre-first modpack design, dependency evidence and exact versions. Consult MOD_PRODUCTION_RU.md, PLAYABLE_QUALIFICATION_RU.md and RUNTIME_QUALIFICATION_RU.md under references before claiming build or game readiness. No game runtime proof; respect EULA, isolated worlds and resource gates. Links to other source files refer to the pinned source lab; they are not included here.",
+      "members": [
+        {
+          "path": "skill/MASTERY_RU.md",
+          "blob": "1644b21a605b7b9eab2467043b6fa158143f852c",
+          "member": "references/MASTERY_RU.md"
+        },
+        {
+          "path": "skill/MOD_PRODUCTION_RU.md",
+          "blob": "abbb624fba871eb21b68bec2d08c07fd2969e9c1",
+          "member": "references/MOD_PRODUCTION_RU.md"
+        },
+        {
+          "path": "skill/PLAYABLE_QUALIFICATION_RU.md",
+          "blob": "631ca3a8c0a7210e1e218b5dc4308565ee465d63",
+          "member": "references/PLAYABLE_QUALIFICATION_RU.md"
+        },
+        {
+          "path": "skill/RUNTIME_QUALIFICATION_RU.md",
+          "blob": "9e8f50e806d97c718af43e2eeeccab4147f48acd",
+          "member": "references/RUNTIME_QUALIFICATION_RU.md"
+        },
+        {
+          "path": "skill/SKILL.md",
+          "blob": "7b3061266fb97c6e5019eaedf12950890cb13f3c",
+          "member": "references/source-skill.md"
+        }
+      ]
+    }
+  ]
+}

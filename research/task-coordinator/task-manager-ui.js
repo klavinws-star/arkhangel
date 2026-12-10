@@ -31,6 +31,33 @@ async function renderProfessional(readOnly=false){
  const root=$('professional');root.replaceChildren();
  if(!data.candidates.length)return;
  root.append(node('h3','Professional profiles / read-only candidates'));
+ if(!readOnly){
+  const area=node('div',''),label=node('label','Тип задачи'),select=node('select',''),button=node('button','Подобрать рекомендации'),result=node('div','');
+  label.htmlFor='professional-kind';select.id='professional-kind';button.id='professional-route';result.id='professional-route-result';result.setAttribute('role','status');
+  for(const [kind,title] of [['app-build','Разработка приложения'],['design-review','Дизайн и визуальный аудит'],['image-generate','Генерация изображений'],['image-edit','Редактирование изображений'],['artwork','Художественная работа'],['minecraft-modpack','Сборка Minecraft']]){
+   const option=node('option',title);option.value=kind;select.append(option)
+  }
+  const controls=node('div','');controls.className='actions';controls.append(select,button);area.append(label,controls,result);root.append(area);
+  button.onclick=async()=>{
+   const owner=token,kind=select.value;
+   button.disabled=true;select.disabled=true;result.textContent='Подбираю проверенные по источнику материалы…';
+   try{
+    const r=await api('/api/professional/route',{kind});
+    if(owner!==token||!result.isConnected)return;
+    result.replaceChildren();
+    if(!r.primary){result.append(node('p','Нет подходящего настроенного кандидата.'));return}
+    result.append(node('p','Основной: '+r.primary.id+' '+r.primary.version+' · '+(r.primary.review||'ожидает оценки')),node('small','Только рекомендации; запуск и разрешения не предоставляются.'));
+    for(const p of [r.primary,...r.support]){
+     if(p!==r.primary)result.append(node('p','Дополнение: '+p.id+' '+p.version));
+     const b=node('button','Открыть '+p.id);b.dataset.routeProfile=p.id;
+     b.onclick=async()=>{try{const x=await api('/api/professional/read',{hash:p.hash,member:'SKILL.md'});if(owner===token&&result.isConnected){$('professional-text').textContent=x.id+' '+x.version+' / '+x.member+'\n\n'+x.text;$('professional-text').hidden=false}}catch(e){if(owner===token)msg(e.message)}};
+     result.append(b)
+    }
+    if(r.missing.length)result.append(node('p','Не настроены: '+r.missing.join(', ')));
+   }catch(e){if(owner===token&&result.isConnected)result.textContent=e.message}
+   finally{button.disabled=false;select.disabled=false}
+  };
+ }
  for(const p of data.candidates){
   const item=node('article','');item.className='task';
   item.append(node('strong',p.id+' '+p.version),node('p',p.scope),node('small','Source '+p.sourceCommit+' | SHA-256 '+p.hash),node('p','Execution permissions: none | Review: '+(p.review||'pending')));

@@ -115,6 +115,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
    if(req.url==='/api/learning/review'&&Object.keys(b).length===2&&typeof b.taskId==='string'&&['approved','rejected'].includes(b.decision))return reply(res,200,learning.review(b.taskId,b.decision));
    if(req.url==='/api/learning/activate'&&Object.keys(b).length===1&&Number.isSafeInteger(b.expectedGeneration))return reply(res,200,learning.activate(b.expectedGeneration));
+   if(req.url==='/api/professional/route'&&Object.keys(b).join()==='kind'&&typeof b.kind==='string')return reply(res,200,professional.route(b.kind));
    if(req.url==='/api/professional/read'&&Object.keys(b).sort().join()==='hash,member'&&typeof b.hash==='string'&&typeof b.member==='string')return reply(res,200,professional.read(b.hash,b.member));
    if(req.url==='/api/client/issue'&&Object.keys(b).length===0){const r=client.issue();return reply(res,r.code,r.data)}
    if(req.url==='/api/client/revoke'&&Object.keys(b).length===0)return reply(res,202,client.revoke());
