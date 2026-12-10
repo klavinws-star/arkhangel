@@ -1,0 +1,30 @@
+{
+  "passed": [
+    "frozen inputs exact",
+    "valid twelve sessions",
+    "T1 earliest B 60min",
+    "T2 reject exact overlap S05",
+    "T3 reject exact overlap S10",
+    "T4 reject exact overlap S03",
+    "T5 exact successful move duration",
+    "adjacent time intervals do not overlap",
+    "T5 undo restores exact event bytes",
+    "redo restores accepted state",
+    "T6 lock preserved",
+    "invalid bounds and 15-minute grid",
+    "unknown room and id rejected",
+    "same move no history entry",
+    "new edit clears redo",
+    "T7 state serialization",
+    "malformed state restored from seed",
+    "tampered locked event rejected",
+    "no impossible free windows",
+    "standalone exact seed embedded"
+  ],
+  "sourceSha256": "cdaeff6667c6a26a224c211abc8576a9b98e19b3484f39507fe7e6b15e3e6c9c",
+  "frozen": {
+    "brief.json": "e3936f65875512de90fc84f97c728ea0999b095d008d5de1ead0cbcb39581172",
+    "seed.json": "7be0e544776d1d1217d651d1ff981d598b02bb53e2b615b1e7e8deb69d057442",
+    "protocol.json": "a9697d4e36f15b624749d4122c0be1540d23f976dc03363b7879e26376782b12"
+  }
+}

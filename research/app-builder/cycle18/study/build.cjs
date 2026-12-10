@@ -1,0 +1,2 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');let s=fs.readFileSync('index.html','utf8');function sub(a,b){assert.equal(s.split(a).length,2);s=s.replace(a,()=>b)}sub('<link rel="stylesheet" href="style.css">','<style>'+fs.readFileSync('style.css','utf8')+'</style>');for(const n of ['seed.js','model.js','app.js'])sub('<script src="'+n+'"></script>','<script>'+fs.readFileSync(n,'utf8')+'</script>');fs.writeFileSync('patchbay.html',s);

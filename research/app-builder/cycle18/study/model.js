@@ -1,0 +1,16 @@
+'use strict';
+(function(root,factory){const v=factory();if(typeof module==='object'&&module.exports)module.exports=v;else root.Patchbay=v})(globalThis,()=>{
+ const START=480,END=1080,STEP=15,slot=x=>Number.isInteger(x)&&x%STEP===0;
+ const overlap=(a,b)=>a.room===b.room&&a.start<b.end&&b.start<a.end;
+ const copy=x=>structuredClone(x);
+ function validate(seed,events){return Array.isArray(events)&&events.length===seed.events.length&&new Set(events.map(e=>e.id)).size===events.length&&events.every(e=>{const orig=seed.events.find(x=>x.id===e.id);return orig&&seed.rooms.some(r=>r.id===e.room)&&slot(e.start)&&slot(e.end)&&e.start>=START&&e.end<=END&&e.end-e.start===orig.end-orig.start&&e.title===orig.title&&e.kind===orig.kind&&e.locked===orig.locked&&(!orig.locked||(e.start===orig.start&&e.room===orig.room))&&!events.some(x=>x.id!==e.id&&overlap(e,x))})}
+ function initial(seed){if(!validate(seed,seed.events))throw Error('invalid seed');return {events:copy(seed.events),history:[],future:[],mode:'timeline',selected:seed.events[3].id}}
+ function valid(seed,s){return s&&validate(seed,s.events)&&Array.isArray(s.history)&&s.history.length<=40&&s.history.every(x=>validate(seed,x))&&Array.isArray(s.future)&&s.future.length<=40&&s.future.every(x=>validate(seed,x))&&['timeline','table'].includes(s.mode)&&s.events.some(e=>e.id===s.selected)}
+ function restore(seed,raw){try{const s=JSON.parse(raw);return valid(seed,s)?s:initial(seed)}catch{return initial(seed)}}
+ function move(seed,s,id,room,start){if(!valid(seed,s))throw Error('invalid state');const e=s.events.find(x=>x.id===id);if(!e||!seed.rooms.some(x=>x.id===room))return {ok:false,reason:'unknown'};if(e.locked)return {ok:false,reason:'locked'};const n={...e,room,start,end:start+(e.end-e.start)};if(!slot(start)||n.start<START||n.end>END)return {ok:false,reason:'bounds'};const hits=s.events.filter(x=>x.id!==id&&overlap(n,x));if(hits.length)return {ok:false,reason:'conflict',ids:hits.map(x=>x.id)};if(e.room===room&&e.start===start)return {ok:true,state:s,unchanged:true};return {ok:true,state:{...s,events:s.events.map(x=>x.id===id?n:x),history:[...s.history,copy(s.events)].slice(-40),future:[],selected:id}}}
+ function free(seed,s,room,duration,after=START,exclude=null){if(!valid(seed,s)||!seed.rooms.some(x=>x.id===room)||!slot(duration)||duration<STEP||!slot(after))return [];const busy=s.events.filter(x=>x.room===room&&x.id!==exclude).sort((a,b)=>a.start-b.start),out=[];let cursor=Math.max(START,after);for(const e of busy){if(e.end<=cursor)continue;if(e.start-cursor>=duration)out.push({start:cursor,end:e.start});cursor=Math.max(cursor,e.end)}if(END-cursor>=duration)out.push({start:cursor,end:END});return out}
+ function undo(s){if(!s.history.length)return s;return {...s,events:copy(s.history.at(-1)),history:s.history.slice(0,-1),future:[copy(s.events),...s.future].slice(0,40)}}
+ function redo(s){if(!s.future.length)return s;return {...s,events:copy(s.future[0]),history:[...s.history,copy(s.events)].slice(-40),future:s.future.slice(1)}}
+ const time=x=>String(Math.floor(x/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0');
+ return {START,END,STEP,overlap,validate,initial,valid,restore,move,free,undo,redo,time};
+});

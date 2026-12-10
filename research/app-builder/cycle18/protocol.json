@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "scope": "Author-designed matched comparison, not independent old/new model A/B",
+  "brief": "brief.json",
+  "seed": "seed.json",
+  "tasks": [
+    {
+      "id": "t1",
+      "action": "Find earliest 60-minute free interval in Studio B after 08:00",
+      "expected": 480
+    },
+    {
+      "id": "t2",
+      "action": "Try moving S04 to 11:30 Studio B",
+      "expected": "reject overlap S05"
+    },
+    {
+      "id": "t3",
+      "action": "Move S04 to 08:00 Studio D",
+      "expected": "reject overlap S10"
+    },
+    {
+      "id": "t4",
+      "action": "Move S04 to 12:00 Studio A",
+      "expected": "reject overlap S03"
+    },
+    {
+      "id": "t5",
+      "action": "Move S04 to 16:00 Studio A",
+      "expected": "accept then undo exact original"
+    },
+    {
+      "id": "t6",
+      "action": "Attempt to modify locked S02",
+      "expected": "reject"
+    },
+    {
+      "id": "t7",
+      "action": "Switch layout and reload",
+      "expected": "same state; persisted on loopback"
+    },
+    {
+      "id": "t8",
+      "action": "Export",
+      "expected": "actual current state and source identity"
+    }
+  ],
+  "comparison": "Same shared model, data, selected event, inspector, colors and action labels. Table vs timeline only. No human performance claim from scripted paths.",
+  "frozenBeforeCode": true
+}

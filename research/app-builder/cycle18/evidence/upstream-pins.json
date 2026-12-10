@@ -1,0 +1,34 @@
+[
+    {
+        "path":  "packages/preact/src/validation.ts",
+        "local":  "upstream/fullcalendar/validation.ts",
+        "url":  "https://raw.githubusercontent.com/fullcalendar/fullcalendar/4c1aa07702f76cea681aa4d3849f0c45c20ea124/packages/preact/src/validation.ts",
+        "blob":  "87af4903d7c39e7db0fb2309747bf4e44990f60f",
+        "sha256":  "60b970253629e392acc3b7f845b8920c6f6e90c7123bd5674a7dc3040b085974",
+        "bytes":  10580
+    },
+    {
+        "path":  "LICENSE.md",
+        "local":  "upstream/fullcalendar/LICENSE.md",
+        "url":  "https://raw.githubusercontent.com/fullcalendar/fullcalendar/4c1aa07702f76cea681aa4d3849f0c45c20ea124/LICENSE.md",
+        "blob":  "c07376ab10d1a621f67a8572e2f35963bda11646",
+        "sha256":  "000882c713ee4c9729c7eeafbebb04a98a633517c2e95f1258fc488853124df3",
+        "bytes":  1066
+    },
+    {
+        "path":  "packages/headless-calendar/src/date-range.ts",
+        "local":  "upstream/fullcalendar/date-range.ts",
+        "url":  "https://raw.githubusercontent.com/fullcalendar/fullcalendar/4c1aa07702f76cea681aa4d3849f0c45c20ea124/packages/headless-calendar/src/date-range.ts",
+        "blob":  "0823d4305df9de5357cf7f9a6421a722af806f27",
+        "sha256":  "1a292373f15a9f25891880de8c5cc5a786aacedcbbf4721107ce6e9cc2a45b78",
+        "bytes":  4042
+    },
+    {
+        "path":  "packages/preact/src/structs/event-mutation.ts",
+        "local":  "upstream/fullcalendar/event-mutation.ts",
+        "url":  "https://raw.githubusercontent.com/fullcalendar/fullcalendar/4c1aa07702f76cea681aa4d3849f0c45c20ea124/packages/preact/src/structs/event-mutation.ts",
+        "blob":  "bec379e2db86931087d89dc5cd4cc5434b520713",
+        "sha256":  "d15472bfff22ca87e945c8fb714feb6d01b869d62f28c6319c364ebafab98118",
+        "bytes":  7658
+    }
+]

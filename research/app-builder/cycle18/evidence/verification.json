@@ -1,0 +1,27 @@
+{
+  "passed": [
+    "frozen before-code inputs unchanged",
+    "valid task-specific brief",
+    "same exact final source across node and browser receipts",
+    "original build preserved and matched to initial tests",
+    "all 8 frozen tasks actually exercised in both layouts",
+    "initial contrast failure retained; final no detected violations",
+    "all before and after screenshot bytes match",
+    "exact original FullCalendar source and license",
+    "existing candidate remains unchanged"
+  ],
+  "frozen": {
+    "brief.json": "e3936f65875512de90fc84f97c728ea0999b095d008d5de1ead0cbcb39581172",
+    "seed.json": "7be0e544776d1d1217d651d1ff981d598b02bb53e2b615b1e7e8deb69d057442",
+    "protocol.json": "a9697d4e36f15b624749d4122c0be1540d23f976dc03363b7879e26376782b12"
+  },
+  "sourceSha256": "cdaeff6667c6a26a224c211abc8576a9b98e19b3484f39507fe7e6b15e3e6c9c",
+  "nodeChecks": 20,
+  "browserChecks": 29,
+  "scenariosPerLayout": 8,
+  "layouts": 2,
+  "screens": 12,
+  "originalSourceBlobs": 4,
+  "candidate": "0.17.0 unchanged",
+  "scope": "authored matched comparison on frozen synthetic data; not blind model A/B, user performance or aesthetic acceptance; workflow brief only; consumer visual brief remains pending"
+}
