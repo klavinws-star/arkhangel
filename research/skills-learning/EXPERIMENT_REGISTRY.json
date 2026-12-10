@@ -1,5 +1,5 @@
 {
-    "cycle":  20,
+    "cycle":  21,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -586,6 +586,17 @@
                             "pixels":  184800,
                             "different":  0,
                             "artifact":  "paint-skill/v20/figure/winter-figure-export.png"
+                        },
+                        {
+                            "id":  "E67",
+                            "status":  "pass-editor-staged-art-limited",
+                            "groups":  98,
+                            "postReviewGroups":  84,
+                            "reviews":  2,
+                            "exports":  3,
+                            "pixels":  489600,
+                            "different":  0,
+                            "artifact":  "paint-skill/v21/lantern-final.png"
                         }
                     ],
     "release":  "experimental",

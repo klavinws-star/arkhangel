@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "groups": 98,
+  "memory": [
+    4653,
+    3403
+  ],
+  "stages": [
+    {
+      "label": "structure",
+      "note": "Viewed tonal checkpoint. Background repeated triangular silhouettes look like mountains rather than forest; break them into muted woodland masses and vertical trunks. The post floats on a dark angular patch; reconnect with layered snow and a warm localized reflection. Keep diagonal path and left/right framing, refine lantern perspective and recessed glass. Separate the bright glass from dark frame before small detail.",
+      "waitMs": 41342,
+      "groups": 36,
+      "memory": 3963,
+      "drawMs": 52849
+    },
+    {
+      "label": "finish",
+      "note": "Viewed developed checkpoint. The post still floats and a concentric ring of snow-light crosses it; rebuild contact shadow and restore wood in front, with reflection confined to surrounding snow. Add recessed frame, selective metallic edges and small light core. Break the stark branch silhouettes with irregular snow caps and restrained fine accents, leaving distant planes quiet. Keep focal contrast at lantern; no mechanical detailing across all regions.",
+      "waitMs": 45419,
+      "groups": 48,
+      "memory": 3679,
+      "drawMs": 90981
+    }
+  ],
+  "saved": [
+    {
+      "filename": "tonal.png",
+      "bytes": 3419,
+      "sha256": "4a00a294ebab1572e48c2e2192f4dcf785a66db3a98637478a777760abf2ce0e",
+      "width": 480,
+      "height": 340,
+      "exactCanvasEncoding": false
+    },
+    {
+      "filename": "developed.png",
+      "bytes": 6079,
+      "sha256": "96f7eeaea812cfd2935a9c7ad85e76daa9434c1d36fc9a0b728795328fb9027d",
+      "width": 480,
+      "height": 340,
+      "exactCanvasEncoding": false
+    },
+    {
+      "filename": "lantern-final.png",
+      "bytes": 7641,
+      "sha256": "06b7ef70ec7f6219323e779992a52b4b1cded10eecf27084b777db70f3128d02",
+      "width": 480,
+      "height": 340,
+      "exactCanvasEncoding": false
+    }
+  ],
+  "baseMs": 14501,
+  "baseGroups": 14,
+  "ms": 247428
+}

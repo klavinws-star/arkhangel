@@ -1,0 +1,32 @@
+[
+    {
+        "A":  "tonal.png",
+        "B":  "tonal-intrinsic.png",
+        "Pixels":  163200,
+        "Different":  0
+    },
+    {
+        "A":  "developed.png",
+        "B":  "developed-intrinsic.png",
+        "Pixels":  163200,
+        "Different":  0
+    },
+    {
+        "A":  "lantern-final.png",
+        "B":  "lantern-final-intrinsic.png",
+        "Pixels":  163200,
+        "Different":  0
+    },
+    {
+        "A":  "tonal-intrinsic.png",
+        "B":  "developed-intrinsic.png",
+        "Pixels":  163200,
+        "Different":  61164
+    },
+    {
+        "A":  "developed-intrinsic.png",
+        "B":  "lantern-final-intrinsic.png",
+        "Pixels":  163200,
+        "Different":  10037
+    }
+]

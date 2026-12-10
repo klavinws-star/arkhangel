@@ -75,3 +75,7 @@ E59 snow comparison 60 groups/11 corrections, 7 protected spray passes, 157500 e
 
 # Cycle 20 — measured brush atlas, botanical replay and full figure
 E64 12 live brush tips measured, atlas 198000 equal decoded pixels. E65a first botanical attempt failed deadline after 41/44 corrections, partial preserved. E65b exact baseline replay +44 prior corrections +18 newly reviewed corrections, 532 groups, 377 needle strokes, 33 scales, 226800 equal pixels. E66 full walking figure with existing seed1903 hand trajectory, 80 groups/18 corrections, 184800 equal pixels; relative path corrected after run. Three native exports/609600 equal pixels. Candidate profile 1.0, art still stylized; FRIDA researched, not run, no new weights/native Paint/independent transfer. See v20/LESSONS_RU.md.
+
+
+# Cycle 21 — early tonal checkpoint and two visual passes
+E67 one JSPaint winter lantern scene, 14 coarse groups, 36 structure actions after first visual review, 48 finishing actions after second review; 98 groups, three native exports/489600 equal decoded pixels. Artwork remains flat, no artistic breakthrough. PyPainterly source and multiscale trajectory planning investigated, not run; no new model weights/characters/native Paint. Candidate profile 1.1 for process only. See v21/LESSONS_RU.md.
