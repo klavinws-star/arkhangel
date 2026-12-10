@@ -60,3 +60,6 @@ E44 Chaikin/distance sampling adaptation, mitten matched contours, 27 groups/8 c
 
 # Cycle 15 — articulated robot and protected airbrush
 E46 native JSPaint robot, 71 groups/11 post-review changes, 176000 decoded pixels match intrinsic. E47 four near-colour spray passes, 405 centre checks, 4146 changed pixels, zero outside mask in one trial, 105600 decoded pixels match intrinsic. Source code audited for three neural planners; no weight execution. Native Paint isolation not established. Profile candidate 0.5. Artistic limits and deferred objects recorded in v15/LESSONS_RU.md.
+
+# Cycle 16 — winter figure and primary geometry
+E48a deadline FAIL, no native export; E48b completed replay 78 groups/11 actual corrections, 246400 decoded pixels match intrinsic. E49 Creeper from official cuboid dimensions, 54 groups/168000 equal pixels, correction plan late and not executed. E50 source/weight availability audit, no model inference. Profile candidate 0.6. See v16/LESSONS_RU.md.

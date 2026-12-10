@@ -1,5 +1,5 @@
 {
-    "cycle":  15,
+    "cycle":  16,
     "date":  "2026-12-10",
     "experiments":  [
                         {
@@ -419,6 +419,35 @@
                             "pixels":  105600,
                             "different":  0,
                             "artifact":  "paint-skill/v15/snow-comparison-export.png"
+                        },
+                        {
+                            "id":  "E48a",
+                            "status":  "deadline-fail-no-export",
+                            "groups":  84,
+                            "artifact":  "paint-skill/v16/partial.png"
+                        },
+                        {
+                            "id":  "E48b",
+                            "status":  "pass-editor-export-art-limited",
+                            "groups":  78,
+                            "corrections":  11,
+                            "pixels":  246400,
+                            "different":  0,
+                            "artifact":  "paint-skill/v16/winter-export.png"
+                        },
+                        {
+                            "id":  "E49",
+                            "status":  "pass-baseline-review-not-executed",
+                            "groups":  54,
+                            "corrections":  0,
+                            "pixels":  168000,
+                            "different":  0,
+                            "artifact":  "paint-skill/v16/creeper-export.png"
+                        },
+                        {
+                            "id":  "E50",
+                            "status":  "source-availability-audit-no-inference",
+                            "artifact":  "paint-skill/v16/LESSONS_RU.md"
                         }
                     ],
     "release":  "experimental",

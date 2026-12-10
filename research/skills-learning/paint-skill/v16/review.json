@@ -1,0 +1,383 @@
+{
+  "note": "Actual baseline viewed: readable stride, separate boots and mittens; face has nearly closed eye, hat reads hard helmet, knee shadow like torn cloth, pocket seam too dark, isolated zipper thin, shadow is a flat oval. Use smaller face accents, knit brim ribs, closer knee tones, varied cuff and pocket highlights, break up cast shadow with snow strokes.",
+  "operations": [
+    {
+      "color": [
+        73,
+        51,
+        43
+      ],
+      "points": [
+        [
+          222,
+          94
+        ],
+        [
+          229,
+          93
+        ],
+        [
+          235,
+          96
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        246,
+        217,
+        180
+      ],
+      "points": [
+        [
+          225,
+          98
+        ],
+        [
+          232,
+          99
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        48,
+        49,
+        44
+      ],
+      "points": [
+        [
+          232,
+          97
+        ],
+        [
+          232,
+          101
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        154,
+        100,
+        78
+      ],
+      "points": [
+        [
+          246,
+          107
+        ],
+        [
+          253,
+          110
+        ],
+        [
+          257,
+          113
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        181,
+        72,
+        61
+      ],
+      "points": [
+        [
+          204,
+          47
+        ],
+        [
+          201,
+          55
+        ],
+        [
+          200,
+          64
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        188,
+        76,
+        62
+      ],
+      "points": [
+        [
+          218,
+          37
+        ],
+        [
+          214,
+          47
+        ],
+        [
+          213,
+          61
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        185,
+        70,
+        59
+      ],
+      "points": [
+        [
+          236,
+          36
+        ],
+        [
+          242,
+          45
+        ],
+        [
+          245,
+          59
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        201,
+        93,
+        76
+      ],
+      "points": [
+        [
+          204,
+          76
+        ],
+        [
+          205,
+          83
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        201,
+        93,
+        76
+      ],
+      "points": [
+        [
+          218,
+          73
+        ],
+        [
+          219,
+          82
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        201,
+        93,
+        76
+      ],
+      "points": [
+        [
+          235,
+          72
+        ],
+        [
+          235,
+          79
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        201,
+        93,
+        76
+      ],
+      "points": [
+        [
+          250,
+          74
+        ],
+        [
+          251,
+          82
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        74,
+        88,
+        87
+      ],
+      "points": [
+        [
+          251,
+          389
+        ],
+        [
+          262,
+          397
+        ],
+        [
+          270,
+          403
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        79,
+        92,
+        91
+      ],
+      "points": [
+        [
+          253,
+          374
+        ],
+        [
+          261,
+          379
+        ],
+        [
+          268,
+          381
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        71,
+        126,
+        122
+      ],
+      "points": [
+        [
+          179,
+          252
+        ],
+        [
+          192,
+          248
+        ],
+        [
+          204,
+          252
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        129,
+        111,
+        91
+      ],
+      "points": [
+        [
+          155,
+          254
+        ],
+        [
+          163,
+          254
+        ],
+        [
+          172,
+          263
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        129,
+        111,
+        91
+      ],
+      "points": [
+        [
+          302,
+          232
+        ],
+        [
+          310,
+          236
+        ],
+        [
+          317,
+          242
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        149,
+        175,
+        182
+      ],
+      "points": [
+        [
+          170,
+          496
+        ],
+        [
+          198,
+          504
+        ],
+        [
+          225,
+          505
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        149,
+        175,
+        182
+      ],
+      "points": [
+        [
+          309,
+          510
+        ],
+        [
+          327,
+          506
+        ],
+        [
+          347,
+          503
+        ]
+      ],
+      "opt": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "groups": 54,
+  "memory": [
+    1984,
+    1194,
+    1181
+  ],
+  "saved": {
+    "filename": "creeper-export.png",
+    "bytes": 3522,
+    "sha256": "d4a4553a20c42ccd7ae69da1febc773ac40c196d12b049ed1b8890b065c522a0",
+    "width": 400,
+    "height": 420,
+    "exactCanvasEncoding": false
+  },
+  "ms": 88137
+}

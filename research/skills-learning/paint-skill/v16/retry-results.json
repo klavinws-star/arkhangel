@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "groups": 78,
+  "memory": [
+    1550,
+    876,
+    793
+  ],
+  "review": "Viewed actual retry-before. Fewer vertices made cap and scarf more angular, removed some boot details and made mitten flatter. Prioritize readable eye, softer curved hat and scarf accents, knee folds and laces; preserve stride. Do not equate shorter paths with quality.",
+  "corrections": 11,
+  "saved": {
+    "filename": "winter-export.png",
+    "bytes": 5979,
+    "sha256": "a661df8869a9fd7dfdb515ddddb794cabbb36e47a97c36d9e1d1862d13e8b328",
+    "width": 440,
+    "height": 560,
+    "exactCanvasEncoding": false
+  },
+  "ms": 148108
+}

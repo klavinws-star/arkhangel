@@ -40,3 +40,6 @@ Ready-made stroke method transferred to two real studies. Next: brush edge prote
 
 ## Cycle 15
 Robot and protected spray completed. Next: winter-clothed human and creeper reference studies, interior fill continuity, light and snow, safe model execution only when feasible.
+
+## Cycle 16
+Winter figure and Creeper baseline studies completed; limitations recorded. Next: snow, warm window light and adaptive path quality; verify safe pretrained weights.

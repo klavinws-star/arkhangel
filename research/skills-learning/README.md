@@ -28,3 +28,5 @@ Live demonstration between cycles 13 and 14: original run and corrected intermed
 Cycle 14: two real JSPaint studies, external method adaptation and native Paint safety audit; profile candidate 0.4. See paint-skill/v14/LESSONS_RU.md.
 
 Cycle 15: articulated robot, protected airbrush comparison, neural stroke source audit, art profile candidate 0.5. See paint-skill/v15/LESSONS_RU.md.
+
+Cycle 16: winter figure with replay and actual visual correction, Creeper from official dimensions, model availability audit; profile candidate 0.6. See paint-skill/v16/LESSONS_RU.md.

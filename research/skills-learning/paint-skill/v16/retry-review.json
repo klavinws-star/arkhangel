@@ -1,0 +1,243 @@
+{
+  "note": "Viewed actual retry-before. Fewer vertices made cap and scarf more angular, removed some boot details and made mitten flatter. Prioritize readable eye, softer curved hat and scarf accents, knee folds and laces; preserve stride. Do not equate shorter paths with quality.",
+  "operations": [
+    {
+      "color": [
+        73,
+        51,
+        43
+      ],
+      "points": [
+        [
+          222,
+          94
+        ],
+        [
+          229,
+          93
+        ],
+        [
+          235,
+          96
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        246,
+        217,
+        180
+      ],
+      "points": [
+        [
+          225,
+          98
+        ],
+        [
+          232,
+          99
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        48,
+        49,
+        44
+      ],
+      "points": [
+        [
+          231,
+          97
+        ],
+        [
+          231,
+          101
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        190,
+        78,
+        65
+      ],
+      "points": [
+        [
+          203,
+          51
+        ],
+        [
+          214,
+          39
+        ],
+        [
+          228,
+          34
+        ],
+        [
+          243,
+          39
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        201,
+        93,
+        76
+      ],
+      "points": [
+        [
+          195,
+          79
+        ],
+        [
+          216,
+          74
+        ],
+        [
+          241,
+          72
+        ],
+        [
+          260,
+          77
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        211,
+        130,
+        66
+      ],
+      "points": [
+        [
+          199,
+          139
+        ],
+        [
+          218,
+          151
+        ],
+        [
+          240,
+          143
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        74,
+        88,
+        87
+      ],
+      "points": [
+        [
+          251,
+          389
+        ],
+        [
+          262,
+          397
+        ],
+        [
+          270,
+          403
+        ]
+      ],
+      "opt": 0
+    },
+    {
+      "color": [
+        129,
+        111,
+        91
+      ],
+      "points": [
+        [
+          156,
+          254
+        ],
+        [
+          166,
+          257
+        ],
+        [
+          172,
+          263
+        ]
+      ],
+      "opt": 2
+    },
+    {
+      "color": [
+        197,
+        171,
+        127
+      ],
+      "points": [
+        [
+          263,
+          466
+        ],
+        [
+          283,
+          469
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        197,
+        171,
+        127
+      ],
+      "points": [
+        [
+          264,
+          474
+        ],
+        [
+          288,
+          477
+        ]
+      ],
+      "opt": 2,
+      "curve": false
+    },
+    {
+      "color": [
+        149,
+        175,
+        182
+      ],
+      "points": [
+        [
+          168,
+          496
+        ],
+        [
+          197,
+          504
+        ],
+        [
+          225,
+          505
+        ]
+      ],
+      "opt": 0
+    }
+  ]
+}
