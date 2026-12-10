@@ -1,0 +1,15 @@
+{
+  "name": "app-builder",
+  "version": "0.1.0",
+  "status": "research-candidate",
+  "approved": false,
+  "capabilities": [
+    "app-design",
+    "workspace-code",
+    "owned-app-test",
+    "visual-review"
+  ],
+  "permissions": "host-resolved; no grants inferred",
+  "compatibility": "Agent Skills format; ARKHANGEL registry/coordinator integration not yet validated",
+  "evidence": "../evidence/test-results.json"
+}
