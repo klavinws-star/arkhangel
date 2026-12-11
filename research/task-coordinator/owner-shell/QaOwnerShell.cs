@@ -12,7 +12,7 @@ namespace Arkhangel.QA {
   readonly TextBox token=new TextBox{ReadOnly=true,UseSystemPasswordChar=true};
   readonly Button start=new Button(),stop=new Button(),open=new Button(),refresh=new Button(),attach=new Button(),inventory=new Button(),revoke=new Button();
   readonly CheckBox reveal=new CheckBox{Text="Reveal local session code"};
-  readonly Button localBackup=new Button(),localQueue=new Button();
+  readonly Button localBackup=new Button(),localQueue=new Button(),localProjects=new Button(),localResume=new Button();
   bool busy;
   readonly bool localOnly;
   internal QaOwnerShell(string configPath,bool localOnly=false){
@@ -36,6 +36,10 @@ namespace Arkhangel.QA {
     start.Text="Start";stop.Text="Stop";
     Add(localBackup,"Create backup",20);localBackup.Top=233;
     Add(localQueue,"Queue status",155);localQueue.Top=233;
+    Add(localProjects,"Check projects",290);localProjects.Top=233;
+    Add(localResume,"Resume queue",425);localResume.Top=233;
+    localProjects.Click+=async delegate{await Work(session.QueueLocalProjects);};
+    localResume.Click+=async delegate{await Work(session.ResumeLocalQueue);};
     localBackup.Click+=async delegate{await Work(session.CreateLocalBackup);};
     localQueue.Click+=async delegate{await Work(session.LocalQueueStatus);};
     Shown+=async delegate{await Work(delegate{session.Start(config,localOnly);session.WaitReady(10000);return LocalStatus();});};
@@ -44,7 +48,7 @@ namespace Arkhangel.QA {
   }
   string LocalStatus(){return localOnly?session.VerifyLocalOwner():session.Status();}
   void Add(Button b,string caption,int x){b.Text=caption;b.SetBounds(x,185,125,36);Controls.Add(b);}
-  void UpdateButtons(){start.Enabled=!busy&&!session.Running;stop.Enabled=!busy&&session.Running;open.Enabled=refresh.Enabled=!busy&&session.Running&&session.Url!=null;token.Text=session.Code??"";attach.Enabled=!busy&&session.CanAttach&&session.Url!=null;inventory.Enabled=!busy&&session.ClientUsable;revoke.Enabled=!busy&&session.ClientGrantIssued&&session.Running;localBackup.Enabled=localQueue.Enabled=localOnly&&!busy&&session.Running&&session.Url!=null;}
+  void UpdateButtons(){start.Enabled=!busy&&!session.Running;stop.Enabled=!busy&&session.Running;open.Enabled=refresh.Enabled=!busy&&session.Running&&session.Url!=null;token.Text=session.Code??"";attach.Enabled=!busy&&session.CanAttach&&session.Url!=null;inventory.Enabled=!busy&&session.ClientUsable;revoke.Enabled=!busy&&session.ClientGrantIssued&&session.Running;localBackup.Enabled=localQueue.Enabled=localProjects.Enabled=localResume.Enabled=localOnly&&!busy&&session.Running&&session.Url!=null;}
   async Task Work(Func<string> action){if(busy)return;busy=true;UpdateButtons();try{status.Text=await Task.Run(action);}catch{status.Text="Operation unconfirmed — review or stop";}finally{busy=false;UpdateButtons();}}
   protected override void OnFormClosing(FormClosingEventArgs e){
    if(busy||session.Running||session.ClientRunning){e.Cancel=true;status.Text="Stop the owned QA manager before closing.";return;}

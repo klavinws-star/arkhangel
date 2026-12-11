@@ -115,6 +115,36 @@ async function renderPlans(allowed){
   root.append(item);
  }
 }
+let workspaceStamp='',workspacePending=false;const workspaceRequests=new Map();
+function filterWorkspaces(){
+ const value=$('workspace-filter').value;
+ for(const row of $('tasks').querySelectorAll('article[data-workspace]'))row.hidden=!!value&&row.dataset.workspace!==value
+}
+$('workspace-filter').onchange=filterWorkspaces;
+async function renderWorkspaces(allowed){
+ const root=$('local-workspaces');root.hidden=!allowed;
+ if(!allowed){workspaceStamp='';$('workspace-list').replaceChildren();$('workspace-filter').value='';return}
+ const owner=token,data=await api('/api/local/workspaces');if(owner!==token)return;
+ const stamp=JSON.stringify(data.items);if(stamp===workspaceStamp)return;workspaceStamp=stamp;
+ const area=$('workspace-list'),sel=$('workspace-filter'),old=sel.value;area.replaceChildren();sel.replaceChildren(new Option('Все задачи',''));
+ for(const p of data.items){
+  sel.add(new Option(p.label,p.id));
+  const box=node('article','');box.className='task';
+  box.append(node('strong',p.label),node('p',p.names.join(' · ')),node('small','Очередь: '+p.queued+' · Активные: '+p.active));
+  const b=node('button','Проверить файлы');b.dataset.workspaceId=p.id;
+  b.onclick=async()=>{if(workspacePending)return;workspacePending=true;b.disabled=true;
+   // Reuse the same request ID on a retry after an unknown outcome.
+   const id=workspaceRequests.get(p.id)||Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');workspaceRequests.set(p.id,id);
+   try{const x=await api('/api/local/workspaces/inventory',{id:p.id,requestId:id});if(owner===token){$('workspace-result').textContent='Задача зарегистрирована: '+x.id;workspaceRequests.delete(p.id)}}
+   catch(e){if(owner===token)$('workspace-result').textContent='Результат не подтверждён: '+e.message}
+   finally{workspacePending=false;b.disabled=false;await refresh()}
+  };box.append(b);area.append(box)
+ }
+ if([...sel.options].some(o=>o.value===old))sel.value=old;
+}
+function downloadReceipt(t){
+ const b=new Blob([JSON.stringify({taskId:t.id,workspace:t.workspace,receipt:t.receipt},null,2)],{type:'application/json'}),url=URL.createObjectURL(b),a=node('a','');a.href=url;a.download='receipt-'+t.id+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)
+}
 let backupPending=false,backupStamp='';
 async function renderBackups(allowed){
  const root=$('backups');root.hidden=!allowed;
@@ -140,7 +170,8 @@ $('backup-create').onclick=async()=>{
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false,localBackupEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false,localBackupEnabled=false,localWorkspacesEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  await renderWorkspaces(!readOnly&&localWorkspacesEnabled);
   await renderBackups(!readOnly&&localBackupEnabled);
   await renderPlans(!readOnly&&workPlansEnabled);
   await renderProposals(!readOnly&&workPlansEnabled&&clientPlanProposalsEnabled);
@@ -155,16 +186,17 @@ async function refresh(){
   $('health').textContent+=' | RAM free: '+(a.freeMiB??'?')+' MiB | reserve: '+a.reserveMiB+' MiB | CPU: '+(a.cpuBusy===null?'?':a.cpuBusy.toFixed(1)+'%')+' | limit: '+a.limit+' | '+a.reason;
   const root=$('tasks'),opened=new Set([...root.querySelectorAll('details[open]')].map(e=>e.dataset.id));root.replaceChildren();
   for(const t of tasks){
-   const item=node('article','');item.className='task';item.dataset.id=t.id;
+   const item=node('article','');item.className='task';item.dataset.id=t.id;item.dataset.workspace=t.workspace;
    item.append(node('strong',titles[t.kind]||t.title),node('p',(labels[t.state]||t.state)+(t.needsReview?' · требуется сверка владельцем':'')),node('small','Ресурсы: '+t.resources.join(', ')+' · Workspace: '+t.workspace+' · Skill: '+(t.skill||'не назначен')));
    if(t.timing)item.append(node('small','Queue: '+(t.timing.queueMs??'?')+' ms | Claim to settlement: '+(t.timing.claimToSettlementMs??'?')+' ms | Cancel to settlement: '+(t.timing.cancelToSettlementMs??'?')+' ms'+(t.timing.settled?'':' (elapsed, not settled)')));
    if(t.waitReason)item.append(node('p','Wait: '+t.waitReason));
-   if(t.receipt)item.append(node('small',JSON.stringify(t.receipt)));
+   if(t.receipt){item.append(node('small',JSON.stringify(t.receipt)));if(!readOnly&&localWorkspacesEnabled&&t.state==='succeeded'&&t.receipt.backend==='file-inventory'){const b=node('button','Скачать результат');b.dataset.receiptId=t.id;b.onclick=()=>downloadReceipt(t);item.append(b)}}
    if(t.result)item.append(node('p','Доказательство: '+t.result));
    if(!readOnly&&!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
- }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans();$('backups').hidden=true;$('backup-create').disabled=true}finally{busy=false}
+  filterWorkspaces();
+ }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans();$('backups').hidden=true;$('backup-create').disabled=true;$('local-workspaces').hidden=true}finally{busy=false}
 }
 async function act(url,b){try{await api(url,b);msg('Запрос принят');await refresh()}catch(e){msg(e.message)}}
 $('connect').onclick=()=>{hidePlans();$('plan-json').value='';token=$('code').value;$('code').value='';msg('');refresh()};

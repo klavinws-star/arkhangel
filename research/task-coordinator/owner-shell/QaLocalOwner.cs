@@ -32,6 +32,20 @@ namespace Arkhangel.QA {
    foreach(object value in tasks){var t=Dict(value);var state=Convert.ToString(t["state"]);if(state=="queued")queued++;if(state=="running"||state=="cancel_requested")active++;if(Convert.ToBoolean(t["needsReview"]))review++;}
    return "Queue: "+queued+" | active: "+active+" | review: "+review+" | "+(Convert.ToBoolean(d["enabled"])?"running":"paused");
   }
+  internal string QueueLocalProjects() {
+   var status=OwnerRequest("/api/tasks");
+   if(!status.ContainsKey("localWorkspacesEnabled")||!Convert.ToBoolean(status["localWorkspacesEnabled"]))throw new IOException("Local projects disabled");
+   var projects=OwnerRequest("/api/local/workspaces")["items"] as IList;
+   if(projects==null||projects.Count==0||projects.Count>12)throw new IOException("No registered projects");
+   int count=0;
+   foreach(object value in projects){var p=Dict(value);
+    if(Convert.ToInt32(p["queued"])>0||Convert.ToInt32(p["active"])>0)continue;
+    var r=OwnerRequest("/api/local/workspaces/inventory",new Dictionary<string,object>{{"id",Field(p,"id")},{"requestId",Guid.NewGuid().ToString("N")}});
+    Field(r,"id");count++;
+   }
+   return "Project checks queued: "+count+" | use Resume queue if paused";
+  }
+  internal string ResumeLocalQueue() {OwnerRequest("/api/resume",Empty());return LocalQueueStatus();}
   internal string VerifyLocalOwner() {
    var d=OwnerRequest("/api/tasks");var client=Dict(Dict(d["health"])["client"]);
    if(Convert.ToBoolean(client["configured"])||Convert.ToBoolean(client["canIssue"])||Convert.ToBoolean(d["clientPlanProposalsEnabled"])||ClientConfigured)throw new IOException("Local-only policy not confirmed");

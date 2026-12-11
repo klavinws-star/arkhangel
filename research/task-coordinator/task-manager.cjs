@@ -14,7 +14,7 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,localBackupDirectory,reviewExecutor,inventoryObserver}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,localBackupDirectory,localWorkspaces,reviewExecutor,inventoryObserver}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
@@ -23,8 +23,12 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  if(typeof allowClientPlanProposals!=='boolean'||allowClientPlanProposals&&(!allowWorkPlans||!(clientProvisioning||clientEnabled)))throw Error('explicit owner plan proposal opt-in required');
  if(typeof allowAppReview!=='boolean'||typeof allowWorkPlans!=='boolean')throw Error('explicit professional task opt-in required');
  let CATALOG=Object.freeze({...BASE_CATALOG,...(inventory?{'file-inventory':Object.freeze({title:inventory.rootPin?'Pinned file inventory':'File inventory (legacy QA)',workspace:inventory.rootPin?'pinned-read-only':'registered-read-only',resources:Object.freeze(['fs:qa-inventory','inventory:'+configHash(inventory)])})}:{})});
+ const workspaceRegistry=require("./local-workspaces.cjs");
+ if(localWorkspaces!==undefined&&(clientEnabled||clientProvisioning||allowClientPlanProposals))throw Error("workspaces require local-only manager");
+ const projects=workspaceRegistry.validateRegistry(localWorkspaces,inventory);
+ const projectFor=t=>workspaceRegistry.match(projects,t);
  const resourcesFor=kind=>Object.hasOwn(CATALOG,kind)?(CATALOG[kind].resources||[CATALOG[kind].resource]):null;
- const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
+ const matches=t=>!!projectFor(t)||JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));
  const js=fs.readFileSync(path.join(__dirname,'task-manager-ui.js'));
  if(localBackupDirectory!==undefined&&(clientEnabled||clientProvisioning||allowClientPlanProposals))throw Error('backup requires local-only manager');
@@ -46,7 +50,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  let plans;
  try{plans=new (require('./work-plans.cjs').WorkPlans)(c,kind=>kind==='file-inventory'&&(!inventory?.rootPin||!inventory?.guard)?null:resourcesFor(kind),{enabled:allowWorkPlans,needsReview})}
  catch(e){learning.close();c.close();release();throw e}
- const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(!matches(t)?"configuration-unavailable-or-changed":pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id),timing:taskTiming(c.history(t.id))}));
+ const list=()=>c.db.prepare('SELECT id,kind,resources,state,result,created FROM tasks ORDER BY created DESC,rowid DESC LIMIT 200').all().map(t=>({...t,resources:JSON.parse(t.resources),title:CATALOG[t.kind]?.title||t.kind,skill:CATALOG[t.kind]?.skill||null,workspace:workspaceRegistry.idFrom(t)||CATALOG[t.kind]?.workspace||'native-fixture',needsReview:faults.has(t.id)||(['running','cancel_requested','uncertain'].includes(t.state)&&!active.has(t.id)),receipt:c.receipt(t.id),waitReason:t.state==="queued"?(!matches(t)?"configuration-unavailable-or-changed":pausedByOwner?"owner-paused":admission.reason(t.kind,activeKinds())||"resource-or-queue"):null,history:c.history(t.id),timing:taskTiming(c.history(t.id))}));
  async function runReview(job,signal){
   if(signal.aborted)throw Error('review cancelled before launch');
   const reviewCode=reviewAccess.open(job);
@@ -60,7 +64,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
    const descriptor=Object.hasOwn(CATALOG,job.kind)?CATALOG[job.kind]:null;
    if(!descriptor||!matches(job)){faults.add(job.id);continue}
    const abort=new AbortController();active.set(job.id,abort);
-   Promise.resolve().then(()=>job.kind==='file-inventory'?runInventory({coordinator:c,job,config:inventory,signal:abort.signal,onProgress:inventoryObserver?(file,index)=>inventoryObserver(job.id,file,index):undefined}):job.kind==='app-review'?runReview(job,abort.signal):job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
+   Promise.resolve().then(()=>job.kind==='file-inventory'?(projectFor(job)?require('./workspace-report.cjs').runPinnedInventory({coordinator:c,job,config:projectFor(job).config,workspaceId:projectFor(job).id,signal:abort.signal,onProgress:inventoryObserver?(file,index)=>inventoryObserver(job.id,file,index):undefined}):runInventory({coordinator:c,job,config:inventory,signal:abort.signal,onProgress:inventoryObserver?(file,index)=>inventoryObserver(job.id,file,index):undefined})):job.kind==='app-review'?runReview(job,abort.signal):job.kind==='paint-fixture'?runPaint({coordinator:c,job,signal:abort.signal}):runFixture({coordinator:c,job,helper,approvedHash,mode:descriptor.mode,deadlineMs:descriptor.deadlineMs,signal:abort.signal}))
     .catch(()=>faults.add(job.id)).finally(()=>{active.delete(job.id);if(stopping&&active.size===0)stopping=false;try{pump()}catch{enabled=false}});
   }
  }
@@ -108,14 +112,22 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
     const r=client.call(b);return reply(res,r.code,r.data);
    }
    if(!auth(req))return reply(res,401,{error:'owner session required'});
-   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,localBackupEnabled:!!backups,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,localBackupEnabled:!!backups,localWorkspacesEnabled:localWorkspaces!==undefined,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
    if(req.method==='GET'&&req.url==='/api/plan-proposals')return reply(res,200,{enabled:allowClientPlanProposals,proposals:intake.list()});
    if(req.method==='GET'&&req.url==='/api/plans')return reply(res,200,{enabled:allowWorkPlans,plans:plans.list()});
+   if(req.method==='GET'&&req.url==='/api/local/workspaces'&&localWorkspaces!==undefined)return reply(res,200,{items:projects.map(p=>({id:p.id,label:p.label,names:p.config.names,queued:list().filter(t=>t.workspace===p.id&&t.state==='queued').length,active:list().filter(t=>t.workspace===p.id&&['running','cancel_requested','uncertain'].includes(t.state)).length}))});
    if(req.method==='GET'&&req.url==='/api/local/backups'&&backups)return reply(res,200,{busy:backups.busy,items:backups.list()});
    if(req.method==='GET'&&req.url==='/api/professional')return reply(res,200,{candidates:professional.view()});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
    const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
+   if(req.url==='/api/local/workspaces/inventory'&&localWorkspaces!==undefined&&Object.keys(b).sort().join()==='id,requestId'&&typeof b.requestId==='string'&&/^[a-f0-9]{32}$/.test(b.requestId)){
+    const p=projects.find(x=>x.id===b.id);if(!p)return reply(res,400,{error:'unknown workspace'});
+    const id=require('node:crypto').createHash('sha256').update(JSON.stringify(['local-workspace-v1',p.id,b.requestId])).digest('hex'),old=c.get(id);
+    if(old){if(!projectFor(old)||JSON.stringify(old.resources)!==JSON.stringify(p.resources))return reply(res,409,{error:'workspace binding changed'});return reply(res,200,{id,reused:true,state:old.state})}
+    if(stopping||closing||list().length>=200)return reply(res,409,{error:'queue unavailable'});
+    const t=c.enqueue({id,kind:'file-inventory',resources:p.resources});if(!pausedByOwner)enabled=true;pump();return reply(res,201,{id:t.id});
+   }
    if(req.url==='/api/local/backups'&&backups&&Object.keys(b).length===0){if(backups.busy)return reply(res,409,{error:'backup already running'});return reply(res,201,await backups.start())}
    if(req.url==='/api/learning/review'&&Object.keys(b).length===2&&typeof b.taskId==='string'&&['approved','rejected'].includes(b.decision))return reply(res,200,learning.review(b.taskId,b.decision));
    if(req.url==='/api/learning/activate'&&Object.keys(b).length===1&&Number.isSafeInteger(b.expectedGeneration))return reply(res,200,learning.activate(b.expectedGeneration));

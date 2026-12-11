@@ -72,9 +72,11 @@ async function runReport({coordinator:c,job,config,signal}){
  if(JSON.stringify(expected)!==JSON.stringify(readback.report))throw Error('readback mismatch');
  return settleReceipt(c,job,d,{...d,executionStopped:true,effect:'exclusive-report-readback',outcome:'normal',configHash:grantHash(cfg),files:result.files,report:expected});
 }
-async function runPinnedInventory({coordinator:c,job,config,signal,onProgress}){
+async function runPinnedInventory({coordinator:c,job,config,signal,onProgress,workspaceId}){
  const cfg=validateWorkspace(config),d=dispatchFor(job,'file-inventory');
- if(c.get(job.id)?.token!==job.token||c.get(job.id)?.state!=='running'||job.kind!=='file-inventory'||JSON.stringify(job.resources)!==JSON.stringify(resourceKeys(cfg)))throw Error('stale claim or grant mismatch');
+ const keys=workspaceId===undefined?resourceKeys(cfg):require('./local-workspaces.cjs').keys(workspaceId,cfg);
+ if(workspaceId!==undefined&&cfg.guardProtocol!==2)throw Error('guard v2 required');
+ if(c.get(job.id)?.token!==job.token||c.get(job.id)?.state!=='running'||job.kind!=='file-inventory'||JSON.stringify(job.resources)!==JSON.stringify(keys))throw Error('stale claim or grant mismatch');
  const r=cfg.guardProtocol===2?await require('./cancellable-inventory.cjs').runGuardedInventory(cfg,d.dispatchId,signal,onProgress):await invoke(cfg,d.dispatchId,'inventory',signal);
  if(r.cancelled===true)return settleReceipt(c,job,d,{...d,executionStopped:true,effect:'read-only-inventory-discarded',outcome:'cancelled',configHash:grantHash(cfg),rootPin:cfg.rootPin,proof:r.proof,timing:r.timing});
  return settleReceipt(c,job,d,{...d,executionStopped:true,effect:'read-only-inventory',outcome:'normal',configHash:grantHash(cfg),files:r.files,timing:r.timing,rootPin:cfg.rootPin});
