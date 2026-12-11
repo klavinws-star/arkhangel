@@ -114,3 +114,6 @@ E81a-b and E82a recovered from local evidence; E82b six original hashes checked 
 
 # E83a - Crane at Dawn
 Actual background JSPaint drawing, 59 groups, exact decoded PNG export, source and stage evidence preserved. See paint-skill/hidden-crane-20261211.
+
+# E83b - staged crane study
+Three composition variants, reviewed tone/environment/form, actual final preview. No art qualification. Existing JSPaint only, no ImageGen. Evidence at paint-skill/crane-at-dawn-v2.

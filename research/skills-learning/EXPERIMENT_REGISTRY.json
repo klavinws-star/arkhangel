@@ -945,6 +945,11 @@
                             "id":  "E83a",
                             "status":  "headless-jspaint-59-gesture-groups-pixel-exact-export-art-unqualified",
                             "artifact":  "paint-skill/hidden-crane-20261211/complete.json"
+                        },
+                        {
+                            "id":  "E83b",
+                            "status":  "headless-jspaint-three-thumbnails-three-review-gates-exact-pixel-export-art-rejected",
+                            "artifact":  "paint-skill/crane-at-dawn-v2/complete.json"
                         }
                     ],
     "release":  "experimental",

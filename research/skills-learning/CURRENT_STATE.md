@@ -17,3 +17,6 @@ Recovered both local-only studies from ResearchLab; original files retained, log
 
 # Background Paint study: Crane at Dawn
 E83a, 2026-12-11. Existing headless JSPaint route, 59 UI gesture groups, 720x480, decoded export pixels exactly equal to canvas 345600/345600. Actual final preview reviewed; stylized wing and hills remain angular. No ImageGen or native MS Paint, no new renderer, no art qualification. See paint-skill/hidden-crane-20261211/LESSONS_RU.md.
+
+# E83b - Crane at Dawn 2.0
+Three thumbnails and separate tonal plate; three actual preview review gates. 197 gesture groups across tonal and color canvases, plus 36 thumbnail groups. 345600/345600 decoded pixels equal. Technical completion, artistic rejection: stiff wing, sky bands, flat neck. See paint-skill/crane-at-dawn-v2/LESSONS_RU.md.

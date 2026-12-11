@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "scope": "Anatomy references; visually inspected five search previews; no reference raster imported into the canvas, no copied pose. Not five independent full-resolution studies.",
+  "sources": [
+    {
+      "url": "https://nationalzoo.si.edu/animals/red-crowned-crane",
+      "observation": "White primary feathers, black face and neck, dark secondaries."
+    },
+    {
+      "url": "https://savingcranes.org/species/red-crowned-crane/",
+      "observation": "Adults have red forehead patch, black band from bill to front of neck, white body and dark feathers in extended wings."
+    },
+    {
+      "url": "https://animals.sandiegozoo.org/animals/crane",
+      "observation": "Long neck and legs, streamlined body, long rounded wings; extended bill-to-toes alignment in flight."
+    },
+    {
+      "url": "https://www.gettyimages.com/",
+      "observation": "Four individually viewed flight previews; source links only resolve to provider home page, individual image provenance not pinned; not republished."
+    },
+    {
+      "url": "https://www.frankwandelt.nl/reviews/objectieven/canon-rf-600mm-f-4-0l-is-usm-reviews-tests",
+      "observation": "Side-view flight photograph preview; neck extended, white body, dark lower wing."
+    }
+  ],
+  "transfer": "white primary groups, dark secondary groups, dark neck, connected leg trajectories, warm lit and cool shadow masses",
+  "limitations": "Anatomy study is qualitative; no traced reference, calibrated proportions or independent verification."
+}
