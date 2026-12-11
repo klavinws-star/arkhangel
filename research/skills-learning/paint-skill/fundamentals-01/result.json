@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "groups": 33,
+  "spray": [
+    {
+      "col": 81,
+      "centres": 49,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 99,
+      "centres": 53,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 116,
+      "centres": 53,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 134,
+      "centres": 55,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 151,
+      "centres": 48,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 168,
+      "centres": 51,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 186,
+      "centres": 46,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 203,
+      "centres": 39,
+      "opt": 1,
+      "delay": 22
+    },
+    {
+      "col": 221,
+      "centres": 26,
+      "opt": 1,
+      "delay": 22
+    }
+  ],
+  "artQualified": false,
+  "mode": "headless JSPaint UI gestures",
+  "nativeMSPaint": false,
+  "imageGen": false,
+  "canvasWriteAPI": false,
+  "common": [
+    {
+      "pixels": 20591,
+      "mae": 10.693366463346575,
+      "adjacentPairs": 20430,
+      "largeJumpFraction": 0.01561429270680372,
+      "meanNeighborDifference": 0.7994126284875184
+    },
+    {
+      "pixels": 20591,
+      "mae": 10.699390244585532,
+      "adjacentPairs": 20430,
+      "largeJumpFraction": 0.01561429270680372,
+      "meanNeighborDifference": 0.7994126284875184
+    }
+  ],
+  "equalInitialInterior": {
+    "equal": 20553,
+    "n": 20593
+  },
+  "comparison": "within each sphere before-after, initial pair is near-identical, not exact",
+  "gradated": [
+    {
+      "pixels": 20591,
+      "mae": 10.693366463346575,
+      "adjacentPairs": 20430,
+      "largeJumpFraction": 0.01561429270680372,
+      "meanNeighborDifference": 0.7994126284875184
+    },
+    {
+      "pixels": 20591,
+      "mae": 4.074825760825549,
+      "adjacentPairs": 20430,
+      "largeJumpFraction": 0.021341164953499754,
+      "meanNeighborDifference": 0.8236906510034263
+    }
+  ],
+  "sprayChange": {
+    "changed": 9329,
+    "outside": 0,
+    "controlChanged": 0
+  },
+  "final": [
+    {
+      "pixels": 20591,
+      "mae": 10.693366463346575,
+      "adjacentPairs": 20430,
+      "largeJumpFraction": 0.01561429270680372,
+      "meanNeighborDifference": 0.7994126284875184
+    },
+    {
+      "pixels": 20591,
+      "mae": 4.224118799858779,
+      "adjacentPairs": 20430,
+      "largeJumpFraction": 0.032794909446891826,
+      "meanNeighborDifference": 2.713852178169359
+    }
+  ],
+  "result": {
+    "filename": "light-study.png",
+    "bytes": 6716,
+    "sha256": "053738125c5514398db1d53e502cb8baa93206c3d8b6c72b7fb197a9b068dee8",
+    "width": 620,
+    "height": 280,
+    "exactCanvasEncoding": false
+  }
+}

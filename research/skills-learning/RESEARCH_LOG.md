@@ -117,3 +117,6 @@ Actual background JSPaint drawing, 59 groups, exact decoded PNG export, source a
 
 # E83b - staged crane study
 Three composition variants, reviewed tone/environment/form, actual final preview. No art qualification. Existing JSPaint only, no ImageGen. Evidence at paint-skill/crane-at-dawn-v2.
+
+# E84 - Fundamentals 01
+Real comparative sphere study, two review gates; finer value steps help modeled shading, spray increases pixel variation. First attempt evidence preserved (stack trace path omitted from public report). Wing anatomical text source notes prepared, no wing drawn. See paint-skill/fundamentals-01.

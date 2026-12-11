@@ -20,3 +20,6 @@ E83a, 2026-12-11. Existing headless JSPaint route, 59 UI gesture groups, 720x480
 
 # E83b - Crane at Dawn 2.0
 Three thumbnails and separate tonal plate; three actual preview review gates. 197 gesture groups across tonal and color canvases, plus 36 thumbnail groups. 345600/345600 decoded pixels equal. Technical completion, artistic rejection: stiff wing, sky bands, flat neck. See paint-skill/crane-at-dawn-v2/LESSONS_RU.md.
+
+# E84 - Fundamentals 01: volume and edges
+Actual two-sphere study. First exact-control gate failed (40/20593 differences), retry uses within-sphere comparison. Right ROI grayscale MAE 10.6994 -> 4.0748 graded -> 4.2241 spray; horizontal adjacent mean difference .7994 -> .8237 -> 2.7139. 33 groups, 9 airbrush passes, 9329 changed pixels, zero outside treatment sphere and zero changes on left during spray. UI export 173600/173600 equal. No artistic qualification; no new renderer. See paint-skill/fundamentals-01/LESSONS_RU.md.

@@ -1,0 +1,33 @@
+﻿{
+    "status":  "FAIL",
+    "groups":  14,
+    "spray":  [
+
+              ],
+    "artQualified":  false,
+    "mode":  "headless JSPaint UI gestures",
+    "nativeMSPaint":  false,
+    "imageGen":  false,
+    "canvasWriteAPI":  false,
+    "common":  [
+                   {
+                       "pixels":  20591,
+                       "mae":  10.693366463346575,
+                       "adjacentPairs":  20430,
+                       "largeJumpFraction":  0.01561429270680372,
+                       "meanNeighborDifference":  0.7994126284875184
+                   },
+                   {
+                       "pixels":  20591,
+                       "mae":  10.699390244585532,
+                       "adjacentPairs":  20430,
+                       "largeJumpFraction":  0.01561429270680372,
+                       "meanNeighborDifference":  0.7994126284875184
+                   }
+               ],
+    "equalInitialInterior":  {
+                                 "equal":  20553,
+                                 "n":  20593
+                             },
+    "error":  "AssertionError [ERR_ASSERTION]: unequal control interior"
+}

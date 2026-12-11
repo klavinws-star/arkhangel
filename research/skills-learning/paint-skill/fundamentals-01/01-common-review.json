@@ -1,0 +1,5 @@
+{
+    "sha256":  "3d21a3bc8b15c8f6c1145e71818d5fe530602c976998c5bd09369e6ed1865cce",
+    "note":  "Both baseline spheres visibly comparable; four coarse values produce banded surfaces but readable lighting. Cast shadow is schematic and not in measured ROI. Proceed with finer value steps only on right sphere.",
+    "reviewed":  true
+}

@@ -950,6 +950,11 @@
                             "id":  "E83b",
                             "status":  "headless-jspaint-three-thumbnails-three-review-gates-exact-pixel-export-art-rejected",
                             "artifact":  "paint-skill/crane-at-dawn-v2/complete.json"
+                        },
+                        {
+                            "id":  "E84",
+                            "status":  "headless-jspaint-volume-study-gradation-improves-target-error-spray-increases-grain-art-unqualified",
+                            "artifact":  "paint-skill/fundamentals-01/result.json"
                         }
                     ],
     "release":  "experimental",

@@ -5,3 +5,5 @@ Next practical study: choose a substantially distinct subject, not a room, sea, 
 E83a subsequent user-requested background Paint demonstration saved at paint-skill/hidden-crane-20261211. Review LESSONS_RU.md. Native MS Paint remains unqualified; next study should improve form and avoid repetitive angular silhouettes.
 
 E83b completed as negative artistic evidence; read paint-skill/crane-at-dawn-v2/LESSONS_RU.md. Next: isolated enlarged wing anatomy, soft edges and graduated tones, before another full picture. No new renderer or native MS Paint claims.
+
+E84 complete. Read paint-skill/fundamentals-01/LESSONS_RU.md and wing-reference-notes.md. Next: practical isolated wing study with three connected structural zones and overlapping coverts/flight feathers, then examine cast/reflective light separately. Use selective local edge transitions, not universal spray. No new renderer and no art qualification.
