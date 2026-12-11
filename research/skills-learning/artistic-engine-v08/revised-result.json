@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "size": [
+    360,
+    480
+  ],
+  "seconds": 4.3813361000011355,
+  "sha256": "57f699dd2c46feb16f91164918325a833216eaef47b4f99fe1ea988071305442",
+  "artQualified": false,
+  "medium": "watercolor",
+  "style": "woodblock-inspired graphic wash",
+  "mode": "procedural-studio"
+}

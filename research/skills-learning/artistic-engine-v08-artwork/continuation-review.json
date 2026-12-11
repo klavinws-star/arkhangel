@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "scope": "Actual 300px JPEG previews derived from original local PNG files; not full resolution or independent aesthetic review.",
+  "items": [
+    {
+      "artifact": "artistic-engine-v07/03-finish.png",
+      "sha256": "7b794ebbd261b185a840e85603e0bceb08fff69f6f0f708bfc99b39dfb60c7d2",
+      "observation": "Small luminous window reads; chair recognizable but legs and floor contact unclear. Diagonal wall texture competes with the focal opening."
+    },
+    {
+      "artifact": "artistic-engine-v08/03-revised.png",
+      "sha256": "57f699dd2c46feb16f91164918325a833216eaef47b4f99fe1ea988071305442",
+      "observation": "Clear sail and moon, restrained palette and open negative space; cliff reads as angular stacked polygons; short bright horizontal reflection marks too regular."
+    },
+    {
+      "artifact": "artistic-engine-v08-artwork/The Last Light.png",
+      "sha256": "90c417e4445e18e04cd9d5a02eedc8649c1ef61146c8e5ebafb55a25dc013434",
+      "observation": "Warm sky against cold sea gives a clear focal hierarchy, lighthouse legible. Cliff reads as broad angular planes with weak rock structure, water and sky mostly horizontal bands. Small preview cannot establish fine brush quality."
+    }
+  ],
+  "hashChecks": 6,
+  "renderedNewArt": false,
+  "artQualified": false,
+  "nativePaint": false
+}

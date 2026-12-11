@@ -1,0 +1,33 @@
+{
+  "id": "graphic-coast-wash",
+  "medium": "watercolor",
+  "engine": "pinned Aquarelle",
+  "style": "Japanese print-inspired graphic watercolor; not actual woodblock",
+  "status": "experimental one scene, not art-qualified",
+  "palette": [
+    "indigo",
+    "blue-grey",
+    "muted warm sand",
+    "deep blue-brown"
+  ],
+  "composition": {
+    "primary": "warm sail and dark hull",
+    "secondary": "small pale moon",
+    "framing": "cropped dark left rock",
+    "negativeSpace": "broad smooth sky and sea",
+    "depth": "muted far coast behind boat, large nearby cliff"
+  },
+  "methods": [
+    "Separate graphic compositional thumbnails from actual painting.",
+    "Reserve moon and sail paper before washes.",
+    "Use broad graded washes with low variation.",
+    "Keep dark rock in one large value family, selectively expose planes.",
+    "Break reflected light and shadow horizontally instead of filling rectangular patches.",
+    "Preserve earlier checkpoint and revise only observed defect."
+  ],
+  "limits": [
+    "Silhouette anatomy of sailboat and geological geometry are authored and simplified, not verified against a real vessel or rock reference.",
+    "Graphic style does not establish mastery of Japanese woodblock technique.",
+    "No independent review or transfer to a second motif."
+  ]
+}

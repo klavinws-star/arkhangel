@@ -1,4 +1,4 @@
-{
+﻿{
     "cycle":  27,
     "date":  "2026-12-10",
     "experiments":  [
@@ -920,6 +920,26 @@
                             "id":  "E80c",
                             "status":  "technical-pass-three-reviewed-paint-stages-art-unqualified",
                             "artifact":  "artistic-engine-v07/result.json"
+                        },
+                        {
+                            "id":  "E81a",
+                            "status":  "recovered-five-historical-preview-observations",
+                            "artifact":  "artistic-engine-v08/visual-references.json"
+                        },
+                        {
+                            "id":  "E81b",
+                            "status":  "recovered-coast-art-unqualified",
+                            "artifact":  "artistic-engine-v08/revised-result.json"
+                        },
+                        {
+                            "id":  "E82a",
+                            "status":  "recovered-oil-study-art-unqualified",
+                            "artifact":  "artistic-engine-v08-artwork/result.json"
+                        },
+                        {
+                            "id":  "E82b",
+                            "status":  "six-hash-checks-three-preview-reviews",
+                            "artifact":  "artistic-engine-v08-artwork/continuation-review.json"
                         }
                     ],
     "release":  "experimental",

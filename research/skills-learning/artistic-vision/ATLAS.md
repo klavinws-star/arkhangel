@@ -20,3 +20,6 @@ AV032–AV034: calm silhouettes and selectively intense accents; graphic flatnes
 
 ## A09-A12 вЂ” lessons from cumulative v03-v07
 Stage geometry and contact before rendering; actual seated figure, arch, lamp and interior examined. Aquarelle: preserve paper whites, use irregular dry pulls and wet charges; late lifting may create pale streaks. Fusain: connected broad tonal groups before feather or fur texture. Material substitution does not repair anatomy. v06 five explicit routes tested, no silent fallback. v07 tonal interior: nested depth, small luminous focal area, broad quiet masses, selective edges. RGB refinement admitted only one wall glaze stroke despite visible excessive texture; broad correction still insufficient. See each version's LESSONS_RU.md and v07/art-direction.json. No art-qualified style. AV035 added; 29 individually documented Paint previews, 6 provisional and 7 unreconciled excluded.
+
+## A13 - contrast hierarchy versus believable material
+Recovered v08 coast and lighthouse show clear focal hierarchy but angular rock planes and repetitive horizontal reflection. Observed in derived 300px previews, not full-size review. Plan plausible material structure and varied mark spacing before paint; do not rely on late global texture.

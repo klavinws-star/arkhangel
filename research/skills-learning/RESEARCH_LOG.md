@@ -108,3 +108,6 @@ E75a reusable API and six routing checks PASS. E75b new pears motif, three thumb
 
 # Cumulative artistic engine 0.3-0.7 handover
 E76a-d, E77a-c, E78a-c, E79a-c, E80a-c recovered from local evidence. No new artistic tests or qualification claimed. See individual version lessons and manifest. 29 documented Paint previews.
+
+# Artistic Engine 0.8 - recovery and continuation review
+E81a-b and E82a recovered from local evidence; E82b six original hashes checked and three derived previews actually inspected on 2026-12-11. No new rendering. See artistic-engine-v08/LESSONS_RU.md and artistic-engine-v08-artwork/continuation-review.json.

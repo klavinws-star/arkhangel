@@ -1,0 +1,43 @@
+{
+  "scope": "Five individually inspected web image previews. No reproductions downloaded, used as masks or redistributed. Reproduction rights not assessed; observations only. Not MS Paint count.",
+  "entries": [
+    {
+      "artist": "Kawase Hasui",
+      "title": "Ojiya Asahibashi",
+      "url": "https://www.pinterest.com/pin/kazuko-m-on-twitter-waking-from-summer-sleep-moongazing-on-the-levee-issa-kobayashi-images-koso--127789708165664952/",
+      "provenance": "secondary preview, attribution as indexed",
+      "observation": "Dark bridge silhouette separates broad navy sky and light water; white sail is focal counterweight, reflection broken into horizontal marks."
+    },
+    {
+      "artist": "Utagawa Hiroshige",
+      "title": "Tokaido Autumn Moon: Restaurants at Kanagawa",
+      "url": "https://www.worldofinteriors.com/story/hiroshige-prints-british-museum-exhibition",
+      "observation": "Pale warm horizon contrasted against blue sky; different scales of boats and architecture; dark branches and hills form coherent silhouettes."
+    },
+    {
+      "artist": "Tsuchiya Koitsu",
+      "title": "Boats at Shinagawa, Night",
+      "url": "https://www.etsy.com/listing/528084043/japanese-art-print-boats-at-shinagawa",
+      "provenance": "commercial reproduction preview, attribution as indexed",
+      "observation": "Two boats of unequal size; silvery horizontal strokes form a connected light corridor without a solid vertical band."
+    },
+    {
+      "artist": "Yoshimune Arai",
+      "title": "Moonlit Sailboat",
+      "url": "https://www.artelino.com/articles/yoshimune-arai.asp",
+      "observation": "Large navy-to-light sky mass, paper-like moon, sparse sailing forms and asymmetrical coast. Sail construction reads through fine lines and broad planes."
+    },
+    {
+      "artist": "Utagawa Hiroshige",
+      "title": "Night harbor print (Brooklyn Museum object 121619)",
+      "url": "https://opencollection.brooklynmuseum.org/objects/121619",
+      "observation": "Cropped foreground structure frames far water; sparse stars and slim vertical masts contrast with broad horizontal color fields."
+    }
+  ],
+  "museumContext": [
+    "https://collections.lacma.org/object/88160",
+    "https://asia-archive.si.edu/object/S2003.8.992/",
+    "https://www.clevelandart.org/art/1924.967"
+  ],
+  "transfer": "Reserve light before washes, restricted palette, asymmetrical large dark shape, small warm focal accent, deliberate hard and soft edges, no uniform texture. Do not copy exact imagery."
+}
