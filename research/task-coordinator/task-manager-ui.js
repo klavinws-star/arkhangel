@@ -115,10 +115,33 @@ async function renderPlans(allowed){
   root.append(item);
  }
 }
+let backupPending=false,backupStamp='';
+async function renderBackups(allowed){
+ const root=$('backups');root.hidden=!allowed;
+ $('backup-create').disabled=!allowed||backupPending;
+ if(!allowed){backupStamp='';$('backup-list').replaceChildren();$('backup-result').textContent='';return}
+ const owner=token,data=await api('/api/local/backups');if(owner!==token)return;
+ $('backup-create').disabled=data.busy||backupPending;
+ const stamp=JSON.stringify(data.items);if(stamp===backupStamp)return;backupStamp=stamp;
+ const list=$('backup-list');list.replaceChildren();
+ for(const x of data.items){
+  const row=node('p',x.id+' · '+(x.status==='recorded'?x.tasks+' задач / '+x.receipts+' подтверждений · '+Math.ceil(x.bytes/1024)+' КиБ':'Незавершённая копия'));
+  row.className='task';if(x.sha256)row.append(node('small',' SHA-256: '+x.sha256));list.append(row)
+ }
+ if(!data.items.length)list.append(node('p','Копий пока нет.'));
+}
+$('backup-create').onclick=async()=>{
+ if(backupPending||$('backup-create').disabled)return;
+ const owner=token;backupPending=true;$('backup-create').disabled=true;$('backup-result').textContent='Создаётся снимок…';
+ try{const x=await api('/api/local/backups',{});if(token===owner)$('backup-result').textContent='Проверена копия '+x.id+' · '+x.tasks+' задач.'}
+ catch(e){if(token===owner)$('backup-result').textContent='Копия не подтверждена: '+e.message}
+ finally{backupPending=false;await refresh()}
+};
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false,localBackupEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  await renderBackups(!readOnly&&localBackupEnabled);
   await renderPlans(!readOnly&&workPlansEnabled);
   await renderProposals(!readOnly&&workPlansEnabled&&clientPlanProposalsEnabled);
   $('summary').textContent='Активные: '+tasks.filter(t=>['running','cancel_requested','uncertain'].includes(t.state)).length+' · Очередь: '+tasks.filter(t=>t.state==='queued').length+' · Всего: '+tasks.length+(enabled?'':' · очередь приостановлена');
@@ -141,7 +164,7 @@ async function refresh(){
    if(!readOnly&&!t.needsReview&&['queued','running'].includes(t.state)){const b=node('button','Отменить');b.onclick=()=>act('/api/cancel',{id:t.id});item.append(b)}
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
- }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans()}finally{busy=false}
+ }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans();$('backups').hidden=true;$('backup-create').disabled=true}finally{busy=false}
 }
 async function act(url,b){try{await api(url,b);msg('Запрос принят');await refresh()}catch(e){msg(e.message)}}
 $('connect').onclick=()=>{hidePlans();$('plan-json').value='';token=$('code').value;$('code').value='';msg('');refresh()};

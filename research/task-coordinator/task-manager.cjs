@@ -14,7 +14,7 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,reviewExecutor,inventoryObserver}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,localBackupDirectory,reviewExecutor,inventoryObserver}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
@@ -27,6 +27,8 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  const matches=t=>JSON.stringify(typeof t.resources==='string'?JSON.parse(t.resources):t.resources)===JSON.stringify(resourcesFor(t.kind));
  const html=fs.readFileSync(path.join(__dirname,'task-manager.html'));
  const js=fs.readFileSync(path.join(__dirname,'task-manager-ui.js'));
+ if(localBackupDirectory!==undefined&&(clientEnabled||clientProvisioning||allowClientPlanProposals))throw Error('backup requires local-only manager');
+ const backups=require('./local-backup.cjs').createLocalBackup({directory:localBackupDirectory,db});
  const release=require('./owner-lease.cjs').acquireOwner(db);
  let c,learning,professional;
  try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig)}catch(e){learning?.close();c?.close();release();throw e}
@@ -106,13 +108,15 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
     const r=client.call(b);return reply(res,r.code,r.data);
    }
    if(!auth(req))return reply(res,401,{error:'owner session required'});
-   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,localBackupEnabled:!!backups,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
    if(req.method==='GET'&&req.url==='/api/plan-proposals')return reply(res,200,{enabled:allowClientPlanProposals,proposals:intake.list()});
    if(req.method==='GET'&&req.url==='/api/plans')return reply(res,200,{enabled:allowWorkPlans,plans:plans.list()});
+   if(req.method==='GET'&&req.url==='/api/local/backups'&&backups)return reply(res,200,{busy:backups.busy,items:backups.list()});
    if(req.method==='GET'&&req.url==='/api/professional')return reply(res,200,{candidates:professional.view()});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
    const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
+   if(req.url==='/api/local/backups'&&backups&&Object.keys(b).length===0){if(backups.busy)return reply(res,409,{error:'backup already running'});return reply(res,201,await backups.start())}
    if(req.url==='/api/learning/review'&&Object.keys(b).length===2&&typeof b.taskId==='string'&&['approved','rejected'].includes(b.decision))return reply(res,200,learning.review(b.taskId,b.decision));
    if(req.url==='/api/learning/activate'&&Object.keys(b).length===1&&Number.isSafeInteger(b.expectedGeneration))return reply(res,200,learning.activate(b.expectedGeneration));
    if(req.url==='/api/professional/route'&&Object.keys(b).join()==='kind'&&typeof b.kind==='string')return reply(res,200,professional.route(b.kind));
@@ -161,7 +165,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
   closing=true;enabled=false;client.revoke();clearInterval(scheduler);for(const [id,a] of active){c.cancel(id);a.abort()}
   const until=Date.now()+15000;while(active.size&&Date.now()<until)await new Promise(r=>setTimeout(r,25));
   if(active.size)throw Error('owned work not confirmed stopped');
-  await new Promise(r=>server.close(r));learning.close();c.close();release();
+  await backups?.wait();await new Promise(r=>server.close(r));learning.close();c.close();release();
  }};
 }
 if(require.main===module){
