@@ -29,7 +29,7 @@ function call(c,operation,name,data='',exportId=''){
 }
 function decode(b){if(typeof b!=='string')throw Error('missing bytes');const bytes=Buffer.from(b,'base64');if(bytes.toString('base64')!==b||bytes.length>65536)throw Error('invalid byte encoding');return new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(bytes)}
 function textBytes(s){if(typeof s!=='string')throw Error('text required');const b=Buffer.from(s,'utf8');if(b.length>65536||new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(b)!==s)throw Error('invalid or oversized UTF-8');return b}
-function createLocalEditor(c,config){
+function createLocalEditor(c,config,tree){
  if(config===undefined)return null;
  const cfg=validateConfig(config);
  c.db.exec("CREATE TABLE IF NOT EXISTS edit_head(name TEXT PRIMARY KEY, rev TEXT NOT NULL); CREATE TABLE IF NOT EXISTS edit_revisions(id TEXT PRIMARY KEY,name TEXT NOT NULL,object TEXT NOT NULL UNIQUE,hash TEXT NOT NULL,previous TEXT,created INTEGER NOT NULL); CREATE TABLE IF NOT EXISTS edit_proposals(id TEXT PRIMARY KEY,name TEXT NOT NULL,expected TEXT,previous TEXT,old_hash TEXT,new_hash TEXT NOT NULL,body TEXT NOT NULL,kind TEXT NOT NULL,state TEXT NOT NULL,created INTEGER NOT NULL,binding TEXT NOT NULL);");
@@ -38,6 +38,7 @@ function createLocalEditor(c,config){
  c.db.exec("CREATE TABLE IF NOT EXISTS edit_config(id INTEGER PRIMARY KEY CHECK(id=1),binding TEXT NOT NULL)");
  c.db.prepare('INSERT OR IGNORE INTO edit_config VALUES(1,?)').run(binding);
  if(c.db.prepare('SELECT binding FROM edit_config WHERE id=1').get().binding!==binding)throw Error('editor binding changed; explicit migration required');
+ let project=null;
  const count=()=>c.db.prepare('SELECT count(*) n FROM edit_proposals').get().n;
  const verifyName=n=>{if(!cfg.names.includes(n))throw Error('file not approved');return n};
  function objectText(r){const s=decode(call(cfg,'read',r.object).data);if(sha(textBytes(s))!==r.hash)throw Error('revision bytes changed');return s}
@@ -64,6 +65,7 @@ function createLocalEditor(c,config){
   if(confirmedHash!==p.new_hash)throw Error('exact preview digest required');
   if(p.state==='applied')return {id,state:'applied',revision:id,reused:true};
   if(p.state!=='pending')throw Error('proposal not runnable');
+  if(project?.unresolved())throw Error('unresolved project operation');
   const prior=head(p.name);if((prior?.id||null)!==p.expected)throw Error('revision conflict');
   if(prior)objectText(prior);
   if(sha(textBytes(decode(p.body)))!==p.new_hash)throw Error('staged bytes changed');
@@ -80,6 +82,7 @@ function createLocalEditor(c,config){
    c.db.prepare('INSERT INTO edit_revisions VALUES(?,?,?,?,?,?)').run(p.id,p.name,object,p.new_hash,p.previous,Date.now());
    c.db.prepare('INSERT INTO edit_head VALUES(?,?) ON CONFLICT(name) DO UPDATE SET rev=excluded.rev').run(p.name,p.id);
    c.db.prepare("UPDATE edit_proposals SET state='applied' WHERE id=?").run(p.id);
+   if(project)project.record('file:'+p.id);
    return {id:p.id,state:'applied',revision:p.id,hash:p.new_hash,bytes:textBytes(data).length};
   })
  }
@@ -100,6 +103,7 @@ function createLocalEditor(c,config){
  }
  function history(n){verifyName(n);return c.db.prepare('SELECT id,name,hash,previous,created FROM edit_revisions WHERE name=? ORDER BY rowid DESC').all(n)}
  function list(){return {id:cfg.id,names:cfg.names,files:cfg.names.map(n=>({name:n,revision:head(n)?.id||null})),proposals:c.db.prepare('SELECT id,name,kind,state,new_hash AS newHash FROM edit_proposals WHERE binding=? ORDER BY rowid DESC').all(binding)}}
- return {view,propose,inspectProposal,apply,reconcile,exportRevision,history,list};
+ project=require('./project-versions.cjs').createProjectVersions({c,cfg,binding,head,objectText,decode,textBytes,call,tree});
+ return {view,propose,inspectProposal,apply,reconcile,exportRevision,history,list,project};
 }
 module.exports={validateConfig,validateScope,createLocalEditor,call};

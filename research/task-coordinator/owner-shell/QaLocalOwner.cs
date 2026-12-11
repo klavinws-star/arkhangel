@@ -60,6 +60,11 @@ namespace Arkhangel.QA {
     if(Convert.ToString(e["id"])!="managed-edit"||files==null||files.Count<1||files.Count>8)throw new IOException("Managed editor not confirmed");
     editor=" | editor "+files.Count+" files";
    }
+   if(d.ContainsKey("projectVersionsEnabled")&&Convert.ToBoolean(d["projectVersionsEnabled"])){
+    var p=OwnerRequest("/api/local/project");var h=p["history"] as IList;
+    if(h==null||h.Count<1||!System.Text.RegularExpressions.Regex.IsMatch(Convert.ToString(p["revision"]),"^[a-f0-9]{64}$"))throw new IOException("Project revisions not confirmed");
+    editor+=" | revisions "+h.Count;
+   }
    return "Local connected | cloud grants OFF | profiles "+list.Count+" | tasks "+tasks.Count+editor;
   }
  }

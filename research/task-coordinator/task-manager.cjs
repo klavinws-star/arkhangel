@@ -14,7 +14,7 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,localBackupDirectory,localWorkspaces,localEditor,reviewExecutor,inventoryObserver}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,localBackupDirectory,localWorkspaces,localEditor,projectTree,reviewExecutor,inventoryObserver}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
@@ -35,9 +35,10 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  const backups=require('./local-backup.cjs').createLocalBackup({directory:localBackupDirectory,db});
  const editModule=require('./local-editor.cjs');
  if(localEditor!==undefined){if(clientEnabled||clientProvisioning||allowClientPlanProposals)throw Error('editor requires local-only manager');editModule.validateScope(localEditor,[inventory?.root,...projects.map(p=>p.config.root),...professionalConfig.map(p=>p.root),localBackupDirectory,db,helper])}
+ if(projectTree!==undefined&&!localEditor)throw Error('project tree requires local editor');
  const release=require('./owner-lease.cjs').acquireOwner(db);
  let c,learning,professional,editor;
- try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig);editor=editModule.createLocalEditor(c,localEditor)}catch(e){learning?.close();c?.close();release();throw e}
+ try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig);editor=editModule.createLocalEditor(c,localEditor,projectTree)}catch(e){learning?.close();c?.close();release();throw e}
  const appReview=require('./app-review-runner.cjs');
  const reviewAccess=require('./review-access.cjs').createReviewAccess(c);
  const executeReview=reviewExecutor??appReview.runAppReview;
@@ -114,16 +115,30 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
     const r=client.call(b);return reply(res,r.code,r.data);
    }
    if(!auth(req))return reply(res,401,{error:'owner session required'});
-   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,localBackupEnabled:!!backups,localWorkspacesEnabled:localWorkspaces!==undefined,localEditorEnabled:!!editor,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,localBackupEnabled:!!backups,localWorkspacesEnabled:localWorkspaces!==undefined,localEditorEnabled:!!editor,projectVersionsEnabled:!!editor?.project,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
    if(req.method==='GET'&&req.url==='/api/plan-proposals')return reply(res,200,{enabled:allowClientPlanProposals,proposals:intake.list()});
    if(req.method==='GET'&&req.url==='/api/plans')return reply(res,200,{enabled:allowWorkPlans,plans:plans.list()});
+   if(req.method==='GET'&&req.url==='/api/local/project'&&editor?.project)return reply(res,200,editor.project.list());
    if(req.method==='GET'&&req.url==='/api/local/editor'&&editor)return reply(res,200,editor.list());
    if(req.method==='GET'&&req.url==='/api/local/workspaces'&&localWorkspaces!==undefined)return reply(res,200,{items:projects.map(p=>({id:p.id,label:p.label,names:p.config.names,queued:list().filter(t=>t.workspace===p.id&&t.state==='queued').length,active:list().filter(t=>t.workspace===p.id&&['running','cancel_requested','uncertain'].includes(t.state)).length}))});
    if(req.method==='GET'&&req.url==='/api/local/backups'&&backups)return reply(res,200,{busy:backups.busy,items:backups.list()});
    if(req.method==='GET'&&req.url==='/api/professional')return reply(res,200,{candidates:professional.view()});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
-   const b=await read(req,editor&&req.url==="/api/local/editor/propose"?400000:2048);if(closing)return reply(res,503,{error:"panel closing"});
+   const b=await read(req,editor?.project&&["/api/local/project/propose","/api/local/project/archive-preview","/api/local/project/restore"].includes(req.url)?3300000:editor&&req.url==="/api/local/editor/propose"?400000:2048);if(closing)return reply(res,503,{error:"panel closing"});
+   if(editor?.project){
+    const p=editor.project,k=Object.keys(b).sort().join();
+    if(req.url==='/api/local/project/view'&&k==='revision')return reply(res,200,p.snapshot(b.revision));
+    if(req.url==='/api/local/project/propose'&&k==='changes,expected')return reply(res,201,p.propose(b.expected,b.changes));
+    if(req.url==='/api/local/project/rollback'&&k==='expected,revision')return reply(res,201,p.propose(b.expected,null,b.revision));
+    if(req.url==='/api/local/project/preview'&&k==='id')return reply(res,200,p.preview(b.id));
+    if(req.url==='/api/local/project/apply'&&k==='digest,id')return reply(res,200,p.apply(b.id,b.digest));
+    if(req.url==='/api/local/project/abandon'&&k==='digest,id')return reply(res,200,p.abandon(b.id,b.digest));
+    if(req.url==='/api/local/project/reconcile'&&k==='digest,id')return reply(res,200,p.apply(b.id,b.digest,true));
+    if(req.url==='/api/local/project/archive'&&k==='revision')return reply(res,200,p.archive(b.revision));
+    if(req.url==='/api/local/project/archive-preview'&&k==='archive'){const a=require('./project-versions.cjs').validateArchive(b.archive,editor.list().names);return reply(res,200,{revision:a.revision,digest:a.digest,files:a.files.map(f=>({name:f.name,hash:f.hash,bytes:Buffer.from(f.body,'base64').length}))})}
+    if(req.url==='/api/local/project/restore'&&k==='archive,digest')return reply(res,200,p.materialize(b.archive,b.digest));
+   }
    if(editor&&req.url==='/api/local/editor/view'&&Object.keys(b).join()==='name')return reply(res,200,{...editor.view(b.name),history:editor.history(b.name)});
    if(editor&&req.url==='/api/local/editor/preview'&&Object.keys(b).join()==='id')return reply(res,200,editor.inspectProposal(b.id));
    if(editor&&req.url==='/api/local/editor/propose'&&['expected,name,text','expected,name,rollbackTo'].includes(Object.keys(b).sort().join()))return reply(res,201,editor.propose(b));

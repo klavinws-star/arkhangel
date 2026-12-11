@@ -115,6 +115,52 @@ async function renderPlans(allowed){
   root.append(item);
  }
 }
+let projectOwner=null,projectStamp='',projectBase=null,projectProposal=null,projectArchive=null,projectBusy=false;
+function clearProject(){
+ projectBase=projectProposal=projectArchive=null;$('project-drafts').replaceChildren();$('project-propose').disabled=true;$('project-review').hidden=true;$('project-diff').replaceChildren();$('project-digest').textContent='';$('project-restore-preview').replaceChildren();$('project-restore').disabled=true;$('project-file').value='';
+}
+async function renderProject(allowed){
+ const root=$('project-versions');root.hidden=!allowed;
+ if(!allowed||projectOwner!==token){clearProject();projectStamp='';projectOwner=allowed?token:null}
+ if(!allowed)return;
+ const owner=token,p=await api('/api/local/project');if(owner!==token)return;
+ $('project-current').textContent='Текущая ревизия: '+p.revision;
+ const stamp=JSON.stringify(p);if(stamp===projectStamp)return;projectStamp=stamp;
+ const h=$('project-history'),prev=h.value;h.replaceChildren();for(const x of p.history)h.add(new Option(x.id.slice(0,12)+' · '+x.reason,x.id));if([...h.options].some(o=>o.value===prev))h.value=prev;
+ const s=$('project-pending'),old=s.value;s.replaceChildren(new Option('Выберите предложение',''));for(const x of p.proposals)s.add(new Option(x.id.slice(0,12)+' · '+x.state,x.id));if([...s.options].some(o=>o.value===old))s.value=old;
+}
+async function projectWork(fn){
+ if(projectBusy||$('project-versions').hidden)return;projectBusy=true;const owner=token;
+ try{await fn(owner)}catch(e){if(token===owner)$('project-result').textContent=e.message}
+ finally{projectBusy=false;await refresh()}
+}
+function resetProjectPreview(){projectProposal=null;$('project-review').hidden=true;$('project-apply').disabled=true;$('project-diff').replaceChildren();$('project-digest').textContent=''}
+function showProjectProposal(p){
+ projectProposal=p;$('project-review').hidden=false;$('project-diff').replaceChildren();
+ for(const x of p.changes){const label=node('h4',x.name+(x.before===null?' · создание':x.after===null?' · исключение':' · изменение')+(x.diff.exact?'':' (полная замена, лимит сравнения)'));const pre=node('pre',x.diff.rows.map(r=>r.op+' '+(r.old??'—')+' '+(r.new??'—')+' '+r.text.replace(/\r\n$/,' [CRLF]').replace(/\n$/,' [LF]')+(r.text.endsWith('\n')?'':' [без LF]')).join('\n'));pre.style.whiteSpace='pre-wrap';pre.style.overflowWrap='anywhere';$('project-diff').append(label,pre)}
+ $('project-digest').textContent='Основание '+p.expected+' · SHA-256 предложения '+p.digest+' · '+p.state;
+ $('project-apply').disabled=p.state!=='pending';$('project-reconcile').hidden=$('project-abandon').hidden=p.state!=='dispatched';$('project-pending').value=p.id;
+}
+$('project-load').onclick=()=>projectWork(async owner=>{
+ const status=await api('/api/local/project'),files=await api('/api/local/editor'),p=await api('/api/local/project/view',{revision:status.revision});if(owner!==token)return;
+ clearProject();projectBase=p.revision;const old=new Map(p.files.map(f=>[f.name,f.text]));
+ for(const name of files.names){const box=node('article','');const label=node('label',' '+name);const cb=document.createElement('input');cb.type='checkbox';cb.checked=old.has(name);cb.dataset.projectName=name;label.prepend(cb);const ta=document.createElement('textarea');ta.rows=5;ta.value=old.get(name)??'';ta.dataset.original=old.get(name)??'';ta.dataset.initial=ta.value;ta.setAttribute('aria-label',name);ta.disabled=!cb.checked;cb.onchange=()=>{ta.disabled=!cb.checked;resetProjectPreview()};ta.oninput=resetProjectPreview;box.append(label,ta);$('project-drafts').append(box)}
+ $('project-propose').disabled=false;
+});
+$('project-propose').onclick=()=>projectWork(async owner=>{if(!projectBase)return;resetProjectPreview();const changes=[...$('project-drafts').querySelectorAll('article')].map(e=>{const b=e.querySelector('input');return {name:b.dataset.projectName,text:b.checked?(e.querySelector('textarea').value===e.querySelector('textarea').dataset.initial?e.querySelector('textarea').dataset.original:e.querySelector('textarea').value):null}});const p=await api('/api/local/project/propose',{expected:projectBase,changes});if(owner===token)showProjectProposal(p)});
+$('project-rollback').onclick=()=>projectWork(async owner=>{resetProjectPreview();const x=await api('/api/local/project');const p=await api('/api/local/project/rollback',{expected:x.revision,revision:$('project-history').value});if(owner===token)showProjectProposal(p)});
+$('project-preview').onclick=()=>projectWork(async owner=>{if(!$('project-pending').value)return;resetProjectPreview();const p=await api('/api/local/project/preview',{id:$('project-pending').value});if(owner===token)showProjectProposal(p)});
+async function commitProject(owner,reconcile){
+ if(!projectProposal)return;const p=projectProposal;$('project-apply').disabled=true;const x=await api('/api/local/project/'+(reconcile?'reconcile':'apply'),{id:p.id,digest:p.digest});if(owner!==token)return;clearProject();$('project-result').textContent='Сохранена ревизия '+x.revision;
+}
+$('project-apply').onclick=()=>projectWork(owner=>commitProject(owner,false));
+$('project-reconcile').onclick=()=>projectWork(owner=>commitProject(owner,true));
+$('project-abandon').onclick=()=>projectWork(async owner=>{if(!projectProposal||projectProposal.state!=='dispatched')return;const p=projectProposal,x=await api('/api/local/project/abandon',{id:p.id,digest:p.digest});if(owner!==token)return;clearProject();$('project-result').textContent='Прежняя ревизия сохранена: '+x.revision});
+$('project-download').onclick=()=>projectWork(async owner=>{const a=await api('/api/local/project/archive',{revision:$('project-history').value});if(owner!==token)return;const url=URL.createObjectURL(new Blob([JSON.stringify(a,null,2)],{type:'application/json'})),link=node('a','');link.href=url;link.download='arkhangel-project-'+a.revision.slice(0,12)+'.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);$('project-result').textContent='Архив подготовлен: '+a.digest});
+$('project-file').onchange=()=>{projectArchive=null;$('project-restore').disabled=true;$('project-restore-preview').replaceChildren()};
+$('project-archive-preview').onclick=()=>projectWork(async owner=>{projectArchive=null;$('project-restore').disabled=true;const file=$('project-file').files[0];if(!file||file.size>1000000)throw Error('Архив до 1 МБ');const a=JSON.parse(await file.text()),p=await api('/api/local/project/archive-preview',{archive:a});if(owner!==token||$('project-file').files[0]!==file)return;projectArchive={archive:a,digest:p.digest};$('project-restore-preview').replaceChildren(node('p','SHA-256 архива: '+p.digest),...p.files.map(f=>node('p',f.name+' · '+f.bytes+' байт · '+f.hash)));$('project-restore').disabled=false});
+$('project-restore').onclick=()=>projectWork(async owner=>{if(!projectArchive)return;const x=await api('/api/local/project/restore',projectArchive);if(owner!==token)return;$('project-result').textContent='Рабочая копия проверена: '+x.folder+' · '+x.files.length+' файлов';$('project-restore').disabled=true});
+
 let editorOwner=null,editLoaded=null,editPreview=null,editStamp='',editBusy=false;
 function clearEditor(){
  editLoaded=editPreview=null;$('edit-before').textContent='';$('edit-after').textContent='';$('edit-hash').textContent='';$('edit-text').value='';$('edit-text').disabled=$('edit-propose').disabled=$('edit-rollback').disabled=$('edit-export').disabled=true;$('edit-review').hidden=true;$('edit-apply').disabled=true;$('edit-current').textContent='';
@@ -209,7 +255,8 @@ $('backup-create').onclick=async()=>{
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false,localBackupEnabled=false,localWorkspacesEnabled=false,localEditorEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false,localBackupEnabled=false,localWorkspacesEnabled=false,localEditorEnabled=false,projectVersionsEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  await renderProject(!readOnly&&projectVersionsEnabled);
   await renderEditor(!readOnly&&localEditorEnabled);
   await renderWorkspaces(!readOnly&&localWorkspacesEnabled);
   await renderBackups(!readOnly&&localBackupEnabled);
@@ -236,7 +283,7 @@ async function refresh(){
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
   filterWorkspaces();
- }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans();$('backups').hidden=true;$('backup-create').disabled=true;$('local-workspaces').hidden=true;$('local-editor').hidden=true;clearEditor()}finally{busy=false}
+ }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans();$('backups').hidden=true;$('backup-create').disabled=true;$('local-workspaces').hidden=true;$('local-editor').hidden=true;clearEditor();$('project-versions').hidden=true;clearProject()}finally{busy=false}
 }
 async function act(url,b){try{await api(url,b);msg('Запрос принят');await refresh()}catch(e){msg(e.message)}}
 $('connect').onclick=()=>{hidePlans();$('plan-json').value='';token=$('code').value;$('code').value='';msg('');refresh()};
