@@ -6,7 +6,7 @@ function configuration(file){
  if(!file||!path.isAbsolute(file))throw Error('absolute local config required');
  const c=JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,''));
  const keys=['db','helper','approvedHash','playwright','chrome'];
- if(!c||Object.keys(c).filter(k=>!['inventory','allowClientGrant','professional','allowAppReview','allowWorkPlans','allowClientPlanProposals','localBackupDirectory','localWorkspaces'].includes(k)).sort().join()!==keys.sort().join()||keys.some(k=>typeof c[k]!=='string'))throw Error('invalid configuration');
+ if(!c||Object.keys(c).filter(k=>!['inventory','allowClientGrant','professional','allowAppReview','allowWorkPlans','allowClientPlanProposals','localBackupDirectory','localWorkspaces','localEditor'].includes(k)).sort().join()!==keys.sort().join()||keys.some(k=>typeof c[k]!=='string'))throw Error('invalid configuration');
  for(const k of ['db','helper','playwright','chrome'])if(!path.isAbsolute(c[k]))throw Error('absolute configured paths required');
  if(!/^[a-f0-9]{64}$/.test(c.approvedHash)||createHash('sha256').update(fs.readFileSync(c.helper)).digest('hex')!==c.approvedHash)throw Error('reviewed helper hash mismatch');
  const db=path.join(fs.realpathSync.native(path.dirname(c.db)),path.basename(c.db));
@@ -20,6 +20,7 @@ function configuration(file){
  if(c.localBackupDirectory!==undefined){if(c.allowClientGrant!==false||c.allowClientPlanProposals!==false)throw Error('backup requires explicit local-only configuration');require('./local-backup.cjs').canonical(c.localBackupDirectory)}
  const inventory=c.inventory===undefined?undefined:require('./inventory-runner.cjs').validateConfig(c.inventory);
  if(c.localWorkspaces!==undefined){if(c.allowClientGrant!==false||c.allowClientPlanProposals!==false)throw Error('workspaces require local-only configuration');require('./local-workspaces.cjs').validateRegistry(c.localWorkspaces,inventory)}
+ if(c.localEditor!==undefined){if(c.allowClientGrant!==false||c.allowClientPlanProposals!==false)throw Error('editor requires local-only configuration');require('./local-editor.cjs').validateScope(c.localEditor,[inventory?.root,...(c.localWorkspaces||[]).map(x=>x.root),...(c.professional||[]).map(x=>x.root),c.localBackupDirectory,db,c.helper])}
  return {...c,db,inventory};
 }
 async function main(){
@@ -28,7 +29,7 @@ async function main(){
  const c=configuration(args[0]);
  if(args[1]==='--check'){console.log('PASS configuration, helper pin, canonical directory and browser dependency');return}
  process.env.PLAYWRIGHT_CORE=c.playwright;process.env.CHROME_EXE=c.chrome;
- const m=await openManager({db:c.db,helper:c.helper,approvedHash:c.approvedHash,inventoryConfig:c.inventory,clientProvisioning:args[1]==='--managed-stdio'&&c.allowClientGrant===true,professionalConfig:c.professional,localBackupDirectory:c.localBackupDirectory,localWorkspaces:c.localWorkspaces,allowAppReview:c.allowAppReview===true,allowWorkPlans:c.allowWorkPlans===true,allowClientPlanProposals:args[1]==='--managed-stdio'&&c.allowClientPlanProposals===true});
+ const m=await openManager({db:c.db,helper:c.helper,approvedHash:c.approvedHash,inventoryConfig:c.inventory,clientProvisioning:args[1]==='--managed-stdio'&&c.allowClientGrant===true,professionalConfig:c.professional,localBackupDirectory:c.localBackupDirectory,localWorkspaces:c.localWorkspaces,localEditor:c.localEditor,allowAppReview:c.allowAppReview===true,allowWorkPlans:c.allowWorkPlans===true,allowClientPlanProposals:args[1]==='--managed-stdio'&&c.allowClientPlanProposals===true});
  console.log('ARKHANGEL local QA: '+m.url+'\nOwner session code (local only): '+m.session+'\nCtrl+C or quit to stop.');
  const input=require('node:readline').createInterface({input:process.stdin,terminal:false});
  let stop=false;

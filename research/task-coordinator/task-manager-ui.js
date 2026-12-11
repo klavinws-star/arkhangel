@@ -115,6 +115,45 @@ async function renderPlans(allowed){
   root.append(item);
  }
 }
+let editorOwner=null,editLoaded=null,editPreview=null,editStamp='',editBusy=false;
+function clearEditor(){
+ editLoaded=editPreview=null;$('edit-before').textContent='';$('edit-after').textContent='';$('edit-hash').textContent='';$('edit-text').value='';$('edit-text').disabled=$('edit-propose').disabled=$('edit-rollback').disabled=$('edit-export').disabled=true;$('edit-review').hidden=true;$('edit-apply').disabled=true;$('edit-current').textContent='';
+}
+async function renderEditor(allowed){
+ const root=$('local-editor');root.hidden=!allowed;
+ if(!allowed||editorOwner!==token){clearEditor();editStamp='';editorOwner=allowed?token:null}
+ if(!allowed)return;
+ const owner=token,x=await api('/api/local/editor');if(owner!==token)return;
+ const stamp=JSON.stringify(x);if(stamp===editStamp)return;editStamp=stamp;
+ const n=$('edit-name'),old=n.value;n.replaceChildren();for(const f of x.files)n.add(new Option(f.name+(f.revision?' · сохранён':' · новый'),f.name));if(x.names.includes(old))n.value=old;
+ const p=$('edit-pending'),before=p.value;p.replaceChildren(new Option('Выбрать предложение',''));for(const q of x.proposals)p.add(new Option(q.name+' / '+q.kind+' / '+q.state,q.id));if([...p.options].some(o=>o.value===before))p.value=before;
+}
+async function editWork(fn){
+ if(editBusy||$('local-editor').hidden)return;editBusy=true;const owner=token;
+ try{await fn(owner)}catch(e){if(owner===token)$('edit-result').textContent=e.message}
+ finally{editBusy=false;await refresh()}
+}
+function showProposal(p){
+ editPreview=p;$('edit-review').hidden=false;$('edit-before').textContent=p.before===null?'(файл ещё не создан)':p.before;$('edit-after').textContent=p.after;$('edit-hash').textContent=p.name+' / '+p.kind+' · исходный SHA-256: '+(p.oldHash||'нет')+' · новый SHA-256: '+p.newHash+' · '+p.state;
+ $('edit-apply').disabled=p.state!=='pending';$('edit-reconcile').hidden=p.state!=='dispatched';$('edit-pending').value=p.id;
+}
+$('edit-name').onchange=clearEditor;
+$('edit-load').onclick=()=>editWork(async owner=>{
+ const name=$('edit-name').value,x=await api('/api/local/editor/view',{name});if(owner!==token||name!==$('edit-name').value)return;
+ clearEditor();editLoaded=x;$('edit-current').textContent=x.revision?'Текущая версия: '+x.hash:'Новый файл';$('edit-text').value=x.text??'';$('edit-text').disabled=$('edit-propose').disabled=false;$('edit-export').disabled=!x.revision;
+ const h=$('edit-history');h.replaceChildren(new Option('Выбрать версию',''));for(const v of x.history)if(v.id!==x.revision)h.add(new Option(new Date(v.created).toLocaleString()+' · '+v.hash.slice(0,12),v.id));$('edit-rollback').disabled=h.options.length===1;
+});
+$('edit-export').onclick=()=>editWork(async owner=>{if(!editLoaded?.revision)return;const x=await api('/api/local/editor/export',{name:editLoaded.name,revision:editLoaded.revision});if(owner===token)$('edit-result').textContent='Экспорт проверен: '+x.relative+' · '+x.hash});
+$('edit-propose').onclick=()=>editWork(async owner=>{if(!editLoaded)return;const p=await api('/api/local/editor/propose',{name:editLoaded.name,expected:editLoaded.revision,text:$('edit-text').value});if(owner===token)showProposal(p)});
+$('edit-rollback').onclick=()=>editWork(async owner=>{if(!editLoaded||!$('edit-history').value)return;const p=await api('/api/local/editor/propose',{name:editLoaded.name,expected:editLoaded.revision,rollbackTo:$('edit-history').value});if(owner===token)showProposal(p)});
+$('edit-preview').onclick=()=>editWork(async owner=>{const id=$('edit-pending').value;if(!id)return;const p=await api('/api/local/editor/preview',{id});if(owner===token)showProposal(p)});
+async function commitEdit(owner,reconcile){
+ if(!editPreview)return;const p=editPreview;$('edit-apply').disabled=true;
+ const x=await api('/api/local/editor/'+(reconcile?'reconcile':'apply'),{id:p.id,hash:p.newHash});if(owner!==token)return;
+ clearEditor();$('edit-result').textContent='Сохранена версия '+x.revision+'; откройте файл заново.';
+}
+$('edit-apply').onclick=()=>editWork(owner=>commitEdit(owner,false));
+$('edit-reconcile').onclick=()=>editWork(owner=>commitEdit(owner,true));
 let workspaceStamp='',workspacePending=false;const workspaceRequests=new Map();
 function filterWorkspaces(){
  const value=$('workspace-filter').value;
@@ -170,7 +209,8 @@ $('backup-create').onclick=async()=>{
 async function refresh(){
  if(!token||busy)return;busy=true;
  try{
-  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false,localBackupEnabled=false,localWorkspacesEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  const {tasks,enabled,stopping,health,catalog,readOnly=false,workPlansEnabled=false,clientPlanProposalsEnabled=false,localBackupEnabled=false,localWorkspacesEnabled=false,localEditorEnabled=false}=await api('/api/tasks');renderLearning(await api('/api/learning'),tasks,readOnly);await renderProfessional(readOnly);document.querySelectorAll('[data-kind],#resume,#stop').forEach(b=>{b.disabled=readOnly||!!b.dataset.kind&&!catalog.includes(b.dataset.kind);if(b.dataset.kind)b.hidden=b.disabled});
+  await renderEditor(!readOnly&&localEditorEnabled);
   await renderWorkspaces(!readOnly&&localWorkspacesEnabled);
   await renderBackups(!readOnly&&localBackupEnabled);
   await renderPlans(!readOnly&&workPlansEnabled);
@@ -196,7 +236,7 @@ async function refresh(){
    const d=node('details','');d.dataset.id=t.id;d.open=opened.has(t.id);d.append(node('summary','История · '+t.id));for(const e of t.history)d.append(node('p',new Date(e.at).toLocaleTimeString()+' — '+(labels[e.state]||e.state)+' '+e.note));item.append(d);root.append(item);
   }
   filterWorkspaces();
- }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans();$('backups').hidden=true;$('backup-create').disabled=true;$('local-workspaces').hidden=true}finally{busy=false}
+ }catch(e){msg(e.message);document.querySelectorAll('[data-kind],#resume,#stop,#client-revoke').forEach(b=>b.disabled=true);hidePlans();$('backups').hidden=true;$('backup-create').disabled=true;$('local-workspaces').hidden=true;$('local-editor').hidden=true;clearEditor()}finally{busy=false}
 }
 async function act(url,b){try{await api(url,b);msg('Запрос принят');await refresh()}catch(e){msg(e.message)}}
 $('connect').onclick=()=>{hidePlans();$('plan-json').value='';token=$('code').value;$('code').value='';msg('');refresh()};

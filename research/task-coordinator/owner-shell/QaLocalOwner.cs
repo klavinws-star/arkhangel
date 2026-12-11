@@ -54,7 +54,13 @@ namespace Arkhangel.QA {
    if(list==null||tasks==null)throw new IOException("Local catalog unavailable");
    var route=OwnerRequest("/api/professional/route",new Dictionary<string,object>{{"kind","app-build"}});
    if(Convert.ToBoolean(route["active"])||((IList)route["executionGrants"]).Count!=0)throw new IOException("Unexpected skill activation");
-   return "Local connected | cloud grants OFF | profiles "+list.Count+" | tasks "+tasks.Count;
+   string editor="";
+   if(d.ContainsKey("localEditorEnabled")&&Convert.ToBoolean(d["localEditorEnabled"])){
+    var e=OwnerRequest("/api/local/editor");var files=e["files"] as IList;
+    if(Convert.ToString(e["id"])!="managed-edit"||files==null||files.Count<1||files.Count>8)throw new IOException("Managed editor not confirmed");
+    editor=" | editor "+files.Count+" files";
+   }
+   return "Local connected | cloud grants OFF | profiles "+list.Count+" | tasks "+tasks.Count+editor;
   }
  }
 }

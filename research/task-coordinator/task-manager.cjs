@@ -14,7 +14,7 @@ const BASE_CATALOG=Object.freeze({
  'native-timeout':Object.freeze({mode:'tree',deadlineMs:3000,resource:'native:fixture',title:'Owned tree / timeout'}),
  'native-cancel':Object.freeze({mode:'tree',deadlineMs:9000,resource:'native:fixture',title:'Owned tree / cancellation'})
 });
-async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,localBackupDirectory,localWorkspaces,reviewExecutor,inventoryObserver}){
+async function openManager({db,helper,approvedHash,port=0,resourceSample,inventoryConfig,clientEnabled=false,clientProvisioning=false,professionalConfig=[],allowAppReview=false,allowWorkPlans=false,allowClientPlanProposals=false,localBackupDirectory,localWorkspaces,localEditor,reviewExecutor,inventoryObserver}){
  if(!path.isAbsolute(helper)||!(/^[a-f0-9]{64}$/.test(approvedHash)))throw Error('reviewed absolute helper required');
  if(!path.isAbsolute(db))throw Error('absolute QA database required');
  const inventory=inventoryConfig===undefined?null:validateConfig(inventoryConfig);
@@ -33,9 +33,11 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  const js=fs.readFileSync(path.join(__dirname,'task-manager-ui.js'));
  if(localBackupDirectory!==undefined&&(clientEnabled||clientProvisioning||allowClientPlanProposals))throw Error('backup requires local-only manager');
  const backups=require('./local-backup.cjs').createLocalBackup({directory:localBackupDirectory,db});
+ const editModule=require('./local-editor.cjs');
+ if(localEditor!==undefined){if(clientEnabled||clientProvisioning||allowClientPlanProposals)throw Error('editor requires local-only manager');editModule.validateScope(localEditor,[inventory?.root,...projects.map(p=>p.config.root),...professionalConfig.map(p=>p.root),localBackupDirectory,db,helper])}
  const release=require('./owner-lease.cjs').acquireOwner(db);
- let c,learning,professional;
- try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig)}catch(e){learning?.close();c?.close();release();throw e}
+ let c,learning,professional,editor;
+ try{c=new Coordinator(db,{maxActive:2});learning=new (require('./owner-learning.cjs').OwnerLearning)(db,c);professional=new (require('./professional-catalog.cjs').ProfessionalCatalog)(learning.r,professionalConfig);editor=editModule.createLocalEditor(c,localEditor)}catch(e){learning?.close();c?.close();release();throw e}
  const appReview=require('./app-review-runner.cjs');
  const reviewAccess=require('./review-access.cjs').createReviewAccess(c);
  const executeReview=reviewExecutor??appReview.runAppReview;
@@ -92,7 +94,7 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
  const client=require('./client-lease.cjs').createClientLease({enabled:clientEnabled,provisioning:clientProvisioning,binding:inventory?.rootPin?Object.freeze({root:inventory.root,rootPin:inventory.rootPin,grantHash:configHash(inventory)}):null,submit:enqueue,cancel:cancelOwned,planIntake:allowClientPlanProposals?intake:null,onPlanRevoke:()=>plans.sweep(cancelOwned),view:all=>all?list():({enabled,stopping,pausedByOwner,admission:admission.refresh()})});
  const reply=(res,code,data,type='application/json; charset=utf-8')=>{res.writeHead(code,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",'Referrer-Policy':'no-referrer'});res.end(type.startsWith('application/json')?JSON.stringify(data):data)};
  const auth=req=>{const h=Buffer.from(req.headers.authorization||'');const expected=Buffer.from('Bearer '+session);return h.length===expected.length&&timingSafeEqual(h,expected)};
- const read=async req=>{let b='';for await(const chunk of req){b+=chunk;if(Buffer.byteLength(b)>2048)throw Error('body too large')}return JSON.parse(b||'{}')};
+ const read=async (req,limit=2048)=>{let n=0,chunks=[];for await(const chunk of req){const b=Buffer.from(chunk);n+=b.length;if(n>limit)throw Error('body too large');chunks.push(b)}return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Buffer.concat(chunks))||'{}')};
  const server=http.createServer(async(req,res)=>{
   try{
    if(closing)return reply(res,503,{error:'panel closing'});
@@ -112,15 +114,22 @@ async function openManager({db,helper,approvedHash,port=0,resourceSample,invento
     const r=client.call(b);return reply(res,r.code,r.data);
    }
    if(!auth(req))return reply(res,401,{error:'owner session required'});
-   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,localBackupEnabled:!!backups,localWorkspacesEnabled:localWorkspaces!==undefined,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
+   if(req.method==='GET'&&req.url==='/api/tasks')return reply(res,200,{enabled,stopping,tasks:list(),catalog:Object.keys(CATALOG),workPlansEnabled:allowWorkPlans,clientPlanProposalsEnabled:allowClientPlanProposals,localBackupEnabled:!!backups,localWorkspacesEnabled:localWorkspaces!==undefined,localEditorEnabled:!!editor,health:{admission:admission.refresh(),ownerLease:'held',client:client.status(),activeOwned:active.size,reviewRequired:list().filter(t=>t.needsReview).length}});
    if(req.method==='GET'&&req.url==='/api/plan-proposals')return reply(res,200,{enabled:allowClientPlanProposals,proposals:intake.list()});
    if(req.method==='GET'&&req.url==='/api/plans')return reply(res,200,{enabled:allowWorkPlans,plans:plans.list()});
+   if(req.method==='GET'&&req.url==='/api/local/editor'&&editor)return reply(res,200,editor.list());
    if(req.method==='GET'&&req.url==='/api/local/workspaces'&&localWorkspaces!==undefined)return reply(res,200,{items:projects.map(p=>({id:p.id,label:p.label,names:p.config.names,queued:list().filter(t=>t.workspace===p.id&&t.state==='queued').length,active:list().filter(t=>t.workspace===p.id&&['running','cancel_requested','uncertain'].includes(t.state)).length}))});
    if(req.method==='GET'&&req.url==='/api/local/backups'&&backups)return reply(res,200,{busy:backups.busy,items:backups.list()});
    if(req.method==='GET'&&req.url==='/api/professional')return reply(res,200,{candidates:professional.view()});
    if(req.method==='GET'&&req.url==='/api/learning')return reply(res,200,learning.view());
    if(req.method!=='POST'||req.headers.origin!=='http://'+host||req.headers['content-type']!=='application/json')return reply(res,403,{error:'request denied'});
-   const b=await read(req);if(closing)return reply(res,503,{error:"panel closing"});
+   const b=await read(req,editor&&req.url==="/api/local/editor/propose"?400000:2048);if(closing)return reply(res,503,{error:"panel closing"});
+   if(editor&&req.url==='/api/local/editor/view'&&Object.keys(b).join()==='name')return reply(res,200,{...editor.view(b.name),history:editor.history(b.name)});
+   if(editor&&req.url==='/api/local/editor/preview'&&Object.keys(b).join()==='id')return reply(res,200,editor.inspectProposal(b.id));
+   if(editor&&req.url==='/api/local/editor/propose'&&['expected,name,text','expected,name,rollbackTo'].includes(Object.keys(b).sort().join()))return reply(res,201,editor.propose(b));
+   if(editor&&req.url==='/api/local/editor/apply'&&Object.keys(b).sort().join()==='hash,id')return reply(res,200,editor.apply(b.id,b.hash));
+   if(editor&&req.url==='/api/local/editor/export'&&Object.keys(b).sort().join()==='name,revision')return reply(res,200,editor.exportRevision(b.name,b.revision));
+   if(editor&&req.url==='/api/local/editor/reconcile'&&Object.keys(b).sort().join()==='hash,id')return reply(res,200,editor.reconcile(b.id,b.hash));
    if(req.url==='/api/local/workspaces/inventory'&&localWorkspaces!==undefined&&Object.keys(b).sort().join()==='id,requestId'&&typeof b.requestId==='string'&&/^[a-f0-9]{32}$/.test(b.requestId)){
     const p=projects.find(x=>x.id===b.id);if(!p)return reply(res,400,{error:'unknown workspace'});
     const id=require('node:crypto').createHash('sha256').update(JSON.stringify(['local-workspace-v1',p.id,b.requestId])).digest('hex'),old=c.get(id);
