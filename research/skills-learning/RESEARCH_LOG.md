@@ -111,3 +111,6 @@ E76a-d, E77a-c, E78a-c, E79a-c, E80a-c recovered from local evidence. No new art
 
 # Artistic Engine 0.8 - recovery and continuation review
 E81a-b and E82a recovered from local evidence; E82b six original hashes checked and three derived previews actually inspected on 2026-12-11. No new rendering. See artistic-engine-v08/LESSONS_RU.md and artistic-engine-v08-artwork/continuation-review.json.
+
+# E83a - Crane at Dawn
+Actual background JSPaint drawing, 59 groups, exact decoded PNG export, source and stage evidence preserved. See paint-skill/hidden-crane-20261211.

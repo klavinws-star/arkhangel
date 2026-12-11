@@ -940,6 +940,11 @@
                             "id":  "E82b",
                             "status":  "six-hash-checks-three-preview-reviews",
                             "artifact":  "artistic-engine-v08-artwork/continuation-review.json"
+                        },
+                        {
+                            "id":  "E83a",
+                            "status":  "headless-jspaint-59-gesture-groups-pixel-exact-export-art-unqualified",
+                            "artifact":  "paint-skill/hidden-crane-20261211/complete.json"
                         }
                     ],
     "release":  "experimental",

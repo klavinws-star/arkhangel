@@ -1,0 +1,16 @@
+{
+  "groups": 59,
+  "mode": "headless JSPaint UI gestures",
+  "nativeMSPaint": false,
+  "imageGen": false,
+  "canvasWriteAPI": false,
+  "result": {
+    "filename": "crane-at-dawn.png",
+    "bytes": 7485,
+    "sha256": "8cfd093aeb6f35a40f2e825587060a6fc68e249d470ff0d3d83af9e8ce2a80bf",
+    "width": 720,
+    "height": 480,
+    "exactCanvasEncoding": false
+  },
+  "colorRecoveries": 0
+}

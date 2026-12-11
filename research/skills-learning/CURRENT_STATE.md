@@ -14,3 +14,6 @@ The prior local-only studies are included in this cumulative research snapshot. 
 
 # Artistic Engine 0.8 - recovered coast and The Last Light
 Recovered both local-only studies from ResearchLab; original files retained, logs excluded. Six hashes matched prior records; continuation assistant viewed three actual 300px previews and documented observations. No new render or independent review. Lighthouse 840x560, reported 16594 strokes and 6.8278s from prior result; tape present, not replayed. Angular cliffs and repetitive horizontal texture remain. Paint preview count 29; native Paint disabled, art-qualified count zero, no new engines or production changes.
+
+# Background Paint study: Crane at Dawn
+E83a, 2026-12-11. Existing headless JSPaint route, 59 UI gesture groups, 720x480, decoded export pixels exactly equal to canvas 345600/345600. Actual final preview reviewed; stylized wing and hills remain angular. No ImageGen or native MS Paint, no new renderer, no art qualification. See paint-skill/hidden-crane-20261211/LESSONS_RU.md.
